@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MaxDet.columnMoments",
+    "MaxDet.propagate",
+    "MaxDet.twoProfiles",
+    "MaxDet.jointLoss"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,11 @@
+name = "maxdet"
+defaultTargets = ["Solution", "Challenge", "ImportCheck"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "ImportCheck"

@@ -1,0 +1,105 @@
+version: v0.4
+project:
+  name: "Column moments and principal-minor tests for Gram matrices of sign designs"
+  description: >-
+    For an integer sign matrix X of order n write G = X Xᵀ and H = Xᵀ X.
+    Suppose K is a symmetric integer matrix with K G = q I. At each
+    diagonal position j of H there is one sign vector x with xᵀ K x = q
+    that realizes (H^(r+2))jj = xᵀ G^(r+1) x for every natural r, and
+    the traces of these powers agree on the two sides. The proof obtains
+    the norm using only sums of integer squares and a trace equality.
+    This yields a necessary test on any proposed pair of Grams. Three
+    further statements justify the numerical thresholds in a search
+    by largest principal minors and an exact quadratic for the last
+    two profiles in order 29. The companion paper applies these tests
+    in computer-assisted arguments at orders 27 and 29. The finite
+    searches and the global maximality claims are outside the Lean proof.
+  authors: ["Haozun Huang"]
+  responsible_maintainers: ["Haozun Huang"]
+  license: MIT
+classification:
+  arxiv: [math.CO, math.RA]
+  msc2020: ["05B20", "15A15"]
+sources:
+  - title: "The Hadamard maximal determinant problem at orders 27 and 29"
+    authors: ["Haozun Huang"]
+    id: "https://github.com/u5n/maxdet-27-29/blob/v1.0.0/01-maxdet.pdf"
+    type: paper
+    relationship: formalizes
+    location: "Sections 3.1, 3.4 and 4.2-4.3"
+    note: >-
+      Companion preprint in the same repository. The formalization and
+      the exposition were developed together. Only the indicated
+      algebraic implications are compared.
+  - title: "Hadamard's Maximal Determinant Problem at Order 23"
+    authors: ["Ali Uyar"]
+    id: "https://doi.org/10.5281/zenodo.25122096"
+    type: paper
+    relationship: adapts
+    location: "Sections 2, 4 and 5"
+    note: >-
+      Adapts the maximal core, paired extension inequalities and sign
+      column tests. The development does not import the author's Lean
+      file or use the order-23 result.
+  - title: "Maximal determinants and saturated D-optimal designs of orders 19 and 37"
+    authors: ["Richard P. Brent", "William Orrick", "Judy-anne Osborn", "Paul Zimmermann"]
+    id: "https://arxiv.org/abs/1112.4160"
+    type: paper
+    relationship: background
+    note: "Gram-pair constraints and the earlier order-29 computational bound."
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      models: ["GPT-6"]
+      tool_setup: >-
+        Haozun Huang chose the orders, thresholds, principal-minor strategy,
+        local tests and verification requirements. Codex developed the
+        arguments, wrote the Lean sources, C++ search and independent
+        column test, ran the computations and drafted the paper and
+        documentation. The Lean proofs use Std, elementary induction,
+        omega, grind and kernel reduction.
+  notes: >-
+    All software and expository material were prepared with substantive
+    AI assistance. The reported counts were measured by running the code.
+review:
+  status: unchecked
+  notes: "Local kernel checks, numerical cross-checks and program replays. No independent human review is claimed."
+fidelity:
+  divergences: >-
+    A matrix is a natural-indexed array of integers. Sums are taken over
+    the first n indices. Symmetry of K is stated globally, which is
+    satisfied by padding a finite symmetric K with zeros. powP n A r
+    denotes exponent r+1. The inverse norm is proved via a symmetric
+    scaled left inverse. The profile identities use explicitly supplied
+    minor relations instead of a formal determinant development.
+status:
+  scope: "Necessary algebraic tests for sign Gram pairs and integer profile searches."
+  known_gaps:
+    - "Theorems A and B of the paper are not asserted as Lean results."
+    - "The translation from Schur complements, completeness of enumeration, Hilbert symbols and leaf data remain external."
+    - "The congruence for Kx from sign cofactors is an additional external condition."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: MaxDet.columnMoments
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+    - declaration: MaxDet.propagate
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+    - declaration: MaxDet.twoProfiles
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+    - declaration: MaxDet.jointLoss
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
