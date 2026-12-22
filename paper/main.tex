@@ -1,0 +1,1000 @@
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amsthm,amssymb,mathtools,booktabs,microtype,fancyhdr,xcolor}
+\usepackage[letterpaper,textwidth=6.42in,textheight=9.09in,headheight=14pt,headsep=15pt,footskip=24pt]{geometry}
+\definecolor{ink}{HTML}{153F56}
+\definecolor{note}{HTML}{374D59}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdftitle={The Hadamard maximal determinant problem at orders 27 and 29},
+pdfauthor={Haozun Huang},
+pdfsubject={Computer-assisted proof by enumeration of positive definite Gram matrices},
+pdfkeywords={Hadamard maximal determinant problem, D-optimal designs, sign matrices, Gram matrices, principal minors, orders 27 and 29}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{note}\textsc{Maximal determinants at orders 27 and 29}}
+\fancyhead[R]{\small\color{note}Haozun Huang}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.3em}
+\raggedbottom
+\newtheorem{thm}{Theorem}
+\renewcommand{\thethm}{\Alph{thm}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{prop}[lemma]{Proposition}
+\newtheorem{cor}[lemma]{Corollary}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\code}[1]{{\small\ttfamily #1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\subjclass}[2][2020]{\noindent\textit{#1 Mathematics Subject Classification.} #2.\par}
+\newcommand{\keywords}[1]{\noindent\textit{Keywords.} #1.\par}
+\newcommand{\blackcell}{\vrule width 3.85pt height 3.85pt depth 0pt}
+\newcommand{\whitecell}{\kern3.85pt}
+\begin{document}
+\setlength{\abovedisplayskip}{7.5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7.5pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{2pt plus 2pt}
+\setlength{\belowdisplayshortskip}{5pt plus 2pt minus 2pt}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries\color{ink} The Hadamard maximal determinant problem\\[3pt] at orders 27 and 29\par}
+\vspace{9pt}
+{\large\href{https://orcid.org/0009-0001-3656-0400}{Haozun Huang}}\par
+\vspace{4pt}
+{\small\color{note}22 December 2026 \quad $\cdot$ \quad \doi{10.5281/zenodo.25535709}}
+\end{center}
+\begin{abstract}
+For the Hadamard maximal determinant problem, let $g(n)$ denote the largest
+absolute determinant of an order-$n$ sign matrix divided by $2^{n-1}$.
+We give a computer-assisted proof that $g(27)=546\cdot6^{11}$ and
+$g(29)=320\cdot7^{12}$, establishing optimality of the constructions of
+Tamura and Solomon. At order 29 this closes the gap below the upper bound
+$329\cdot7^{12}$ of Brent, Orrick, Osborn and Zimmermann and disproves
+the divisibility pattern they discussed. At order 27 a quantitative
+Schur complement estimate permits at most two exceptional inner products,
+and both normalized Gram matrices of every maximizer have block sizes
+$6,7,7,7$. At order 29 we retain all fourteen possible inner products
+and test the row and column Grams jointly. Two separately implemented
+enumerations agree up to simultaneous row and column permutation in both
+directions at each order.
+\end{abstract}
+{\small
+\subjclass[2020]{Primary 05B20, 15A15. Secondary 62K05}
+\keywords{Maximal determinants, D-optimal designs, sign matrices, Gram matrices}
+}
+\section{Extremal determinants and equality}
+A \emph{sign matrix} has entries in $\{-1,1\}$. Write
+\[
+ k(X)=2^{1-n}|\det X|,\qquad
+ g(n)=\max_{X\in\{-1,1\}^{n\times n}} k(X).
+\]
+Subtracting the first row from each other row proves integrality.
+Making the first row and column positive shows that $g(n)$ is also
+the largest absolute determinant of an order-$(n-1)$ zero-one matrix.
+For odd $n$, normalize signs so that every row and column has an
+even number of negative entries. Let $J_s$ be the $s$ by $s$ matrix
+of ones.
+
+\begin{thm}\label{A}
+The maximum at order $27$ is $g(27)=546\cdot6^{11}=198\,087\,192\,576$.
+For every sign-normalized maximizer $X$, each of $XX\T$ and $X\T X$
+is, up to simultaneous permutation of its rows and columns,
+\[
+ 24I+4\operatorname{diag}(J_6,J_7,J_7,J_7)-J_{27}.
+\]
+\end{thm}
+\begin{thm}\label{B}
+The maximum at order $29$ is $g(29)=320\cdot7^{12}=4\,429\,211\,904\,320$.
+\end{thm}
+\begin{cor}\label{div}
+The proposed pattern $m^{2m-1}\mid g(4m+1)$
+\cite[\S7.1]{booz} fails for $m=7$, since $v_7(g(29))=12$.
+\end{cor}
+
+\paragraph{Relation to earlier work.}
+Tamura's construction \cite{brent27,tam} gives the first lower bound,
+and Solomon's, reported by Orrick, Solomon, Dowdeswell and Smith
+\cite{osds}, gives the second. Denote their values by $R_{27},R_{29}$.
+Ehlich's bound \cite{eh} gives $g(27)\le204\,790\,288\,427$.
+For order 29, Barba's bound \cite{barba} is $\sqrt{57}\,7^{14}$.
+Brent et al.\ \cite[\S7]{booz} excluded $9\,587$ candidate Gram matrices
+to obtain $g(29)<329\cdot7^{12}$. We use their idea of comparing the
+two Grams. Theorem~\ref{A} classifies Gram matrices up to permutation,
+allowing inequivalent sign matrices with the same Gram. Theorem~\ref{B}
+concerns the value alone.
+
+\paragraph{Proof architecture.}
+The central difficulty is to retain every possible maximizer while
+testing only a small fraction of the sign matrices. At order 27 we
+compare the gain from correcting three exceptional pairs
+with the full gap to Ehlich's bound (Proposition~\ref{exc}).
+A largest principal block of codimension two then permits a common
+search at both orders. The two missing profiles need different thresholds,
+and their relative placements matter even after both have been sorted
+(Lemma~\ref{loss}). Finally a single candidate for the opposite Gram
+must supply \emph{all} the required diagonal moments
+(Proposition~\ref{dual}). Section~\ref{sec:run} gives the counts that
+finish the proofs.
+
+\paragraph{External inputs and conventions.}
+We adapt the principal-minor search, local square classes and compressed
+columns of Uyar's order-23 preprint \cite{uyar}. We derive the search
+inequalities here and use the Hilbert-symbol formulas of Serre
+\cite{serre}. The finite calculation uses integer programs. The archive
+\cite{archive} supplies witnesses, candidate lists, two generators and
+permutation certificates. The two extremal statements are unchanged
+from \href{https://doi.org/10.5281/zenodo.25514679}{the original deposit}.
+The present edition adds the second enumeration, its comparison in both
+directions, and a precise account of the formal results.
+
+\paragraph{Witnesses and normalization.}
+The left panel of Figure~\ref{fig:signs} uses generator 1 of Brent's
+collection \cite{brent27}, with row signs and order adjusted.
+The right panel uses the order-29 array in \cite{cat}.
+Fraction-free elimination \cite{bareiss} gives the absolute determinants
+\[
+ 13\,293\,406\,466\,724\,593\,664,\qquad
+ 1\,188\,957\,517\,256\,767\,569\,920.
+\]
+We also check the two Gram determinants separately.
+
+\begin{figure}[ht]
+\centering
+\begin{tabular}{@{}c@{\hspace{4em}}c@{}}
+\vbox{\offinterlineskip\color{ink}
+\hbox{\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell}
+\hbox{\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell}
+\hbox{\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell}
+\hbox{\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell}
+\hbox{\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell}
+\hbox{\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell}
+\kern2.55pt
+\hbox{\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell}
+\hbox{\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell}
+\hbox{\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell}
+\hbox{\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell}
+\hbox{\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell}
+\hbox{\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell}
+\hbox{\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell}
+\kern2.55pt
+\hbox{\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell}
+\hbox{\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell}
+\hbox{\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell}
+\hbox{\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell}
+\hbox{\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell}
+\hbox{\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell}
+\hbox{\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell}
+\kern2.55pt
+\hbox{\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell}
+\hbox{\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell}
+\hbox{\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell}
+\hbox{\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell}
+\hbox{\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell}
+\hbox{\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell}
+\hbox{\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell}
+} &
+\vbox{\offinterlineskip\color{ink}
+\hbox{\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell}
+\hbox{\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell}
+\hbox{\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell}
+\hbox{\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell}
+\hbox{\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell}
+\hbox{\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell}
+\hbox{\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell}
+\hbox{\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell}
+\hbox{\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell}
+\hbox{\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell}
+\hbox{\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell}
+\hbox{\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell}
+\hbox{\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell}
+\hbox{\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell}
+\hbox{\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell}
+\hbox{\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell}
+\hbox{\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\blackcell\blackcell}
+\hbox{\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell}
+\hbox{\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell}
+\hbox{\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell}
+\hbox{\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell}
+\hbox{\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell}
+\hbox{\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell}
+\hbox{\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell}
+\hbox{\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell}
+\hbox{\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell}
+\hbox{\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell}
+\hbox{\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\whitecell\whitecell\blackcell\blackcell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell}
+\hbox{\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\whitecell\whitecell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\whitecell\blackcell\blackcell\whitecell\whitecell\blackcell\whitecell\whitecell\whitecell\blackcell\blackcell}
+}\\[3pt]
+\small Order 27 & \small Order 29
+\end{tabular}
+\caption{Sign witnesses. A filled square means $-1$. The gaps on the left separate the four row classes.}\label{fig:signs}
+\end{figure}
+
+For odd $n$, first change row signs until every row has an even number of
+negative entries. The number of columns with odd negative count is
+then even. Changing the signs of these columns preserves the row
+condition and gives the same condition on the columns. Hence every
+entry of either
+\[
+ G=XX\T,\qquad H=X\T X
+\]
+is congruent to $n$ modulo 4. This follows by counting the coordinates
+at which two sign vectors disagree. We may assume $X$ invertible, so
+the Gram matrices are positive definite and off-diagonal entries have
+absolute value less than $n$.
+
+For any principal block $A$ of size $j>0$ write
+\begin{equation}\label{norm}
+ d(A)=4^{1-j}\det A,\qquad K_A=4d(A)A^{-1},\qquad d(\varnothing)=4.
+\end{equation}
+Subtracting one row from the other rows of any square submatrix shows
+that its determinant has the required power of 4. In particular $d$
+and the entries of $K_A$ are integers. The diagonal entries of $K_A$
+are the $d$-values after deleting the corresponding point. For the
+full matrix $d(G)=k^2$, where $k=k(X)$. The cut on $k$ is thus a square cut on $d(G)$.
+
+\section{A quantitative reduction at order 27}\label{sec:red}
+We first recall the block extremum and give a proof for the exact
+normalization used here. Fix $n\equiv3\pmod4$, $n\ge7$, and $0\le j\le n$.
+Let $U_j$ be the largest $d$ among positive definite integral symmetric
+matrices of order $j$ with diagonal $n$ and all other entries $-1$ modulo
+4. There are finitely many, by the two-point principal minors.
+
+\begin{lemma}[Block extremum]\label{blocks}
+Put $a=n-3$ and $h=a/4$. Then $U_0=4$ and for $j>0$,
+\begin{equation}\label{part}
+ U_j=\max_{r_1+\cdots+r_s=j}
+ h^{j-s}\prod_{\nu=1}^s(h+r_\nu)
+ \left(4-\sum_{\nu=1}^s\frac{r_\nu}{h+r_\nu}\right),
+\end{equation}
+where the maximum ranges over all partitions into positive parts.
+\end{lemma}
+\begin{proof}
+Set $Q_j=4U_j/U_{j-1}$, so $Q_1=n>a$. In a maximizer of order $j-1$,
+the one-point Schur complement of any point has value
+$s\ge Q_{j-1}$. Copy that point, using 3 between it and its copy.
+After eliminating all other points, the new two-point block has
+diagonal $s$ and off-diagonal $s-a$. Inductively $s>a$, so it is
+positive definite and $Q_j\ge 2a-a^2/s>a$. Thus every one-point
+complement of a maximizer exceeds $a$.
+
+Delete two points of a maximizer. Write $B$ for the remaining matrix,
+$x,y$ for the two profiles into $B$, and $z$ for their mutual entry. Put
+\[
+ A=x\T B^{-1}x,\quad C=y\T B^{-1}y,\quad b=x\T B^{-1}y,\quad m=(A+C)/2 .
+\]
+At order two these four quantities are zero. Deleting a coordinate
+does not increase the inverse quadratic form on the restricted vector,
+as is seen by maximizing $2v\T u-u\T B u$ over $u$.
+The one-point bounds therefore give $A,C<3$ and $|b|<3$.
+The determinant of the two-point complement is
+\begin{equation}\label{F}
+ F=(n-A)(n-C)-(z-b)^2=\frac{16d(G)}{d(B)},
+\end{equation}
+where $G$ here denotes the matrix before deletion.
+For $z\le-5$ or $z\ge7$, moving $z$ towards zero by 4 increases $F$
+and preserves positive definiteness. For $z=3$ and $x\ne y$, copy $x$
+onto $y$ or vice versa. The average of the two new determinants of the
+complement exceeds $F$ by
+\[
+ 3(A+C-2b)-(AC-b^2)>0
+\]
+since $AC-b^2\le A(A+C-2b)$ and $A<3$. Both copies have positive
+complements. This contradicts maximality. Thus edges of value 3
+join identical profiles and partition the points into cliques.
+The resulting form $aI+4\bigoplus_\nu J_{r_\nu}-J$ is positive definite
+since $\sum r_\nu/(a+4r_\nu)\le j/(n+1)<1$. The rank-one determinant
+formula gives \eqref{part}.
+\end{proof}
+
+For $n=27$, complete enumeration of the partitions in \eqref{part} gives
+\[
+ V=U_{25}=1\,036\,520\,917\,757\,853\,696\,000,\qquad
+ U=U_{27}=41\,939\,062\,234\,274\,385\,100\,800 .
+\]
+The latter maximum occurs at $(5,5,5,4,4,4)$. To reproduce both
+comparisons, start with $(p,w)=(1,0)$. For each successive part $r$,
+put $c=6^{r-1}(6+r)$ and replace $(p,w)$ by
+$(pc,wc+pr6^{r-1})$. The terminal value is $4p-w$. Enumerating
+positive parts in nonincreasing order includes each partition once.
+For $(7,7,7,6)$ the value is
+\[
+ 6^{23}(4\cdot12\cdot13^3-6\cdot13^3-3\cdot7\cdot12\cdot13^2)=R_{27}^2.
+\]
+We next pass from the relaxed maximizer in Lemma~\ref{blocks} to a
+bound on \emph{every} matrix at least this good.
+
+\begin{prop}\label{exc}
+Let $G$ belong to the order-27 relaxation with $P=d(G)\ge R_{27}^2$.
+Every off-diagonal entry lies in $\{-5,-1,3,7\}$. At most two unordered
+pairs have values in $\{-5,7\}$.
+\end{prop}
+\begin{proof}
+For any pair use \eqref{F}. Cauchy--Schwarz gives $m\ge |b|$, so
+\begin{equation}\label{lowerF}
+ \frac{75712}{125}=\frac{16R_{27}^2}{V}\le\frac{16P}{V}\le F
+ \le(27-m)^2-(z-b)^2\le(27-|b|)^2-(z-b)^2 .
+\end{equation}
+The determinant is increased by any change that increases $F$. The
+positive diagonal of the complement is unchanged, so positive
+definiteness is preserved as well.
+
+Suppose $|z|\ge9$. The bound $F\le(27-|b|)^2$ and $|b|<27$ give
+$|b|<9$, hence $F\le648-36|b|$. Move $z$ by 8 towards zero.
+The increase is
+\[
+ \Delta F=16(|z-b|-4)\ge16(5-|b|)\ge\tfrac49(F-468).
+\]
+Writing $P'$ for the resulting value of $d$, multiplication by
+$d(B)/V$ gives
+\[
+ \frac{16P'}{V}\ \ge\ \frac{16P}{V}
+       +\frac49\left(\frac{16P}{V}-468\right)
+   >\frac{611776}{945}=\frac{16U}{V}.
+\]
+This contradicts the definition of $U$. The congruence leaves the four
+values asserted.
+
+Now fix an exceptional pair, so $z=-5$ or $7$. First $|b|<5$ by
+\eqref{lowerF}, and then $F\le(27-|b|)^2-(5-|b|)^2$ gives $|b|<3$.
+Put $u=|z-b|-5$. Moving $z$ inwards by 4 gives
+$\Delta F=8(3+u)>0$. We need a lower bound on this gain relative to $F$.
+
+A lower bound for $m+b$ will control this gain even when the mixed
+term nearly cancels it. Since $\|x+y\|^2\ge100$, the target
+$m+b>3/5$ asks for $\lambda_{\max}(B)<250/3$. To prove it, use
+$\tr B=25\cdot27$. Given the largest eigenvalue $\lambda$, the
+arithmetic-geometric mean bound on $\det B$ is
+$\lambda((25\cdot27-\lambda)/24)^{24}$, decreasing for $\lambda\ge27$.
+Fischer's inequality gives $\det G\le27^2\det B$, whereas
+\[
+ 250(3\cdot25\cdot27-250)^{24}27^2
+    <4^{26}R_{27}^2\,3^{25}24^{24}.
+\]
+Every coordinate of $x+y$ is 2 modulo 4. Consequently
+\[
+ 2m+2b=(x+y)\T B^{-1}(x+y)\ge 100/\lambda_{\max}(B)>6/5 .
+\]
+For $z=-5$ we have $u=b$. For $z=7$ we have $u=2-b$ and $m\ge b$.
+In both cases $m\ge3/5-u$, so
+\[
+ F\le(27-3/5+u)^2-(5+u)^2
+     =\frac{13589}{25}+\frac{214}{5}(3+u).
+\]
+Thus $\Delta F\ge(20/107)(F-13589/25)$. With $L=16P/V$ we get
+\begin{equation}\label{iter}
+ L'\ge L+\frac{20}{107}\left(L-\frac{13589}{25}\right).
+\end{equation}
+Each correction removes exactly one exceptional pair, even if two
+pairs share a point. Every corrected matrix remains in the relaxation
+and above the original threshold. Iterating \eqref{iter} three times
+from $75712/125$ gives $99145337396/153130375>611776/945$, again
+impossible.
+\end{proof}
+
+\section{A covering search by principal minors}\label{sec:tree}
+We search for $k>c$, writing $T=c^2$. The two cuts are
+\[
+ c_{27}=R_{27}-1,\qquad c_{29}=R_{29}.
+\]
+Thus order 27 includes the record. Proposition~\ref{exc} applies to
+every required integral square at that cut. At order 29 we make no
+exception count restriction and use every digit
+\begin{equation}\label{alph}
+ 1+4t,\qquad -7\le t\le6 .
+\end{equation}
+The search keeps positive definite principal blocks that satisfy
+necessary inequalities. We describe these inequalities first, since
+they also explain which symmetries may be used safely.
+
+\subsection{Choosing a core}
+For a possible full matrix choose a principal block of order $n-2$
+with maximum determinant among all such blocks. From this core delete
+one point at a time, always maximizing the determinant of the
+remaining block within the current one. Reverse this chain to obtain
+a construction starting from one point. Ties are allowed at every
+step. We never assume that the intermediate blocks are globally
+maximal among all blocks of their size.
+
+Write $A$ for the current block, $j$ for its order, $d=d(A)$,
+$K=K_A$, and $b=\max_i K_{ii}$. For a new column $v$ put
+\[
+  u=Kv/4,\qquad e=(nd-u\T v)/4 .
+\]
+By the Schur complement formula $e$ is the new $d$-value.
+The bordered inverse, with the normalization \eqref{norm}, is
+\begin{equation}\label{border}
+ K_{\rm new}=
+ \begin{pmatrix}
+ (eK+uu\T)/d & -u\\
+ -u\T & d
+ \end{pmatrix}.
+\end{equation}
+The deletion of any old index must give a value no larger than $d$.
+Consequently
+\begin{equation}\label{test}
+ eK_{ii}+u_i^2\le d^2\quad\text{for every }i,\qquad eb\le d^2.
+\end{equation}
+For the last two points this holds for \emph{both} single extensions,
+since replacing one point of the core by either outside point cannot
+increase its determinant.
+
+If the second profile is $w$, its single extension has value $f$ and
+the mutual inner product is $y$, put
+\begin{equation}\label{two}
+ z=(dy-u\T w)/4,\qquad D=d(G),\qquad dD=ef-z^2 .
+\end{equation}
+The mixed minor $z$ is integral by the same
+subtraction argument as in \eqref{norm}.
+
+\begin{lemma}\label{powers}
+Every chosen block of size $j\le n-2$ satisfies
+$d^{r+1}>Tb^r$, where $r=n-j$. For $j<n-2$ the next extension satisfies
+\[
+ e>\left\lfloor (Td^{r-1})^{1/r}\right\rfloor .
+\]
+\end{lemma}
+\begin{proof}
+At the core, $Td<ef\le d^4/b^2$, which proves the first assertion
+for $r=2$. Going back one step, the maximal deletion of the extended
+block has value $d$. By induction $e^r>Td^{r-1}$, giving the second
+assertion. Multiplication by $b^r$ and \eqref{test} give the first.
+\end{proof}
+
+\subsection{Enumerating one profile}
+For the first $i$ coordinates of the profile let $e_i$ be the bordered
+value and $d_i$ the value before bordering. Initially $e_0=n,d_0=4$.
+Let $u_i^*$ be the last coordinate of $K_{A_i}v_{1:i}/4$ for this
+prefix $A_i$. Applying \eqref{two} to its last old point and the new
+point gives
+\[
+ e_i=(d_i e_{i-1}-(u_i^*)^2)/d_{i-1}.
+\]
+Compute this once with the current entry set to $-1$ or $1$ according
+to the order. A change by $4t$ increases $u_i^*$ by $td_{i-1}$, hence
+subtracts $2tu_i^*+t^2d_{i-1}$ from the initial $e_i$.
+
+The ratio $4e_i/d_i$ is the Schur complement of the new point over the
+first $i$ old points. It cannot increase as more old points are used.
+If the final requirement is $e>L$, an intermediate value must exceed
+$\lfloor d_iL/d\rfloor$. We use the possibly weaker integer test
+\[
+ e_i>\left\lfloor
+ \frac{d_i\lfloor 2^{38}L/d\rfloor}{2^{38}}\right\rfloor
+\]
+and the exact test at the end. Positivity of the last complement
+guarantees positivity of the extended block. Test \eqref{test} is
+applied to the entire profile. All reorderings of a stored block are
+simultaneous row and column permutations. The prefix test is valid in
+any such order.
+
+\subsection{Pairing the outside points}
+At a core a solution must have $ef>Td$. First collect all eligible
+single extensions with $e>\lfloor\sqrt{Td}\rfloor$. This set must be
+nonempty. Let $E$ be its largest value. Complete the list with all
+eligible extensions satisfying
+\[
+ \lfloor Td/E\rfloor < f\le\lfloor\sqrt{Td}\rfloor.
+\]
+Indeed $\max(e,f)^2\ge ef>Td$, but the smaller value need only
+exceed $Td/E$. Requiring both profiles to pass the first cut could
+lose a solution.
+Sort by decreasing value and examine unordered pairs, allowing a
+profile to occur twice. It is enough to have the first member in the
+first list and $f>\lfloor Td/e\rfloor$. Test \eqref{two} for each
+permitted relative placement and mutual entry. We require $D>T$ and
+$D$ a perfect square. At order 27 count the exceptional entries of
+the core, both profiles and the mutual entry together.
+
+For profile enumeration use equal rows of $A-24I$ at order 27 or of
+$A-28I$ at order 29. Each class admits every permutation while fixing
+$A$. A single profile can therefore be sorted within classes. For a
+pair, fix the first in sorted order. At order 27, whenever both
+profiles vary in a class, enumerate all multiset permutations of the
+second there. At order 29, arrange the second profile freely subject
+to its multiplicities, retaining descending order only where the first
+profile is constant within the class. If either profile is constant,
+one relative order suffices. These rules exhaust all placements modulo
+the stabilizer used. In particular, they do not require a nonidentity
+automorphism of the final Gram matrix.
+
+Both searches use color refinement to reorder stored
+triangles. They compare the \emph{entire} resulting arrays when
+removing duplicates. A color collision can change the order and leave
+extra representatives. It cannot identify distinct arrays. A block
+that reappears in two batches may be extended twice. None of these
+choices removes a necessary branch.
+
+\subsection{An integer pretest for relative placements at order 29}
+Within each class only the scalar product of the two digit vectors
+affects the determinant. Its loss under permutation gives a short
+integer interval on which we can discard a pair before enumerating
+any placements.
+Let $\alpha,\beta$ be the digit vectors of two sorted profiles, so
+$v=\mathbf1+4\alpha$ and $w=\mathbf1+4\beta$. Write $\beta'$ for a
+placement obtained by permuting within the classes, and define
+\[
+ h=\alpha\T\beta-\alpha\T\beta'.
+\]
+By the rearrangement inequality, $0\le h\le h_{\max}$, where the
+maximum is obtained by reversing the second vector within each class.
+This loss is measured in the \emph{digits}, not in the inner products.
+
+\begin{lemma}\label{loss}
+Let $z_0,D_0$ be computed by \eqref{two} for the sorted pair and mutual
+entry 1. For the new placement and mutual entry $1+4t$,
+\begin{align}
+ z&=z_0+d(t+h/7),\label{shift}\\
+ 49D&=49D_0-(14z_0+dh)h-(98z_0+14dh)t-49dt^2 .\label{lossformula}
+\end{align}
+\end{lemma}
+\begin{proof}
+The vector $\delta=\beta'-\beta$ has sum zero within each class.
+Thus $(A-28I)\delta=0$, because the corresponding columns are equal.
+It follows that $K\delta=(d/7)\delta$. The change in the mixed minor
+is $dt-u\T\delta$, and
+$u\T\delta=v\T K\delta/4=-(d/7)h$. This proves \eqref{shift}.
+Subtract the two identities $dD=ef-z^2$ to obtain \eqref{lossformula}.
+\end{proof}
+
+For each integer from 0 through $h_{\max}$, even those that no
+permutation realizes, test whether the right side $s$ of \eqref{lossformula} is 49
+times a square bigger than $T$. The exact test is $s>49T$, $s=r^2$ and $7\mid r$.
+Scan $t$ from zero in either direction within \eqref{alph}. Consecutive
+differences decrease by $98d$ along each scan, so one may stop when
+the value is at most $49T$ and the last change was nonpositive.
+Discard the pair only when all such tests fail. On success, enumerate
+the actual placements and evaluate \eqref{two} again. This pretest
+cannot exclude a successful placement.
+
+\section{Local tests and sign columns}\label{sec:cols}
+The local test is a necessary condition on a single Gram. The column
+test compares two Grams at fixed $k$. For that comparison we must
+first unite the outputs of all batches.
+\subsection{A rational obstruction before pairing}
+Since $G=XX\T$ with $X$ invertible, $G$ is rationally congruent to the
+identity. For each prime $p$ its Hasse invariant must therefore be 1
+\cite[Chs.~III--IV]{serre}. If $d_i$ are the normalized leading minors
+and $d_0=4$, the diagonal pivots $4d_i/d_{i-1}$ have square classes
+$d_{i-1}d_i$. The product of the preceding pivots has square class $d_{i-1}$.
+Bimultiplicativity therefore gives the invariant
+\begin{equation}\label{hasse}
+ \prod_i (d_{i-1},d_{i-1}d_i)_p .
+\end{equation}
+In particular when the full value is a square the last two factors
+are $(d,de)_p(e,e)_p$. Thus a profile that cannot yield invariant 1
+can be rejected before the second profile is known. Reversing the last
+two points shows that both profiles must pass.
+
+For clarity, write $x=p^a u$, $y=p^b v$ with $p$-adic units $u,v$.
+For odd $p$ the exponent of $-1$ in $(x,y)_p$ is
+\[
+ ab(p-1)/2+b\,\epsilon_p(u)+a\,\epsilon_p(v)\pmod2 ,
+\]
+where $\epsilon_p$ is 0 on squares and 1 on nonsquares of the residue
+field. For $p=2$ use
+\[
+ \frac{u-1}2\frac{v-1}2+a\frac{v^2-1}8+b\frac{u^2-1}8\pmod2 .
+\]
+The generators test all 15 primes through 47. A separate check
+recomputes \eqref{hasse} using unscaled leading minors at 2 and every
+odd prime dividing $k$. For any other odd prime the matrix is
+unimodular there and diagonalizes over $\Z_p$ with unit pivots.
+Indeed, if no diagonal is a unit, an off-diagonal unit yields a unit
+norm on a sum of two basis vectors. Split off a unit vector and
+continue. The remaining places thus give 1 automatically, including
+the real place by positive definiteness.
+
+\subsection{The column set}
+From now on put $K=4k^2G^{-1}$ at full order. If $x=Xe_j$ is a column,
+then $G^{-1}x=X^{-\mathsf T}e_j$. Hence
+\begin{equation}\label{normcol}
+ x\T Kx=4k^2,\qquad Kx\equiv0\pmod{2k}.
+\end{equation}
+The congruence follows because each cofactor of $X$ is divisible by
+$2^{n-2}$. Two distinct columns have $x\T Ky=0$.
+These are necessary conditions on sign vectors.
+
+Here is a useful integer version of the norm argument. Let $X$ be any
+square integer matrix, $G=XX\T$ and $K$ symmetric with $KG=qI$.
+For $L=X\T KX$ we have $L^2=qL$ and $\tr L=nq$. Each diagonal entry
+satisfies
+\[
+ L_{ii}^2\le\sum_j L_{ij}^2=qL_{ii},\qquad
+ (L_{ii}-q)^2\le q^2-qL_{ii}.
+\]
+The right sides of the second inequalities sum to zero, so $L_{ii}=q$ for all $i$.
+This argument requires no inversion or hypothesis on the sign of $q$
+and is used in the Lean proof.
+
+For column generation, partition the points into classes whose
+internal permutations preserve $G$. At order 27 use equal rows of
+$G-24I$. At order 29 put two points in the same class if their
+transposition preserves $G$, testing equality outside the two positions.
+This is an equivalence relation by conjugation of transpositions.
+In each case the permutations also preserve $K$. Use $l_i$ for class
+sizes and $s_i$ for the sum of the signs of $x$ in class $i$.
+For $u$ in class $i$ and $v$ in class $j$, write
+\begin{equation}\label{classes}
+ K_{uv}=B_{ij}+[u=v]c_i,\qquad
+ (Kx)_u=(Bs)_i+c_i x_u,\qquad
+ x\T Kx=s\T Bs+\sum_i c_i l_i .
+\end{equation}
+Take $c_i=0$ on singletons. Otherwise $c_i>0$ by evaluating on a
+difference of two coordinate vectors. The program verifies the
+decomposition entry by entry, as well as $GK=4k^2I$.
+
+The sums $s_i$ range independently from $-l_i$ through $l_i$ in
+steps of two. Choose a class $a$. An overall change of sign ensures
+that some sign in it is positive. Hence $s_a>-l_a$ and
+\[
+ \sum_i B_{ai}s_i\equiv-c_a\pmod{2k}.
+\]
+Split the classes into two parts. Store the partial sums of the
+first part by residue, then enumerate the second part and retrieve
+\emph{all} complementary residues. Full residues are compared within
+each bucket. For every match, check the congruence in \eqref{normcol}
+for each sign present in each class and check the exact norm.
+The remaining types are identified under a global sign change.
+A type determines the vector up to this change and within-class
+permutations. Call the resulting set $\mathcal C(G)$.
+
+\subsection{Comparing the two sides}
+\begin{prop}[Two-sided moment test]\label{dual}
+Let a list of candidate Grams contain representatives, up to simultaneous
+permutation, of both sides of every proposed factorization at the cut.
+For a realizable $G$ in the list there must be an $H$ in the list having
+the same $k$ and the same traces of powers 2, 3 and 4. For this
+\emph{one} $H$, every diagonal triple
+\[
+ \big((H^2)_{jj},(H^3)_{jj},(H^4)_{jj}\big)
+\]
+must belong to the set
+\[
+ \left\{\left(x\T Gx,x\T G^2x,x\T G^3x\right)
+                : x\ \text{represents a type in }\mathcal C(G)\right\}.
+\]
+\end{prop}
+\begin{proof}
+If $G=XX\T$ then choose $H=X\T X$. The permitted row and column
+permutations are independent. For every $r\ge1$,
+\[
+ H^{r+1}=X\T G^r X,\qquad
+ \tr(H^{r+1})=\tr(G^{r+1}).
+\]
+On the diagonal, the same column $x=Xe_j$ works for all $r$.
+Its values are invariant under the operations used to form column
+types. The column belongs to $\mathcal C(G)$ by \eqref{normcol}.
+\end{proof}
+
+The test ignores multiplicities, which can only weaken it. It includes
+$H=G$ as a possibility. The opposite Gram is sought in the
+\emph{whole} final list, across all generation batches. Coverage on the
+opposite side follows by applying the same search to $X\T$. For our
+order-29 cut this test and the empty-column test alone suffice.
+
+\subsection{A one-sided test for the equality calculation}
+To avoid relying on a list of opposite Grams at order 27, we also use
+projected second moments and orthogonality, following \cite{uyar}.
+Let $T_{ij}^*$ be the sum of $G_{uv}$ over the class rectangle
+$i\times j$. Summing the outer products of the true columns gives
+\[
+ (n,T^*)=\sum_{\text{columns}}(1,ss\T).
+\]
+View symmetric matrices as their lower triangles. Over each of
+$\mathbb F_{31}$ and $\mathbb F_{101}$ the target must lie in the
+linear span of the available type vectors. This condition allows
+arbitrary field coefficients and thus includes every choice of
+nonnegative multiplicities.
+
+Suppose a type $s$ is used. For any partner $t$, the contribution of
+class $i$ to the ordinary inner product lies in
+\[
+ [\,|s_i+t_i|-l_i,\ l_i-|s_i-t_i|\,]
+\]
+and differs from the lower endpoint by a multiple of 4. This follows by
+varying the intersection of the two sets of positive positions.
+For $K$-orthogonality multiply these intervals by $c_i$, sum them and
+add $s\T Bt$. The result must contain zero, and the lower endpoint must
+be divisible by the gcd of the nonzero $4c_i$. When all $c_i=0$ the
+interval is a single point. These are only necessary tests.
+
+Subtract one copy of $(1,ss\T)$ from the target. The remaining
+target must lie in the span of the surviving compatible partner
+vectors over each field. A sign reversal preserves the projected
+outer product and negates the whole orthogonality condition, so
+neither test depends on the representative of a type.
+Allow the same type as a partner if it passes the test. Delete $s$
+on failure and iterate. By induction no type from a realization can
+be lost. A guard for more than 2,000 surviving types reports an
+live case without further exclusion.
+
+\section{The finite calculation}\label{sec:run}
+Table~\ref{tab:main} gives the computation needed to finish the proofs.
+Here a representative is an actual stored lower triangle. Two distinct
+triangles may still be isomorphic. Conversely, merging equal triangles
+never merges distinct labelled matrices. All counts in a row refer to
+the same cut and the same representation convention.
+
+\begin{table}[ht]
+\centering
+\caption{Terminal decisions. In the order-27 column the record is
+included. At order 29 it is excluded. A dash denotes an unused test.}
+\label{tab:main}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & $n=27$ & $n=29$\\
+\midrule
+Cut $c$ for $k>c$ & $198\,087\,192\,575$ & $4\,429\,211\,904\,320$\\
+Square outputs before duplicate removal & $19\,391$ & $3\,464\,750$\\
+Stored representatives & $3\,868$ & $1\,062\,989$\\
+Distinct $k$ & $1\,014$ & $26\,281$\\
+\midrule
+No admissible sign column & $1\,228$ & $529\,553$\\
+Outside the projected span & $2\,638$ & ---\\
+Eliminated by partner iteration & $1$ & ---\\
+No opposite Gram passes the moment test & --- & $533\,436$\\
+\midrule
+Unexcluded representatives & $1$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{A}]
+Any matrix attaining or exceeding the record has a normalized Gram
+satisfying Proposition~\ref{exc}. Choose a descending chain as in
+Section~\ref{sec:tree}. Starting from the one-point block, all members
+of this chain occur up to permutation. Indeed the threshold and deletion
+tests are necessary, each profile can be put into the required order,
+and a change of representative carries the next extension along by the
+same permutation. At the last two points the larger profile passes the
+first cut. The other passes either the first or the second. Their
+relative arrangement is among those examined. The local conditions
+and the square test hold for any actual realization. Thus a representative
+must reach the list in Table~\ref{tab:main}.
+
+The one-sided exclusions of Section~\ref{sec:cols} leave only entry
+2761, indexed from zero. Direct comparison of its entries gives
+four classes of sizes $6,7,7,7$, with 3 within and $-1$ between classes.
+By \eqref{part} its value is $R_{27}^2$. Figure~\ref{fig:signs}
+realizes it. Applying the argument to the transpose proves the same
+assertion for the other Gram matrix.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{B}]
+At this order \eqref{alph} already contains every possible entry.
+The same chain argument applies, with Lemma~\ref{loss} justifying the
+additional pretest. If a larger value were attained, both normalized
+Grams would be present up to permutation. A true column must pass
+\eqref{normcol}, and Proposition~\ref{dual} requires a match with at
+least one opposite Gram. The last column of Table~\ref{tab:main}
+leaves no such case. The second witness attains the asserted value.
+\end{proof}
+
+\paragraph{Checks on the cuts.}
+The order-27 search has $2\,355\,670$ stored prefixes at size 23.
+It proceeds in batches of at most $100\,000$ from that point.
+At order 29 there are $26\,230$ prefixes at size 26. Batches of at most
+2,000 produce the size-27 cores. The last join there visits
+$51\,739\,673\,666$ pairs before the test \eqref{lossformula}.
+The final merge is global. The frequencies in Table~\ref{tab:rare}
+show why truncating the alphabet early would need additional proof.
+
+\begin{table}[ht]
+\centering
+\caption{Infrequent entries after the square and local tests. The
+third column counts representatives containing at least one such
+entry. A representative may contribute to several rows.}
+\label{tab:rare}
+\small
+\begin{tabular}{@{}crrr@{}}
+\toprule
+Order & Entry & Representatives & Unordered pairs\\
+\midrule
+27& $-5$ & 10 & 10\\
+27& $7$ & 1 & 1\\
+\midrule
+29& $-11$ & 18 & 18\\
+29& $-7$ & $42\,498$ & $43\,264$\\
+29& $9$  & $3\,806$ & $3\,820$\\
+29& $13$ & 1 & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For a second check at order 27, restrict the first list to the $3\,479$
+entries strictly above the record. The empty-column test eliminates
+1,192 and Proposition~\ref{dual} eliminates all other 2,287. A separate
+run with the strict cut gives the same counts. There are $389$
+stored representations at equality in the inclusive run.
+
+For order 29 we tested the record itself by lowering $c$ to $R_{29}-1$
+and following both known Gram matrices. For each we compute a largest
+core by examining all pairs of deletions. Its $d$-value on both sides is
+$453\,523\,602\,351\,432\,281\,731\,804$. We check each growth step
+along a greedy deletion chain and run the actual two-point join at
+that core. A concrete permutation recovers each witness Gram and the
+two-sided filter accepts the pair. This is a positive control on two
+paths only.
+
+We also performed direct joins without \eqref{lossformula} at the
+three inclusive thresholds $a\cdot7^{12}$ for $a=329,326,322$.
+They gave respectively $7\,713$, $36\,865$ and $340\,148$
+representatives, with $1\,173$, $3\,736$ and $14\,087$ distinct roots.
+In each case the root set agrees with the corresponding restriction
+of the final list. For $a=329$ and $326$ we also compared the fast
+and direct outputs byte for byte. The local tests and isomorphism conventions differ from those of \cite{booz}.
+
+\section{Exact arithmetic and independent enumeration}\label{sec:replay}
+\subsection{Exactness of the generators}
+All arithmetic that decides a pruning inequality is integral. The
+programs use GMP for large powers, integer roots and quotients such
+as $\lfloor Td/E\rfloor$. We detail the other bounds because the
+products of pairs of normalized minors need not fit in a machine word.
+
+For a positive definite block of size $j$,
+\[
+ 0<d\le4(29/4)^j<2^{85},\qquad
+ |K_{uv}|\le4(29/4)^{j-1}.
+\]
+The second bound uses the diagonal deletion formula and positivity of
+$K$. A trial extension of an $i$-point block can have a negative
+determinant before rejection. With $i\le27$ and profile entries of
+absolute value at most 27, the bordered formula gives
+\[
+ |d_{\rm trial}|\le
+ \left(29+\frac{i^2\,27^2}{29}\right)(29/4)^i<2^{92}.
+\]
+At a final join both single extensions are positive definite. Cauchy--Schwarz
+in the inverse form gives $|z|\le14d$, so
+$|D|\le(14^2+(29/4)^2)d$ with $d\le4(29/4)^{27}$. This covers even the
+unsuccessful trials. In the pretest $h\le27\cdot13\cdot7$, and the
+sum of absolute values of the terms in \eqref{lossformula} is below
+$2^{110}$. A surviving node has $L/d\le29/4$ by Lemma~\ref{powers}
+and $d/b\le29/4$. This bounds the 38-bit shifts and their products
+with prefix values within signed 128-bit arithmetic.
+
+The common exact-division routine in \code{minor.hpp} evaluates
+$(ab-cd)/q$ for $q>0$ when the quotient is integral. Integrality
+follows from the bordered minor identities. Write $q=2^s q_o$ with
+$q_o$ odd. Compute $q_o^{-1}$ modulo $2^{128}$ by seven iterations
+of $u\mapsto u(2-q_ou)$ starting at 1. For $s\le32$ the unsigned
+low 128 bits of the numerator suffice. Shift them right by $s$,
+multiply by the inverse, then take the signed representative modulo
+$2^{128-s}$. The above bounds put the quotient strictly inside its
+unique signed range. For $s>32$ the code forms the upper product halves
+from 64-bit limbs, accounting for signs and the subtraction borrow.
+It retains the low 128 bits of the shifted numerator before multiplying
+by the inverse. Divisibility by $2^s$ and the output bounds are asserted.
+
+Square testing uses the complete table of squares modulo 65,520, then
+integer bisection and exact multiplication. The upper endpoints are
+$2^{46}$ for $D$ and $2^{49}$ for $49D$. The matrix power sums in
+the moment tests are bounded in absolute value by $29^9$ and use
+64-bit accumulators. Colors and bucket numbers may wrap in unsigned
+arithmetic. Neither is used as an equality certificate.
+
+\subsection{A second enumeration and a check on the last test}
+The second generator, \code{census.cpp}, takes the order and cut as its
+mathematical inputs. It starts at one point and reads neither the
+witnesses nor the first list. It grows each profile outwards from the
+maximum of its concave quadratic. At the final join it searches one
+integer interval instead of scanning each loss separately. To see the
+equivalence, put $a=6$ or $7$ according as $n=27$ or $29$, and use
+digits relative to $-1$ or $1$. In either case the rows used for sorting
+are equal in $A-4aI$. The proof of Lemma~\ref{loss} thus gives, with
+$z_0$ at the base entry,
+\[
+ q=at+h,\qquad z=z_0+dq/a,\qquad
+ a^2D=a^2D_0-q(2az_0+dq).
+\]
+Here $(t_{\min},t_{\max})=(-1,2)$ at order 27 and $(-7,6)$ at order 29.
+The interval from $at_{\min}$ to $at_{\max}+h_{\max}$ contains every
+realizable $q$. Scan away from the maximum in both directions and stop
+on each side at the cut. If $h_{\max}=0$ one may simply scan $t$.
+A square above the cut triggers enumeration of actual placements,
+including the exceptional-pair constraint at order 27. Each accepted
+mixed minor is recomputed using the placed digits.
+
+The two lists need not have equal lengths. For each stored triangle
+in each list, the comparison records a target index in the other
+list and a permutation. A separate program checks bijectivity and
+every strict lower-triangular entry after permutation. This establishes
+equality of the sets of permutation classes without assuming that the
+chosen representatives are canonical.
+\begin{center}
+\small
+\begin{tabular}{@{}crrrrr@{}}
+\toprule
+Order & First list & Second list & Maps checked & Entries checked & Survivors in second list\\
+\midrule
+27 & $3\,868$ & $3\,887$ & $7\,755$ & $2\,722\,005$ & 1\\
+29 & $1\,062\,989$ & $1\,095\,969$ & $2\,158\,958$ & $876\,536\,948$ & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A second column program solves $GK=4k^2I$ modulo three primes,
+reconstructs by the Chinese remainder theorem and verifies the product
+over the integers. It groups equal rows after diagonal subtraction.
+A fixed linear combination of the congruences in \eqref{normcol},
+constant on each class, joins lists of sign counts. It expands each
+match into a column before checking the full congruences, norm and
+moments. A sorted trace index supplies the opposite Grams.
+On the second lists the two-sided test rejects $1\,230+2\,656$ and
+$545\,406+550\,563$ entries, respectively, first for lack of a column
+and then for lack of a compatible Gram. The survivor at index $3882$
+maps to index $2761$ of the first list. The two generators share the
+mathematical reductions. Their agreement checks the implementations,
+while the coverage argument is in Sections~\ref{sec:red}--\ref{sec:cols}.
+
+\paragraph{Verification and acknowledgments.}
+In the \href{https://github.com/u5n/maxdet-27-29/tree/v2.0.0}{repository}
+and deposit \cite{archive}, the first generator and its companion
+programs are accompanied by a second search and the two permutation
+tables. The standard-library Lean project checks the column
+identity, propagation, two-profile inequality and loss identity.
+The separate Mathlib development verifies attainment, unconditional
+bounds $g(27)\le252\,500\,463\,604$ and $g(29)\le5\,046\,634\,155\,845$,
+coverage for its own enumerations and selected exclusions. Its final
+reductions still require the full pair checks. Theorems~\ref{A}
+and~\ref{B} use the finite calculations above.
+Haozun Huang chose the research direction and takes responsibility
+for the submission. OpenAI Codex generated the manuscript and assisted
+with the arguments, programs and formalization. Huang understood part of the work, including the choice of strategy.
+Multiple AI agents reviewed the work, and scripts verified the computational
+results. Huang did not personally verify the technical mathematical derivations.
+
+\begin{thebibliography}{10}
+\small
+\setlength{\itemsep}{2pt}
+\bibitem{barba}
+G. Barba, Intorno al teorema di Hadamard sui determinanti a valore massimo,
+\emph{Giorn. Mat. Battaglini} \textbf{71} (1933), 70--86.
+\bibitem{bareiss}
+E. H. Bareiss, Sylvester's identity and multistep integer-preserving Gaussian
+elimination, \emph{Math. Comp.} \textbf{22} (1968), 565--578.
+\doi{10.1090/S0025-5718-1968-0226829-0}.
+\bibitem{brent27}
+R. P. Brent, \emph{Maximal determinant matrices},
+\href{https://maths-people.anu.edu.au/~brent/maxdet/order27/}{order 27}
+(\href{https://maths-people.anu.edu.au/~brent/maxdet/order27/generators.txt}{generator 1})
+and \href{https://maths-people.anu.edu.au/~brent/maxdet/order29/}{order 29}.
+Construction dates credited to H. Tamura (26 August 2005) and B. Solomon (6 July 2002).
+\bibitem{booz}
+R. P. Brent, W. Orrick, J. Osborn and P. Zimmermann,
+\emph{Maximal determinants and saturated D-optimal designs of orders 19 and 37}
+(2011), \href{https://arxiv.org/abs/1112.4160}{arXiv:1112.4160}.
+\bibitem{eh}
+H. Ehlich, Determinantenabsch\"atzung f\"ur bin\"are Matrizen mit
+$n\equiv3\bmod 4$, \emph{Math. Z.} \textbf{84} (1964), 438--447.
+\doi{10.1007/BF01109911}.
+\bibitem{archive}
+H. Huang, \emph{The Hadamard maximal determinant problem at orders 27 and 29},
+paper, computation and certificates, Zenodo, 2026.
+\doi{10.5281/zenodo.25535709}.
+\bibitem{cat}
+mizopl, \emph{Hadamard Maximal Determinant Catalog \& New Constructive Records},
+\href{https://github.com/mizopl/hadamard-maxdet/blob/4f1c7b55b558a1091c2480616ab59ceb5ced465c/matrices/literature_witnesses/n029.txt}{order-29 literature witness},
+commit \texttt{4f1c7b55b558} (accessed 22 December 2026).
+\bibitem{osds}
+W. P. Orrick, B. Solomon, R. Dowdeswell and W. D. Smith,
+\emph{New lower bounds for the maximal determinant problem} (2003),
+\href{https://arxiv.org/abs/math/0304410}{arXiv:math/0304410}.
+\bibitem{serre}
+J.-P. Serre, \emph{A Course in Arithmetic}, Graduate Texts in Mathematics 7,
+Springer, 1973. \doi{10.1007/978-1-4684-9884-4}.
+\bibitem{tam}
+H. Tamura, D-optimal designs and group divisible designs,
+\emph{J. Combin. Des.} \textbf{14} (2006), 451--462.
+\doi{10.1002/jcd.20103}.
+\bibitem{uyar}
+A. Uyar, \emph{Hadamard's Maximal Determinant Problem at Order 23:
+Exact Solution and Quantitative Stability for Orders 3 Modulo 4},
+preprint and computation, 12 December 2026. \doi{10.5281/zenodo.25122096}.
+\end{thebibliography}
+\end{document}

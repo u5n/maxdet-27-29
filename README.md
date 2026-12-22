@@ -1,74 +1,84 @@
 # The Hadamard maximal determinant problem at orders 27 and 29
 
-**Haozun Huang** • [Preprint, version 1](01-maxdet.pdf) • [TeX source](maxdet.tex) • [Proof interface](Challenge.lean) • [Verification script](verify.py)
+**Haozun Huang** · [Paper](paper/main.pdf) · [Self-contained TeX](paper/main.tex) · [Version DOI](https://doi.org/10.5281/zenodo.25535709) · [Code and certificates](https://github.com/u5n/maxdet-27-29/releases/tag/v2.0.0)
 
-This is a computer-assisted proof submitted for independent scrutiny. For an order-`n` sign matrix write `k = |det X| / 2^(n-1)`. The paper argues that the maxima are the values attained by the existing constructions.
+For a square matrix of signs, let $g(n)=\max |\det X|/2^{n-1}$. The two main theorems use the mathematical reductions and finite integer computations in Sections 2–6.
 
-| Order | Maximum k claimed | Maximum absolute determinant claimed | Scope |
-|---|---:|---:|---|
-| 27 | 198,087,192,576 | 13,293,406,466,724,593,664 | Includes equality. Both normalized Grams have the four block sizes 6, 7, 7, 7 up to permutation. |
-| 29 | 4,429,211,904,320 | 1,188,957,517,256,767,569,920 | Strictly larger values are excluded. The equality cases have not been classified. |
+| Cite | Input and scope | Conclusion | Where to check |
+|---|---|---|---|
+| Theorem A | All order-27 sign matrices, including equality | $g(27)=546\cdot6^{11}=198087192576$. Both normalized Grams of an extremizer have blocks of sizes 6, 7, 7, 7. | [Generator](tree.cpp), [column tests](columns.cpp), [witness](witness.txt) |
+| Theorem B | All order-29 sign matrices, strict search above the witness | $g(29)=320\cdot7^{12}=4429211904320$. The theorem determines the value only. | [Generator](order29.cpp), [two-sided check](replay.cpp), [witness](witness.txt) |
+| Corollary 1.1 | Theorem B, with $m=7$ in $4m+1$ | $v_7(g(29))=12<13$, contradicting the divisibility pattern discussed by [Brent et al., §7.1](https://arxiv.org/abs/1112.4160). | [Exact arithmetic](verify.py) |
+| Proposition 2.2 | Positive definite integral symmetric order-27 Gram candidate, diagonal 27, off-diagonal entries congruent to 3 modulo 4 and determinant at least the witness Gram determinant | At most two exceptional pairs, each of value $-5$ or $7$. | [Arithmetic lemmas](Solution.lean), [numerical checks](verify.py) |
+| Lemma 3.2 and Proposition 4.1 | Within-class profile permutations at order 29, and a list covering both Grams at the cut | Integer loss identity and a necessary test of simultaneous column moments. | [Formal statements](Challenge.lean), [proofs](Solution.lean) |
 
-The value at order 29 would disprove the general divisibility pattern discussed by [Brent et al., §7.1](https://arxiv.org/abs/1112.4160). The 7-adic valuation is 12, one less than required. The computation does not depend on the optimality of any order-23 construction.
+## Cite this edition
 
-## Reproduce the computation
+```bibtex
+@misc{Huang2026Hadamard2729,
+  author = {Huang, Haozun},
+  title = {The {Hadamard} maximal determinant problem at orders 27 and 29},
+  year = {2026},
+  version = {2.0.0},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.25535709},
+  url = {https://doi.org/10.5281/zenodo.25535709}
+}
+```
 
-Use a byte-preserving checkout. On Windows, set `git -c core.autocrlf=false clone https://github.com/u5n/maxdet-27-29.git` or extract the release ZIP. The checksum manifest covers all tracked files except itself.
+The [initial edition](https://doi.org/10.5281/zenodo.25514679) and its [source commit](https://github.com/u5n/maxdet-27-29/tree/210bc51a019d164642df2d69e860b082e0dae27e) remain available. The [concept DOI](https://doi.org/10.5281/zenodo.25514678) follows all editions. The theorem statements are unchanged. This edition adds an independently implemented enumeration, bidirectional permutation certificates, a second verification of its terminal decisions and a report on the extended Lean development.
+
+## Two enumerations
+
+Each row of an original decompressed list contains $k^2$ followed by the strict lower triangle in row order. Here $k=|\det X|/2^{n-1}$ and the diagonal equals the order. Each generator retains complete arrays. Distinct arrays can represent the same permutation class.
+
+| Order | Cut | First list | Second list | Maps in both directions | Survivors in either list |
+|---|---|---:|---:|---:|---:|
+| 27 | $k\ge 198087192576$ | 3,868 | 3,887 | 7,755 | 1 |
+| 29 | $k>4429211904320$ | 1,062,989 | 1,095,969 | 2,158,958 | 0 |
+
+On the second list at order 27, row 3882 maps to row 2761 of the first list, with zero-based indexing. The two enumerations use the same mathematical reductions. Their implementations choose different representatives. The maps compare every off-diagonal position and establish equality of the two sets of permutation classes. Section 3 supplies the coverage argument. The two-sided test requires the entire candidate list at a given cut, including self-pairs.
+
+## Reproduce the calculations
+
+Use a byte-preserving checkout with Python 3.11 or later and assertions enabled. On Windows, set `core.autocrlf=false` when cloning. The default command verifies the manifest, exact witness determinants, numerical inequalities and partition extrema. No Lean toolchain is needed for the commands below.
 
 ```sh
 python -B verify.py
 python -B verify.py --jobs 8 --leaves
 python -B verify.py --jobs 8 --independent
 python -B verify.py --jobs 8 --full
-python -B verify.py --lean
 ```
 
-- The first command uses only Python 3.11+ and checks the witnesses, numerical inequalities, block extrema and checksums. Do not disable assertions.
-- `--leaves` decompresses both archives, checks every leading principal minor by unbounded-integer Bareiss elimination and checks the Hasse invariants at 2 and at all odd prime factors of the determinant. At all other odd primes unimodularity suffices. It then reruns the column tests.
-- `--independent` runs [a second column implementation](replay.cpp) with modular inversion, exact multiplication checks, mixed-radix sign counts and a sorted lookup of opposite Gram matrices. It checks the certificates at the leaves. The generators are not called.
-- `--full` rebuilds both searches from one vertex, normalizes line endings to LF, compares the exact digests and performs the terminal checks. It includes the controls in `--small`. Add `--independent` to check the newly generated files with both column implementations. All programs build in a temporary directory. Allow several GB of free RAM and temporary storage.
-- `--lean` uses the pinned Lean 4.37.1 toolchain and the standard library, builds with warnings as errors and replays the three modules with `leanchecker`.
-- `--small` runs controls, including the two order-29 witness paths, a high order-23 cut, and five finite stability checks. `--search` is an optional heuristic experiment. Neither is an input to the upper bounds.
+- `--leaves` recomputes all leading minors, determinants and Hasse tests and runs the original column checker.
+- `--independent` uses the separate column checker with modular inversion followed by exact matrix multiplication.
+- `--full` regenerates the first lists from a single point, checks the reference digests and runs the terminal tests.
+- The native programs use C++20, 128-bit integers, OpenMP and GMP. The driver uses `g++` or the executable in `CXX`.
 
-The native programs require a C++20 compiler with 128-bit integers and OpenMP. Install GMP with its headers for the generators and main column checker. The script uses `g++` or the executable in `CXX`. The reference environment was Windows x64, Python 3.13.18 and MSYS2 UCRT64 GCC 16.2.0. The exact counts below are for this implementation. Distinct stored triangles may be isomorphic. An unexpected hash is a failed replay and should be investigated.
+For the second generator, extract [MaxDetLean.zip](https://github.com/u5n/maxdet-27-29/releases/download/v2.0.0/MaxDetLean.zip) and [Closure.zip](https://github.com/u5n/maxdet-27-29/releases/download/v2.0.0/Closure.zip) side by side. Inside `MaxDetLean` run `python -B run.py --maps` to reconstruct the second lists from the certificates and compare the triangles. This step requires NumPy. Use `python -B run.py --full --jobs 8` for a fresh enumeration, which additionally requires the native dependencies and zlib. Use the embedded reference inputs so that the original checksums apply. The detailed reports preserved inside the supplements describe the state of the proof at their respective dates.
 
-## What to audit
+## Formal verification
 
-1. Section 2 limits the exceptional off-diagonal entries for order 27. The code [tree.cpp](tree.cpp) allows two exceptional pairs, including pairs that meet. At order 29 [order29.cpp](order29.cpp) accepts all fourteen possible off-diagonal entries. The latter test permits every integer rearrangement loss between zero and the reversed-order maximum before restoring actual placements.
-2. [minor.hpp](minor.hpp) implements exact quotients for known integral minor identities. The bounds and modular lifting argument are in Section 6.1. The two generators retain whole triangles for equality checks.
-3. Each row of a decompressed list holds the normalized Gram determinant followed by the strict lower triangle, in row order. The diagonal entries are the order. [columns.cpp](columns.cpp) indexes the whole archive before checking the opposite Gram. Do not apply the two-sided test to an arbitrary subset.
-4. A full independent reimplementation of the generator, especially the relative-permutation search, would give further evidence. The auxiliary column verifier does not establish coverage.
+[The original project](formalization.yaml) checks the column identity, threshold propagation, the two-profile bound and the rearrangement identity in Lean 4.37.1. Its source citation remains tied to the original paper. The two supplements use Lean 4.36.0 with Mathlib. The checked declarations `Exact.Flat.global27` and `Exact.Flat.global29` give the following unconditional intervals.
 
-| Cut | Stored | Distinct roots | No column | Other exclusions | Survive |
-|---|---:|---:|---:|---:|---:|
-| 27, record included | 3,868 | 1,014 | 1,228 | 2,638 span and 1 partner | 1 |
-| 27, above record | 3,479 | 1,013 | 1,192 | 2,287 opposite moments | 0 |
-| 29, above record | 1,062,989 | 26,281 | 529,553 | 533,436 opposite moments | 0 |
+| Order | Attained normalized value | Formal upper bound |
+|---|---:|---:|
+| 27 | 198,087,192,576 | 252,500,463,604 |
+| 29 | 4,429,211,904,320 | 5,046,634,155,845 |
 
-## Lean statements
+The formal enumerations have coverage proofs. The two final `Exact.Light.reduce` theorems require additional pair checks. The full computer-assisted theorems rely on the finite computations reported in the paper. The attached formal artifacts and earlier kernel records are preserved byte for byte. The edition check reran the bidirectional maps and arithmetic checks without rebuilding Lean.
 
-The [formalization metadata](formalization.yaml) selects four closed theorems. The [Solution](Solution.lean) also checks the order-27 witness distances, partition recursion, several numerical inequalities and other supporting facts. Both the review interface and Solution contain checked proofs with no placeholders.
+## Sources and responsibility
 
-| Declaration in MaxDet | Meaning |
-|---|---|
-| `columnMoments` | For a sign matrix X and a symmetric scaled left inverse K of its row Gram, a single sign vector at each index realizes both its required quadratic norm and every diagonal moment of the opposite Gram. The traces agree as well. |
-| `twoProfiles` | The two final profiles force a lower threshold on the larger profile and on the core. |
-| `propagate` | An inequality for the chosen next principal minor propagates a necessary inequality to its parent. |
-| `jointLoss` | The two determinant identities and the mixed-minor shift imply the integral quadratic used to pretest relative placements. |
+Tamura and Solomon supplied the two lower bounds. See Brent's collections for [27](https://maths-people.anu.edu.au/~brent/maxdet/order27/) and [29](https://maths-people.anu.edu.au/~brent/maxdet/order29/), [Orrick et al.](https://arxiv.org/abs/math/0304410), the [pinned order-29 array](https://github.com/mizopl/hadamard-maxdet/blob/4f1c7b55b558a1091c2480616ab59ceb5ced465c/matrices/literature_witnesses/n029.txt), and [Uyar's order-23 method](https://doi.org/10.5281/zenodo.25122096).
 
-Matrix indices in the Lean statements are natural numbers restricted to the initial `n` positions for all sums and sign predicates. The array K can be extended by zero outside this range. `powP n A r` denotes the power with exponent `r+1`. The formal results do not prove Theorems A and B end to end. In particular, the matrix reductions, local quadratic form arguments, full tree coverage and execution of the finite tests remain external. There has been no independent human peer review.
+**Contributor statement by Haozun Huang**
 
-For a sandboxed Comparator run on a supported Linux system use `lake comparator --config comparator.json` after building. The GitHub Actions workflow is a manual mechanical preflight. A successful preflight does not confer a registry entry.
+> I understood the broad research problem and chose the overall direction of the work. OpenAI Codex wrote the manuscript and assisted with the mathematical arguments, algorithms, computations and Lean formalization. Multiple AI agents reviewed the work, and verification scripts checked the numerical results. I understood some parts of the work, but I did not personally verify the technical mathematical derivations. I take responsibility for this submission.
 
-## Paper and provenance
+The paper is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project software is under the [MIT license](LICENSE). Source attributions for earlier constructions remain with their authors.
 
-To redraw Figure 1, install ReportLab and run `python -B -c "import verify; verify.witness_figure()"` from this directory. This creates `signs.pdf`. Compile `maxdet.tex` with Tectonic 0.17.0 or another compatible TeX system. The preprint uses the convention that a filled cell is negative. The [witness file](witness.txt) uses literal signs.
-
-The paired principal-minor method and one-sided column tests adapt ideas from [Uyar's order-23 preprint](https://doi.org/10.5281/zenodo.25122096). For the order-27 construction see [Brent's collection](https://maths-people.anu.edu.au/~brent/maxdet/order27/). The [construction catalogue](https://github.com/mizopl/hadamard-maxdet/tree/main/matrices/literature_witnesses) supplies the order-23 and order-29 witness data. See [Orrick, Solomon, Dowdeswell and Smith](https://arxiv.org/abs/math/0304410) for those records.
-
-Haozun Huang specified the research questions, thresholds, search strategy and exact verification requirements. OpenAI Codex contributed to the mathematical arguments, literature review, algorithms, software, numerical experiments, Lean proofs and manuscript. The numerical counts are from actual program runs. Independent checking is welcome.
-
-The project software is available under the [MIT license](LICENSE). The manuscript is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sources of previously published constructions are credited above.
+[Release instructions and checksums](SUBMISSION_PACK.md)
 
 <details>
 <summary>Generation transcript and control checks</summary>
