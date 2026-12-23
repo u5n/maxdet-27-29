@@ -1,0 +1,10 @@
+# Downloaded evidence and workstation-only files
+*.zip
+*.dpapi
+.private/
+.local/
+.lake/
+*.olean
+*.ilean
+__pycache__/
+*.py[cod]

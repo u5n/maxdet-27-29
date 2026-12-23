@@ -1,0 +1,2 @@
+# The supplement manifests hash the original bytes, including line endings.
+/supplements/** -text
