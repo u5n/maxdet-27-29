@@ -1,0 +1,6 @@
+2026-12-26T07:32:29+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:32:29+00:00 build Cover.Warrant source_SHA256=4046e5de09701ea10717b4b48e2c4489b455a23a259a7f6beff92125029f0c0e
+2026-12-26T07:32:29+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Warrant.olean Cover/Warrant.lean
+2026-12-26T07:32:42+00:00 exit 0 Cover.Warrant wall 13.63 cpu 3.67 peak-rss-KiB 2549216
+2026-12-26T07:32:42+00:00 output_SHA256=e23753d823a10ddfa1e25c8eece6489584114f9b776f0d408322c34842c4e19e Cover.Warrant
+2026-12-26T07:32:42+00:00 total 1 failures []

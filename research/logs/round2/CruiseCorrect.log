@@ -1,0 +1,6 @@
+2026-12-26T08:17:54+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:17:54+00:00 build Cover.CruiseCorrect source_SHA256=3891f527658d9e7574188dba0be3bb34fa2669e86753dd4deaa00fd1b925b46d
+2026-12-26T08:17:54+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/CruiseCorrect.olean Cover/CruiseCorrect.lean
+2026-12-26T08:17:55+00:00 exit 0 Cover.CruiseCorrect wall 1.36 cpu 0.43 peak-rss-KiB 532164
+2026-12-26T08:17:55+00:00 output_SHA256=ac609b971b9a47c5bf6aaeaef53632fcbb62c9097c5a7b4cd1174c2dc27ede20 Cover.CruiseCorrect
+2026-12-26T08:17:55+00:00 total 1 failures []

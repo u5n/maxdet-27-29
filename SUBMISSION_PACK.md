@@ -1,8 +1,8 @@
 # Publication and verification guide
 
-Haozun Huang · The Hadamard maximal determinant problem at orders 27 and 29 · Edition 2.0.0
+Haozun Huang · The Hadamard maximal determinant problem at orders 27 and 29 · Edition 3.0.0
 
-[Edition DOI](https://doi.org/10.5281/zenodo.25535709) · [Concept DOI](https://doi.org/10.5281/zenodo.25514678) · [Original paper](https://doi.org/10.5281/zenodo.25514679) · [Tagged source](https://github.com/u5n/maxdet-27-29/tree/v2.0.0)
+[Edition DOI](https://doi.org/10.5281/zenodo.25661548) · [Concept DOI](https://doi.org/10.5281/zenodo.25514678) · [Original paper](https://doi.org/10.5281/zenodo.25514679) · [Tagged source](https://github.com/u5n/maxdet-27-29/tree/v3.0.0)
 
 ## Contents
 
@@ -10,7 +10,7 @@ Haozun Huang · The Hadamard maximal determinant problem at orders 27 and 29 · 
 |---|---|
 | `01-maxdet.pdf` | Read the paper. This is byte-identical to `paper/main.pdf`. |
 | `02-maxdet-source.zip` | Open the PDF first or build `main.tex` with pdfLaTeX. The sign arrays are typeset from inline cells. |
-| `03-maxdet-27-29.zip` | Reproduce the original computation and inspect the release metadata. |
+| `03-maxdet-27-29.zip` | Full release tree, including the paper, both computations, formal proofs and audit records. Restore the archived evidence separately as described below. |
 | `MaxDetLean.zip` | Extract the frozen base project, second generator and permutation evidence. |
 | `Closure.zip` | Extract the frozen formal supplement next to `MaxDetLean/`. |
 | `SHA256SUMS` | Check the five binary downloads. The file of the same name in the repository covers the checked-out files. |
@@ -31,7 +31,17 @@ To compile the paper, copy `paper/main.tex` to a clean directory and run `pdflat
 
 ## Scope and attribution
 
-The extremal values and the order-27 Gram classification are computer-assisted results. The new comparison tests every entry in each direction on the two previously generated lists. The formal supplements prove the stated intervals, their own coverage statements and selected exclusions. The final pairing conditions in the Lean reductions remain open.
+Theorem B has a complete Lean proof, including attainment and the bound for arbitrary order-29 sign matrices. Theorem A uses computer-assisted coverage. The Lean results at order 27 certify attainment, an upper bound and a classification within the archived list. The [remaining work](research/Global27/Ladder.lean) includes coverage beyond the 184 labelled prefixes for strict improvement.
+
+Use the following commands from the extracted source tree. The second generator's evidence is bundled in the unchanged MaxDetLean archive. The matrix project uses Lean 4.36.0. The full order-29 command requires network access to the pinned dependencies on a fresh system.
+
+~~~sh
+python3 -B supplements/restore.py --archive ../MaxDetLean.zip
+python3 -B research/audit/check_zip.py ../03-maxdet-27-29.zip
+bash research/verify29.sh
+~~~
+
+[Source history](source-record/README.md) documents how the repository preserves the earlier tree. The archived checks distinguish ordinary compilation, theorem type checks, dependency traversal and the additional kernel replays of selected modules.
 
 **Statement by the submitting contributor**
 

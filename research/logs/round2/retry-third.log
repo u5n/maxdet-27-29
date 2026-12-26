@@ -1,0 +1,6 @@
+2026-12-26T07:02:17+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:02:17+00:00 build Cover.Tables.T0406 source_SHA256=cc594cb9c1e74d7730593c218408a6de77dd3d3d105f75a3544645840fd99a4c
+2026-12-26T07:02:17+00:00 $ lean -j1 -M4800 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0406.olean Cover/Tables/T0406.lean
+2026-12-26T07:03:02+00:00 exit 0 Cover.Tables.T0406 wall 45.26 cpu 33.09 peak-rss-KiB 2576384
+2026-12-26T07:03:02+00:00 output_SHA256=b28204145b781a592cdb769103d63f9a2ed631f8d25024594a14e8036a999764 Cover.Tables.T0406
+2026-12-26T07:03:02+00:00 total 1 failures []

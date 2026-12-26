@@ -1,0 +1,6 @@
+2026-12-26T04:30:00+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:30:00+00:00 build Cover.Walk source_SHA256=adaefdcfd3d1c2ade89e1982b0262ddf0ab9a91f316749023db2075fe32db98f
+2026-12-26T04:30:00+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Walk.olean Cover/Walk.lean
+2026-12-26T04:30:03+00:00 exit 0 Cover.Walk wall 2.96 cpu 2.19 peak-rss-KiB 2584816
+2026-12-26T04:30:03+00:00 output_SHA256=78250f99e77b371822ceb1081aef15b9b9db0764c2f4970f8748ffe26093c1fe Cover.Walk
+2026-12-26T04:30:03+00:00 total 1 failures []

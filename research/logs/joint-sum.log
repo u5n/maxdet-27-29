@@ -1,0 +1,46 @@
+2026-12-26T00:22:58+00:00 Joint/Sum 56d1475112808c4037d0784b65f59002212a0c85139272c902174569dad1b020  Joint/Sum.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	  506564 kB VmRSS:	  319188 kB RssAnon:	   24792 kB Threads:	4 read_bytes: 5855678464
+elapsed=60.0 State:	S (sleeping) VmHWM:	 1521848 kB VmRSS:	  599392 kB RssAnon:	  108676 kB Threads:	4 read_bytes: 10752663552
+elapsed=90.0 State:	S (sleeping) VmHWM:	 1521848 kB VmRSS:	  297572 kB RssAnon:	  110508 kB Threads:	4 read_bytes: 14795771904
+elapsed=120.0 State:	S (sleeping) VmHWM:	 2733172 kB VmRSS:	 2733172 kB RssAnon:	  138996 kB Threads:	4 read_bytes: 20532207616
+structure Joint.OneSide (X : Sq 29) (q : ℕ) : Prop
+number of parameters: 2
+fields:
+  Joint.OneSide.signs : Signs X
+  Joint.OneSide.normal : Exact.Normal X
+  Joint.OneSide.heavy : Heavy X
+  Joint.OneSide.rankLower : 4 ≤ rank29 X
+  Joint.OneSide.rankUpper : rank29 X ≤ 6
+  Joint.OneSide.budget : Energy.defect X ≤ 64
+  Joint.OneSide.lower : 320 ≤ q
+  Joint.OneSide.upper : q < 343
+  Joint.OneSide.value : (det X).natAbs = 2 ^ 28 * q * 7 ^ 12
+  Joint.OneSide.rows : 7 ≤ Six29.rowCount (gram X)
+constructor:
+  Joint.OneSide.mk {X : Sq 29} {q : ℕ} (signs : Signs X) (normal : Exact.Normal X) (heavy : Heavy X)
+    (rankLower : 4 ≤ rank29 X) (rankUpper : rank29 X ≤ 6) (budget : Energy.defect X ≤ 64) (lower : 320 ≤ q)
+    (upper : q < 343) (value : (det X).natAbs = 2 ^ 28 * q * 7 ^ 12) (rows : 7 ≤ Six29.rowCount (gram X)) : OneSide X q
+def Joint.Empty : Prop :=
+¬∃ Y q, OneSide Y q
+Joint.total_six {X : Sq 29} {F T : SetN 29} (s : Signs X) (hf : Class (gram X) 28 F) (ht : Class (gram Xᵀ) 28 T)
+  (large : 35 ≤ Finset.card F + Finset.card T) : rank29 X ≤ 6
+Joint.total_if_empty {X : Sq 29} {F T : SetN 29} (empty : Empty) (s : Signs X) (n : Exact.Normal X)
+  (high : 1188957517256767569920 ≤ (det X).natAbs) (hf : Class (gram X) 28 F) (ht : Class (gram Xᵀ) 28 T)
+  (large : 35 ≤ Finset.card F + Finset.card T) :
+  (det X).natAbs = 1188957517256767569920 ∧ Finset.card F ≤ 18 ∧ Finset.card T ≤ 18 ∧ ∃ f g, Types29.SolomonFrame X f g
+Joint.sharp_if_empty (empty : Empty) :
+  (∀ (X : Sq 29),
+      Signs X →
+        Exact.Normal X →
+          1188957517256767569920 ≤ (det X).natAbs →
+            ∀ (F T : SetN 29), Class (gram X) 28 F → Class (gram Xᵀ) 28 T → Finset.card F + Finset.card T ≤ 36) ∧
+    ∃ X,
+      Signs X ∧
+        Exact.Normal X ∧
+          (det X).natAbs = 1188957517256767569920 ∧
+            ∃ F T, Class (gram X) 28 F ∧ Class (gram Xᵀ) 28 T ∧ Finset.card F + Finset.card T = 36
+'Joint.total_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.total_if_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.sharp_if_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=3124316 time=124.2 user=6.3 sys=22.7 exit=0
+Sat Dec 26 00:25:02 UTC 2026

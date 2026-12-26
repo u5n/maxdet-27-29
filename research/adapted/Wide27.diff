@@ -1,0 +1,271 @@
+--- ../supplements/Closure/Wide27.lean	2026-12-25 13:00:26.102811336 -0500
++++ adapted/Closure/Wide27.lean	2026-12-25 13:38:31.523070026 -0500
+@@ -3,6 +3,44 @@
+ set_option maxHeartbeats 1000000000
+ set_option maxRecDepth 30000
+ 
++
++/- Same checks as the unmodified module.  The first binary choices are proved
++   separately to release reduction memory between declarations. -/
++private structure WideState where
++  cs : List ℕ
++  a : Kernel
++  u : Lin
++  x : ℤ
++  f : Kernel
++  w : Lin
++  y : ℤ
++  p : ℤ
++
++private def WideState.start (q : Duo) (n k : ℕ) : WideState :=
++  ⟨q.t.sizes,q.cell,(fun _ => 0),4*(k:ℤ)^2 - total (get q.correction) n,
++    q.t.cellAt,(fun _ => 0),q.residue - total (get q.t.offset) n,q.modulus⟩
++
++private def WideState.next (s : WideState) (v : ℤ) : WideState :=
++  ⟨s.cs.tail, shrink s.a, shift s.a s.u v, s.x - v*(s.u 0 + s.a 0 0 * v),
++    shrink s.f, shift s.f s.w v, s.y - v*(s.w 0 + s.f 0 0 * v), s.p⟩
++
++private def WideState.test (s : WideState) : Bool :=
++  agree s.cs s.a s.u s.x s.f s.w s.y s.p
++
++private theorem WideState.join (s : WideState) (h : s.cs.head? = some 1)
++    (l : (s.next (-1)).test = true) (r : (s.next 1).test = true) :
++    s.test = true := by
++  rcases s with ⟨_|⟨c,cs⟩,a,u,x,f,w,y,p⟩
++  · contradiction
++  change some c = some 1 at h
++  have eq : c = 1 := Option.some.inj h
++  subst c
++  change (agree cs (shrink a) (shift a u (-1)) (x - (-1)*(u 0 + a 0 0 * (-1)))
++    (shrink f) (shift f w (-1)) (y - (-1)*(w 0 + f 0 0 * (-1))) p && (
++    agree cs (shrink a) (shift a u 1) (x - 1*(u 0 + a 0 0 * 1))
++    (shrink f) (shift f w 1) (y - 1*(w 0 + f 0 0 * 1)) p && true)) = true
++  rw [Bool.and_eq_true,Bool.and_eq_true]
++  exact ⟨l,r,rfl⟩
+ def w27i1557 : Duo where
+   t := {
+     raw := [
+@@ -93,9 +131,51 @@
+   modulus := 10488
+   residue := 32411
+ 
+-theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by
++private theorem wide27i1557part0 : ((((WideState.start w27i1557 27 201715163136).next (-1)).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1557part1 : ((((WideState.start w27i1557 27 201715163136).next (-1)).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1557part2 : ((((WideState.start w27i1557 27 201715163136).next (-1)).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1557part3 : ((((WideState.start w27i1557 27 201715163136).next (-1)).next 1).next 1).test = true := by
+   decide +kernel
+ 
++private theorem wide27i1557part4 : ((((WideState.start w27i1557 27 201715163136).next 1).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1557part5 : ((((WideState.start w27i1557 27 201715163136).next 1).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1557part6 : ((((WideState.start w27i1557 27 201715163136).next 1).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1557part7 : ((((WideState.start w27i1557 27 201715163136).next 1).next 1).next 1).test = true := by
++  decide +kernel
++
++theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by
++  rw [Duo.ok,Bool.and_eq_true]
++  refine ⟨by decide +kernel,?_⟩
++  change (WideState.start w27i1557 27 201715163136).test = true
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1557part0
++  exact wide27i1557part1
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1557part2
++  exact wide27i1557part3
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1557part4
++  exact wide27i1557part5
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1557part6
++  exact wide27i1557part7
++
++
+ def w27i1576 : Duo where
+   t := {
+     raw := [
+@@ -190,7 +270,169 @@
+   modulus := 0
+   residue := 30027
+ 
+-theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by
++private theorem wide27i1576part0 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next (-1)).next (-1)).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part1 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next (-1)).next (-1)).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part2 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next (-1)).next (-1)).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part3 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next (-1)).next (-1)).next 1).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part4 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next (-1)).next 1).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part5 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next (-1)).next 1).next (-1)).next 1).test = true := by
+   decide +kernel
+ 
++private theorem wide27i1576part6 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next (-1)).next 1).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part7 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next (-1)).next 1).next 1).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part8 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next 1).next (-1)).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part9 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next 1).next (-1)).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part10 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next 1).next (-1)).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part11 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next 1).next (-1)).next 1).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part12 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next 1).next 1).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part13 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next 1).next 1).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part14 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next 1).next 1).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part15 : ((((((WideState.start w27i1576 27 201674852352).next (-1)).next 1).next 1).next 1).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part16 : ((((((WideState.start w27i1576 27 201674852352).next 1).next (-1)).next (-1)).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part17 : ((((((WideState.start w27i1576 27 201674852352).next 1).next (-1)).next (-1)).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part18 : ((((((WideState.start w27i1576 27 201674852352).next 1).next (-1)).next (-1)).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part19 : ((((((WideState.start w27i1576 27 201674852352).next 1).next (-1)).next (-1)).next 1).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part20 : ((((((WideState.start w27i1576 27 201674852352).next 1).next (-1)).next 1).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part21 : ((((((WideState.start w27i1576 27 201674852352).next 1).next (-1)).next 1).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part22 : ((((((WideState.start w27i1576 27 201674852352).next 1).next (-1)).next 1).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part23 : ((((((WideState.start w27i1576 27 201674852352).next 1).next (-1)).next 1).next 1).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part24 : ((((((WideState.start w27i1576 27 201674852352).next 1).next 1).next (-1)).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part25 : ((((((WideState.start w27i1576 27 201674852352).next 1).next 1).next (-1)).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part26 : ((((((WideState.start w27i1576 27 201674852352).next 1).next 1).next (-1)).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part27 : ((((((WideState.start w27i1576 27 201674852352).next 1).next 1).next (-1)).next 1).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part28 : ((((((WideState.start w27i1576 27 201674852352).next 1).next 1).next 1).next (-1)).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part29 : ((((((WideState.start w27i1576 27 201674852352).next 1).next 1).next 1).next (-1)).next 1).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part30 : ((((((WideState.start w27i1576 27 201674852352).next 1).next 1).next 1).next 1).next (-1)).test = true := by
++  decide +kernel
++
++private theorem wide27i1576part31 : ((((((WideState.start w27i1576 27 201674852352).next 1).next 1).next 1).next 1).next 1).test = true := by
++  decide +kernel
++
++theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by
++  rw [Duo.ok,Bool.and_eq_true]
++  refine ⟨by decide +kernel,?_⟩
++  change (WideState.start w27i1576 27 201674852352).test = true
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part0
++  exact wide27i1576part1
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part2
++  exact wide27i1576part3
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part4
++  exact wide27i1576part5
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part6
++  exact wide27i1576part7
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part8
++  exact wide27i1576part9
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part10
++  exact wide27i1576part11
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part12
++  exact wide27i1576part13
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part14
++  exact wide27i1576part15
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part16
++  exact wide27i1576part17
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part18
++  exact wide27i1576part19
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part20
++  exact wide27i1576part21
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part22
++  exact wide27i1576part23
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part24
++  exact wide27i1576part25
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part26
++  exact wide27i1576part27
++  refine WideState.join _ rfl ?_ ?_
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part28
++  exact wide27i1576part29
++  refine WideState.join _ rfl ?_ ?_
++  exact wide27i1576part30
++  exact wide27i1576part31
++
++
+ end Exact.Quadratic

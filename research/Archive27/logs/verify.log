@@ -1,0 +1,10 @@
+order27.txt.gz SHA256 1c1762511039fb467576433b2abadf800ca6b5ed4f92e80f819ff7b2f772d7dc
+uncompressed SHA256 3451291736f664de9b745348b6bf17a5077a7382edc8829c8e6a7d5efd5ced37
+Rejected all 5 damaged-descriptor controls (index, root, labels, B, C).
+2761 verified against the raw triangle and the rotated transpose of Exact.rows27.
+3198 scalar check profiles=212 min=0 max=242 target=-588
+One exceptional edge (zero-based index, actual value) [(488, -5), (1103, 7), (2389, -5), (2549, -5), (2953, -5), (3429, -5), (3500, -5), (3504, -5), (3715, -5), (3798, -5), (3807, -5)]
+3868/3868 triangles and scaled determinant labels verified, strict=3479 equality=389.
+Excluded-record descriptors=3867 {0: 1228, 1: 2638, 2: 1} grid positions 3030565200
+Source comparison passed. This is external to Lean and does not establish coverage.
+elapsed 21.230 s, user 19.263 s, max RSS 30244 KiB

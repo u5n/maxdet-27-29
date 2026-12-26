@@ -1,0 +1,6 @@
+2026-12-26T05:39:01+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:39:01+00:00 build Cover.Odd.Data.L0000 source_SHA256=31d45b5cba1b37e23155271caa290b0549efe2ee48296fc0c2681a3e2cbfa821
+2026-12-26T05:39:01+00:00 $ lean -j1 -M1800 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Data/L0000.olean Cover/Odd/Data/L0000.lean
+2026-12-26T05:39:28+00:00 exit 0 Cover.Odd.Data.L0000 wall 27.36 cpu 22.7 peak-rss-KiB 942704
+2026-12-26T05:39:28+00:00 output_SHA256=7468e38d83bc03e8d67b2fb206e38f5f45d840747c06eff70f2f91c188a52efa Cover.Odd.Data.L0000
+2026-12-26T05:39:28+00:00 total 1 failures []

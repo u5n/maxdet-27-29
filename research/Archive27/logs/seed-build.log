@@ -1,0 +1,7 @@
+build Archive27.Seed source_SHA256=31ba65d48bef22efeec3866e0a5dab4de4f934856ff05bb1efecf2c5f6bc2fc9
+Source restored from the pre-expansion backup. The only intervening change was the heading of a module comment.
+Source and object digests computed retrospectively.
+Original command lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Seed.olean Archive27/Seed.lean
+2026-12-25T20:34:54+00:00 object_SHA256=8902669bf63ca790fcbe023b80b0070f2ceeb1513115ec97eb8fc313424c0f27
+'Archive27.Contrast.Switch.seed_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 59.821 s, user 10.300 s, max RSS 1949444 KiB

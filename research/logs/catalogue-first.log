@@ -1,0 +1,21 @@
+Fri Dec 25 19:31:28 UTC 2026
+Catalogue29.archive_length : Catalogue29.archive.length = 1062989
+Catalogue29.archive_rejected : Catalogue29.Rejects Catalogue29.archive
+Catalogue29.no_pair {X : Exact.Sq 29} (s : Exact.Signs X) :
+  ¬(Catalogue29.Represents Catalogue29.archive (Exact.gram X) ∧
+      Catalogue29.Represents Catalogue29.archive (Exact.gram (Matrix.transpose X)))
+Catalogue29.optimal_if_covered (h : Catalogue29.Coverage Catalogue29.archive) : Exact.Optimal 29 1188957517256767569920
+'Catalogue29.archive_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Catalogue29.archive_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Catalogue29.no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Catalogue29.optimal_if_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Catalogue29.Coverage : List (Exact.Sq 29) → Prop :=
+fun L =>
+  ∀ (X : Exact.Sq 29),
+    Exact.Signs X →
+      Exact.Normal X →
+        1188957517256767569920 < (Matrix.det X).natAbs →
+          Catalogue29.Smaller (Exact.gram X) (Exact.gram (Matrix.transpose X)) → Catalogue29.Represents L (Exact.gram X)
+Catalogue29.optimal_if_covered target=29 optimalType=false standardAxioms=true binders=1 bodyOptimal=true
+status:0
+Fri Dec 25 19:31:49 UTC 2026

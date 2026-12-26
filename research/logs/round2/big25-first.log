@@ -1,0 +1,6 @@
+2026-12-26T04:38:24+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:38:24+00:00 build Cover.Steps.D25_0028 source_SHA256=48cfa5869c94f851d28237a400f4d35154e5e6c6cdb0ef5ca5190f040ee7fff3
+2026-12-26T04:38:24+00:00 $ lean -j1 -M4700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/D25_0028.olean Cover/Steps/D25_0028.lean
+2026-12-26T04:39:16+00:00 exit 0 Cover.Steps.D25_0028 wall 52.04 cpu 47.33 peak-rss-KiB 3320068
+2026-12-26T04:39:16+00:00 output_SHA256=76e506070da7e9601f2a117fe2bb4b8ca2ac8227b8f555102bc66ac6879dd289 Cover.Steps.D25_0028
+2026-12-26T04:39:16+00:00 total 1 failures []

@@ -1,0 +1,30 @@
+2026-12-26T07:01:47+00:00
+sample 94 cdefba0aa976f436fc1515098638cf26a7d15b709e6e4666873901e251d91bf2
+upstream tree.cpp SHA256 bc4fa5665628d7e03108fca27d78b2ebcb294c76851610eff952b24e12293b98
+upstream minor.hpp SHA256 4be69fda96c835f67651e90a11aeb960d9c0321cebf35220ac1e56dd71be8acc
+generated C++ SHA256 a4ed09672b495fd248d13e304d60172c39bc04d02243bcc8b65507f08748eea4
+sample faithful a436ecbe555a956d7f317e6edb07d2c0ba7760a30c8a294413e5de14bb5a01bc
+upstream tree.cpp SHA256 bc4fa5665628d7e03108fca27d78b2ebcb294c76851610eff952b24e12293b98
+upstream minor.hpp SHA256 4be69fda96c835f67651e90a11aeb960d9c0321cebf35220ac1e56dd71be8acc
+generated C++ SHA256 a4ed09672b495fd248d13e304d60172c39bc04d02243bcc8b65507f08748eea4
+sample lattice 0d223889f53b963089976f185f9777f63b28773a73874dafc312849dfb5ecb8d
+2026-12-26T07:01:52+00:00
+
+real	0m1.518s
+user	0m1.346s
+sys	0m0.009s
+252af4ebba9f8a2220893b515ded87f581682309dba50ce99267d05a1d761456  faithful.out
+job 3807 calls 18720 square 9
+job 3854 calls 24784 square 49
+emissions 1353
+2026-12-26T07:02:03+00:00
+
+real	0m0.716s
+user	0m0.645s
+sys	0m0.000s
+252af4ebba9f8a2220893b515ded87f581682309dba50ce99267d05a1d761456  lattice.out
+job 3854 calls 24784 square 49
+emissions 1353
+tried 1485206 sieved 318264 capped 0
+Both enumerators agree byte for byte on the 27-row terminal outputs from every sampled maximum core.
+2026-12-26T07:02:13+00:00

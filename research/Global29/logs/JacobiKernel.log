@@ -1,0 +1,9 @@
+2026-12-26 06:40:33 UTC
+71c3f3ec4b9dd7f27fc59029b4d0933e9d174ed168a6bc72e93bd069d4d67333  Global29/JacobiKernel.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/JacobiKernel.olean Global29/JacobiKernel.lean
+
+real	0m1.086s
+user	0m0.365s
+sys	0m0.123s
+BUILD SUCCESS
+2026-12-26 06:40:34 UTC

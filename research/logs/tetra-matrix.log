@@ -1,0 +1,11 @@
+2026-12-25T23:38:07+00:00 Tetra/Matrix a3c70070af99e5590cdd712de00bdc24a7317b37fca063f9c9d24ad6ea791d11  Tetra/Matrix.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	  319900 kB VmRSS:	  108440 kB RssAnon:	   42548 kB Threads:	5 read_bytes: 3628498944
+Tetra.forced {g h : Input} (hg : g ∈ inputs) (hh : h ∈ inputs) (tr : (summarize g).trace2 = (summarize h).trace2)
+  (f : Fits g h) (r : Fits h g) : (g = g10 ∨ g = g21) ∧ h = g24 ∨ (h = g10 ∨ h = g21) ∧ g = g24
+'Tetra.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tetra.order29 {g h : Input} {X : Array2 Order} {p q : Order → Slot} (hg : g ∈ inputs) (hh : h ∈ inputs)
+  (sign : ∀ (i j : Order), X i j = 1 ∨ X i j = -1) (a : Matches indices g p X) (b : Matches indices h q (trans X)) :
+  (g = g10 ∨ g = g21) ∧ h = g24 ∨ (h = g10 ∨ h = g21) ∧ g = g24
+'Tetra.order29' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=319900 time=33.4 user=3.1 sys=6.2 exit=0
+Fri Dec 25 23:38:41 UTC 2026

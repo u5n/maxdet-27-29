@@ -1,0 +1,10 @@
+2026-12-26 05:44:37 UTC
+d0a9baf40d5e5f71b568c93ff5770a41cf880e3042283e19c2860863a161a751  Global29/MatchModel.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/MatchModel.olean Global29/MatchModel.lean
+'Global29.Matching.integral_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.698s
+user	0m4.357s
+sys	0m0.760s
+BUILD SUCCESS
+2026-12-26 05:44:46 UTC

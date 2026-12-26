@@ -1,0 +1,21 @@
+2026-12-25T23:45:16+00:00 Tetra/Inverse ebbba9a84e1d61e9f26dc16274bcc6df43ee7f9b1c2c19e21729cd6eba7d1349  Tetra/Inverse.lean
+structure Tetra.Inverse.Hadamard28 (R : List Order) (H : Order → List Int) : Prop
+number of parameters: 2
+fields:
+  Tetra.Inverse.Hadamard28.size : R.length = 28
+  Tetra.Inverse.Hadamard28.distinct : R.Nodup
+  Tetra.Inverse.Hadamard28.width : ∀ (i : Order), i ∈ R → (H i).length = 28
+  Tetra.Inverse.Hadamard28.signs : ∀ (i : Order), i ∈ R → bin (H i)
+  Tetra.Inverse.Hadamard28.gram : ∀ (i : Order),
+      i ∈ R → ∀ (j : Order), j ∈ R → inner (H i) (H j) = if i = j then 28 else 0
+constructor:
+  Tetra.Inverse.Hadamard28.mk {R : List Order} {H : Order → List Int} (size : R.length = 28) (distinct : R.Nodup)
+    (width : ∀ (i : Order), i ∈ R → (H i).length = 28) (signs : ∀ (i : Order), i ∈ R → bin (H i))
+    (gram : ∀ (i : Order), i ∈ R → ∀ (j : Order), j ∈ R → inner (H i) (H j) = if i = j then 28 else 0) : Hadamard28 R H
+Tetra.Inverse.inverse {X : Array2 Order} {p q : Order → Slot} {g : Input} (c : Oriented g X p q) :
+  Hadamard28 (keptRows g p) (recover X q) ∧
+    (∀ (i : Fin 29), i ∈ keptRows g p → extra (letters X q i) ∈ tags) ∧
+      ∀ (j : Order), q j ≠ Slot.b → total (keptRows g p) (trans X j) = if q j = Slot.a then -4 else -12
+'Tetra.Inverse.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=514184 time=4.6 user=2.3 sys=0.4 exit=0
+Fri Dec 25 23:45:20 UTC 2026

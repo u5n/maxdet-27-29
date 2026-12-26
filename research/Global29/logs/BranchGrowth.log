@@ -1,0 +1,10 @@
+2026-12-26 07:21:22 UTC
+cf0eb69151ecdeaed844c9212d889282d032dfc704a11d7eafd4bae81b9dc8e5  Global29/BranchGrowth.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/BranchGrowth.olean Global29/BranchGrowth.lean
+'Global29.Branch.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m12.919s
+user	0m4.214s
+sys	0m1.252s
+BUILD SUCCESS
+2026-12-26 07:21:35 UTC

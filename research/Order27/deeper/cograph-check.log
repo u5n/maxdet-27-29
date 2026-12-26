@@ -1,0 +1,54 @@
+2026-12-26T00:31:25Z
+Python 3.12.16
+525cb5912fd7c2b8762d20538d25776f8bab8962340ac868752b7a65cf661949  cographs.py
+383ed5de11587472e2b847fea05d429fb301e1ccc21d4e3983b689c8a368d813  frontier.py
+83c5b603cdf1cd22123961f9843fe0e72db24d9c7b6199f7de216d0b900bed98  verify.py
+9f500fd2db642af90a90af5e99c648925dbba5ff0e4be34636fe3d2540aaaf9f  cover.py
+size, primal lines, dual lines, join-required lines, inside trees, component trees
+2 2 46 44 2 1
+3 3 46 44 4 2
+4 5 43 41 10 5
+5 6 67 64 24 12
+6 8 46 44 66 33
+7 10 47 44 152 88
+8 11 53 51 195 183
+9 12 51 50 107 202
+10 15 108 109 40 108
+11 15 65 63 8 40
+12 17 35 35 0 8
+13 19 34 33 0 0
+14 20 32 29 0 0
+15 21 29 26 0 0
+16 24 26 25 0 0
+17 20 25 21 0 0
+18 18 21 19 0 0
+19 19 19 17 0 0
+20 18 17 14 0 0
+21 17 14 11 0 0
+22 19 11 9 0 0
+23 17 9 6 0 0
+24 18 6 4 0 0
+25 18 4 2 0 0
+26 18 2 1 0 0
+27 18 1 0 0 0
+six-vertex check 32768 labeled graphs, 66 cotrees
+ordinary {'partitions': 2503, 'active': 1459, 'trials': 10634176, 'large': 1682319, 'square': 329}
+exceptional pair placements and retained seeds {'tested': 1701852, -5: 17854, 7: 181}
+exceptional {'partitions': 4063258, 'active': 253233, 'trials': 15039984, 'large': 995512, 'square': 235}
+archive SHA256 1c1762511039fb467576433b2abadf800ca6b5ed4f92e80f819ff7b2f772d7dc
+ordinary layer 0 1292 41939062234274385100800 1
+ordinary layer 1 17296 41723763250933876654080 1
+ordinary layer 2 95031 41498502183737125502976 1
+ordinary layer 3 277042 41263084233164281872384 1
+ordinary layer 4 464919 41008724608407416340480 1
+ordinary layer 5 459578 40745658448315621785600 1
+ordinary layer 6 269647 40473741836494213632000 1
+ordinary layer 7 85566 40181383940917000320000 1
+ordinary layer 8 11511 39882273507101215008000 1
+ordinary layer 9 433 39576325002895835784000 1
+ordinary layer 10 4 39256600278625399530000 1
+cograph-maxima.tsv 11 records SHA256 98e7b4f30c09ddde51bbb497bc4d29a984217341770b81a2697d22f1c36e1c1f
+square destinations [((-5, 'archive'), 40), ((-5, 'prime'), 193), ((0, 'archive'), 51), ((0, 'prime'), 277), ((0, 'winner'), 1), ((7, 'archive'), 1), ((7, 'prime'), 1)]
+cograph-squares.tsv 564 records SHA256 0bb05aaf17f8b6ab6d5bd97a4e222d96888bd92989c6c85960db3a75ef82d373
+All external cograph checks passed. This script invokes no Lean process.
+2026-12-26T00:33:17Z

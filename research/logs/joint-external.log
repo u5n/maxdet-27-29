@@ -1,0 +1,28 @@
+python3 -B research/Joint/verify.py --sanitize --alternate
+2026-12-26T00:14:07+00:00
+g++ (Debian 14.2.0-19) 14.2.0
+small source 198b6d1a8af6b0da62111c6597f94f00ca07c52981e2664d0311e35f80e746be g++ -O3 -std=c++20 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all
+f 18 rank 4 raw 2744 canonical 560 pivots 88 trials 60368 profiles 375 maxpool 16 leaves 1 permutations 2 unique 1
+node tests 375 1548 2516 3436 4159 4247 4132 3868
+f 18 rank 5 raw 1882384 canonical 84525 pivots 1258 trials 6040916 profiles 13329 maxpool 78 leaves 6239 permutations 16052186 unique 1126
+node tests 13329 172911 868273 2628168 5518948 8463323 10523423
+small elapsed 46.0 SHA-256 344f90b6090304b3f86bffad2c1f2d9f51b9836f8f01bf350165de94c0a47c83
+primary source 1a13495d771f7f28c1c8467d8762037a79484da5c99045a9ddd662792cccb116 g++ -O3 -std=c++20 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all
+f 18 rank 6 raw 132847 canonical 24015 pivots 15848 trials 7910844 profiles 67909 maxpool 47 leaves 217 permutations 1897 unique 145
+node tests 67909 416746 1236678 2321613 3086792 3294992
+prefixes 0 2 17 223 4459 132847 0 0
+primary elapsed 118.75 SHA-256 84942b632c2266e3c0a376c8574719fc17b60f1cb75b2aedd58da48c0153e430
+alternate source 1a13495d771f7f28c1c8467d8762037a79484da5c99045a9ddd662792cccb116 g++ -O3 -std=c++20 -Wall -Wextra -DALTERNATE
+f 18 rank 6 raw 162758 canonical 24015 pivots 15848 trials 7910844 profiles 68478 maxpool 70 leaves 226 permutations 1953 unique 145
+node tests 68478 436773 881061 1250382 1389012 1368740
+prefixes 0 2 17 253 5738 162758 0 0
+alternate elapsed 36.45 SHA-256 70d99057ea618cf276729b502453ce8d525b835559f70d8827806e4884681a4a
+All rank-six compressed keys coincide under reversed pivot ordering.
+Schur alphabets [-3, 1] [-11, -7, -3, 1, 5, 9, 13]
+Full 29 by 29 determinants 1272 ranks [(4, 1), (5, 1126), (6, 145)]
+q distribution [(320, 200), (321, 216), (322, 76), (323, 82), (324, 196), (325, 110), (326, 36), (327, 63), (328, 30), (329, 19), (330, 39), (331, 12), (332, 24), (333, 54), (334, 15), (335, 10), (336, 39), (337, 8), (338, 6), (339, 13), (340, 9), (341, 2), (342, 13)]
+Trace keys 416 ordered pairs 7952
+Survivor (320, 5, 5, 18, 4, 3, 3, 1, 1, 1, 1, 1, 1, 5, 1, -3, 1, 1) (320, 5, 5, 18, 4, 3, 3, 1, 1, 1, 1, 1, 1, 5, 1, -3, 1, 1)
+Sum vectors before and after normalization 5603956 2801978
+First direction 1 both directions 1
+2026-12-26T00:17:41+00:00

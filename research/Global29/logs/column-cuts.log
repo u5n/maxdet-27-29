@@ -1,0 +1,10 @@
+2026-12-26T08:46:03+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:46:03+00:00 lean -j1 -DElab.async=false -DwarningAsError=true -M1600
+2026-12-26T08:46:03+00:00 build Global29/ColumnSet6680.lean src 251e80756fea02a81e9ff561cb5d68b4889828576817daeabd4bf241983fd126
+2026-12-26T08:46:14+00:00 status 0 Global29/ColumnSet6680.lean wall 10.914 cpu 6.106 maxrssKiB 582444 olean 6d16dd9189229030db1d7afa5640c686c0fa9f41b843b5087e234987be45ce8b
+2026-12-26T08:46:14+00:00 build Global29/ColumnSteps/T6680_00.lean src 573ffdf9a2598d6471b1438466accc59d3de53a113dd205a3094fced78d80e3b
+Global29/ColumnSteps/T6680_00.lean:8:59: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+2026-12-26T08:47:58+00:00 status 1 Global29/ColumnSteps/T6680_00.lean wall 103.8 cpu 62.477 maxrssKiB 1650012 olean -
+2026-12-26T08:47:58+00:00 total_requested 20 errors ['Global29/ColumnSteps/T6680_00.lean']

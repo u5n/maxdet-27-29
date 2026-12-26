@@ -1,0 +1,44 @@
+source_SHA256=e3a7895b7aaf92f642dec32c9cf9f541a252fcdce97474a0cd97df49a41c83ae Overlap.Projection
+source_SHA256=b465803acbee8aac46eeefeccbffb676f9a78c7f85c88fa19f736c3fb2121a3b Overlap.Centering
+source_SHA256=d9a41a53b1547ae85b290d22009be54fb7cc50d8000f154db1614c600667ca22 Overlap.Rank
+source_SHA256=be515ae15b7fbf9c266cacb89f077891cef70adecde60f3bd20c82297dbb7236 Overlap.Transport
+source_SHA256=2e6a14d0e9dd68349ff0810707c381fe843d0ba3020bc5185e54d55675582039 Overlap.Main
+source_SHA256=096fecf6022a428d93dc21fc31a18d6a7e77d50b834745126228cc87322cd0b1 Overlap.Divisibility
+source_SHA256=86bc4eb6cea4273cdbc7ed26420953a0477343e33845b02c5df84f6f6b3a0e35 Overlap.Steps
+source_SHA256=bf5e8651f804e7a35a500ba2b6783d19ba9eebc8fb8ce8a1e623125d91ad1566 Overlap.Cone
+source_SHA256=08c0d6acff802797381dafcb4467767117d387d7a29d26b8e83c708c2946221a Overlap.Consequences
+source_SHA256=10b2d1345a9ce2e823dea318e7867749499642e27e098eec37a9f32a99bbd821 Types29.Result
+source_SHA256=e41689c66780c707779ad8e3e4066fd593d4d7d79c8942ebb869127397d619b2 Six29.Result
+source_SHA256=480d06c9b345c64d2dc0f8f033d7589a3b4e25633409a8e55e4589dfc72247e2 Pivot.Bridge
+source_SHA256=3a8d49c33f3ed7fe713006413f7b065a433509dd99e971d00827c52a71094e45 Pivot.Checked
+source_SHA256=9d3eeafd44a020ffa83e7f3d97b94ed6b1030732f5f222fdd9106ed3daee039d Order29.Residual
+source_SHA256=fc18178947057f355f2bde4a17896693b1e8ee52229f14dba694610eb63cd096 Energy.Result
+source_SHA256=a8c288800786d44e21df6117f59b3d62177cc036cdc3f8477486bfed9a15e303 Trine.Arithmetic
+source_SHA256=c027bcfba2e9b2f222ddfbc209433911c3489ffb1cc0bca4fbeb920d3a98f0df Trine.Result
+source_SHA256=8efbbc046af011b6cb9a887974a6b671717e80052fa7e370d4aa9d4d6f7a9f0b Tetra.Sharp
+source_SHA256=5889e96b0889451235f18a1b138950861008aa51b1310347b6d5b8549d552aac Panel26.Hull.Sharp
+source_SHA256=06a1bcc66aacbbee9e0afaa8d19cf4a55738db32a186edc6a712684cf39e82dc Joint.Result
+2026-12-26T00:22:15+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+external environment loaded, 85 direct imports, 20 targets
+passed Overlap.Projection 20 entries 76ms
+passed Overlap.Centering 17 entries 62ms
+passed Overlap.Rank 2 entries 81ms
+passed Overlap.Transport 9 entries 87ms
+passed Overlap.Main 10 entries 90ms
+passed Overlap.Divisibility 8 entries 108ms
+passed Overlap.Steps 18 entries 179ms
+passed Overlap.Cone 35 entries 424ms
+passed Overlap.Consequences 49 entries 994ms
+passed Types29.Result 8 entries 20ms
+passed Six29.Result 9 entries 45ms
+passed Pivot.Bridge 134 entries 2329ms
+passed Pivot.Checked 8 entries 108ms
+passed Order29.Residual 47 entries 365ms
+passed Energy.Result 71 entries 2026ms
+passed Trine.Arithmetic 37 entries 13778ms
+passed Trine.Result 169 entries 4896ms
+passed Tetra.Sharp 50 entries 422ms
+passed Panel26.Hull.Sharp 8 entries 100ms
+passed Joint.Result 32 entries 177ms
+batch passed 20
+2026-12-26T00:24:35+00:00 batch replay completed 20 elapsed 139.97

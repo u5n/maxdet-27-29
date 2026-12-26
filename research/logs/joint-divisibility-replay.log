@@ -1,0 +1,6 @@
+source_SHA256=7f71baa5dc2ee15575b907b55746b9935aee87d350563d0255db43dd442169a2 Joint.Divisibility
+2026-12-26T00:40:40+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+external environment loaded, 2 direct imports, 1 targets
+passed Joint.Divisibility 12 entries 87ms
+batch passed 1
+2026-12-26T00:40:46+00:00 batch replay completed 1 elapsed 6.51

@@ -1,0 +1,9 @@
+2026-12-26 05:47:59 UTC
+a799856323f26e071f3ea57923708053fe8b56e4ef75f9452b3b523646d270ab  Global29/MatchTotals.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/MatchTotals.olean Global29/MatchTotals.lean
+
+real	0m3.322s
+user	0m2.563s
+sys	0m0.688s
+BUILD SUCCESS
+2026-12-26 05:48:02 UTC

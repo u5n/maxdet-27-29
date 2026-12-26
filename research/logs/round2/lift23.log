@@ -1,0 +1,6 @@
+2026-12-26T04:31:41+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:31:41+00:00 build Cover.Lift23 source_SHA256=48e9d8000e198432198376cf3dc06024d87ae399d0a404c1bb0492da6b058e65
+2026-12-26T04:31:41+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Lift23.olean Cover/Lift23.lean
+2026-12-26T04:31:44+00:00 exit 0 Cover.Lift23 wall 2.58 cpu 1.93 peak-rss-KiB 2601820
+2026-12-26T04:31:44+00:00 output_SHA256=fb9fbe0445ae287c0af7ad5146b29f9c230cdfa6fcda8ed5c1d0a6f435a83168 Cover.Lift23
+2026-12-26T04:31:44+00:00 total 1 failures []

@@ -1,0 +1,6 @@
+2026-12-26T05:06:45+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:06:45+00:00 build Cover.Ledger source_SHA256=15fc35b3c262d0f27862d098a4b128696217a9691186918e827d2695d45f3a9b
+2026-12-26T05:06:45+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Ledger.olean Cover/Ledger.lean
+2026-12-26T05:06:49+00:00 exit 0 Cover.Ledger wall 4.34 cpu 3.42 peak-rss-KiB 2523028
+2026-12-26T05:06:49+00:00 output_SHA256=bf90318387563c97cb9a305bd002e570ec781e3ff22f5a52e771decacd767a68 Cover.Ledger
+2026-12-26T05:06:49+00:00 total 1 failures []

@@ -1,0 +1,10 @@
+2026-12-26T05:16:36+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:16:36+00:00 build Cover.DriveKernel source_SHA256=33fe8e703db086b62c19d7d0edac0885b144df48345f28c43d7a9eb1cd8a3487
+2026-12-26T05:16:36+00:00 $ lean -j1 -M5000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/DriveKernel.olean Cover/DriveKernel.lean
+2026-12-26T05:16:36+00:00 exit 0 Cover.DriveKernel wall 0.38 cpu 0.23 peak-rss-KiB 469112
+2026-12-26T05:16:36+00:00 output_SHA256=3cbb407585821564eb15f28a3d0731690765e91441373a2a3429aa07d5adc17c Cover.DriveKernel
+2026-12-26T05:16:36+00:00 build Cover.Drive source_SHA256=943a00afbc5a7c9784f2e2bd575e6f6a4553f94ab4173efb86551b8184200f21
+2026-12-26T05:16:36+00:00 $ lean -j1 -M5000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Drive.olean Cover/Drive.lean
+2026-12-26T05:16:39+00:00 exit 0 Cover.Drive wall 2.69 cpu 1.92 peak-rss-KiB 2420908
+2026-12-26T05:16:39+00:00 output_SHA256=4fc34b3b6ece89708c84ea8e8430f728f57632fab906ee07363de87062221442 Cover.Drive
+2026-12-26T05:16:39+00:00 total 2 failures []

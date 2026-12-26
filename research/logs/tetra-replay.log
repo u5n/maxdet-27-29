@@ -1,0 +1,14 @@
+source_SHA256=23ce2026de272c72e12326979d3ef50c4ce594dee77756475eb70f28b0ac0ac4 Tetra.Finite
+source_SHA256=a3c70070af99e5590cdd712de00bdc24a7317b37fca063f9c9d24ad6ea791d11 Tetra.Matrix
+source_SHA256=fcebda4b29fa45aa52b9888b51b098f56b760bea2ae9dcbf999d088c10702762 Tetra.Reverse
+source_SHA256=5dd62c1c5a3ec8435d860173ecaca392836af972c25d84df9432316187e68c65 Tetra.Witness
+source_SHA256=ebbba9a84e1d61e9f26dc16274bcc6df43ee7f9b1c2c19e21729cd6eba7d1349 Tetra.Inverse
+2026-12-25T23:45:25+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+external environment loaded, 1 direct imports, 5 targets
+passed Tetra.Finite 362 entries 245169ms
+passed Tetra.Matrix 159 entries 167ms
+passed Tetra.Reverse 34 entries 3158ms
+passed Tetra.Witness 25 entries 30741ms
+passed Tetra.Inverse 91 entries 657ms
+batch passed 5
+2026-12-25T23:50:09+00:00 batch replay completed 5 elapsed 283.61

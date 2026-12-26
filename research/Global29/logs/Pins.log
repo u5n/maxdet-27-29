@@ -1,0 +1,13 @@
+2026-12-26 04:54:15 UTC
+30b6d194a86fe3f06d431206b7c30c47d4f6702b5fffaab682f7f15078a112af  Global29/Pins.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Pins.olean Global29/Pins.lean
+Global29.pin_set {r f n bits : ℕ} {g : Raw} {X : Sq 29} {R : FSet} {w : Fin r → I}
+  (place : Place (gram X) R (g.mat r) w) (fp : 0 < f) (h : blank g f = true) (size : f + n = r)
+  (ok : supports g f n bits = true) : ∃ U ⊆ R, Finset.card U = (active n bits).length ∧ ∀ i ∈ U, Pinned (A X) R i
+'Global29.pin_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.626s
+user	0m2.758s
+sys	0m0.783s
+BUILD SUCCESS
+2026-12-26 04:54:18 UTC

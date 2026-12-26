@@ -1,0 +1,8 @@
+2026-12-26 08:32:20 UTC
+e0f1a9c4878b751b8fba19ec2fc14c81dc8e98213abafa5f6437cd6b60b17041  Global29/Column6680.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Column6680.olean Global29/Column6680.lean
+/workspace/scratch/e6d7a8ce649b/work/round2_29/build: line 19:    41 Killed                  lean -j1 -DElab.async=false -DwarningAsError=true -o "$RESBUILD/$dst.olean" "$dst.lean" "$@"
+
+real	6m6.424s
+user	4m27.752s
+sys	0m13.728s

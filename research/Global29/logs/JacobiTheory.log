@@ -1,0 +1,15 @@
+2026-12-26 07:11:18 UTC
+0f847438bf7447e859d0527bed95cad92e1d163b87b8ee5909eb966f415c8ee9  Global29/JacobiTheory.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/JacobiTheory.olean Global29/JacobiTheory.lean
+'Global29.Jacobi.char_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Jacobi.char_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Jacobi.reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Jacobi.right_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Jacobi.dropped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Jacobi.Frame.no_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m50.386s
+user	0m11.147s
+sys	0m5.314s
+BUILD SUCCESS
+2026-12-26 07:12:08 UTC

@@ -1,0 +1,90 @@
+2026-12-25T19:22:36Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T19:22:36Z exit=0 elapsed=0.100s peak_child_RSS_so_far=89120KiB
+2026-12-25T19:22:36Z $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Upper29/Terminal/generate.py
+0 pair 20 22 0 21
+1 pair 19 20 19 20
+2 pair 21 26 0 23
+3 pair 21 25 0 22
+4 pair 23 26 0 24
+5 pair 21 22 0 25
+6 pair 20 21 0 22
+7 pair 25 26 0 23
+8 pair 25 26 0 23
+9 pair 23 24 0 21
+10 pair 25 26 0 24
+11 pair 27 28 0 26
+12 pair 26 27 0 23
+13 pair 27 28 20 22
+14 panel 27 28
+15 panel 25 26
+16 panel 26 27
+17 panel 26 28
+18 pair 25 27 0 28
+19 pair 26 28 0 24
+20 panel 26 28
+21 panel 27 28
+22 panel 26 28
+23 panel 25 26
+24 panel 27 28
+25 panel 27 28
+26 panel 27 28
+27 panel 25 26
+28 panel 27 28
+29 panel 26 27
+30 panel 0 27
+31 panel 26 27
+32 panel 0 27
+33 panel 0 27
+34 panel 0 28
+35 panel 0 28
+36 panel 0 28
+Generated 37 terminal exclusions, {'pair': 16, 'panel': 21}.
+Checked-in terminal certificate source is identical.
+2026-12-25T19:22:37Z exit=0 elapsed=0.191s peak_child_RSS_so_far=89120KiB
+Upper29/Terminal.lean source_SHA256=6829e7407cbab9ada684990a7ba647ca18fc893e171733e1797817af265d22d1
+2026-12-25T19:22:37Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Terminal.olean Upper29/Terminal.lean
+'Upper29.Terminal.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.Terminal.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.stop36' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T19:22:58Z exit=0 elapsed=21.572s peak_child_RSS_so_far=2142416KiB
+2026-12-25T19:22:58Z $ leanchecker --verbose Upper29.Terminal
+replaying Upper29.Terminal
+2026-12-25T19:23:15Z exit=0 elapsed=16.469s peak_child_RSS_so_far=2142416KiB
+Strict build and per-module replay passed.

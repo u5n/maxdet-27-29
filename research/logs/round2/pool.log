@@ -1,0 +1,6 @@
+2026-12-26T07:22:25+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:22:25+00:00 build Cover.Pool source_SHA256=9d195debc5dfcdd3c9ee1fdb6a9b61e242a8fe2fbdc9c7d425bf4a8eebcf74c4
+2026-12-26T07:22:25+00:00 $ lean -j1 -M3500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pool.olean Cover/Pool.lean
+2026-12-26T07:25:12+00:00 exit 0 Cover.Pool wall 166.63 cpu 83.66 peak-rss-KiB 1065780
+2026-12-26T07:25:12+00:00 output_SHA256=68775cfc13e228f899bf3ee84eff24617df56753bfe22854655387bdbd054ef6 Cover.Pool
+2026-12-26T07:25:12+00:00 total 1 failures []

@@ -1,0 +1,954 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+full audit imports 945 local modules
+source scan passed 945 modules, selected 945
+2f3caeb1ae1ceb2f32d877e020a7751f59c0c15a0be332e15bccd1e139c066d3 Archive27.Kernel <-
+e9dc0bab8872ad3c140adef2b7d7771cf4bae0b178afdc603e8e20cb0447ade5 Archive27.Grid <- Archive27.Kernel
+6f805b6a58fbc0ad0106a122476de5501eb3ec8c39c5aac7ee612f865e2ac0aa Archive27.Mask <- Archive27.Grid
+3e6df0a195276828f96f6c00d04d5a05f57463d774e45ea400b646c8e6458080 Archive27.Pack <- Archive27.Mask
+faf1835a9fe322c14f653dda9371080cd15066ab47a161e5eba37a0a36b020d5 Archive27.Polynomial <- Archive27.Pack
+d6ba4e00ca415af215b6df228136735c6632a57686afc91a205c3da75e70b5dc Archive27.Profiles <- Archive27.Polynomial
+3227c9287a62e589da5c3b29cbbd911c3855adf1c9df60e97020f9374c6ecda2 Exact.Basics <-
+c0ac53323d80a381996bb11ecb5d0838c71389d5faaf00bb6865aa5dab61cb58 Exact.Pair <- Exact.Basics
+b047cc8eec283e256f5cf9b53ed18b1d400929ee91791d65d331be5969a0988c Archive27.Matrix <- Archive27.Profiles Exact.Pair
+d4a55eb82027bf817b8c9ebfaed695885ea5ab9709d2ff7ccd16584e11133427 Archive27.Witness <- Archive27.Matrix
+748440d33c268284d6c2325723ca997304975d8604b15f38c80368054a4e80a4 Archive27.Contrast <- Archive27.Witness
+b896c332aab493610409e75a38440391a5f3eda751acfa21159bd9a4c6d0b6d5 Archive27.Signatures <- Archive27.Contrast
+bf2fbe4f333796c29110e323ea6b3b18d506ade4330c2a7f8627c7cacaab9968 Archive27.Opposite <- Archive27.Signatures
+ee52ba32ffaceff2a933a5565e34e62d5311dd624e7d66ec3cafb2676633b6b4 Archive27.Compression <- Archive27.Opposite
+89b7d2ba40439969f9a7b6c09e8aa822a6f99f68880a43598f3471a029b78229 Archive27.Corner <- Archive27.Compression
+0f97260b204d87a612badf8cdda51debde3d91d3c18b503a70bfc04f8330a8e2 Archive27.Incidence <- Archive27.Corner
+4702c15823ffbc591c853de9b771a176bc91a96d244edeb519dade63a01b5a52 Archive27.Blocks <- Archive27.Incidence
+51e0ca636aee33a7ab1b15339836d2f1adec789665ec209bb5e94ef85fef719e Archive27.Catalogue <- Archive27.Witness
+4122a33a5152d3a9795b7bced4cb8daaf545f9546c4b1cdcf4454d19fce6649e Archive27.Switch <- Archive27.Compression
+57d3cf8076beab743dc1f9cc251ebaa02a1f8c607c013059472711f058c4e8d6 Archive27.ReflectionTest <- Archive27.Switch
+31ba65d48bef22efeec3866e0a5dab4de4f934856ff05bb1efecf2c5f6bc2fc9 Archive27.Seed <- Archive27.ReflectionTest
+8eb71ddd9dc49ccecd16369ee87001c170e9acd25473e1589612cc318826afe8 Archive27.Star <- Archive27.Blocks
+b716a803ed86007641ab9b4886a3a02eaaa08180ec471461f9cb349ba2c026b5 Archive27.Leaders <- Archive27.Star
+4189cf3488e076ec69e136dd63bdf2e1e1e11801be8b2ff50954b3b72bcbed01 Archive27.Probe <- Archive27.Leaders
+9f256e1e4c265d869b6425c8ed7042c80d6ce286833ead997d3dac46d86ab563 Archive27.Residue <- Archive27.Probe
+2771017903ff748b819897d80cef2c409fcbab4b30771e3d0d695ca2f61932fc Archive27.Matching <-
+ae1a8439c75b929059e9f3af71788337e6e159ef4ad62a408a68372c3e46dbf4 Archive27.Graph <- Archive27.Incidence Archive27.Matching
+39c99bbafac1562757b16aaa7828e93716d5c0b172cb66517c838eab7e5fa712 Archive27.Shapes <- Archive27.Graph
+5709e3e19af97dba7fde456596981d2eb81a8559ea96dec47e967b50ac02f0b4 Archive27.NoStar <- Archive27.Residue Archive27.Shapes
+653d0d390780a6a229f4fb45bcac46bf8d17cdff40fbbe5c3bfafc5966924824 Archive27.Marked <- Archive27.NoStar
+e842b48c61745fcd6506968559e9a0eb15b2123a5d4548af5c2d6618b29c57bd Archive27.Deviation <- Archive27.Marked
+0c588ee397feb6709186ec8cb7adcac35bc231f8130dbf5fc14ac864139f9c04 Archive27.Five <- Archive27.Deviation
+3dd719d14e9e802e6e8b7aad36ebbd4a29c6e87cc5355ab8235678130eee4086 Archive27.Twin <- Archive27.Five
+3cdcc9fe5ebfed09406b43badb8be14f1009ad924f3a25634682adfac885b8c7 Archive27.Distinct <- Archive27.NoStar
+9016e5e5bed62dabf82d05c14848495e632678c67a214321323c2d56b28de434 Archive27.Refinement <- Archive27.Twin Archive27.Distinct
+42ddda99e5cdab39c64b60788ef3e7da2c8b53155b3ecfbef612b7bcc4193b84 Archive27.Paths <- Archive27.Seed Archive27.Refinement
+ce90eb2aa485454a2f7712b03e3f37bcddb17127d3c590c5bd59849947e0e2e4 Archive27.Classification <- Archive27.Paths Archive27.Distinct
+48391c3ea1e95dc034710604d575151fc6ab5b877248d0e28e61c4abfe5d2527 Order27.ThreeNat <-
+4305e2d590099ea3c124a1fdd06d9606434b9b7bd8233844b154a21a53fb08f7 Order27.ThreeRat <- Order27.ThreeNat
+a6eafbc29fa19398433b7d9e5f80d242de52becdd56ab9521a247fce6df0101b Order27.Schur <-
+afc1d9f1d7153260d950f92f98fa33a0de1331a7783ea9050797e6fe55a33c72 Order27.Coordinates <- Order27.Schur
+9e9e5111e0343a7a2f7510867d690f803cc8fc2187f4815639c8b21436165816 Order27.Orthogonal <- Order27.ThreeRat Order27.Coordinates
+4c6c8e9401e11b8a28af39c3a0ccaccb3a447aa72cdcb36216e31fc2e5ac38d9 Order27.Relaxation <- Order27.Coordinates
+dd8bdadb1d00077b6f95799b625e2dc5fc7f5d80e35dd81008971d22fb88abb7 Order27.Growth <- Order27.Relaxation
+9198231265120bc656b621c11b69e0f4714d1cfbc933a8c9ffdaa1ee616937e0 Order27.Clusters <- Order27.Growth
+2bfbc9f5bf0d5d13243388f865c28979de5f912eb71ad3b001b521152c75aecc Order27.RankOne <- Order27.Coordinates
+6e07d03a5bca8b2149bdcd1ca4fd18ac834ea07dc78a182e5780be09980c1d1f Exact.Search <- Exact.Pair
+ef40914e815915746f8ba23ed316c9fe719e7780b8b25cb3459f5243c680b1cf Exact.Partition <- Exact.Search
+a439b4eb2144452315f36c604699cdfc6fc93945a0eda8801848286447624c1c Order27.Weights <- Order27.RankOne Exact.Partition
+d949cbb1333829447264e4dd405a1f1a006daf6cec7bfb257fcfd29e6be06fc4 Order27.BlockData <- Order27.Weights
+5de873fd93cf2056edd1addec05842aed5e60cec9ac441526bc9a813ec03ac96 Order27.Canonical <- Order27.Relaxation Order27.BlockData
+bce14e0e825ed8022b844f467869760f1442c8eddd0ae31363c700d3169e5dd9 Order27.Partition <- Order27.Clusters Order27.Canonical
+34aa9b24c6ad8a62e8160d6bb47cf757a21c6617136662fedfb3a5013accec76 Order27.Extremum <- Order27.Partition
+f1f8a1caeff124088cb0cd7838f4df1a4256821a31bd78a85a87844a85acb2e1 Order27.Gains <- Order27.Extremum
+759a715c5bfc399c71b55d56e5f3bcdf33a38c6f086a46b399705a6fb8ebeb62 Order27.High <- Order27.Gains
+3a365258799c7f6c0184f8734d15fb1738ede050f6059bcdd603b6776db607c1 Order27.Correction <- Order27.High
+7284bc2a44c6adde012160809d953d634e937bb5b0da087a07488371ddc7833a Order27.Integral <- Order27.Extremum
+bd7e977312fb61bf5f3fdcf867e0c125d080d3da9216732146fbaedb4fcdcfe5 Order27.Exceptions <- Order27.Correction Order27.Integral
+77db001f259f89761d711b214bf0b3e6219b8e8a6ec09005738a9c9df0308780 Order27.Stability <- Order27.Exceptions
+799985529e8b0125bfa5c49376a52ed01cdc13ac0fe1d3408f1b92473f03f064 Order27.SquareParts <- Order27.Weights
+0850f2c84ee162c9ed29974896d3148c07d2415102e80516a089c9c8fa39eea2 Order27.Upper <- Order27.Stability Order27.SquareParts
+f3ca001fec26c141075984f8a799d5e49b807bd79b5860a8179da7ac2a68ea98 Order27.Invariant <- Order27.Orthogonal Order27.Upper
+284b053cf540b5f0dd790c751708354295466bd7ea2f849e0c458a4148dd8d0d Order27.Congruence <- Order27.Invariant
+4dd6e0b4f528b9c3537327de4addd529e98bf3dfcc32014f566088a7ce986c78 Order27.BlockInvariant <- Order27.Congruence
+03ef2daa541033234d9b1515cfe0c7b706343a7542040968a992c91372133b38 Order27.ClusteredOptimum <- Order27.BlockInvariant
+2ab82bc282ed25b5e4ff5257fba39aa1ba1bd5d740c257027c188116656dbe6e Archive27.ClusterBridge <- Archive27.Opposite Order27.ClusteredOptimum
+d78d50d3e4e379443ac7b68bb1d597d27550eff42370cb34c92a1be22b20b6bc Archive27.Data.P000 <- Archive27.Kernel
+1a63819f4321fe255b35ec6207695d04c6d6b15c5e1506753a9b1c3ce06430c2 Archive27.Data.P001 <- Archive27.Kernel
+783b855eab1ae9d02352f2fd1830182c1b2d977ad95638bb10f280b5e06fc1b7 Archive27.Data.P002 <- Archive27.Kernel
+c6b86145786ffc7be4ae14c724f2ab3d96e8fa07693dc3bc047e4af131e8ff2a Archive27.Data.P003 <- Archive27.Kernel
+ce251a32036bd9a6647b32149305247bf933a9f74ec127a8e67479a62a1ecc12 Archive27.Data.P004 <- Archive27.Kernel
+f32c34479b550897b773168d21f78b3f1ffe49bb8ee50eb725d2b6644ba4d508 Archive27.Data.P005 <- Archive27.Kernel
+9c71ebb999a20894b5f9297f328c2bce5ccb0ab573fa457605558e622b06b319 Archive27.Data.P006 <- Archive27.Kernel
+9dfe826895d98757337c833a1e20a74477d2cd259d3872cf85f1985da4460fff Archive27.Data.P007 <- Archive27.Kernel
+2951d709899c7b4f41da6e866b48060384474d47a469ee16b68f3b164c3887b2 Archive27.Data.P008 <- Archive27.Kernel
+762cb62ab2a599a10d1d54c3c1018220fdb2e2d057d4d46ad5e92c5ed8cdd570 Archive27.Data.P009 <- Archive27.Kernel
+0802f9a075f6b6ec1a1ceb49a9b24de985b4db591dd609b12d1c8cdedd2d9e08 Archive27.Data.P010 <- Archive27.Kernel
+7c658ba5ecb2bbc025b37581671c97443610a92abadba5ab45dd453230b7f77c Archive27.Data.P011 <- Archive27.Kernel
+f000364c80f86540841c4ec0336131571d5a23ad9b6ed723d34ce9f74184e909 Archive27.Data.P012 <- Archive27.Kernel
+4c18dc950e3739a1c6143ae2b35e7c94a8ea3abf18cdf29e5a5e7f4ccebfd4d0 Archive27.Data.P013 <- Archive27.Kernel
+8551101fb8ccbfc48ec846ac313c2c7e998805f8b7d65166064ad27db585996f Archive27.Data.P014 <- Archive27.Kernel
+e81abd4edb4e0d9c4ae177516e11d3391651858c57fa9041239f718118b9e862 Archive27.Data.P015 <- Archive27.Kernel
+b3d32dae4c3fa5f3ac8474b18574bd82669b029538dde2f435c3a206dc90e91c Archive27.Data.P016 <- Archive27.Kernel
+5734af097e271aa1eee487a105bc12697ddcbd364974fed769d37f36088f3447 Archive27.Data.P017 <- Archive27.Kernel
+09cf87ced4be96973d7472f8970bf4a3dc7d02f8eb84f3a67150fbc9413b431a Archive27.Data.P018 <- Archive27.Kernel
+4c511caf8713312140466f9d2aca698ac50b67484f4949f0b6f9d80547a27f31 Archive27.Data.P019 <- Archive27.Kernel
+16bff2cab9ba3152790de7ac806009384affd8c2000f82f313c5611c2b58a530 Archive27.Data.P020 <- Archive27.Kernel
+50b6ad6bec5b8fac76d30cba2bb5ed260eb6939930afb69d28782b0cc866d2cb Archive27.Data.P021 <- Archive27.Kernel
+27ccb5d494dbd1ffafd9309d4febcc76612446b420df5b88f4fa37b642c515cf Archive27.Data.P022 <- Archive27.Kernel
+b2259fa0fccc7f6464b010841bcae6df94dbe24b813215b220b4d6827da0e45a Archive27.Data.P023 <- Archive27.Kernel
+e72a035cdd3f9bb1358710ed2833c73386099ba5e1832c3f0cf306058fceb756 Archive27.Data.P024 <- Archive27.Kernel
+5eb6b7380f1ea94d6a22c3bd413b8688cb5d70c257f04b297617d2565accf615 Archive27.Data.P025 <- Archive27.Kernel
+9c1b5870e904ce712a89963058e476230252c3311af794aafb981b9c6fc90262 Archive27.Data.P026 <- Archive27.Kernel
+11bedba66c4732513f316d92e82928daba29e7c29b2ffb3c39e63a067d2ba7e2 Archive27.Data.P027 <- Archive27.Kernel
+0afc33a5516abaa27cd1fd30276e34c4ce245c8076deb39d16c949a7bf12e649 Archive27.Data.P028 <- Archive27.Kernel
+6e7886eb224f361faea244559de93294f16c6eda9bc9d8cdb4aa085cf710ba7b Archive27.Data.P029 <- Archive27.Kernel
+d7ce807eaaf64de9c39cc8c035f74835da9e22a5a642bdb931827b084387306c Archive27.Data.P030 <- Archive27.Kernel
+b5e5d437a191136d8a07d234282364b927f16ad436163af4f8077f8d7d45e837 Archive27.Data.P031 <- Archive27.Kernel
+d5a054a7f8eedf3e41ceeb31e8327ccf322159822564b43f6cebad02bac94cb6 Archive27.Data.P032 <- Archive27.Kernel
+159f7ce9ff6207ac319a61faa8b7f8eb18403294589baf51d06018b7841f9598 Archive27.Data.P033 <- Archive27.Kernel
+36a662fb43fefdb773884cb0e817f1867160f7ac5c6904a61dda730f51f28bd5 Archive27.Data.P034 <- Archive27.Kernel
+4f59360c52f53c0c47ee70ac725e265c90acedbe179f3ced2b430cad3f18e305 Archive27.Data.P035 <- Archive27.Kernel
+07f331122aac5eca47cd99433f145ea7ff293b1adf5434b942fb3943c11b1a3c Archive27.Data.P036 <- Archive27.Kernel
+0cb94c946cf0aac77ffaa4d9f7815ce9c7c7ddd5235dc3a97ce889236624b6be Archive27.Data.P037 <- Archive27.Kernel
+953aa2623827b7dcff442000464176532538bf4f04c7654fb9127263d8a500aa Archive27.Data.P038 <- Archive27.Kernel
+6396744d9a23e1fb2f58e18ce445d2b5ed7610231b4eede9c9d32c7334cd6496 Archive27.Data.P039 <- Archive27.Kernel
+bce6cde6b19f596be495791b8fb6b56c00f16f79dd7f6f887a02472dd85424b6 Archive27.Data.P040 <- Archive27.Kernel
+4ca0a0ad156a447c3899c0d403189fec720128428d698c9d9dcdc3f3b11040ea Archive27.Data.P041 <- Archive27.Kernel
+714aa264b9b64e58338af7fbbab9937126870ff7c4b3ab6ee26d30a021bf1f91 Archive27.Data.P042 <- Archive27.Kernel
+d160fba0800ff2c098aa9a0517cea870d8cf00031355e0641a3898e9bd1c5592 Archive27.Data.P043 <- Archive27.Kernel
+f55f68af5990ba4e0c70a48e1404da65f9e2db4ae5da2f755ee9879d7276e0a8 Archive27.Data.P044 <- Archive27.Kernel
+43afa93300d1a43797601550456d77e572adb770c3c6b25fcbbfd821345b67e8 Archive27.Data.P045 <- Archive27.Kernel
+46651f3203c793617798ad567958ee050d2bfffa8593fea196e36ecc72ba34c9 Archive27.Data.P046 <- Archive27.Kernel
+6a1de417d47535a07154ce03372976352f6c3394d5252de9a79360ff18a8dbfe Archive27.Data.P047 <- Archive27.Kernel
+6c38a5f2d5c9c4f8f013d4ba5ec37b228572b302fdbdcff268a835f0cee14967 Archive27.Data.P048 <- Archive27.Kernel
+94b10dd812a18dcdc2badd29488e10b7c1439fc57ff2524ed61bb9a622442ad7 Archive27.Data.P049 <- Archive27.Kernel
+967eb42b8807c225f150a43c89145982574de83043c59eb72195fc1820b497a2 Archive27.Data.P050 <- Archive27.Kernel
+30d6d4f043f3b17178492c4226ed77a46804f3c25768eb2d123191ff4f1b9291 Archive27.Data.P051 <- Archive27.Kernel
+5089980c6e3b7d09ffdaa2ef55faa82e11311196567cff33be220d938087b073 Archive27.Data.P052 <- Archive27.Kernel
+13be8306702dbcd59e93a054c59afdb6de540ac07e4fdac55da30ac03682dccb Archive27.Data.P053 <- Archive27.Kernel
+13c072cb8b0e85136d41105c2f3969f62e4f8fe962d0084a40c42211ef2b8b24 Archive27.Data.P054 <- Archive27.Kernel
+db839b514e5109d2cd7846c97e60e80b722503c03cdb2cab28950c2d0e6b829f Archive27.Data.P055 <- Archive27.Kernel
+657f7b8156cf83bf84c8bc596a41497c41649c12183d73b430e1689219652393 Archive27.Data.P056 <- Archive27.Kernel
+284920666db6d5af265d19655c690d02b5e0fb48d0b2bfd9d3ed6b49e502fb6d Archive27.Data.P057 <- Archive27.Kernel
+624b574908e410ea2eb2d4250972f750026d3a2902b1a8e90daf128941097d8c Archive27.Data.P058 <- Archive27.Kernel
+f411109d459b1163a3b824f6ce439b137715f942c31a814238588f32cbe558ea Archive27.Data.P059 <- Archive27.Kernel
+7a17d12d6791b8dee94eee120789379c8675c8995662ca3a3741e65765336e2c Archive27.Data.P060 <- Archive27.Kernel
+01a50edb61e788f1bbd24c4f0812c267b9b32370253a0b5ccab0e3e357cd5c2b Archive27.Data.P061 <- Archive27.Kernel
+0c34fde614a32392dca7be3562ba0441ca808106727698ef73a5b88a01266de1 Archive27.Data.P062 <- Archive27.Kernel
+87d8949abb34c78f3e6aa9a9380154b946cb2f186368a20679bec0d34f2db0ed Archive27.Data.P063 <- Archive27.Kernel
+a49b46e48d86510e3b9ad424366a910c661d4cb064434eed8f8708c985003b44 Archive27.Data.P064 <- Archive27.Kernel
+d88bbbac41c77d1a62c04086cd3b067204686aae638082820497695f859c3729 Archive27.Data.P065 <- Archive27.Kernel
+0c88ace595465fac4165a2d70aae412ab2eb2c80e40258d2c5726b843f32d222 Archive27.Data.P066 <- Archive27.Kernel
+c2f3d3dfe98d72da2b6d1f19a739f510d40d1906ad0e60acf27104c7eafaa7b7 Archive27.Data.P067 <- Archive27.Kernel
+b40c25ec7cf57742d50abe2ecd801fc7e61c0cb484b61a04974ec1be5cfa57e0 Archive27.Data.P068 <- Archive27.Kernel
+23cad2f4df92b1a59a85b8a5e6538643a69739cc3b1be505b76308292134fd91 Archive27.Data.P069 <- Archive27.Kernel
+01c90531b74b0ed8faf7d8f98083c7d804d4fc42e0724ee6b0d3a4a958dd8ab5 Archive27.Data.P070 <- Archive27.Kernel
+1412c1dbb36dfbed6b92ca683033cba1f906dcb69795661424b7886b8547ef76 Archive27.Data.P071 <- Archive27.Kernel
+6656fa816ba0f9a449155b9ae6494303fbbd7fb76f64da48be405251ac7a94b5 Archive27.Data.P072 <- Archive27.Kernel
+34ba080eb03f6338a306c9137af48b169853fef1a004fe369a4c2ebc9db8b8e8 Archive27.Data.P073 <- Archive27.Kernel
+d524d738d5002562319b91da70c411a2bdd22d9b8dcb1c629425fe62eccc60d7 Archive27.Data.P074 <- Archive27.Kernel
+4f0975b88f1f9aec6e3b804aaff5bd5dc63467f850bf2cece1c95d73af035594 Archive27.Data.P075 <- Archive27.Kernel
+11e904baa23fe64cb576afa8910ca51d4e01ee5fb62602eae655f150bc6fdb2c Archive27.Data.P076 <- Archive27.Kernel
+1924c32473c55f3e4c8c27c79f37d4217f5a4c251f6b06e51252eb5e3244329d Archive27.Data.P077 <- Archive27.Kernel
+95f568419f887b1261a35b1723a02bf58641fc4f8cff2766333175fa8ced8501 Archive27.Data.P078 <- Archive27.Kernel
+9611486b4f7815961873abb59672367e7ffdd55aea12e5b438cab2b4559a3cd1 Archive27.Data.P079 <- Archive27.Kernel
+556690ba2715cef69be10a6d34376c62b14ad055f27e2a2c64ec217632e7885e Archive27.Data.P080 <- Archive27.Kernel
+dc88043bdf92b9a58dfeb291f0eec35873b7d9473138989f5d6bdf7f8e4dbb33 Archive27.Database <- Archive27.Data.P000 Archive27.Data.P001 Archive27.Data.P002 Archive27.Data.P003 Archive27.Data.P004 Archive27.Data.P005 Archive27.Data.P006 Archive27.Data.P007 Archive27.Data.P008 Archive27.Data.P009 Archive27.Data.P010 Archive27.Data.P011 Archive27.Data.P012 Archive27.Data.P013 Archive27.Data.P014 Archive27.Data.P015 Archive27.Data.P016 Archive27.Data.P017 Archive27.Data.P018 Archive27.Data.P019 Archive27.Data.P020 Archive27.Data.P021 Archive27.Data.P022 Archive27.Data.P023 Archive27.Data.P024 Archive27.Data.P025 Archive27.Data.P026 Archive27.Data.P027 Archive27.Data.P028 Archive27.Data.P029 Archive27.Data.P030 Archive27.Data.P031 Archive27.Data.P032 Archive27.Data.P033 Archive27.Data.P034 Archive27.Data.P035 Archive27.Data.P036 Archive27.Data.P037 Archive27.Data.P038 Archive27.Data.P039 Archive27.Data.P040 Archive27.Data.P041 Archive27.Data.P042 Archive27.Data.P043 Archive27.Data.P044 Archive27.Data.P045 Archive27.Data.P046 Archive27.Data.P047 Archive27.Data.P048 Archive27.Data.P049 Archive27.Data.P050 Archive27.Data.P051 Archive27.Data.P052 Archive27.Data.P053 Archive27.Data.P054 Archive27.Data.P055 Archive27.Data.P056 Archive27.Data.P057 Archive27.Data.P058 Archive27.Data.P059 Archive27.Data.P060 Archive27.Data.P061 Archive27.Data.P062 Archive27.Data.P063 Archive27.Data.P064 Archive27.Data.P065 Archive27.Data.P066 Archive27.Data.P067 Archive27.Data.P068 Archive27.Data.P069 Archive27.Data.P070 Archive27.Data.P071 Archive27.Data.P072 Archive27.Data.P073 Archive27.Data.P074 Archive27.Data.P075 Archive27.Data.P076 Archive27.Data.P077 Archive27.Data.P078 Archive27.Data.P079 Archive27.Data.P080
+7fd55d1c0821ba232d48abbbdec13773040f327eed13a8d99f3320de7729b1da Archive27.Entries <- Archive27.Refinement
+23059fca7ed408c2905931af52add8cf48e174fbb4ab232683589a95c9e37626 Archive27.Extra <- Archive27.Matrix
+56cb69a066b64fdb788c4730bbdbfce968fdb2aac712d178be05a19824ede537 Archive27.Frequency <- Archive27.Entries
+c3ba378e63de0afb0a71ddf89f6e181bcc42f81876b1f644cb7abf03c2aa3a32 Archive27.LineClasses <- Archive27.Classification Archive27.Frequency
+8b52ff68259f43e2b9c762187d0f0c687dee31a1a20ddb8028902b8d81582483 Archive27.Main <- Archive27.Catalogue Archive27.Database
+681615b75e7c43c881d9cf642a0b4fb82c88b6f0a150e1b40f27d51c5dddc7df Archive27.Transpose <- Archive27.LineClasses
+ab0cdcff7c9ef820c0c97aeabcf3d2bbcda2737b645fe860d8bc2b0ddb0a2225 Types29.Basic <- Exact.Search
+81d43890323dbaecb0e5d868c73924c55e10c15cee6f5c8f102f53ad4e2ab14c Archive29.Kernel <- Archive27.Kernel
+f8ae06137603b54bccfeb389189e0a44f68ffb9044100284847bae92502b5ac5 Archive29.Polynomial <- Archive27.Profiles Archive29.Kernel
+7f040b368aee792d4a99af59c83c83c345cb409533c59516e4e834249ff98699 Archive29.Profiles <- Archive29.Polynomial
+b02fcc41008a5afef0797467484099edeb794dd8140d2ebd22c2876a7e0f4485 Archive29.Matrix <- Archive29.Profiles Exact.Pair
+a24b221caf942a3176d7904ae114fb4a64cf76439fa033e71ea917bcad796aa0 Archive29.FiveAlgebra <- Types29.Basic Archive29.Matrix
+2a070ed817634fdcc5e689f3ee8e79b97fb199dbd950753ee403bdefe4237b3f Archive29.SolomonValues <- Archive29.FiveAlgebra
+d49c0daf896a9a8908bcc3ffa6f15bc0ca7d898fae4901e9838b93e015db5983 Archive29.Solomon <- Archive29.SolomonValues
+73977b50bae815a191485173f2ba951f8d476f3281e3bb7a49ffb054aea61c50 Archive29.Census.Support <- Archive29.Solomon
+80467b05c97653312ff6e4985ee69a9204197fbca6cb0fcc985300b4aebfbd2b Archive29.Census.Mates <- Archive29.Census.Support
+ee2c6d6890c893a28ac7bda32496b7417976a1d38492683886eddadd33268360 Types29.Compression <- Types29.Basic
+c5bfbf739c2eaf000fdf5cf8c55f79b5b5990ade6b1c9b421f5c34dc4c2b0021 Types29.Represent <- Types29.Basic
+eadf32852447fe5447f97516affea6d56a59bff458f6a422b5bdc333d0bb033c Types29.Kernel <-
+d6c5865afea0b68efd170b80f5fbb00961ec2d20aded35a380b97f20f8e973e4 Types29.Fields <- Types29.Basic Types29.Kernel
+2b8c1850132d69dd0ed5c5270a7aec8d16b83d594fb71e4ba6c9a378ae5923c9 Types29.Formulas <- Types29.Kernel Types29.Basic
+dd966ac59068f7b3b3af0b5521692a30845b4e3c614862cd620308932b252131 Closure.Bareiss <- Exact.Search
+79ec4f8edc531ce4c02aacbe1e97a295c391a395101c523de4645f61fc30a711 Closure.Transport <- Closure.Bareiss
+a3d6659dacfe4dda794904c4ab3abc508294b497decc2e264da6b4a763d47737 Closure.Rows <- Closure.Transport
+dfd7eab10c3a249f47d8f96f7d5baee1325781629a0b416700f5cbee2d398555 Closure.Trees <- Closure.Rows
+deec7c9b90bc1c5bfde18f15e5180be35ef4f47fc7a18f76644a5e8b63e42dbd Exact.Checks <- Exact.Pair
+8ef88801040257fca1bdf6975c9d3a4059c7c565a1de270be8078fa0dd1481b6 Exact.Layer27 <- Exact.Checks
+98ee68d874087061a8f7a98266ee463b28ed8b4bcc55ccb985eecf2796fcf839 Exact.Layer29 <- Exact.Checks
+da2c8fa1bf5f8cc189c9c5619e79544e128b4e494a7ebcb0009d581c3ac4ca92 Exact.Residual <- Exact.Layer27 Exact.Layer29 Exact.Search
+320cce5b31af1840cad67586b0dff24709730e01f9c15c2b2789e5e05171a8b3 Exact.Replay <- Exact.Residual
+15d34a09ef73ccf998482694b35612de606794a0f53943798a5c9706caf1fd3e Closure.Split <- Closure.Trees Exact.Replay
+e3b1b914316aabe1518ba4e8032957a8fcf409faf65dfeb0ffa6f32bacc1651d Closure.Border <- Closure.Split
+b4e93a55c060e5c2bd63438901a8be0e9b424d3fa77bf62c7fea693c7fe772eb Closure.Layout <- Closure.Border
+5854602aa75b183fa1bb99bdbd9fff5b2f4932b2aebca9c18bf85c43940d9bbd Closure.Sharper <- Closure.Layout
+d82154949db3080cc69c1aecb71055318dc07b81cbb25c65e0046d2e6357e0f1 Closure.Panel <- Closure.Sharper
+1ce6c612b337c5da6348b1b500f314cfc59ae5fd6cbdf3058507b3e9eff6c37a Order29.Panel.Data <- Closure.Panel
+0a5bccc009a7ad9264eddbd94ca1526b815d721aad91889dfd74300591e23c6d Order29.Panel.Projector <- Order29.Panel.Data
+8d15e70053546d120341048f52ed5453887384ff0ffb37cf334b78d9ce090ae8 Order29.Panel.Anchor <- Order29.Panel.Projector
+de12d832051a1b3939eb6f8a4e82ceb42729b4dccfd25426516869f6ed579383 Order29.Panel.Table <- Order29.Panel.Anchor
+edd7fe908ad4292e41a42704aa903b1d5c5cdda259e89b927082eefafa9c8db1 Order29.Panel.Classify <- Order29.Panel.Table
+3d7a1fda29d09b0a65c9a5b4469aad73bd9e0260bdbcffe1a8060ab296dba740 Order29.Panel.Area <- Order29.Panel.Data
+bedcd820da7604103125bad1cc9720b11eba720feb73d1cb2a003f0445818b1c Order29.Panel.Plane <- Order29.Panel.Classify Order29.Panel.Area
+b0526eab935dcc1d6a2e528df4ba1f559750b7b823d01445062773870745548e Order29.Panel.Profile <- Order29.Panel.Plane
+ac994b0fb2bb25681537dc132897f0a8bdf43acb9f3f620245c2cc234aaa50ac Order29.Panel.Box <- Order29.Panel.Profile
+83f1f906d39f9ac98fa7d3e4df987f1c3fd12569c106c31a97b8effd4e847206 Order29.Panel.Full <- Order29.Panel.Area
+387cfd3c649891c6b5587f94b34fdd238779ba426d5d18eb16e8a4115a1b2157 Order29.Panel.Bound <- Order29.Panel.Box Order29.Panel.Full
+673bea6b4e0124295859090582e01ef6a1383351c2b420778b489bf5b0d9eeef Panel26.Witness <- Order29.Panel.Bound
+c5d2ee219e258c65881069867c01506b7414729d59e85468236ff14e83323d99 Types29.Equality <- Types29.Compression Types29.Represent Types29.Fields Types29.Formulas Panel26.Witness
+ef0679ee0c5b385f15184361c1049d9f999dc61c01240d0daaed881942fa792d Archive29.Census.Structure <- Types29.Equality Archive29.Census.Mates
+f19821462ee92ffe2d770ee4166b3daa5750c72590b3fcc5e92a9e376d048313 Archive29.Data.P000 <- Archive29.Kernel
+8305e07373f8935e19848b0abbf1a51cac394c166ed900de2e556c44dc1338ef Archive29.Data.P001 <- Archive29.Kernel
+6b82f5a7164f1d3413ccec64ea27bdc7d0cc00b01b1f66e64db37755854aa90e Archive29.Data.P002 <- Archive29.Kernel
+f128e043629e43a82f609702279a58f1a40f1cff2ce471b3e7ba41e514250e55 Archive29.Data.P003 <- Archive29.Kernel
+f1896fdf5e9c36818d06a51f1fec411236d80865aa2cac009f9394a11b99e909 Archive29.Data.P004 <- Archive29.Kernel
+6ab7110f4f5c001a15bf3e06b11069ae1773eff9ad05b585dad47e62313059cc Archive29.Data.P005 <- Archive29.Kernel
+b5903d5cb5d90048fc6ef25b69abdd3e2fc37f98854b8edb5d8f8ae245d92bf9 Archive29.Data.P006 <- Archive29.Kernel
+72636865414c842f06d103464e9f4c6a026c0ae654797e4d9b4b860c1a98248c Archive29.Data.P007 <- Archive29.Kernel
+ad62a28e44d74854549ba6de7adaae7c65aeb3d44dc5295a9fea11265e2db8b5 Archive29.Data.P008 <- Archive29.Kernel
+490f25661c8deaac09de0fc2122d218db053aaf29f84bb1807fc75bade10bd6c Archive29.Data.P009 <- Archive29.Kernel
+f9af87796b4de8ef2b9c4c5697a259d5c4bc02b58241ef4c413ea7a212601162 Archive29.Data.P010 <- Archive29.Kernel
+c6cd103f39537e6143784e47e0d67e694968da9b2b77da54db2b27ce39c780bb Archive29.Data.P011 <- Archive29.Kernel
+1570717c7e975f05d63cde5b9d16dc8e28bb90f957aa8f792a94c331333ba74b Archive29.Data.P012 <- Archive29.Kernel
+108cf603e5eedf474f0350658d236d18d56cd4efe85c94d66ef4dd379a9a5fd4 Archive29.Data.P013 <- Archive29.Kernel
+d0a443f27067de9ed2fedd9a76179fb4eaca45b18a78c905222ae3bd2f89ec05 Archive29.Data.P014 <- Archive29.Kernel
+af566a0f2bf495aa23ab2f1e69c98856ba3990abefa1837d97d53a84b428f343 Archive29.Data.P015 <- Archive29.Kernel
+072d514bb01104d73f53e0d5afede74b226ab4c04ba3c7e02410195911833827 Archive29.Data.P016 <- Archive29.Kernel
+9e79174404635f16bff68cc56ed96ff600d0fce72650edc570494d41dfbbf0e6 Archive29.Data.P017 <- Archive29.Kernel
+8f9d3ae75df2cb7eadff91c364bd9aec66a65aae0a9708b0012ee21fdfee16df Archive29.Data.P018 <- Archive29.Kernel
+7abd5f0ec6eb45bb5342702955dcfec2341431fde0e6155b9513cc371300daef Archive29.Data.P019 <- Archive29.Kernel
+2d73d133c895195349e3cab6aed9ae4285358acd77a0e4546fb295b426b2fdbb Archive29.Data.P020 <- Archive29.Kernel
+7aeaf075006e024e8da2d66892c019b766c35323ec17027ed493d5a1974d3294 Archive29.Data.P021 <- Archive29.Kernel
+a215ed79da2e1b9c24391f1250aea1fd6309cb3f10876e81daac12b46a7d342b Archive29.Data.P022 <- Archive29.Kernel
+79c83e6ea0c6a373de7b444e3daddd90a2e448a980b74fd3ce1e96dacd88e005 Archive29.Data.P023 <- Archive29.Kernel
+decd5ea07e1786732095b40386c58c1395766e63f4f1070e75d88eb03b5bd57a Archive29.Data.P024 <- Archive29.Kernel
+3b919e22395f551025390b3a1034a22bdeed3b5215014695a7d4a0f540d9a175 Archive29.Data.P025 <- Archive29.Kernel
+32fe6f3e682b95b83252385fcddfb1a3d7b635b1ab2f54323c73badbf0c5bfb7 Archive29.Data.P026 <- Archive29.Kernel
+afb1b13efc57e98ef32e8aaebb5c44093b3f1995647a59b0677eb1819c848be7 Archive29.Data.P027 <- Archive29.Kernel
+10258564e4eaaca1bb74f204f97a6db9e89dd188991e93f083885564182a8445 Archive29.Data.P028 <- Archive29.Kernel
+f57264af214f1f12d986234891ae5418a4d7371549834cb2ea3fac2c9eb71900 Archive29.Data.P029 <- Archive29.Kernel
+026d9bb0b7434d4f68a37bb4c376fc2ff9eaf736d11bcd6a835fe9d74297cffa Archive29.Data.P030 <- Archive29.Kernel
+7070deb9ed6294e2b377609a2443a211ce58df0432838c006ed20e49b4b2c6b3 Archive29.Data.P031 <- Archive29.Kernel
+30e5909f511fbf497ea24736e7e757ab414cd4b1f14e50857e2be26ad0a4ccc8 Archive29.Data.P032 <- Archive29.Kernel
+7676fde91c40a531ee123c8bd820f0484849cd97a3a44e52d276fbe9a72725b0 Archive29.Data.P033 <- Archive29.Kernel
+941ed1e1a055322ba65cc8ae298e8e3e459928899421b548240d99188a4dbd7c Archive29.Data.P034 <- Archive29.Kernel
+b23e4100fdcc0c7b643f6aa34f3a3f50d28e170ece191898c1139f22082d20cd Archive29.Data.P035 <- Archive29.Kernel
+9dea369ff3049deb0e9c06efcd45654c8550d3b32fc9300f489f9596a173ab92 Archive29.Data.P036 <- Archive29.Kernel
+c2e84512783be0973e48ce7300491c81e614ffec186eb18b05477e823a23c496 Archive29.Data.P037 <- Archive29.Kernel
+ce9bb5b554a7ef0af747c8d0d5eb9a4f8eaa826b61a26caf09a405a951179e9a Archive29.Data.P038 <- Archive29.Kernel
+129f6547b603437310500dac170e9caf1d40f4fcfe84ea0e964a6b0f2a7db2fd Archive29.Data.P039 <- Archive29.Kernel
+d3d32f522012222c61da904b63ae68185339f621c2f46c754098b6a8361083f3 Archive29.Data.P040 <- Archive29.Kernel
+1e5956f95c2d72d01ff4ef484bb5da9008eab0fb0c039cf07da179aa9930e058 Archive29.Data.P041 <- Archive29.Kernel
+b54ffd00d56856c10e642deb448f5cd4bb7d06903fc901f7e714b0509cec1c96 Archive29.Database <- Archive29.Data.P000 Archive29.Data.P001 Archive29.Data.P002 Archive29.Data.P003 Archive29.Data.P004 Archive29.Data.P005 Archive29.Data.P006 Archive29.Data.P007 Archive29.Data.P008 Archive29.Data.P009 Archive29.Data.P010 Archive29.Data.P011 Archive29.Data.P012 Archive29.Data.P013 Archive29.Data.P014 Archive29.Data.P015 Archive29.Data.P016 Archive29.Data.P017 Archive29.Data.P018 Archive29.Data.P019 Archive29.Data.P020 Archive29.Data.P021 Archive29.Data.P022 Archive29.Data.P023 Archive29.Data.P024 Archive29.Data.P025 Archive29.Data.P026 Archive29.Data.P027 Archive29.Data.P028 Archive29.Data.P029 Archive29.Data.P030 Archive29.Data.P031 Archive29.Data.P032 Archive29.Data.P033 Archive29.Data.P034 Archive29.Data.P035 Archive29.Data.P036 Archive29.Data.P037 Archive29.Data.P038 Archive29.Data.P039 Archive29.Data.P040 Archive29.Data.P041
+2ef49148f0f40fe2c30aad16c3e4e4b20ee343159dc8ce180253723842068904 Archive29.Main <- Archive29.Matrix Archive29.Database
+90b06028b55c831c1bdabf9330d47d474c158736d72545619689f76566bd2357 Archive29.ExtraData <- Archive29.Kernel
+6754043d53af6611a199ef21fcd30b382cb61daca5b5d9c867f4b4fc59c6eaae Archive29.Extra <- Archive29.Main Archive29.ExtraData
+cadd471141166318dd9076ef30dd52b3c1076d572155b5d89f344ceb93511433 Archive29.FiveReject <- Archive29.FiveAlgebra
+900d24746b18cd33ddb81725307e03d65b6a4263f0810d24bb2ea0f9b1ec8fb3 Slices.Core <-
+d3ca71d6ce0c4a217a7b7f574777a8dcaabaf5ce9905763064faf28581aa79d2 Slices.Data.P000 <- Slices.Core
+84547ef54c02e680a76ba660cd9c11dfac138f7433fc91ea57bc9870865feed9 Slices.Data.P001 <- Slices.Core
+7117f4a4a9dcb60bf247fec0e57097e74b1e713f6e4bcc02d6c9258554da7f2e Slices.Data.P002 <- Slices.Core
+b765ed772bf62f88523308a4d0a27c18f8c4db85d40f07b7b0bb3df0323461bd Slices.Data.P003 <- Slices.Core
+3593c6adcd9e326612a06cba76a5b502a02c998a06faf3b66e99256ca3e59824 Slices.Data.P004 <- Slices.Core
+df1b0cb90418d05a56aba716b4b3855766b3a09762c67bd8a0421310db459417 Slices.Data.P005 <- Slices.Core
+e5edf1760ac997058e432770098f9e274f5b3e1af44dec8c3e066ba6c68a8796 Slices.Data.P006 <- Slices.Core
+0d1598a47ac44ffdfc1f75a07230382955e063117e5bd532964743fb034492c8 Slices.Data.P007 <- Slices.Core
+c3a2a9c4339679c5ffc5af466bb5a4af4abd1c89f409a29dd7d0eaff6a1a553f Slices.Data.P008 <- Slices.Core
+f1f3c672de8beb4fd800640f732b7e8bd821068d0ab1f2bbda84c8d70541d9f6 Slices.Data.P009 <- Slices.Core
+585b06e1fd9e490865df3f9d7f4db1408dbb2a0b0e1069f338703cefd5bf27c2 Slices.Data.P010 <- Slices.Core
+72fa3b58aef1c2049d6796fa58c5c71d91ce9f40ce27c54a1d4f16b9ebf099e9 Slices.Data.P011 <- Slices.Core
+529448b642804905654590baba2bd0d48f4d5c0930278057f138b53c791bac76 Slices.Data.P012 <- Slices.Core
+fd14bd08081da2bfb222146cf86466c0c6cd1c3ac09b830188e8d5ee96aa3f42 Slices.Data.P013 <- Slices.Core
+2fd3892cdb40e8aa875b9751b6c06a739200962ad5081a21175b1a494fddb87e Slices.Data.P014 <- Slices.Core
+b1a98aeb1bae2799efe945d4bcb5576198c1cc9db1c41318ca0c66baa55d0953 Slices.Data.P015 <- Slices.Core
+e43703c4dd8ab5fa9071c8e901427e0de88ddbde4aa77fa11efe0743a27ed619 Slices.Data.P016 <- Slices.Core
+3dceb18bd5495e695e5dd73a1e717dc6f26dd7cb037f363881b49de368240ff3 Slices.Data.P017 <- Slices.Core
+a49c29003a555dc9c709375fb6eb75f30b85ffd280364678701e8c72a29d13ff Slices.Data.P018 <- Slices.Core
+7410d611ad7997ebe5c44bbe344fe8cd3e2379acc3a982c1a4b297e4f580f880 Slices.Data.P019 <- Slices.Core
+0ae4b43e845ac0ff0f41b723e700bee0e409f7703f2c026de60f44d3377f40a3 Slices.Data.P020 <- Slices.Core
+70c8cd1c783373dbbf724e8ebe0d62de7cc2e372baca761013db0f28bd897e08 Slices.Data.P021 <- Slices.Core
+141cef365c971ab40da9251915de7755696d50fda4f20d87ea31a572f186d138 Slices.Data.P022 <- Slices.Core
+bddc515c8a3c501a9a802be41cd570b746a70b6585a6d88fd35a7295e3264ca1 Slices.Data.P023 <- Slices.Core
+04091b236aaceecab8de6795a93bd8b31cbc71b90c4672fbe7a0005b94e16e89 Slices.Data <- Slices.Data.P000 Slices.Data.P001 Slices.Data.P002 Slices.Data.P003 Slices.Data.P004 Slices.Data.P005 Slices.Data.P006 Slices.Data.P007 Slices.Data.P008 Slices.Data.P009 Slices.Data.P010 Slices.Data.P011 Slices.Data.P012 Slices.Data.P013 Slices.Data.P014 Slices.Data.P015 Slices.Data.P016 Slices.Data.P017 Slices.Data.P018 Slices.Data.P019 Slices.Data.P020 Slices.Data.P021 Slices.Data.P022 Slices.Data.P023
+6f1d78189685416068faa4b1ee12eba15496744ceac006e4cf1e53e0bdba1dcf Order29.Fibres <- Exact.Pair
+b7f4ac449dd91e347dd5db57edc3b81fd71d83b424f50dbd08478a3d23cbaf33 Order29.Certificates <- Order29.Fibres
+99a07571c4d725c4b0f7377b98398f5573a4d9965ca8f21a11193960b872af69 Order29.Rectangles <- Order29.Certificates
+a46b61013d76486559dc5df8028845ec9e02bf5d77d01cefe11e0d7de5f31914 Slices.Proof <- Slices.Core Order29.Rectangles
+7f9588dcc90c30e214a98001deca83e760d163019c015c2f1d0658ee761bdd1d Slices.Bound <- Slices.Proof
+5cfe40518d8487ad84ac3d11f5852c4326b54aecb11765ccf153911895ecd152 Catalogue29.Smaller <- Order29.Rectangles Exact.Search
+e6adefbbe2938ce8f20d1619e5a56d7d8c85c001fdb5446a1e096a38e9594c62 Catalogue29.Bulk <- Slices.Data Slices.Bound Catalogue29.Smaller
+1db6bfe89857ff50074fb3656e6aa3344050174fa08ad315eed02581199f75ff Direct.Core <- Slices.Core
+469b79e0b1a7f2aa19da7e3212ee024ac91790ae960517d13a9ac8d968a3312e Direct.Data.D000 <- Direct.Core
+239206b795469e0e4f4a51f413e2a7a189a105c373edb54988cb9c62e69cbda7 Direct.Data.D001 <- Direct.Core
+b6a14d86a5d262632743bedc046a97542fefeb87bf87fc7be63cc352a7f748d0 Direct.Data.D002 <- Direct.Core
+f29abc8a8c666fcf02dcd454b5d72c502985adf4524c9ef048e708838c692518 Direct.Data.D003 <- Direct.Core
+c65842910310d1a1ec0c0fa475b7cb81957fd946a53fb728dddb76214158f18f Direct.Data.D004 <- Direct.Core
+3ff0c0159df444896423122a2f24ee94e82f5fd69577f1df5c4d32563382976b Direct.Data.D005 <- Direct.Core
+f024cbeeb4d663f61db056e43dd559dae6c36b03a9becf902b410a2279f2fd54 Direct.Data.D006 <- Direct.Core
+f13f5bb480e2564c8153eb4c0e15b34a59b71a72acacb8774f85af06821b62b3 Direct.Data.D007 <- Direct.Core
+3d0e8e4590124efc72116da751c0fc38bb90c04aadad0f670cf7427f1ffbc6ab Direct.Data.D008 <- Direct.Core
+9a6994e7cd564e8f18680856f515edb8be18f1f9d2d43ad52414a29b47ed78c3 Direct.Data.D009 <- Direct.Core
+a3373a856c640f9c31b4ec6b514f1d29b3b354a8e5ee965aa6b468f194f9457b Direct.Data.D010 <- Direct.Core
+283d571988321d956f50f78ad4661e5e9400a3f1459a1d7b710aff1a194c3e59 Direct.Data.D011 <- Direct.Core
+41b2e90a038afdc7ddecee979d2c87294bdc580486fa49e9b092f9c8b30b447e Direct.Data.D012 <- Direct.Core
+e9283cb413fc8621b393062246d690533ba476dc3150f58e726d0fa1cf6e5f0b Direct.Data.D013 <- Direct.Core
+a829e4d503b1f865d964c03d3e610f7747adfde32e3a36571bb6b312898b7904 Direct.Data.D014 <- Direct.Core
+c218ef76c7caf674c7cdf1da7dbd45fce6351600374a5d64b451f11f5eb05a52 Direct.Data.D015 <- Direct.Core
+d6d5d0f43e74a5910f1163a8997008ce8a118976f1a7f9171bf88a76aeeccb06 Direct.Data.D016 <- Direct.Core
+edc8265eb68d32731d2e9b0ab6c192693333e4a894d219f5d4f1f64d9e7fdcd7 Direct.Data.D017 <- Direct.Core
+120a7bd3b08ee5cb621c0c8f5dfa8ac9511994e2d84ebe728f5120bb2d024610 Direct.Data.D018 <- Direct.Core
+809f8c035e747a86af69d58779f195ff8c39b6dfbf9a47e52db05ec7b5525120 Direct.Data.D019 <- Direct.Core
+dc371701b9ff5d828acfb00ed1e8fb048f60c248968740e4c02ccac9bd44d911 Direct.Data.D020 <- Direct.Core
+ca7f5dde57853d2b97ca684dc9eabedd6200145a15c66db54bb89ac74f0e446e Direct.Data.D021 <- Direct.Core
+472484a1eb1ea9ebcf492b78bd10d4dbc94969f9c21529d2f26d274584c9075c Direct.Data.D022 <- Direct.Core
+e91f791d59934654302561505fe019e2ddd93ba250fcc5676a4fbbb0fedde1ab Direct.Data.D023 <- Direct.Core
+ed0c68472472d1e6e066935dcf73d466ba09a95a8a38a88b843f29b26d8cddee Direct.Data.D024 <- Direct.Core
+3a64105df5773cb849b04e6ccd7155f7c02f3c778d3587ef7268d3267d1cc6ac Direct.Data.D025 <- Direct.Core
+5c1d218627907028636965dfb47dd6c0833f782be63e7f583f7560571accf8eb Direct.Data.D026 <- Direct.Core
+bc6d0782ad9cb1541b3ab4acf45accf9c4db6e6232750f885ea571e18ef367c7 Direct.Data.D027 <- Direct.Core
+cc142715137a692bd57761c84b7b41d6774025f3dbafbd2454256b65d7d7c8a3 Direct.Data.D028 <- Direct.Core
+fbc20632f3eb676b085c704c86aec24bc54544aece7b902b645304149a57499d Direct.Data.D029 <- Direct.Core
+411e3bbaac0233cd31309fe1c1ad9d3204072ccda3354872d4926ccc45f8b5b7 Direct.Data.D030 <- Direct.Core
+5b365426158653b1d0431f51d9714ba6f24e3fbf649a40a8154f4af8c7078244 Direct.Data.D031 <- Direct.Core
+ba4732d14e7495d4f93402872c32d2df1a4e697094aecf1b2c35d52d4082485c Direct.Data.D032 <- Direct.Core
+984109571d8644b535fd71537924a3c55f1f4c3090c70bdbc5d3e0d8fbbf3969 Direct.Data.D033 <- Direct.Core
+c7ed3d0c181d4b58cadc9e85779fc62b0b82dde96a4dc0fe075041776f7ee9d8 Direct.Data.D034 <- Direct.Core
+fb5b34ada252fb4b3434fb1abe895c0bf383059cb52abe10661ef34f5bae4a0c Direct.Data.D035 <- Direct.Core
+a3be62ca1987934ca1e373cc3e5a87eea0bf819482138564cd4e69a7fe2ee6af Direct.Data.D036 <- Direct.Core
+73839973c601287dd6123a832f64eeee9b55da980baa55df85e8cb6fec31cd39 Direct.Data.D037 <- Direct.Core
+74d421cff7d0c73a88e798ac2484c61bd4a189fd2ec5bdd7a5caaff0b384324d Direct.Data <- Direct.Data.D000 Direct.Data.D001 Direct.Data.D002 Direct.Data.D003 Direct.Data.D004 Direct.Data.D005 Direct.Data.D006 Direct.Data.D007 Direct.Data.D008 Direct.Data.D009 Direct.Data.D010 Direct.Data.D011 Direct.Data.D012 Direct.Data.D013 Direct.Data.D014 Direct.Data.D015 Direct.Data.D016 Direct.Data.D017 Direct.Data.D018 Direct.Data.D019 Direct.Data.D020 Direct.Data.D021 Direct.Data.D022 Direct.Data.D023 Direct.Data.D024 Direct.Data.D025 Direct.Data.D026 Direct.Data.D027 Direct.Data.D028 Direct.Data.D029 Direct.Data.D030 Direct.Data.D031 Direct.Data.D032 Direct.Data.D033 Direct.Data.D034 Direct.Data.D035 Direct.Data.D036 Direct.Data.D037
+9386790bf88075191fdf27c3557fa34adca80b40a56d24c0f040ee6d11fb2dca Direct.Proof <- Direct.Core Slices.Bound
+45d988334ca4009935fd059a6a5346e10e843dcfdbe99976b5dbd1711beedaac Direct.Bound <- Direct.Proof
+bed9a4977db1147551e2c228f728111c174faa23301f9cc652fac36c49f402cd Catalogue29.Sparse <- Direct.Data Direct.Bound Catalogue29.Smaller
+50883b00f9d2af78139770340c403d9573c2c9208f813669555dff41a9b34627 Closure.Scale <- Closure.Split
+96470a26b9c6aa696d20da3e42dfead4c5113e2caf31823e10f8317eb758d2b0 Closure.Meet <- Closure.Scale
+7b19aa7baac8478081b550f34065c0371077b439790b61db5df1a39fc75184e2 Closure.Support <- Closure.Meet
+03be760eda3c551d5fb389ef786acca7ba5b56ff77528d6c5640c0ae2aaa7d06 Closure.Pairs <- Closure.Support
+e219496f9436ea31157e00727ffd3244bc1cc4e74b2e81ceb745ec4bf2121d50 Closure.Quadratic <- Closure.Pairs
+34d95b0af8f979db735f995cf4f98a6c8fdb9550b831eec3f0fd4a160ef51067 Closure.Certificate <- Closure.Quadratic
+0656574f48645bfac87ad67d46e0352050ea6a16ca8a577aecb058a5b3230eff Catalogue29.PanelData <- Closure.Certificate
+d0a4ebc1bf9c1c095efa3da9ed049e3e313299756efb1a26c60c89c25b9acee2 Catalogue29.Panels <- Catalogue29.PanelData Order29.Panel.Bound
+81d84bb596f7718b71c8db3359a6630b330fc81a16de412b203288507ab00b31 Catalogue29.Archive <- Catalogue29.Bulk Catalogue29.Sparse Catalogue29.Panels Archive29.Extra
+e71a438326ebd96e19e390bf49df447249c0bb29218a00a1ac84469f332c91fc Closure.Congruence <- Closure.Certificate
+3e9951f81e2f0167092bc909b04dc8305a43f04197a137d63efbd3d0e2ecbc2e Closure.Orbits <- Closure.Congruence
+7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Closure.Wide27 <- Closure.Congruence
+a127d69aec931163a6949bdbb075a0e3e16b535d6a0f1ff67aca32359aa5263c Closure.Wide29 <- Closure.Congruence
+55f0cc83bb8e574492b8bad2a423e0a28cb53e3b47134e45e08709f5ff4b9bf2 Closure.Batches <- Closure.Orbits Closure.Wide27 Closure.Wide29
+f8cdf7ca93454316fd6fe20c125f74972de6e8995f174e792fc3bc479fd6e9be Closure.Final <- Closure.Batches Closure.Panel
+3de9fd76a81f6ec8bc30431a6452ebbdbd43ac37122928914c6b65bbebf935aa Closure.Vanishing <- Closure.Final
+e3a7895b7aaf92f642dec32c9cf9f541a252fcdce97474a0cd97df49a41c83ae Overlap.Projection <- Exact.Search
+b465803acbee8aac46eeefeccbffb676f9a78c7f85c88fa19f736c3fb2121a3b Overlap.Centering <- Overlap.Projection
+d9a41a53b1547ae85b290d22009be54fb7cc50d8000f154db1614c600667ca22 Overlap.Rank <- Overlap.Projection
+be515ae15b7fbf9c266cacb89f077891cef70adecde60f3bd20c82297dbb7236 Overlap.Transport <- Overlap.Centering Overlap.Rank
+2e6a14d0e9dd68349ff0810707c381fe843d0ba3020bc5185e54d55675582039 Overlap.Main <- Overlap.Transport Order29.Fibres
+096fecf6022a428d93dc21fc31a18d6a7e77d50b834745126228cc87322cd0b1 Overlap.Divisibility <- Overlap.Main
+a734637f62aa05da920aa56442fda141098666288f36376c54489f6d7f5a8801 Upper29.Kernel <-
+8e22a310cf0eceeda217b3840611c1f9f434ff76e5d64bd4921e995bfae5f584 Upper29.Frames <- Upper29.Kernel
+0453bec4e8f7f901371cbaa94f8ef8e0db3950a4a6357d8f76e4b45f59e75351 Upper29.Border <- Exact.Search
+612eccbe936436402c5f969841b2d6437efcf46f15411c64172ee92e29bea037 Upper29.Core <- Upper29.Border Upper29.Kernel
+23501635cc657fa35c590b4ff102b12ffc1596f1a277b0465b147947bac1d19c Upper29.Algebra <- Upper29.Core
+3905b954c9b1987174c9e8a4ab1274ea3e70a41aab9496676238e017a62b3e89 Upper29.Traversal <- Upper29.Algebra
+bd033f4757e0403a7097b7209b143cd15ad5e1d8ffc4145391436e18d950db44 Upper29.Pass <- Upper29.Traversal
+211a637d7be45ba34a96d6fbb68c1076185fa7d86f762afd4b697edb191a4826 Upper29.Place <- Upper29.Pass
+c76b3938e1e207251e5560204d60a6d9df88db1586cce665d6dea7b987e131fd Upper29.Sorted <- Upper29.Place
+20746d11115b961cd49f6fb9c71c5b53222d61009d8b2188ef7b8ae3119c3cee Upper29.Route <- Upper29.Sorted Catalogue29.Smaller
+af9f85fcacfbb257e7d5d726a465f32f4debbfdf566258a56be67dc38a778655 Upper29.Nodes <- Upper29.Core
+6829e7407cbab9ada684990a7ba647ca18fc893e171733e1797817af265d22d1 Upper29.Terminal <- Upper29.Nodes Upper29.Core Catalogue29.Smaller Order29.Panel.Bound
+75eff7e3bd5a473b6cffd02b15c33686c3001a52c6d3c8ed38b2ef55b592adec Upper29.Leaves <- Upper29.Frames Upper29.Route Upper29.Terminal
+867efe6730085f3beb8f1eae1415967bf1974538ceb17122606d1606be932f69 Upper29.Steps.P000 <- Upper29.Frames
+a0d2c369ec3ca96c480c01708b2ec23036766fb3bb01e761e824b572311b0036 Upper29.Steps.P001 <- Upper29.Frames
+566b67b460ae34a43f9443747fa6cdaa9d2f0ca2cf2d0235d732194358d75fcb Upper29.Steps.P002 <- Upper29.Frames
+6e2c0b434151e496a043d974460aeb11cbaab1b1007c033beb4a89ee26bbeb31 Upper29.Steps.P003 <- Upper29.Frames
+ab24b654f30191122888e8ee09044d747d9705904cf4daa43daf0c37aaad0ce2 Upper29.Steps.P004 <- Upper29.Frames
+7c5140367d8a80398f2d9840a8e19ddc6da6fa0e9a6e7e204bc64ce227e2f44f Upper29.Steps.P005 <- Upper29.Frames
+87479c19792aa75a79db27ef95258c693413bde0e93b7ab15fd29f7cb19c002d Upper29.Steps.P006 <- Upper29.Frames
+3b5684b01e4e604c20fa2d934a80762783f1b6dec974daa70d17f1ed9c6cc707 Upper29.Steps.P007 <- Upper29.Frames
+11a3cc2403bf61043d17dfdda5ac25977add9018e79ecb25e1a988c0c0f65173 Upper29.Steps.P008 <- Upper29.Frames
+a67291f3d8e880fdaf6d1aebc2c3aa5082266696b4888727aedd9ebcce984951 Upper29.Steps.P009 <- Upper29.Frames
+07db085c31b059d939526cd8b49878cc14f74747a866c4bd2862d9c2fa9441eb Upper29.Steps.P010 <- Upper29.Frames
+aad3da0d3f60e12277c1dc78f5f30814e7e12ce0e89eb675d4a4c49d7a887068 Upper29.Steps.P011 <- Upper29.Frames
+2710fb9ecf8119ca6ba1c10259eae74936fd1912ed17024c22df4973195b3672 Upper29.Steps.P012 <- Upper29.Frames
+b880ccaa2c01fd99af78af2e7dc2734cc06cb76a8d277c10505eec8075cd099a Upper29.Steps.P013 <- Upper29.Frames
+504cbe6cb07441dda01488b2b7d572b33c1d363c9de69c45e96d8d6988fa34ff Upper29.Steps.P014 <- Upper29.Frames
+d84176010039224ae94963bf0d66dcb0ed1fe3f4aac5a48a9fdcd474c595ced6 Upper29.Steps.P015 <- Upper29.Frames
+93425c24fa9cbb4f99e3fab0e65a9ad7949628a5d044298dc8e65e943b27cb44 Upper29.Steps.P016 <- Upper29.Frames
+d1271fb233d94cd3f2fff9c14c14070092c9417519a6cfb15512e59963286bf5 Upper29.Steps.P017 <- Upper29.Frames
+f6c2df5dd4749c6f02402782925c6182552e59e0aff76f7b964eddcd3d949395 Upper29.Steps.P018 <- Upper29.Frames
+2f8d8c9c2d91f1025a8457dc4aab0380ab18767e4cca57e23a60fed4ae6c7efd Upper29.Steps.P019 <- Upper29.Frames
+260728890be39fe6bf225a38eec347ad3a5e7635b539b929de5e7b36f510e1cf Upper29.Steps.P020 <- Upper29.Frames
+c02ee21b2af8010298ca30b305aad04826952b772d6d2640e27833a617d89448 Upper29.Steps.P021 <- Upper29.Frames
+74bd6effcadc042634f7b45cd0cfc4cf9631e6ff55879d2ef074e62ae286176a Upper29.Steps.P022 <- Upper29.Frames
+b48c21d543d6c70af78fcd3f2548b9ad17fd928fc5e108c8495dd1ba1eac164c Upper29.Steps.P023 <- Upper29.Frames
+10ff950d56c268683aaa61f4c85fa3b7431bdaa9766a736b9216c0d23d9a003d Upper29.Steps.P024 <- Upper29.Frames
+387e5faa59790dbbc9aafeb85f5d3b5033a357b2787aeceaaa3356974e78ce78 Upper29.Tail0 <- Upper29.Leaves Upper29.Steps.P000 Upper29.Steps.P001 Upper29.Steps.P002 Upper29.Steps.P003 Upper29.Steps.P004 Upper29.Steps.P005 Upper29.Steps.P006 Upper29.Steps.P007 Upper29.Steps.P008 Upper29.Steps.P009 Upper29.Steps.P010 Upper29.Steps.P011 Upper29.Steps.P012 Upper29.Steps.P013 Upper29.Steps.P014 Upper29.Steps.P015 Upper29.Steps.P016 Upper29.Steps.P017 Upper29.Steps.P018 Upper29.Steps.P019 Upper29.Steps.P020 Upper29.Steps.P021 Upper29.Steps.P022 Upper29.Steps.P023 Upper29.Steps.P024
+b30377ff350b4d73ab60b36b5957264cc8ed77685562bea05c32f433409c7ede Upper29.Steps.P025 <- Upper29.Frames
+b46f34444656f728f869b845e9d703f74da09fc611ab75328fc9f5bfacbd1912 Upper29.Steps.P026 <- Upper29.Frames
+ffc7eb07876b69a7463803878b891affb05dbd753f651173ecbd5825d001f6e0 Upper29.Steps.P027 <- Upper29.Frames
+ea6c1690c8aaa2050ff86ba89dd5e750422069fd2ebfbdd44ac82b5f4a52e9a5 Upper29.Steps.P028 <- Upper29.Frames
+67496796eab7c7a9893a628a6df15b91583178c08d2394137eab6faa09517a7d Upper29.Steps.P029 <- Upper29.Frames
+61b57dc22a0865390c1704a453029f4645f4b0084be2e842074daca6809879b2 Upper29.Steps.P030 <- Upper29.Frames
+875afccf79ada2a40d888d7b0406fa6a691aff8cb5eba93462649dc0751ca2e8 Upper29.Steps.P031 <- Upper29.Frames
+0d6a2fdc06ed7388d304501db1795fdaeee905bfdd004922c5fb079a76d5651f Upper29.Steps.P032 <- Upper29.Frames
+779a63ec702be8782018a50b3892a99f38639c2a9107178a0ce3be05fe894413 Upper29.Steps.P033 <- Upper29.Frames
+e4cfb66beeb2494ed63c3d21ae8d7aed7013546de5c3483a9ef0d21cdfa4479d Upper29.Steps.P034 <- Upper29.Frames
+668204b787bc24c508c5f8717ac1ad007c74c3048ec8039ea2bb46491424bf8d Upper29.Steps.P035 <- Upper29.Frames
+c55d692c54f8d4c5cfb834448c63ab46f1b6e621dcf877224547f0d8c4929239 Upper29.Steps.P036 <- Upper29.Frames
+49c1855441c9eabf976d5c56c844fcecf1dcfabc9ff3871ce5f6879fc986d93a Upper29.Steps.P037 <- Upper29.Frames
+360d049dfb409a699cca445b7b8ca39725cf002d67d25398a1172cfc5d5c1dd6 Upper29.Steps.P038 <- Upper29.Frames
+c1e9656803d04ca1626e15f69b2234692e6e7f809fddf1def642b0ea81450dce Upper29.Steps.P039 <- Upper29.Frames
+e66bd01686f76ed6b625a5144575b46d8958afaff9b04d89ea8d47bda81b987e Upper29.Steps.P040 <- Upper29.Frames
+d0afadd88626383313821867f1242913b943f167b95627a5c2a85b34a6d8587d Upper29.Steps.P041 <- Upper29.Frames
+709b0c660bf0fb127ec9ebd022c70d21869de3ba5aaf8987acf1268b83d88e0e Upper29.Steps.P042 <- Upper29.Frames
+5e6c6115d3a7131d410cdb17e9ec21d143d9795d30bd68394591a0cd21ac667b Upper29.Steps.P043 <- Upper29.Frames
+c50177ec8e089f5c79d5e133b1da60d01a9f818e089a731ed5b507e17ec37bde Upper29.Steps.P044 <- Upper29.Frames
+98dc2d8627f0e555e90214b49ff6ac72107148a4bb9fae4e9089d72d9a7bc69b Upper29.Steps.P045 <- Upper29.Frames
+1a1790d6c04a366283331aa777351f69f92fac81fef3f770f11ce4567f50d95b Upper29.Steps.P046 <- Upper29.Frames
+77f77eb3669a3e45ed52958cedf70e4bbc55bcba1d01cd077f1645553785f3f4 Upper29.Tail1 <- Upper29.Leaves Upper29.Steps.P024 Upper29.Steps.P025 Upper29.Steps.P026 Upper29.Steps.P027 Upper29.Steps.P028 Upper29.Steps.P029 Upper29.Steps.P030 Upper29.Steps.P031 Upper29.Steps.P032 Upper29.Steps.P033 Upper29.Steps.P034 Upper29.Steps.P035 Upper29.Steps.P036 Upper29.Steps.P037 Upper29.Steps.P038 Upper29.Steps.P039 Upper29.Steps.P040 Upper29.Steps.P041 Upper29.Steps.P042 Upper29.Steps.P043 Upper29.Steps.P044 Upper29.Steps.P045 Upper29.Steps.P046
+027b6a3b407ec7458666d03dd7f203e2d5a3e8ccd4225bff78a1ac2c4b7b7acc Upper29.Steps.P047 <- Upper29.Frames
+f3ba14d94b3126a34e4d6e6bf88aa5f10efd79cbcad0bf2da8ff899467ef84a2 Upper29.Steps.P048 <- Upper29.Frames
+ba010e685b4f31f030d04d32f112f06124d960c8917662d103064284290941dc Upper29.Steps.P049 <- Upper29.Frames
+e36cf6b2022afedcf7fb9322c079a5a84679aba8b88e03852b885db2e27fa51c Upper29.Steps.P050 <- Upper29.Frames
+7097907eeb8b4e4ef3086a233633bd6032da43e7102e77aa078624e09aa70df2 Upper29.Steps.P051 <- Upper29.Frames
+55f02b12d19c9a37f8df00367cfb3d5245820d879e68a79a666236e50031f09e Upper29.Steps.P052 <- Upper29.Frames
+b8c44a108d77d8e9ada90569db7a2df7dc10c234dcd9be416da51703acf0a82c Upper29.Steps.P053 <- Upper29.Frames
+ad8d6ca17e6cbd3b6b718b9a754f212fb472a1093f31b4ed0e222794a751b1b3 Upper29.Steps.P054 <- Upper29.Frames
+1cdbd0f3ed700b2b92b5f6aa36ce557fd2b830b25760ff10f05551ced45fad87 Upper29.Steps.P055 <- Upper29.Frames
+f1a837e948e8fb562ee165e5b4212c9518fe2408e9ed26c6ee3dd4f82a2b0dec Upper29.Steps.P056 <- Upper29.Frames
+1bfff969bf0d219d657700214ec8629cbe93280967ca475dc03014e0d8fafda7 Upper29.Steps.P057 <- Upper29.Frames
+7a4d0e40ba31a7493f98281c29f2cf1ccc3deb50dd9304f21d797af19f0405db Upper29.Steps.P058 <- Upper29.Frames
+a7f0d276bb5b137771b60bbafefe7d480a619c4a49563dce7a5ca1057c72bbe7 Upper29.Steps.P059 <- Upper29.Frames
+88ec62f0a9e1c38de5dcfbe2e1c4c9d13addbf61d89cb11d341230022e4626ed Upper29.Steps.P060 <- Upper29.Frames
+c16bec987014a78726bd1f605da168e8421ead3185d4e0413f392c4e12568801 Upper29.Steps.P061 <- Upper29.Frames
+3e0075c3d26798f4ff76b9ebfe38ec200ea5e27b29e63d0ece72a4be3fad800a Upper29.Steps.P062 <- Upper29.Frames
+811d83e7c94d30d0c1deb3a5d8b672a5fed691ff82e15b1ce87f7c6c58a1a3b8 Upper29.Steps.P063 <- Upper29.Frames
+780131f920110959dcb61b83fa431f314ac781aa99fd98c9f695c706d2f36fbe Upper29.Steps.P064 <- Upper29.Frames
+1efb0c8dd5cc603922587b61fb357d48f53ea852938cbef52d5490792003e31b Upper29.Steps.P065 <- Upper29.Frames
+90e49de137d17e24abb778eb6019f6a9cf85696f707d8d9c3e5b9fdea3ce766f Upper29.Steps.P066 <- Upper29.Frames
+fe86a34a6dd9ea3127876bda075466cdeb5168ab1e87176cf64cdfebdfcc694b Upper29.Steps.P067 <- Upper29.Frames
+3d65fae1bfc0f4d939ac7b4ab476d661f78340dd15c9b301ed9d896bf99f5ba9 Upper29.Steps.P068 <- Upper29.Frames
+0665514ac8c022b064252eedd1687177e4e50075dd173c8809fbb75272174b2f Upper29.Tail2 <- Upper29.Leaves Upper29.Steps.P046 Upper29.Steps.P047 Upper29.Steps.P048 Upper29.Steps.P049 Upper29.Steps.P050 Upper29.Steps.P051 Upper29.Steps.P052 Upper29.Steps.P053 Upper29.Steps.P054 Upper29.Steps.P055 Upper29.Steps.P056 Upper29.Steps.P057 Upper29.Steps.P058 Upper29.Steps.P059 Upper29.Steps.P060 Upper29.Steps.P061 Upper29.Steps.P062 Upper29.Steps.P063 Upper29.Steps.P064 Upper29.Steps.P065 Upper29.Steps.P066 Upper29.Steps.P067 Upper29.Steps.P068
+52021f7ccb01e1c0357c52b1aa28d9e98d9c20d219b70a3973ce34be1ddaa83e Upper29.Steps.P069 <- Upper29.Frames
+4fd893a47372950412090f0277a619a74e78f1e8270fb86cbee252405bf86193 Upper29.Steps.P070 <- Upper29.Frames
+b76ef49a1c0603a672c7918d684b49b00fec809ad23abdfacc2e69c4db201238 Upper29.Steps.P071 <- Upper29.Frames
+c97ff8363755ff4316e263d39358f6724587452df8268b1d52e195debfa527c0 Upper29.Steps.P072 <- Upper29.Frames
+55dd92d828d9ca1fedee32d60f927bf5593d66d7724f596704f3981e47826937 Upper29.Steps.P073 <- Upper29.Frames
+2b0e6aa0250784dc9cfe19e1af00138eee65fc8456d8055b36d6ceec93e2db5d Upper29.Steps.P074 <- Upper29.Frames
+37e3b258973be13a773e1c20b049a92bb7808c77e1357c06824e6d70a153a667 Upper29.Steps.P075 <- Upper29.Frames
+8324555073ea96bc1228af6d95bd041443c64d977be3cd2c7183a16dc84346b7 Upper29.Steps.P076 <- Upper29.Frames
+bdac23b9ffabc45a59058e66286adcea689a9c3253e2eaae95776d00bf0cc560 Upper29.Steps.P077 <- Upper29.Frames
+29d35fa05f23700c90affbc7bec5e2cde4e6c3b8fd7fac3a1e30a2d795cca36f Upper29.Steps.P078 <- Upper29.Frames
+3519d435b4b485b4cb87d1d3502e7375b6261a768c7672b50044a7e7d914acd5 Upper29.Steps.P079 <- Upper29.Frames
+41f32e14f548b6cac77347b4ae0d8130753ee1a45c0dfbad71ab3a390016c08d Upper29.Steps.P080 <- Upper29.Frames
+30d8cbe1d16cbababf87f0ca58ad50b07ff5cdcb9f69e24073283a89a977c41a Upper29.Steps.P081 <- Upper29.Frames
+10100961523aba984c5e44c953230cf6b3831812823c7fec15ddb146aca1522c Upper29.Steps.P082 <- Upper29.Frames
+f6d0afc2af6e792baead24e8c67976ff264c679cddbf6e97782cb48ea53f13f3 Upper29.Steps.P083 <- Upper29.Frames
+7804fab82db4f4994549f2d4c1d237b9206b26f3f3f87d5222a54c3ad4a8ec87 Upper29.Steps.P084 <- Upper29.Frames
+6e5e83df0abb0e97b8c7e117bf8a6022d4bd723c35cf3f111aeed07b21e9816d Upper29.Steps.P085 <- Upper29.Frames
+42bd7d9b7461708ed1cc3e5a78aa563b8e47e138660fa839170876736623ad0b Upper29.Steps.P086 <- Upper29.Frames
+4c6ffb71f2b7a5e5f8cdcd3d2ff0e3c4dd443e8e2212fe600734652402256101 Upper29.Steps.P087 <- Upper29.Frames
+8f5aebae3fc27145753d1a93ee21001532d1dcc3000449a14b21b5404039972f Upper29.Steps.P088 <- Upper29.Frames
+f79a7dbd79114ac272864d6e92c24b819b8564a34b12bc240b7255b8fc4e53f1 Upper29.Tail3 <- Upper29.Leaves Upper29.Steps.P068 Upper29.Steps.P069 Upper29.Steps.P070 Upper29.Steps.P071 Upper29.Steps.P072 Upper29.Steps.P073 Upper29.Steps.P074 Upper29.Steps.P075 Upper29.Steps.P076 Upper29.Steps.P077 Upper29.Steps.P078 Upper29.Steps.P079 Upper29.Steps.P080 Upper29.Steps.P081 Upper29.Steps.P082 Upper29.Steps.P083 Upper29.Steps.P084 Upper29.Steps.P085 Upper29.Steps.P086 Upper29.Steps.P087 Upper29.Steps.P088
+f51552c0468465da21e07b880472f1096c8f06d35e6c8eb7a3abaa2097afb634 Upper29.Steps.P089 <- Upper29.Frames
+cf4aa3c782c25a8c71b6e6c1e554ad1d6ad9e76d5b2f110154e4bd598c9468a5 Upper29.Steps.P090 <- Upper29.Frames
+996376313edf74c519fde82d5ddcbced213a4a83fb849c15ed827e2c9770707b Upper29.Steps.P091 <- Upper29.Frames
+9529abb5a9d23a8385f09e2849be43f4702721b7b89cf68e5e4cf665e97c9289 Upper29.Steps.P092 <- Upper29.Frames
+6faeb4a8697b3636ef5788a0a62e46a8519526e2148714f4935fd5629124b0ea Upper29.Steps.P093 <- Upper29.Frames
+1eba8b65e3a5af6ffa5f0a1518dc4d561a2ef0c7fc8fc6c142f26c489b130661 Upper29.Steps.P094 <- Upper29.Frames
+799f2df8d81b991e5c12569847513f85c7336a9b9debb87aa214568629b2411f Upper29.Steps.P095 <- Upper29.Frames
+b53db7658856535ec0bed845babdb13529c1bcc26e6037f0b0746a9c94413617 Upper29.Steps.P096 <- Upper29.Frames
+8527f0608b21d3c6fe39fa8c53c294c343f4f7479f813a4052ce4174327aa750 Upper29.Steps.P097 <- Upper29.Frames
+45fb124f14b9776ac89c7410a26858adb9d02c9902f8e63d56a305c0bef42be0 Upper29.Steps.P098 <- Upper29.Frames
+3a8e1285952547e944e2cd92007013b31878ee4cd66a5f7379f4d29c431e54c0 Upper29.Steps.P099 <- Upper29.Frames
+6e09d1ac91404fab2cb6437694cce901ef46a8184c8f79b3947accfcf671f670 Upper29.Steps.P100 <- Upper29.Frames
+ac7ad146546e6a95e758228e6936ca137f5f33f162e4a22dccfaf3b0e6ae302a Upper29.Steps.P101 <- Upper29.Frames
+45eea385c15eb2fad91a70ab07746832f974dca34837e1bfcb3f542100f8f583 Upper29.Steps.P102 <- Upper29.Frames
+c3ce535022a7052d361862ccdb5d7d4992fbe8d53287961fe8a427c4caefa164 Upper29.Steps.P103 <- Upper29.Frames
+6d0c5d053b018a6a05f27b08d44332b315a73feb42e4299f1ff4dfd2be377072 Upper29.Steps.P104 <- Upper29.Frames
+cbc0a2cf34cafef2f2524be7cd41435471533cff7ef870b0ac1c1a04fc8e5b95 Upper29.Steps.P105 <- Upper29.Frames
+53e902c58c798f4cb9ec08b95affce23225f9036055833015b27a073aa2c80b9 Upper29.Steps.P106 <- Upper29.Frames
+67661ada978c8bcce983483331eb8b88019f911f1bd5d181d42f2e1d41e0972b Upper29.Steps.P107 <- Upper29.Frames
+1f2decda00454d412725eb65fef6c4ea7616f50f75d337e47ff39222ea55c780 Upper29.Steps.P108 <- Upper29.Frames
+315fb5352ee6d837c101d9982127b0e9c41afe9dafff690ed142b00c911cd1b5 Upper29.Steps.P109 <- Upper29.Frames
+25bf8147764cad92d03a3a5a30d70450da2132e082b960c6e92ecd83a8222815 Upper29.Steps.P110 <- Upper29.Frames
+041edfe40043fb9f3dd4df5a39a36c11ea1ff59c1b0b6ce82d0a0f6e8e48a851 Upper29.Steps.P111 <- Upper29.Frames
+38a48ce8352ed42d10ba899c57e195729bc477a8691f25618eb68bbb4c5d97a1 Upper29.Steps.P112 <- Upper29.Frames
+2d2179f981f5d8889734ece9b5b345caf1ef3d98c2b524774f4d18d64566d26e Upper29.Steps.P113 <- Upper29.Frames
+16fe75dfd30b734e7f72229ff874ead0bc389ca8552a257c26b7e8045753d8d4 Upper29.Steps.P114 <- Upper29.Frames
+35090c866b6271feba6da0d099b32ee0165e9176b6851c3418b4311b5a9857d8 Upper29.Steps.P115 <- Upper29.Frames
+6b363425014d8b011fd130c223a6d638f58e2de0fc97ec56e8e9e5026a249ab9 Upper29.Steps.P116 <- Upper29.Frames
+b68835b7d69589ac148ae622516a38819021bd8459e494c7f5cc39f60d7af423 Upper29.Steps.P117 <- Upper29.Frames
+feda464f797029f2c94629f016710e5c307bfeb6e10f27260cd3f5accc78d87f Upper29.Steps.P118 <- Upper29.Frames
+c3922549526c2c862f3f60c48fb110fb8ee8401ada62223545c6b0dc9d90b137 Upper29.Steps.P119 <- Upper29.Frames
+c1c9620c0a037e7c51f77edc531ff9094dc5c7d8d71f8a6c8899a846a0700a4b Upper29.Steps.P120 <- Upper29.Frames
+b3c7883bf1aa4ff43fea476f93bfdf694cba88c51bcde97673f124f95101d066 Upper29.Steps.P121 <- Upper29.Frames
+0bd9d7bc09e698cd304e1ce37516deeb00db228e87365bb5d55b840894742714 Upper29.Steps.P122 <- Upper29.Frames
+4f61e6f652a1210eb945a1074469390d4bc706b81de9f55bbc7a3b298018e284 Upper29.Steps.P123 <- Upper29.Frames
+b81e8bf278d07e5e42141ef920a037bc1a4f74d4ee00584916a6be05d25e15e2 Upper29.Steps.P124 <- Upper29.Frames
+c6adb84ca4983f3ca701655398d875521e704be532bbb90aa6445880d55cec65 Upper29.Stem <- Upper29.Tail0 Upper29.Tail1 Upper29.Tail2 Upper29.Tail3 Upper29.Steps.P088 Upper29.Steps.P089 Upper29.Steps.P090 Upper29.Steps.P091 Upper29.Steps.P092 Upper29.Steps.P093 Upper29.Steps.P094 Upper29.Steps.P095 Upper29.Steps.P096 Upper29.Steps.P097 Upper29.Steps.P098 Upper29.Steps.P099 Upper29.Steps.P100 Upper29.Steps.P101 Upper29.Steps.P102 Upper29.Steps.P103 Upper29.Steps.P104 Upper29.Steps.P105 Upper29.Steps.P106 Upper29.Steps.P107 Upper29.Steps.P108 Upper29.Steps.P109 Upper29.Steps.P110 Upper29.Steps.P111 Upper29.Steps.P112 Upper29.Steps.P113 Upper29.Steps.P114 Upper29.Steps.P115 Upper29.Steps.P116 Upper29.Steps.P117 Upper29.Steps.P118 Upper29.Steps.P119 Upper29.Steps.P120 Upper29.Steps.P121 Upper29.Steps.P122 Upper29.Steps.P123 Upper29.Steps.P124
+33272f08e443c6654d704e45dcd020f68c1003dc322bf3cc42ae4a35a0323df9 Upper29.Result <- Upper29.Stem
+86bc4eb6cea4273cdbc7ed26420953a0477343e33845b02c5df84f6f6b3a0e35 Overlap.Steps <- Overlap.Divisibility Upper29.Result
+fc18178947057f355f2bde4a17896693b1e8ee52229f14dba694610eb63cd096 Energy.Result <- Overlap.Steps
+415a3ff335542f558c1569cb263799f67d59ffcf7f143df749b88881c8302d71 Exact <- Exact.Partition Exact.Replay
+a8c288800786d44e21df6117f59b3d62177cc036cdc3f8477486bfed9a15e303 Trine.Arithmetic <-
+d5d77c07f768efc31260111a41d02d59f5e8b7e42bfcb2d1bc05891a45faffcd Panel26.Counts.Grid <-
+9da60cb50cc6564bed171240dce1e4680a4175a28f46c8fb1d054714fc9645c4 Panel26.Hull.Cells <-
+51cce81ed1f2fdf6e4fa80fd13c0d53fdcf62a098046017978ca033e7f0aa75f Panel26.Hull.Profiles <- Panel26.Hull.Cells
+292ccc5d3d43a63ae922c69638fd000bdaf051c7f8e6a0980ca26143b2db4f87 Panel26.Counts.Rules <- Panel26.Counts.Grid Panel26.Hull.Profiles
+08dbcabb6e9694dcac5bf2e1b8c18ebfc147c5e6aea7912f383adc6c5a4515ba Panel26.Basic <- Closure.Panel
+dd2f2e967106b2111da4a95c2bdb89bc8b2ed4cc9b5d921620235418330102ce Panel26.Hull.Family <- Panel26.Basic Panel26.Hull.Profiles
+481cc2713376b4961c3178befa9fff6b7e5cdcb9437391301697ef04e57c9fb6 Panel26.Counts.Walk <- Panel26.Counts.Rules Panel26.Hull.Family
+fc898d788e4637d9a692432a48984ee4ee3e370f599e9c6c8419ad6579f7d476 Panel26.Counts.Frequency <- Panel26.Counts.Walk
+e57fffd9a2ccb16a43ab9e35c9857b5643046097b65c8471796a47e635c3facf Panel26.AnchorDefs <- Panel26.Basic
+d0c6866d9aa5bdd3648206c9d19ec041c0bfa599b6736e425db1daf1d97b181b Panel26.AnchorAlgebra <- Panel26.AnchorDefs
+8732d07b2f1189137efe00847c3fc266452d4a200f3abab769809f7f2c870def Panel26.AnchorCounts <- Panel26.AnchorAlgebra
+8299f9eae47b784d3406df9f65fc43c6998aa67ca69a69c68d5ccc368b4494f6 Panel26.Anchors <- Panel26.AnchorCounts
+33304781b46c97c9f932b71a2ed6afbc92714a784f8d11abb983c59b7209d7a8 Panel26.Volume <- Panel26.Basic Order29.Panel.Bound
+eb8b0b8f0b2fdd5a857c557349b57810b36ed1d9af5a9c357ae0aee62a92cf18 Panel26.Scaled <- Panel26.Volume Panel26.AnchorAlgebra
+a8b147d25dd83f79d6fad70214492c51ea8cc381922ddca2bafd70603baa4170 Panel26.Frame <- Panel26.Anchors Panel26.Scaled
+790612f13a4bc30ad2960196e77b4742b58e5372065d070ee474c64fe58477b7 Panel26.Moments <- Panel26.Frame
+05ddd8533de5b19d1b953d5205f3c2ad9f8ec7ee869498e91d6a12cc46a727e5 Panel26.Minors <- Panel26.Frame
+80b6a117a4941ff433b0067de07287e47b47f9c7b2425b5db64996843bbce6c0 Panel26.Divide <- Panel26.Basic
+d1e3020455ad2121737bc637f7f2789366514d6abdf39f8bb32065255b8897b8 Panel26.Directions <- Panel26.Moments Panel26.Minors Panel26.Divide
+d198e2635dcdd6218029a364be64b34f20ba2581af0921c8097514c8faaf0f79 Panel26.Algebra <- Panel26.Basic
+6186fc29189f4a10411da42fe38d6bc2007ca8ebb17b8118e6c364e365031053 Panel26.Box <- Panel26.Volume Panel26.Algebra
+5430e493116eecf9d696981c6833c9b608ce542ecc88b3b7622238b1ce370052 Panel26.Complement <- Panel26.Basic
+ea25676fae9b80b7b5c394a28f707775a99d1e6e2edf7660f43cd9811ee91d84 Panel26.Partition <- Panel26.Complement
+333d0999c27be8cb33e6ce85e63721291ed938268dc93101e52c0e842caacdca Panel26.Full <- Panel26.Partition
+8e245e1d8a780cc28c5a81ef4dc9d35bf55d13debfdb8985bdc66f103473fd62 Panel26.Constant <- Panel26.Box Panel26.Full
+98707ee498afb2ea2b8096a45023346b68dc1fb3cbdfc7f644c8b82b122fcbf4 Panel26.Shapes <- Panel26.Directions Panel26.Constant
+f83883b18479a4c0bcbd8cf612ef1758e3e2a88949987f066a7d9657af8970f1 Panel26.Counts.Source <- Panel26.Counts.Frequency Panel26.Shapes
+831396872c7662bf274db5cceda2503cdc6ebc9d214af638a45e99f314623e89 Panel26.Counts.Pack <- Panel26.Counts.Walk
+7d77bb6ddb13a2e77f1011b99baadae438bcfd84fc2a337a68a59ccb16c18822 Panel26.Counts.Measure <- Panel26.Counts.Source Panel26.Counts.Pack
+c2b3d0109cf07d65150fa89c83ef40147bac246a4603aeb0333c20e4778c1400 Panel26.Counts.Check8 <- Panel26.Counts.Rules
+404cfff5781d1e4bf62158cc5eead18def3afd242b3cc6133fb152c58f96f701 Panel26.Counts.Check9 <- Panel26.Counts.Rules
+81cd6276f98f5782555ca54ac5d40b1d47276621fcf587178ef2eaaad263dc52 Panel26.Counts.Check10 <- Panel26.Counts.Rules
+b083c40c9ca56c2953728df67c5ae1459f22c02c3d573584ba873f6071e4c45c Panel26.Projection <- Panel26.Counts.Measure Panel26.Counts.Check8 Panel26.Counts.Check9 Panel26.Counts.Check10
+4aa6a08d2b5568fe7d410aac13583923d7bfeb6ddca337f8c11a69bcf8ebad71 Panel26.Hull.Core <- Panel26.Hull.Cells
+d9d20c32d70df75e12695454be48c57b814087a19c60c026494bc60d3f22770f Panel26.Hull.Sound <- Panel26.Hull.Core Panel26.Hull.Family Panel26.Volume
+341c0323095dcfbb3c5a3fe386ce22db340b0063ff7f4ce1f503e0ca6a5f7f42 Panel26.Hull.Batch00 <- Panel26.Hull.Core Panel26.Hull.Profiles
+3a037e4d8d9d33b63c92ad38dbb64459adfdea346873e294abec70c5b6c32217 Panel26.Hull.Batch01 <- Panel26.Hull.Core Panel26.Hull.Profiles
+7e3f7b8f809d6a6215cb186d85496f79336e68f210fb566026f5a7288340db77 Panel26.Hull.Batch02 <- Panel26.Hull.Core Panel26.Hull.Profiles
+e142ad8f399f0d735a6e891a7e7566e45f5a766571ad05f0fe9281fc6b471674 Panel26.Hull.Batch03 <- Panel26.Hull.Core Panel26.Hull.Profiles
+1c48399b39cad65b87930a432292e66b5fa3a23c128567be3d9ed5385c039363 Panel26.Hull.Batch04 <- Panel26.Hull.Core Panel26.Hull.Profiles
+243a893f3b91959f68d70532b0e2cef8f773ed3ea204f7b0d6981f21e3aa6109 Panel26.Hull.Batch05 <- Panel26.Hull.Core Panel26.Hull.Profiles
+35e7157c873a87870b70f98f21202562a2451affe3d338e03b48bf1bc4366a13 Panel26.Hull.Batch06 <- Panel26.Hull.Core Panel26.Hull.Profiles
+2e9615942c7afee11a08130fa656366321be4abffd156831776191e7091f3af6 Panel26.Hull.Batch07 <- Panel26.Hull.Core Panel26.Hull.Profiles
+700db161d7ae423ba3b925cc4e6b2ea19e6a6db7b39f92c4d52f38e90bf42093 Panel26.Hull.Batch08 <- Panel26.Hull.Core Panel26.Hull.Profiles
+ef54d0b28aebe0db3e8329ae993267b69d62c1be0b7cd51b78573baa07cd1b71 Panel26.Hull.Batch09 <- Panel26.Hull.Core Panel26.Hull.Profiles
+15349f547666a6358c679d714f3c8b318a438632ec2168ab8f571b7fe126b7d4 Panel26.Hull.Batch10 <- Panel26.Hull.Core Panel26.Hull.Profiles
+036da3bb1b73cc841e4903581889fdaa4f957ffc671ecda0c4034fe849243376 Panel26.Hull.Batch11 <- Panel26.Hull.Core Panel26.Hull.Profiles
+6d178a5d8d51d86508c4b095cf0ce11ecb40ae8129e6b9a838aaf8f6df0bd335 Panel26.Hull.Batch12 <- Panel26.Hull.Core Panel26.Hull.Profiles
+5222cdf495af30ac0e06f0cd5ed21c5d1db9ad712456e0a266488c7583d1a1c7 Panel26.Hull.Batch13 <- Panel26.Hull.Core Panel26.Hull.Profiles
+259636484173b82e65c99a4d6c41bcb9eea3b45e187b2fb0ceb5bda6fe0d4e55 Panel26.Hull.Batch14 <- Panel26.Hull.Core Panel26.Hull.Profiles
+481b3fa00d96bd9f70dbd5cd053ba8a894bb5fb8b9760bd0c9fcea20a6d17774 Panel26.Hull.Batch15 <- Panel26.Hull.Core Panel26.Hull.Profiles
+9b35f5bb62d25cc46d614c829e1bbadcabf4eeee6484800e906577cebc7774f6 Panel26.Hull.Batch16 <- Panel26.Hull.Core Panel26.Hull.Profiles
+ebd82147460a006ca2d1a90e3219790337411697186bf68b8350c287bf13d8c3 Panel26.Hull.Bound <- Panel26.Hull.Sound Panel26.Hull.Batch00 Panel26.Hull.Batch01 Panel26.Hull.Batch02 Panel26.Hull.Batch03 Panel26.Hull.Batch04 Panel26.Hull.Batch05 Panel26.Hull.Batch06 Panel26.Hull.Batch07 Panel26.Hull.Batch08 Panel26.Hull.Batch09 Panel26.Hull.Batch10 Panel26.Hull.Batch11 Panel26.Hull.Batch12 Panel26.Hull.Batch13 Panel26.Hull.Batch14 Panel26.Hull.Batch15 Panel26.Hull.Batch16
+e1ce4f9de538006095af0efe5d8628177227e521077f6d686f7270dcd51e3a07 Panel26.Result <- Panel26.Projection Panel26.Hull.Bound Panel26.Witness
+c027bcfba2e9b2f222ddfbc209433911c3489ffb1cc0bca4fbeb920d3a98f0df Trine.Result <- Energy.Result Trine.Arithmetic Panel26.Result
+23ce2026de272c72e12326979d3ef50c4ce594dee77756475eb70f28b0ac0ac4 Tetra.Finite <-
+a3c70070af99e5590cdd712de00bdc24a7317b37fca063f9c9d24ad6ea791d11 Tetra.Matrix <- Tetra.Finite
+fcebda4b29fa45aa52b9888b51b098f56b760bea2ae9dcbf999d088c10702762 Tetra.Reverse <- Tetra.Matrix
+5dd62c1c5a3ec8435d860173ecaca392836af972c25d84df9432316187e68c65 Tetra.Witness <- Tetra.Reverse
+ebbba9a84e1d61e9f26dc16274bcc6df43ee7f9b1c2c19e21729cd6eba7d1349 Tetra.Inverse <- Tetra.Witness
+8efbbc046af011b6cb9a887974a6b671717e80052fa7e370d4aa9d4d6f7a9f0b Tetra.Sharp <- Trine.Result Tetra.Inverse
+a0f57a08362ae58794624749f9eb747141b0be6f60f5b3fce4c9af3ce9244703 Six29.Kernel <-
+c6e22c34fe676e86d47f839a9fdcc6e1094b95fdc42c112cffcd0ac98f432f22 Six29.Partitions <- Six29.Kernel
+e40962b8b25e00b366bb6d1b20d8adab674ad6fed66bc2808363b17369f9a102 Six29.Tiles <- Six29.Partitions
+b2c850f37639ed24a73f9561475782919a956de50d9d54a37d1280685c5c4204 Six29.Basic <- Exact.Search
+abf3175c3cc14bbcc3975d5a2977c3aa597487a764d285b6d820384fd52910cf Six29.Fields <- Six29.Basic Six29.Kernel
+e4b40320fd18c56c300c225177e45fa9887aa79bf322f9e5e4be09f0abc15dfa Six29.Represent <- Six29.Basic
+31526d5a28737be4a46e04bf5608ee0f5c1363e3ff974c2821fdbcc0d10b4a48 Six29.Panels <- Six29.Represent Panel26.Result
+0d41eddf0427d7104413a89aef57a8dce6e45c9729f7d5a48f258bdf08a8e065 Six29.Masks <- Six29.Fields Six29.Panels
+a57b1214ebbaf418e76a67fbd3833c8e8507b376b35f92e3af6701e077f96876 Six29.Order <- Six29.Panels
+99de519178e08246826bddebfc314554d7483b070278b28148d1909cf31b3f92 Six29.Compression <- Six29.Basic
+2bdf9779a1d3f96716d013cb405617afc6a87c200088920fad22386f14f7a25f Six29.Fischer <- Six29.Compression Six29.Represent Six29.Fields
+07449eda1fec2809e06c7925b72d3a15cf5835ab515dd96d337fb919bd6cfcee Six29.Formulas <- Six29.Kernel Six29.Basic
+4dc62415c40a38cb11d35cbf41eca922c123ba21314a476dd5860e658956fda0 Six29.Prefix <- Six29.Fischer Six29.Formulas
+c895dfeabcb37ef052b41603e25579db05367433737c4e2876e5c0aa632cc1c5 Six29.Partials <- Six29.Prefix
+5bd675436911f9ed695922ac8a919e9619adc26edd5f15b7d356c34ea2fa7b37 Six29.Distinct <- Six29.Panels Six29.Fields
+9a603c574cf56d4f9c55b77d2b55509ee6a85682def1eb278292c8bf2ed674e0 Six29.Funnel <- Six29.Tiles Six29.Masks Six29.Order Six29.Partials Six29.Distinct
+819191bba9ad66a76fe7ef8f2ebedeacc1c05666dd717ee93cd0274257050bdf Six29.ShellAlgebra <- Six29.Basic Archive29.Matrix
+3297f84bddc1b5963d242ef2bcee37c83e0df36b4d1f236b98d4f4cdd99ecb50 Six29.Shell <- Six29.ShellAlgebra
+669c8ccca8672e2fae6412b0e98d4e851a21fb3240521c4f0ffefad92dd5e409 Six29.ShellBatch0 <- Six29.Shell
+931503f465e46af4713ed2c4e32727cfa7003fdcc57d4ffbed8c37a80c771608 Six29.ShellBatch1 <- Six29.Shell
+65bd4dec2b976cae92a93cdf62eecee06bb3f8a4a3271fe49b7ea9af26fb94bb Six29.ShellBatch2 <- Six29.Shell
+ef86cd513843a4aa0146cc76d90b1ccc9e63ba952d8ee955c18ab66b9048258e Six29.ShellBatch3 <- Six29.Shell
+61707733a41bc653bb73548a3a0b5709e79528e914bd1724dbce4be6856ead4d Six29.ShellBatch4 <- Six29.Shell
+9a9d293883432be15b0df8a9a486cbba7b4aabd8c535b53888499ce5fce62202 Six29.ShellBatch5 <- Six29.Shell
+e4b7a1a8b809cf918320182576f233694d1de64629aff46024f8220efd5f0021 Six29.Reject <- Six29.ShellBatch0 Six29.ShellBatch1 Six29.ShellBatch2 Six29.ShellBatch3 Six29.ShellBatch4 Six29.ShellBatch5
+177f230d08a38d2ed3e96f0b71436f844d6c7c94e08b236837aa2012c12ed807 Six29.Dispatch <- Six29.Reject Six29.Fields
+20e05e1006a7490c318d3430aa513c93e59ab84982bfb3a8851babd1eb879743 Six29.Scan.B00 <- Six29.Tiles
+2dad1668c7ab4ee451fa65bd2b13a3b0dd6e83d7ec42ed0467581d8b1e31c020 Six29.Scan.B01 <- Six29.Tiles
+4c81127fede1c26cab2f82ad3c384c79a2f7dfaee7db1f0cf8a2df998d9eac60 Six29.Scan.B02 <- Six29.Tiles
+18fb1c7d6dbc21e9f0bfae351b8b84e3cefb6de24630c7695e8a928d6d613dcb Six29.Scan.B03 <- Six29.Tiles
+39b3b53f66123f615b47d9062322b761d6d97147c87c1f63e009bfe4835f256e Six29.Scan.B04 <- Six29.Tiles
+934a8ff2cdf4110c1efae155b671efea33ed69b256acabec2cbd2c4f89aa2995 Six29.Scan.B05 <- Six29.Tiles
+47ad34a5bde9d3f51f5e8bb3b96c654e2d98fb463cedae4213899138fa5563e1 Six29.Scan.B06 <- Six29.Tiles
+6e2ea26f67122cf1ca706e34c55dcc888962364f1b16cf8b690099c13975e00b Six29.Scan.B07 <- Six29.Tiles
+62fa10db3fc5e601b52e9a187f258896bff91a2bfa494b8900fb0c558d3df9dc Six29.Scan.B08 <- Six29.Tiles
+2365a5309f20f8ee513eba4b56c2a142590c1e3479e0dd20c16d55b1b13d769f Six29.Scan.B09 <- Six29.Tiles
+d0aa7510e6eb2de8487c99c4047c23c06c933914d839b72327c5127f04f7a58e Six29.Scan.B10 <- Six29.Tiles
+57a6ef10df66a734c6eb1053dc122fc9335d1e70db1a5eb7a70674293891ee30 Six29.Scan.B11 <- Six29.Tiles
+517ffec338a94f634b8a4f48bb6fb228997f05df6c51e861ce35577446bf5d28 Six29.Scan.B12 <- Six29.Tiles
+fd19b4954486321c537553ac98066d3196da0aca75cf20566ab57ef3fa9c2cdd Six29.Scan.B13 <- Six29.Tiles
+42a3eaa620b0ad986817f86b406115fd78766ce40ef6d7403cc06b6cb1ff84cf Six29.Scan.B14 <- Six29.Tiles
+0347a3ff88c26d7f20d36015b5c6896a35b76e187e816bda573025efab52edea Six29.Scan.B15 <- Six29.Tiles
+0ea6f8827f8f58e338e3647662a2d838701de0f2f94a5eba644fc88a427b5869 Six29.Scan.B16 <- Six29.Tiles
+5d8d871213a37662861627d7a8cd549f6bdef9fe9604fdf0af666f1877bdbcff Six29.Scan.B17 <- Six29.Tiles
+2163e4f5a1b2cde949c96522feecb0495012a947f38e5df133bdb29eea8c3ee1 Six29.Scan.B18 <- Six29.Tiles
+5d3ea83e0f1f90da24aca279d706a05f4d8db13536769951dca11a41cd414ef3 Six29.Scan.B19 <- Six29.Tiles
+6824b84d154fdc2ce4ab921db70900b3d4693c710c2aa8ed8ae7bd8e65536b2f Six29.Scan.B20 <- Six29.Tiles
+58630804a5297910b36287ec225c1e0284a520d70bdaf0054eb65291ace6c4e2 Six29.Scan.B21 <- Six29.Tiles
+fbe13550b34785217abc2b708e935331189148c49d8693708b12af0d1973e1bc Six29.Scan.B22 <- Six29.Tiles
+bd27ab726843394892ac618d42aab829c31ca70a01b420721511dd3bf1e221f2 Six29.Scan.B23 <- Six29.Tiles
+ba3d7b8a9ebab4fe180c513901c7553294c81e95d34b0cf9568dff37ad9b97ef Six29.Scan.B24 <- Six29.Tiles
+83298b8d44ebc315b748a974d7ebdab0a2b52db0e08ff8ea7a54edeb26e49a06 Six29.Scan.B25 <- Six29.Tiles
+09c4c396d2c7e665be5deda2a75bb870cc6867b67a4f4563c26d07340150b579 Six29.Scan.B26 <- Six29.Tiles
+a0335efb492b4d37ddce17cb1c7054d4238eadad9e2609e68d3a095d5af244e1 Six29.Scan.B27 <- Six29.Tiles
+730b887b0bb052c40b94683e25c0f1600ba6a5268f3fb128a03e1f87a36de22b Six29.Scan.B28 <- Six29.Tiles
+f90d10cacb5651bb5d70761cad4e5128f378a49163b69e7c3bdbfe935d698228 Six29.Scan.B29 <- Six29.Tiles
+40347ec81e239786236c6bf16bf91b9a280ad3a4042e86873b825f6ab3b0d968 Six29.Scan.B30 <- Six29.Tiles
+747b5ea9e845c9dff0f3886e15c5dc9229da69e8f2f894e362b992009eaf53c0 Six29.Scan.B31 <- Six29.Tiles
+e4cde5a2492beae44cd7dcfb6ca16322dfbcf5e7d86bfa1a5cfc0dc63ba2a3b0 Six29.Scan.B32 <- Six29.Tiles
+6860058453bb171d487da471e5044f6f1e0f65ba9377a5a3cb78ada32e30161b Six29.Scan.B33 <- Six29.Tiles
+b71250b46137ff46d22b4d41fb16f95ec45de3733861c7034069ec6a48ea1999 Six29.Scan.B34 <- Six29.Tiles
+de9a962645c627d794d3f2cfba187d26a958a4e4db41f4a14f136c3f7bfee8e0 Six29.Scan.B35 <- Six29.Tiles
+8205a439c4d03d5a12ea22833b71eafd1b91b57f9f603d7f34a20f332dab3305 Six29.Scan.B36 <- Six29.Tiles
+cd81c0c4a608171fddf41b2ca19a10a3f9748d32d7532fd71bb6b44249e51173 Six29.Scan.B37 <- Six29.Tiles
+460f57bcb29780546ba1ebb278bc8bc541f046ae75ab98f4b6519c77d0eef87d Six29.Scan.B38 <- Six29.Tiles
+945e21d6e757b2495ae3985ad378b468ec54c0e2a446b583009afe7cdc0ad444 Six29.Scan.B39 <- Six29.Tiles
+e9ab7fbf3864f2042b482a15830f6d7188a53ba64a9a731cb6d933b95c5e5274 Six29.Scan.B40 <- Six29.Tiles
+ead327f0434f5083fc1dee5ef575768bf947f83f534eb4c9df27e48c62b36bd2 Six29.Scan.B41 <- Six29.Tiles
+86dacf67505e3c5bd6d8fe9eca67522c9b1325c24e5c9ce952524199cc5b5098 Six29.Scan.B42 <- Six29.Tiles
+32d7d54fd48390110b7f1c348f468df40e9ee89672105eba6f1df91b352415fa Six29.Scan.B43 <- Six29.Tiles
+ec0ae8c3879419da7b2b636eb6e8b7f3fb9ced607c2b241360424ab28dd4cad3 Six29.Scan.B44 <- Six29.Tiles
+c080b90c69fbe0f367eba25bb8d5b69b59678f20f81d94f7eac596cfb2758954 Six29.Scan.B45 <- Six29.Tiles
+c7b50827de27adfb07cfe214f2a20563efc2518df2875d7e20c8278ef889bc64 Six29.Scan.B46 <- Six29.Tiles
+7e0d6d20e00c53e1cb557b608519767d326528a06c08c2f84ef6554d899bd518 Six29.Scan.B47 <- Six29.Tiles
+55307a85568bc5730a1012c64788fa5b32f6d3d6b0d9ea1d56c12d7103df1807 Six29.Scan.B48 <- Six29.Tiles
+66669451f5662656deab7a77565fea3f825d86e4f5e61933831bade2a380fe68 Six29.Scan.B49 <- Six29.Tiles
+274ce34d4ce8e9dc5905f354a49babc356954c0bc7b1d5ca6e6f5f0f8a9ab56a Six29.Checked <- Six29.Scan.B00 Six29.Scan.B01 Six29.Scan.B02 Six29.Scan.B03 Six29.Scan.B04 Six29.Scan.B05 Six29.Scan.B06 Six29.Scan.B07 Six29.Scan.B08 Six29.Scan.B09 Six29.Scan.B10 Six29.Scan.B11 Six29.Scan.B12 Six29.Scan.B13 Six29.Scan.B14 Six29.Scan.B15 Six29.Scan.B16 Six29.Scan.B17 Six29.Scan.B18 Six29.Scan.B19 Six29.Scan.B20 Six29.Scan.B21 Six29.Scan.B22 Six29.Scan.B23 Six29.Scan.B24 Six29.Scan.B25 Six29.Scan.B26 Six29.Scan.B27 Six29.Scan.B28 Six29.Scan.B29 Six29.Scan.B30 Six29.Scan.B31 Six29.Scan.B32 Six29.Scan.B33 Six29.Scan.B34 Six29.Scan.B35 Six29.Scan.B36 Six29.Scan.B37 Six29.Scan.B38 Six29.Scan.B39 Six29.Scan.B40 Six29.Scan.B41 Six29.Scan.B42 Six29.Scan.B43 Six29.Scan.B44 Six29.Scan.B45 Six29.Scan.B46 Six29.Scan.B47 Six29.Scan.B48 Six29.Scan.B49
+7d08a653c9f8406fe5daf7e2b3bd244aa90ee05e092969383255abb13345ffcf Types29.Partitions <- Types29.Kernel
+b09571cef031fb8e9a348129af46cbb5188c045a5d4bcfb10a60c5ddebb6a5fc Types29.Scan.B00 <- Types29.Partitions
+8cec5157206b371369df6064677fb7371ffe4a495c533ef03ede8695f16b83ca Types29.Scan.B01 <- Types29.Partitions
+57f70224f1ba641a64530455d5b0630da3d55c08dbd59cf29ecb33beb5fd5f98 Types29.Scan.B02 <- Types29.Partitions
+722440417f2be336c20092f1db3660a8361eefbd2e0795ae47753b51e8b3a5c4 Types29.Scan.B03 <- Types29.Partitions
+b3c5afc5cda2166efe228bc21f433a3cc03023ffe744744f6b5eaae823875841 Types29.Scan.B04 <- Types29.Partitions
+2045179d95e152bbd12f2dd99179056c16b24fa616822bf251f7c5901d1f5944 Types29.Scan.B05 <- Types29.Partitions
+9e08e2c65377a6f6f8847c3c090b7204c7e96870a5b47beaf891ea3077bf5a6b Types29.Scan.B06 <- Types29.Partitions
+345da97577cbb9266ef5261b8f73f20a658212b3df12726ce1146d5001028fa6 Types29.Scan.B07 <- Types29.Partitions
+111b668c1ccf6c2bbf3eafb8d6d79d0b40f0b8e930c6172d465e871e551aabf3 Types29.Scan.B08 <- Types29.Partitions
+9f43e88afed5bec9cc1360ba82ec643a4c10670e5d3f4530fa8033cbd21f880f Types29.Scan.B09 <- Types29.Partitions
+c9072c9c5330b16565c578425df6750adb639c4602db7ab96132d0758b3e13cb Types29.Scan.B10 <- Types29.Partitions
+238c750b61deb9f201f0c79c0e6bdbb46ea2396d76ad89b50a9b537595ef6d6e Types29.Scan.B11 <- Types29.Partitions
+0c2ecd1e5fd2e3564b679d4d0dce6a5ecab89b1754fc329ac050ba2aa4ae5a99 Types29.Scan.B12 <- Types29.Partitions
+f4bab95d0651820246c2558b2e596952925a42aa9e00fc51eef31569a4ccebae Types29.Scan.B13 <- Types29.Partitions
+4dcf552b80b9b76449b22b5e838756f1fe9e2166b59c5268c9ff166891545234 Types29.Scan.B14 <- Types29.Partitions
+619a2a340437ff93811e8665d3685dfc014d572895840d634e569f1ceed11a31 Types29.Scan.B15 <- Types29.Partitions
+1f42d97d114a90329ac6170066e1c61465710d0f578bf1a93e1aabc539726de0 Types29.Scan.B16 <- Types29.Partitions
+91e163e0ced20278b8e66cce6096bc4d16b65155ff418caff7d6a2dd267ccbae Types29.Scan.B17 <- Types29.Partitions
+8de893cf8f4f1ae8c8a3cd54ceca7ed5db9cc059409be7ff00274b560278808a Types29.Scan.B18 <- Types29.Partitions
+5ce799fa8c2571e16c0a732b97c269078bd6ff6fe13eb5ea784b885ad633e0b2 Types29.Scan.B19 <- Types29.Partitions
+bf1ca9cb4a29aaaa2b10b85f8deb695de1fe73c49887a0e1a6a17470e6550e4e Types29.Scan.B20 <- Types29.Partitions
+5607020aa7cefa89c016fc04dda19c7f59ba7d312ee9acfabbb542c55d9004ad Types29.Scan.B21 <- Types29.Partitions
+bcae127ce2e4437eee834e3a056b0f3ed080709a81c43079decea1f7da7e81ee Types29.Scan.B22 <- Types29.Partitions
+4a15eb12728e10fbd102c158fa1397c81968c6008c47cf49227d212279125d7d Types29.Scan.B23 <- Types29.Partitions
+36c6554c894b74000fdda0782dc525b3bc9187a9217f9e87852f64229dbd996a Types29.Scan.B24 <- Types29.Partitions
+8cb0dd6f838d8f0996775ee73d82550c01c1cf4b4486b3b0e3e5151fa04588e3 Types29.Checked <- Types29.Scan.B00 Types29.Scan.B01 Types29.Scan.B02 Types29.Scan.B03 Types29.Scan.B04 Types29.Scan.B05 Types29.Scan.B06 Types29.Scan.B07 Types29.Scan.B08 Types29.Scan.B09 Types29.Scan.B10 Types29.Scan.B11 Types29.Scan.B12 Types29.Scan.B13 Types29.Scan.B14 Types29.Scan.B15 Types29.Scan.B16 Types29.Scan.B17 Types29.Scan.B18 Types29.Scan.B19 Types29.Scan.B20 Types29.Scan.B21 Types29.Scan.B22 Types29.Scan.B23 Types29.Scan.B24
+a792fc579d0dd2a05d2e732bdab59a89c125e44d6ed62f3326a85636e18e1e96 Types29.Panels <- Types29.Represent Panel26.Result
+aeba91295ed2a192f6910bcf6b2524cfb18a1edb212c84bf1510422039324d1b Types29.Masks <- Types29.Fields Types29.Panels
+d17453bff44356dcb4b2ecbf3b85ad9fd5e5fef0d75500da70da38ad55528ab6 Types29.Fischer <- Types29.Compression Types29.Represent Types29.Fields
+6465df12cc0ccdcd96d4e3c60bfacf016dd3aff129a43e1bb3204505d0a4c5f0 Types29.Prefix <- Types29.Formulas Types29.Fischer
+61437a4b47cff77bcbc7e478c20d400ef35162c3036e4f9a5527429a0ae1276d Types29.Funnel <- Types29.Checked Types29.Masks Types29.Prefix
+10b2d1345a9ce2e823dea318e7867749499642e27e098eec37a9f32a99bbd821 Types29.Result <- Types29.Funnel Types29.Equality Archive29.FiveReject Archive29.Solomon
+e41689c66780c707779ad8e3e4066fd593d4d7d79c8942ebb869127397d619b2 Six29.Result <- Six29.Funnel Six29.Dispatch Six29.Checked Types29.Result
+06a1bcc66aacbbee9e0afaa8d19cf4a55738db32a186edc6a712684cf39e82dc Joint.Result <- Tetra.Sharp Six29.Result
+56d1475112808c4037d0784b65f59002212a0c85139272c902174569dad1b020 Joint.Sum <- Joint.Result
+d2db01847507f6221c25dbfead4b7ec96c941619170cfa38e1f39e21ba7cad41 Panel25.Basic <- Panel26.Basic
+e074f7271543f8f35f79196f23bf7c40362b11c47ede5c9f166c7f75b4ffc8ec Panel25.Complement <- Panel25.Basic
+8988c6da759c70ec03a601632700456d45048676e50c531a9f58fde1418c9a57 Panel25.Kernel <-
+7e394e67ee449d6b59079bfa8989eb6b8e02a23c8b6e66416a6085ed4537ee61 Panel25.Coordinates <- Panel25.Complement Panel25.Kernel
+3cbee04dbfa3ec43f1376aa32fb37f3e3dd8c5a2284022e0533d82b38c2a7827 Panel25.Metrics <- Panel25.Basic Panel25.Kernel
+01668d7e81265778abe6744d2bada7eba04794ddfdf34a32ac00c5e8ddd016eb Panel25.Basis <- Panel25.Coordinates Panel25.Metrics
+78bf42fd7dad43599fc3b359b5dd34b57d87a96e58e34773ab2c3f88ddabe2b4 Panel25.Volume <- Panel25.Basis Order29.Panel.Bound
+5a1cee63018b4f694b3875884828b36b589919de1849270cda02facd58e59217 Panel25.First <- Panel25.Complement
+0752706e8a940eb22a6f92e78894390c4a1c70829c144816f09ac6aeed3b13d6 Panel25.Complete <- Panel25.First Panel26.Full
+2b44e09690ea63a485696c6178b8750b2f7033c0c3d2a9d209e1730dd922d38b Panel25.Parseval <- Panel25.Coordinates
+cd93951fc91862ef61abccf546861ebdbb16f462d55da6c520b6a8decb1448c3 Panel25.Costs <- Panel25.Coordinates
+eb89ce1894a8b9eb1aca6f5dc2fbbd3a08feb0a82f29391d31616d831021a427 Panel25.Inequalities <- Panel25.Metrics
+2e126efcda24eae82dc5b69d75de37830f0392bd9c10fca7d77f92f07b433382 Panel25.Tests <- Panel25.Kernel
+486f3c02962495380418526f3d66c37b6bd8f44f97b03df05bd07c31d4a64abb Panel25.Cells <- Panel25.Inequalities Panel25.Tests
+914af124364b5a9206f62c20f8dcc90753d4d82dae430816376f21580526a835 Panel25.Tail <- Panel25.Parseval Panel25.Costs Panel25.Cells
+507a3eaa9f02e8f9a5d14073ecf4f519dd08335ecdedf73615cb9e9f3b5522eb Panel25.Rotate <- Panel25.Metrics
+9b9a64dded7c85fd65fb6ead6309f84b2472f10ea3087fa569194f068dc170bc Panel25.Endpoints <- Panel25.Cells Panel25.Rotate
+b9690dc1c4e12e6a30ec46c367126938e16e25eaf48d9637791d3d96e855696a Panel25.Aligned <- Panel25.Tail Panel25.Endpoints
+6bf08b1c0400b43ccd9ba998224808b44a88a836963d9a64939f0356a73835ea Panel25.Flip <- Panel25.Coordinates Panel25.Rotate
+7296902ad8090abdd858866fcd20b059339540f100ac8b66c4ba7ae368db0493 Panel25.FirstRow <- Panel25.Aligned Panel25.Flip
+329d1d5288259f843aab6ba10efb97b57a8b417d6bdbede91f14a313fb4c0653 Panel25.Contradiction <- Panel25.FirstRow
+c228fc3a05fda839206f397f835d0a5f95c75ce8249c648de4f8e8970bd56cd9 Panel25.Limit <- Panel25.Volume Panel25.Complete Panel25.Contradiction Panel26.Result
+bf5e8651f804e7a35a500ba2b6783d19ba9eebc8fb8ce8a1e623125d91ad1566 Overlap.Cone <- Overlap.Main Panel26.Result
+50bc05f2696eaab56f0393cbabed8bcb9634cdd9bc9d23f75c338aa9ea40d7c5 Pivot.Kernel <- Six29.Kernel
+480d06c9b345c64d2dc0f8f033d7589a3b4e25633409a8e55e4589dfc72247e2 Pivot.Bridge <- Overlap.Cone Overlap.Steps Pivot.Kernel Six29.Formulas Six29.Result
+c56ba5e0d1ca763d15dd1d7c15925f6391ea4b1700da6d49dab5e6d9fb2fb44e Pivot.Scan.P00 <- Pivot.Kernel
+4fa351dab586af526c4dffbb41a7d9de5be090f066cdf35c5434f3d0577dd56a Pivot.Scan.P01 <- Pivot.Kernel
+99f97c5c550e6a29bbd926a4513fbd1bd27562b9abbb44bf8a15581fc64fa3d2 Pivot.Scan.P02 <- Pivot.Kernel
+bf8d38f880b9f338fd193bc1e8f965efde7918b272b05a1bf934e438f7ac9e57 Pivot.Scan.P03 <- Pivot.Kernel
+b1801f4fbe27d1b46f9acc881ab555c3b25bc7af2ad0b51a786fb0060aff9f77 Pivot.Scan.P04 <- Pivot.Kernel
+e8a3e6e8be39b38acd3b6a89402369bc640743365acb743a7d23dd4a9d242633 Pivot.Scan.P05 <- Pivot.Kernel
+e579179669fd8a49353268405e82ed132a7c467e2feb2af8632f62c079719ef2 Pivot.Scan.P06 <- Pivot.Kernel
+5cbe1a20a85370a78b28b1732ed1390e09afc062e34ce40e5bc529f64053744c Pivot.Scan.P07 <- Pivot.Kernel
+2a8bfd178f84b9a19aeca17d678d8a2f1d993d15054a3c3a37fa05ff1a2b16d1 Pivot.Scan.P08 <- Pivot.Kernel
+4a5057227f0b3be044c5d5ecdd6561ae09a2d50f935bda4f1b654819c2417b13 Pivot.Scan.P09 <- Pivot.Kernel
+c981201cfeca8d2d3fd484430dbd64910e7628ebd6e50d27cbdd5570f7c8e205 Pivot.Scan.P10 <- Pivot.Kernel
+493c36c976adff849fef480991804f0674113daea9223ce4d506c1ddd26f24bb Pivot.Scan.P11 <- Pivot.Kernel
+a3319d74975a8d1b71d548343c6f4fb39fca8ad2fc786449942c0d76bdaffcc9 Pivot.Scan.P12 <- Pivot.Kernel
+1420571469448db953f43bf60ff3bbece084f8590edc57a30b3d0952a2460785 Pivot.Scan.P13 <- Pivot.Kernel
+087df47c877bfb9fd0f87afff09ead145cec2a688207d81568fc49fa98c8b9f9 Pivot.Scan.P14 <- Pivot.Kernel
+6c8016836e38b657ecef57d66a0be4c2853856252f7c7502c18794025112a718 Pivot.Scan.P15 <- Pivot.Kernel
+903eec4dcf3e81edac7c268fdabd68247b6811be1f5ab263210ecfb763ed3ab4 Pivot.Scan.P16 <- Pivot.Kernel
+f4b5b172f7e8b0cfec26a13e8da4c31724682caf89317d25c7b406b216441478 Pivot.Scan.P17 <- Pivot.Kernel
+df5bfa0d86f6328a989ca694edbbe80b5e0238b17a2dab65435080320d944d19 Pivot.Scan.P18 <- Pivot.Kernel
+cfe5932901f578b41f2b3905212fd278b2b9f7eef82142e91c970b6bf318ede6 Pivot.Scan.P19 <- Pivot.Kernel
+7b1cca46c94c97fe34c196ab80ced4edd2d56a00ca72961204e9933e0fb8bc7e Pivot.Scan.P20 <- Pivot.Kernel
+0c764e14ae43d4b1453924ac7759f0b45882f16c3db0c227cbf522ae86acc429 Pivot.Scan.P21 <- Pivot.Kernel
+584b95965d9b5c6d2b7b5226692dd499e6cbebaec1a1c0119deddda84fc57549 Pivot.Scan.P22 <- Pivot.Kernel
+dfbb3433390fc3776811490b493e377da6da6f340259bac638d825820f6672d9 Pivot.Scan.P23 <- Pivot.Kernel
+466c29c18265b1ca75103369c7384ff7fd8310939e567514dd588d5399f4ea1f Pivot.Scan.P24 <- Pivot.Kernel
+84f0e5459d217c5003a68e57ec20317c95d9631cc2920843f7b19a66330b23b4 Pivot.Scan.P25 <- Pivot.Kernel
+c39dc66ffc582987eedf9e2e647457198942b25aeb72883d5cb84656007a39ce Pivot.Scan.P26 <- Pivot.Kernel
+53cf31aa5d33c97ff8f691236f2025cd6aed19e8bd39b8c17da4566530837516 Pivot.Scan.P27 <- Pivot.Kernel
+b153f0a1ce45a3815fb1be2caee3e878e5a9e214cc28a4ba7acdacbe0e4a6bfb Pivot.Scan.P28 <- Pivot.Kernel
+9402cebae125feeb9b4ff6c37fc83924521b65d78ee4d57aaff637281dfd4ebe Pivot.Scan.P29 <- Pivot.Kernel
+68e72b77ef499a2ca3e283c80666a902e939139711b4789305e92e8c91087563 Pivot.Scan.P30 <- Pivot.Kernel
+837e15eee6bbf9d0c0c0ad251476f0a9e2e8602690a83d797964e5b482877912 Pivot.Scan.P31 <- Pivot.Kernel
+d62bd9d90650e9bb5b41663df441b4c83fd49b8baa9b3ea334e02246edfe40bb Pivot.Scan.P32 <- Pivot.Kernel
+6f6baac8520959e831e9cd4629c33cbebd0c5795b2c54b4d739616f802493a1f Pivot.Scan.P33 <- Pivot.Kernel
+b19b872b59ca8cf330541e01879b299394bf123c85b3099dff57170efb9b2016 Pivot.Scan.P34 <- Pivot.Kernel
+137104393400886e0df437e2b3e555f2a7eac05a04d4e82e7368a98ccb5a41a1 Pivot.Scan.P35 <- Pivot.Kernel
+12ed31c160e3100f912d9a77c02bff764df7c307130c9d99d8dd764556e6105a Pivot.Scan.P36 <- Pivot.Kernel
+1ea082807eb102b6de90ac083cfda5148f409dc7908b3f95340642136e6b117b Pivot.Scan.P37 <- Pivot.Kernel
+aa05a2eb820c0252443619c0105d9279a99a548dc1541a28c598ed5937b91081 Pivot.Scan.P38 <- Pivot.Kernel
+fbf55793d0a5fc394d95bb2d0e07869179fb0ceca5f6544435b805d8376684ca Pivot.Scan.P39 <- Pivot.Kernel
+5ab983b08b4b527ffbd7bbae4c39874e81730cdd9405026f7897e917c5c7e313 Pivot.Scan.P40 <- Pivot.Kernel
+95188cb6b0e81997e3a8d2b33bfdd5b3e7129e130d656533f1b1f19891c9809e Pivot.Scan.P41 <- Pivot.Kernel
+c07f2a1ce7429698b2f779bc3c0b828549ab9df831b7ae13cc70a39868cdf5ac Pivot.Scan.P42 <- Pivot.Kernel
+ca4669b42efc174a0257e39ec0224d81511f62b7e0b18acfebf839d66f699ebe Pivot.Scan.P43 <- Pivot.Kernel
+aeb7c30ea4b1acb6d82ae348b93406bea8caf774b268dec2ab7573c0994e9c71 Pivot.Scan.P44 <- Pivot.Kernel
+8411d1bcf990202d37504f0ebf601c4a0a30522c2b58c9e7d788b1ec787cd80b Pivot.Scan.P45 <- Pivot.Kernel
+2717d90f0d41a786866f5ad118c29fef5c2a49b13182be49862dce4b01cde57a Pivot.Scan.P46 <- Pivot.Kernel
+0d704a02940dd1dcb415186728be6fc6756ad517a6faf922857584a22e2280b7 Pivot.Scan.P47 <- Pivot.Kernel
+818dcec8d94caf36db14b574e50f1f655fc6ef42873ed28b912cacc5295faf35 Pivot.Scan.P48 <- Pivot.Kernel
+1d28286917f6a551f092c52666cac4298e747ed01630ffb77a49b4c7912d2f87 Pivot.Scan.P49 <- Pivot.Kernel
+9eae51487e6c4f738b7c369b7d0cd5237e314cf1061b90da18aba50e3315af7e Pivot.Scan.P50 <- Pivot.Kernel
+f376b14898a1faa2962e1ff5a4ebdd48bbc948f40556ba6e0cbe2f9aed8a07d7 Pivot.Scan.P51 <- Pivot.Kernel
+a86bf178fbae7cf55cb1e708755a6dee4fa0db01ca820b930a64cdd335b11703 Pivot.Scan.P52 <- Pivot.Kernel
+c7a174d5a21c03651843f53157f2ef5cb5dd07412d07d26037a4bb2b247557c0 Pivot.Scan.P53 <- Pivot.Kernel
+3a8d49c33f3ed7fe713006413f7b065a433509dd99e971d00827c52a71094e45 Pivot.Checked <- Pivot.Scan.P00 Pivot.Scan.P01 Pivot.Scan.P02 Pivot.Scan.P03 Pivot.Scan.P04 Pivot.Scan.P05 Pivot.Scan.P06 Pivot.Scan.P07 Pivot.Scan.P08 Pivot.Scan.P09 Pivot.Scan.P10 Pivot.Scan.P11 Pivot.Scan.P12 Pivot.Scan.P13 Pivot.Scan.P14 Pivot.Scan.P15 Pivot.Scan.P16 Pivot.Scan.P17 Pivot.Scan.P18 Pivot.Scan.P19 Pivot.Scan.P20 Pivot.Scan.P21 Pivot.Scan.P22 Pivot.Scan.P23 Pivot.Scan.P24 Pivot.Scan.P25 Pivot.Scan.P26 Pivot.Scan.P27 Pivot.Scan.P28 Pivot.Scan.P29 Pivot.Scan.P30 Pivot.Scan.P31 Pivot.Scan.P32 Pivot.Scan.P33 Pivot.Scan.P34 Pivot.Scan.P35 Pivot.Scan.P36 Pivot.Scan.P37 Pivot.Scan.P38 Pivot.Scan.P39 Pivot.Scan.P40 Pivot.Scan.P41 Pivot.Scan.P42 Pivot.Scan.P43 Pivot.Scan.P44 Pivot.Scan.P45 Pivot.Scan.P46 Pivot.Scan.P47 Pivot.Scan.P48 Pivot.Scan.P49 Pivot.Scan.P50 Pivot.Scan.P51 Pivot.Scan.P52 Pivot.Scan.P53
+08c0d6acff802797381dafcb4467767117d387d7a29d26b8e83c708c2946221a Overlap.Consequences <- Overlap.Cone
+9d3eeafd44a020ffa83e7f3d97b94ed6b1030732f5f222fdd9106ed3daee039d Order29.Residual <- Catalogue29.Archive Panel25.Limit Pivot.Bridge Pivot.Checked Overlap.Consequences
+273e0b231cd9ef57402db920ef8d6182f041309f57a8178fb36d95abd9f736cd Joint.Universal <- Joint.Sum Order29.Residual
+7f71baa5dc2ee15575b907b55746b9935aee87d350563d0255db43dd442169a2 Joint.Divisibility <- Joint.Universal
+14a2844807bc9495f7b23bb14bf20cdf7d3fb3122fc1fc5b41c581f41f992053 Order27.ExtensionData <- Order27.Weights
+13b28f84ac14a72a1a5869b89ff3222b19c41980e4fc4ed56780a67d77f0cddc Order27.Energy <- Order27.Canonical
+7cba4bb24f878bcfabb260834eb5c79eb5d1d097fe5b477910862c6391a3d44f Order27.Column <- Order27.ExtensionData Order27.Energy
+8124b4eeab5fcce0182330801e6fc670642555af26e67d334f9c7c29ca6d2876 Order27.Orbit <- Order27.Column Order27.Clusters
+967df8f02dd46d81651deb3b545d13f840290556eb109a1113e2008c71f03b01 Order27.FourSearch <- Order27.ExtensionData
+a9ac44aec99506b2f04db2ad239d80406c7d2da339d208a8ed85cacaa832e6d2 Order27.Boxes <- Order27.Orbit Order27.FourSearch
+664502efd8fcc02ffbfd2c9e62002bee11521b60aedc319de7caab02941e361a Order27.PermuteBlocks <- Order27.Boxes
+0e52e27215cbf3b632f076428908420ddf86b4ccdb42ab70cd2e36d3c08bc927 Order27.Bindings <- Order27.PermuteBlocks Order27.ClusteredOptimum
+8832beb55215dfd278186f07079e8b6fa5407b9cbee40e90b57a7d1dd3bf0e71 Order27.FourKeys <- Order27.FourSearch
+e565edbc7e68b91ab09456518bcec70511f6045a90f0b10711e13f9759fbe344 Order27.Bind00 <- Archive27.Extra Order27.Bindings Order27.FourKeys
+211b92bf0713ad189473d60352eb79219bda9963edce4dddeab182b7cdc4c9df Order27.Bind01 <- Archive27.Data.P058 Archive27.Extra Archive27.Matrix Order27.Bindings Order27.FourKeys
+d8b4321b1987e377623b2ac0d97e28e57292a1eba9a260d4f9e5d8ae53a44ea3 Order27.Bind02 <- Archive27.Data.P009 Archive27.Data.P010 Archive27.Data.P023 Archive27.Data.P076 Archive27.Matrix Order27.Bindings Order27.FourKeys
+a65184566b1609559b6f03fc715829e4bb6210bf37f4d84988f38f75b0ea7fa0 Order27.Bind03 <- Archive27.Extra Order27.Bindings Order27.FourKeys
+3ac605e66aa5a509b7148a7badf7aad1fd7819e7ace8ce986be3d669a832e5a8 Order27.Bind04 <- Archive27.Data.P008 Archive27.Data.P078 Archive27.Extra Archive27.Matrix Order27.Bindings Order27.FourKeys
+b306a35da0ca0bbf099e3c08ea78d3e4f346a0b4f8e18cb2c1afe9230e9cd9f3 Order27.Bind05 <- Archive27.Data.P059 Archive27.Data.P073 Archive27.Extra Archive27.Matrix Order27.Bindings Order27.FourKeys
+a5e21a7760e54e5a1311b08a4fbc9d506c6c3269e4667d079eefe05dfa74c5bd Order27.Bind06 <- Archive27.Data.P062 Archive27.Extra Archive27.Matrix Order27.Bindings Order27.FourKeys
+a62be506d66d1ae4d6a257fc735125b852dc50f9817e939ab7f4e7b7c0bf9f54 Order27.Bind07 <- Archive27.Data.P022 Archive27.Data.P062 Archive27.Extra Archive27.Matrix Order27.Bindings Order27.FourKeys
+a356c1a6076c6176a11038d7f55a893a6e675aa34bc84dd515572c5ced16fa7c Order27.Bind08 <- Archive27.Data.P062 Archive27.Data.P075 Archive27.Matrix Order27.Bindings Order27.FourKeys
+36f4ab7597a21257da193cc2eed55ebc6134441bb46e02e2f083d74be6e52a7b Order27.Bind09 <- Archive27.Data.P058 Archive27.Data.P060 Archive27.Data.P062 Archive27.Data.P079 Archive27.Matrix Order27.Bindings Order27.FourKeys
+b60cb6d5f7504f609db8b9ff4835f82f493b730ad9609460ecd5e55560d7890e Order27.Bind10 <- Archive27.Data.P080 Archive27.Extra Archive27.Matrix Order27.Bindings Order27.FourKeys
+03c4d58a3225904d986d4130cca415076c086a8781416d8cea4f6339fb231fbb Order27.Bind11 <- Archive27.Data.P054 Archive27.Data.P068 Archive27.Extra Archive27.Matrix Order27.Bindings Order27.FourKeys
+66d6db9059cd8abcdd55a9a37fd18313bca7f9d76cdc9bb0f129b1342a2f8b99 Order27.Bind12 <- Archive27.Data.P010 Archive27.Data.P061 Archive27.Data.P062 Archive27.Matrix Order27.Bindings Order27.FourKeys
+151e03baa34794dbf912a0752cf8598756e04f1e4a9ca23082991fcbe56a0269 Order27.Bind13 <- Archive27.Data.P058 Archive27.Data.P069 Archive27.Data.P075 Archive27.Data.P077 Archive27.Matrix Order27.Bindings Order27.FourKeys
+cee10e804976ef763b32de4939628a9119e57eeb7d4ecd463178b7815ac4e73a Order27.Bind14 <- Archive27.Data.P016 Archive27.Data.P061 Archive27.Data.P077 Archive27.Data.P079 Archive27.Matrix Order27.Bindings Order27.FourKeys
+3f53ca63c69d4903f69aca6179b79a7342023e3e6d1da8f9c4397709665b93d8 Order27.Bind15 <- Archive27.Data.P016 Archive27.Data.P075 Archive27.Data.P076 Archive27.Data.P077 Archive27.Matrix Order27.Bindings Order27.FourKeys
+f9628c2170bc852f708213e77448c641a7322e50cf2e86cd46dddf1aff98ec02 Order27.Bind16 <- Archive27.Data.P042 Archive27.Data.P074 Archive27.Matrix Order27.Bindings Order27.FourKeys
+65f0bf064c8b88cb0900a48f16c89b46385e57ff1d8a0757873165861ff0a86b Order27.AllCertified <- Order27.Bind00 Order27.Bind01 Order27.Bind02 Order27.Bind03 Order27.Bind04 Order27.Bind05 Order27.Bind06 Order27.Bind07 Order27.Bind08 Order27.Bind09 Order27.Bind10 Order27.Bind11 Order27.Bind12 Order27.Bind13 Order27.Bind14 Order27.Bind15 Order27.Bind16
+b61a1debe14ea4fe49c96160bd13fc88d5d6ab66f45878601791aa86118397bb Order27.BalanceWeight <- Order27.Extremum
+52d1c94da6e1cc4a52fcba1d1086366ccf0edc22a192969819f1d63633c84487 Order27.BalancePoly <- Order27.BalanceWeight
+2ee5d075da374f7308ce44288f2844a87f8202ebab3c9fc594cf4c6f34a4140b Order27.BalanceCert <- Order27.BalancePoly
+a5cf41421d69d2a013b045bb06506fcbd227d0c2c4237452c61305f59f891574 Order27.BalancePair <- Order27.BalanceWeight
+404ae70e216c8a806d8c6de16347195f80200a651b3f1f75c809a81410f5f80c Order27.BalanceRigid <- Order27.BalancePair
+492b30a0be27d96f518d0da6120681ed29c169defc69594c210caf3477fec423 Order27.BalanceSeven <- Order27.BalanceRigid
+7f5f75192a59258a458c4a64bf13fb1b8952a6580339d8857610fa46d5e2a1d3 Order27.BalanceOrder <- Order27.BalanceWeight
+85f7d2c299aa4488db03f7d70b4a7faf9fa241749b6e65ef1a290ce843a19511 Order27.BalanceShape <- Order27.BalanceSeven Order27.BalanceOrder
+2627d86ef30c748d509763677d37d14971c91388193b0dd3f2190524e91db3a8 Order27.BalancePeriod <- Order27.BalanceCert Order27.BalanceShape
+a1f6a7ae49041f476e65ff320a7b196e8eb06d7eda9acce6b9f11ee0fe5ae1e4 Order27.BalanceFinite <- Order27.BalanceShape
+f13146cbb06b9d9212d71fc71fe0806defb53ed547d704e74ed4316ce475bcf2 Order27.BalanceMaximum <- Order27.BalanceOrder
+5bfc85307d6de2a820c7ea87be1a8d8b0051c64904ab1ffaa6580c5d9dea8bf4 Order27.BalanceWinners <- Order27.BalancePeriod Order27.BalanceFinite Order27.BalanceMaximum
+46b03fc55ee795123127009253d4c5a5e78bcd0cc213241d162a566c1fcb4089 Order27.BalanceFinal <- Order27.BalanceWinners Order27.Integral Order27.Orbit
+c5354679b37bfb788c78bb8b2fdf8b3bf70b4789be41739a6c8192ea848560ff Order27.FourProof <- Order27.FourSearch
+617d019444b986b3f34b4d670f474f81c53b8d1b64d877bb4d303e3c90afa067 Order27.MinorMark <- Order27.BlockInvariant Order27.Energy
+b2125951ef4afcff1f9bbb10ec69163729ebaf7bf4ccefd1a15eac85be344d89 Order27.FourWalk <- Order27.FourKeys Order27.FourProof Order27.MinorMark
+85aa881ccfa6a05fbd25e43bb94e07f94dc4565258d3f1a2cf45b0581cb5ed7a Order27.Walk00 <- Order27.FourWalk
+22cb2cbd1f01b38b0ce83c8df206aead28c068f39bd43bd296fb7eebba410581 Order27.Walk01 <- Order27.FourWalk
+162d0327a86abcb4a52ed856ff6571a9e7da2b6bd89c6c45a4109c94493ee0b2 Order27.Walk02 <- Order27.FourWalk
+ba464ca760c855d509a6506c1b6070fdc18e6ddf97cbf075c182669fc59a9076 Order27.Walk03 <- Order27.FourWalk
+d1a3b4ab1afb6e6715eff4bc78bfdab9eb00c2cc673e18743652610354c7ac21 Order27.Walk04 <- Order27.FourWalk
+925635d72c114f9f2cf35446b23dd95841e8d8c6c25d19248f32887399b683cc Order27.Walk05 <- Order27.FourWalk
+15950e7c2ec32b2b54f6017e942ac893b6aea9d6a80d22718942edb2b61d062d Order27.Walk06 <- Order27.FourWalk
+75c00ec022503f1f3030d2c73b857bf2a08461a2231d5edd50d0667a54298c09 Order27.Walk07 <- Order27.FourWalk
+cf69f6415e7d063d849af4dd19707af82de2316a452720c53dfe4c861efa6592 Order27.Walk08 <- Order27.FourWalk
+36ba3ae3977069271fe881220a485a2d367d1845051dcc08c2cbb79bf026f43b Order27.Walk09 <- Order27.FourWalk
+54755c977104f07b4e02e3c85261ab6f120edb6b59eb18adbfaa3b7690ed2828 Order27.Walk10 <- Order27.FourWalk
+2156afee84c71eec339b98bd7cb2e7596c5eb4be24a8d50190e09dd4be7c83df Order27.Walk11 <- Order27.FourWalk
+8aaba902dd2497ce82a13c4c7c0de355e08e7efa474ac7f3a0fbd0773e9eb4d2 Order27.Walk12 <- Order27.FourWalk
+1e774fb355ab33ff3b2c8f363f77ca912ca68c87427de924aaffc8eec8c98b58 Order27.Walk13 <- Order27.FourWalk
+fd4f9052bd9d0f88b479655861af865a0387135f33fe94a81a915695a1ac5ce8 Order27.Walk14 <- Order27.FourWalk
+622413dcf6d04c8ee53637c9577ddc26b68c4d5444ba87c77cc902dcdb48f668 Order27.Walk15 <- Order27.FourWalk
+e624594024f84325f7def79b43c92595e436ebcd59f2008dec151e433e16879a Order27.Walk16 <- Order27.FourWalk
+b0db4e677b4648a884e0152849f02f146d8937aed5837c54295ad6b217978e1f Order27.Walk17 <- Order27.FourWalk
+c6670478d01cec606eca68b669d7ab8a99d31ff4d59de85dbd0ceb1ba5fd460c Order27.Walk18 <- Order27.FourWalk
+29ed72d9e4c0697d57d83c85498d6f77583a735c5b28a38d370c71d102913131 Order27.Walk19 <- Order27.FourWalk
+fafe5b35fa6c54a4e509859ad262fa0e05ed92822772aaec2008ac2b1ae09966 Order27.Walk20 <- Order27.FourWalk
+fae64ccb21cea9774ca18ec215ab6f403ea735e157d86e9f2c818defb9d0e473 Order27.Walk21 <- Order27.FourWalk
+db7d7eb8ba9cc9c22f3d98237441a84090d59d5d6b8c19aefd14f84e73bafd6e Order27.Walk22 <- Order27.FourWalk
+9aee28d38dcdee15f7a9a33254abc5892499636ac6ec82ccb7d820412ef3a0fe Order27.Walk23 <- Order27.FourWalk
+c967b2abb619a580c9dfa81060b7864a927a81249f69239d8abccfb3c10306df Order27.Walk24 <- Order27.FourWalk
+e2e58e5cd543dbbb7cecb779d85417c28c6df4d239df4098f7800a71aa0d6abb Order27.Walk25 <- Order27.FourWalk
+9056ac393e05e8c1322addd9200f85698a1e3b49349e075612b29f6cd6e540c7 Order27.Walk26 <- Order27.FourWalk
+df84d5bf1227c1c8947c1456c7656e0a88f87c9ab7aa6f0b3de7fe02a3a97feb Order27.Walk27 <- Order27.FourWalk
+5a37d375de88b16fcc8601c4b97e20d5e73c9429465f4012e8da056e71c3fcaa Order27.Walk28 <- Order27.FourWalk
+0e9b0258f310098fa419ada68486203795fcaacf3cf3d612841dd3fe9b2bb314 Order27.Walk29 <- Order27.FourWalk
+04b80973f1886e6a94de454581924acd76dbb0c4bc1eabeda390176742d1aad3 Order27.Walk30 <- Order27.FourWalk
+459aca38f2b8fa77510ab4509e73faa8dc7101e229bde6118d770c237ede7897 Order27.CheckedWalk <- Order27.Walk00 Order27.Walk01 Order27.Walk02 Order27.Walk03 Order27.Walk04 Order27.Walk05 Order27.Walk06 Order27.Walk07 Order27.Walk08 Order27.Walk09 Order27.Walk10 Order27.Walk11 Order27.Walk12 Order27.Walk13 Order27.Walk14 Order27.Walk15 Order27.Walk16 Order27.Walk17 Order27.Walk18 Order27.Walk19 Order27.Walk20 Order27.Walk21 Order27.Walk22 Order27.Walk23 Order27.Walk24 Order27.Walk25 Order27.Walk26 Order27.Walk27 Order27.Walk28 Order27.Walk29 Order27.Walk30
+4fe09a8cbf5007c5e94b21c22cc8274149685e7494f0605cf645b7f8a93740fc Order27.Clone <- Order27.Orbit Order27.Stability
+5e07793dbb8fb3d5456ca5ad8815d1fd6b6b07abed17056ecba0113634266028 Order27.Compatible <- Order27.Column Order27.Clusters
+b08c62de1a0653e3c528d909f50ab80c6bf9f2d4ebb985c952113de3b3b7a624 Order27.PackedEnergy <- Order27.Column
+a73e505ea8d890ee56054a11160d532fa1c129d373be8fc57c9eb5b8aacbf320 Order27.ExtensionDet <- Order27.PackedEnergy
+cda28bea11c4ff63ad02793447d4086d6496388d01770ea881b22634345ee88a Order27.MeanForm <- Order27.ExtensionDet Order27.Gains
+ba51553ba81606d6ec099142c51c111c0fcc90e12ec68e258f5e5fbb05cb1849 Order27.Pure <- Order27.MeanForm
+dd55abcbfe305f2122d35ea666155367174725afe6f29f88d232c3b265d7c5aa Order27.Tangent <- Order27.Pure
+87569277effbd38a811664bb2b7b4816bee8b510a6f39596b3bf033a42c4b1e3 Order27.Threshold <- Order27.Pure
+5590ea4b2b27ac200219159636f6be5e0977c5754f0ff072cb39cd7afd9dea10 Order27.Values <- Order27.Tangent Order27.Threshold
+942a1de1f0a7c99979f2b5ef11a67591ddd6b3058750510aa2c6825ba4b30cd6 Order27.ThresholdCheck <- Order27.Threshold
+ab6ded5c7e8e8abef67ff6b26933295c065004bb9a782aca7da4958b4234415b Order27.Projection <- Order27.Values Order27.ThresholdCheck
+c309b525b6c2bf4cefebd999c226f29a588ba3b300f394cc9e0b86fb2f6fb44e Order27.Coupling <- Order27.Projection
+43931525a43a1a224b2a10272c74894d043aef6945ef17b69c346c67c7608c25 Order27.SortProfiles <- Order27.PermuteBlocks
+4cd3952b5c78e04cb1535d29f852a59f9c3f40e58bd17f3382e73ae4c687b983 Order27.FourEnergy <- Order27.Boxes Order27.PackedEnergy
+e4befa617a16cd32a332da86e23ad65b76eb08addf0ce8322023fa6c2809b5d9 Order27.FourFormula <- Order27.ExtensionDet Order27.FourEnergy Order27.FourWalk
+14128a32b10021b0bcd0083539488649c9e8369be70ef034d08afb2f9cf31c46 Order27.ExtensionScan <- Order27.ExtensionData
+d340e026e6c830d7d759cbdc859e8d3a63a051bd7b01554ad33c9a61d1ff8494 Order27.ExtensionCensus <- Order27.ExtensionScan
+6368e6acda19d6cd7b18cd69b851ddd68c5259927c40a08fe444969a4a204ece Order27.Punctured <- Order27.ExtensionCensus Order27.ExtensionDet Order27.Compatible Order27.Orbit
+c3d38b4c18b53be18454dbf7aec6c04e9757e3344df94ef25fd54b9fdabd9a58 Order27.Repair <- Order27.Clone
+b2a88d1175490cae203a166e9864dc947a35392839c2bea340686a326403aa92 Order27.Sharp <- Order27.Punctured Order27.Repair Order27.ClusteredOptimum
+221be4ca56e7c8e4ba407921678a83e1fd362aa7c34f056986f45bfa1141c345 Order27.DeletionCore <- Order27.SortProfiles Order27.FourFormula Order27.Bindings Order27.Sharp Archive27.ClusterBridge
+7bdfc901c4bb704261e712445b6ba935c66e4cb350a4f0962fba8c05760232eb Order27.Deletion <- Order27.DeletionCore Order27.AllCertified Order27.CheckedWalk
+da2907533566904ce2f0e7e62edc11694ffc13615916f3f66a06b48350c34314 Order27.Fischer <- Order27.Stability
+1c5f15fa334c3c86eeb88575c47f6cc0d4d252eb0f3899dad45053f390dfb8a9 Order27.SingleTests <- Order27.Coupling
+f251937b1f9b805af40713a3c4427e8f3fc9ad17cb95582b149309eb3d1edc0a Order27.Disjoint <- Order27.Fischer Order27.SingleTests
+54fd5ea308adecc07ccee8914643b1f71c3b4d307c94993cd19fe4745b549748 Order27.DuoTest <- Order27.FourProof Order27.Threshold
+2d6f9e34d45d3fe5c1343f05cd7ce540f08ef33b176dceffb4b2b71ac7f81f28 Order27.DuoSurvey <- Order27.DuoTest Order27.Values
+5b248fc01cc2cf3703f3c8d391d09f366cbcf0b1c182a262eb0d6558b7d55ffd Order27.DuoCode <- Order27.DuoSurvey Order27.PermuteBlocks
+a0ad46b8c36132ba3db920b5a15caa3ee17878c05d7f7e9eeb3f2ba1959f72c9 Order27.DuoDepth <- Order27.DuoCode Order27.DeletionCore
+bb194d3660fe39df838f92bd0c746dbf8fefe106e4059981681c833a299de942 Order27.DuoEnergy <- Order27.DuoCode Order27.FourEnergy
+3a3101559c80e67e4de09d62cd2b1a68e4e1a301e18cbb4093ff7e5a77299888 Order27.DuoSize <- Order27.DuoEnergy
+8ff9b7b4c319dd52ea723196cd5627e264befa7b20854d239e17b1998555125c Order27.DuoTable <- Order27.DuoSurvey
+c38f11f8ba1726a4f1cc9028a1058fef81142e7a10f51f62bd78c31be497430b Order27.DuoBinding <- Order27.DuoDepth Order27.DuoSize Order27.DuoTable
+4a9c415479fa67276b4e7a23a3802a9476f4782eb632ac49edc510895fe346cc Order27.DuoPart00 <- Order27.DuoTable
+af0d9ac93e8cc46f03749a999472849e01d377be802e7dfc3f91018c887c8b2f Order27.DuoPart01 <- Order27.DuoTable
+d44db2731703a9923b12533c2a2be3a2f503261e66ac7d270b082ae491513bcc Order27.DuoPart02 <- Order27.DuoTable
+61b4e5645950b4dede9b21eb9c459219664845852ed45e63f1d327338d8f9822 Order27.DuoPart03 <- Order27.DuoTable
+83ee13629456e9d96fb43a01da2ef6c7efd3517747b528da4e6fc094d4a20f5a Order27.DuoPart04 <- Order27.DuoTable
+f2181bef0ba283652ce9f419ca29a9b0d6306f8cc402112c2438b08cf8b54879 Order27.DuoPart05 <- Order27.DuoTable
+f34bc2f94beab48d0b097c1fb51062756433973647b679d381711aecfedb05cf Order27.DuoPart06 <- Order27.DuoTable
+7923de82566e394e3950bdfe1954b73c354ea94d7756c423f02cd9f129062219 Order27.DuoPart07 <- Order27.DuoTable
+82aa7ba4037ee1fa6e1105962122530ffec44184cac73adb918d26acbd0d154c Order27.DuoPart08 <- Order27.DuoTable
+eab57956803cc0da45ac0adf227cbd9e4948a12d78286a2b450321fa9906c160 Order27.DuoPart09 <- Order27.DuoTable
+648ca1744d69eb043993a912380c790a1b68cbf885522ce140b8346d1ec326e3 Order27.DuoChecked <- Order27.DuoPart00 Order27.DuoPart01 Order27.DuoPart02 Order27.DuoPart03 Order27.DuoPart04 Order27.DuoPart05 Order27.DuoPart06 Order27.DuoPart07 Order27.DuoPart08 Order27.DuoPart09
+7d9a3315012df032f327366cbe274a18b3dddea283f78a729edfc315903f56aa Order27.DuoColors <- Order27.DuoTable Order27.DuoBinding
+c71acd5d8887ec3be4cd74a129d9a9ce3dcac8f65b9d1ab0a033d6be6305bd81 Order27.DuoGate <- Order27.DuoEnergy
+f050b7bcb0737657dcc1147eb29f7b029999845cd3cfa648e7068ab2b36f5c85 Order27.DuoWitness <- Order27.DuoBinding
+1cf834a43b2919313184f36cd267b973cafcc34b73237bb164d781cbda109910 Order27.DuoTransfer <- Order27.DuoBinding Order27.DuoGate Order27.DuoChecked
+67bc69c3badd8c9290ad5a4a61bb8b509240b0f76478f1ec16997a594ee3a2de Order27.DuoGlobal <- Order27.DuoWitness Order27.DuoColors Order27.DuoTransfer
+2b06cf9b803e8ca67b21e3b1967ce302e767122feb7833beaafd0d8bc03de18f Order27.DuoUpper <- Order27.DuoGlobal Order27.CheckedWalk
+1517d5862afd23c69ee98a099aa6a40fd4337a19247952720c5c67404395cc67 Order27.FixedCorners <- Order27.Repair Order27.MeanForm
+835c0d1a4665c7132f90c97e044d054af03298673e11dddf7f89384df3e328b2 Order27.Frontier <- Order27.Repair
+6c1cb968114a6e44559b25361053e2f1f1adf952aefb76d169d481acf39d9ce4 Order27.LocalChar <- Order27.ThreeNat
+5ebea15ed4319e467215f1f6ea1d8359d4211fc65348f237e739a6b55278d9bc Order27.LocalNat <- Order27.LocalChar
+74ee13b05945bf9103d3581133d26bb80ed6b36aae6c109b9074e5c191ca942a Order27.LocalRat <- Order27.LocalNat Order27.ThreeRat
+9d97799d9461c853b78d9f6b4bbf251e5b21ff6179cdc9763be4c40c1764a9cd Order27.LocalForms <- Order27.LocalRat Order27.Invariant
+fa075d01c474c401f8e7d5a28279c39ed19263545a2bcf75d28e803274d2a02a Order27.LocalCertificate <- Order27.LocalForms Order27.Congruence
+b2a9d38c998aa7c0805aeddf3c9d346120f8c1aaccd4ea9cf8cb05552cee98fb Order27.LocalBlock <- Order27.LocalCertificate Order27.BlockInvariant
+6e61d4d9be2ba87fb5ab925bb0f600d59dbd7e5fadb3581246f8672400460677 Order27.LocalSquares <- Order27.BalanceFinal
+88fd325ccab557883a2fa29cf6909e51dad8bae038d1c1e9b2809d67b718ddd1 Order27.LocalStrict <- Order27.LocalSquares Order27.LocalBlock
+b26c063b95d361f923bd267152fb7486cfb9eb57139f11f88163b37046bd1a98 Order27.SharedBound <- Order27.Values Order27.ThresholdCheck
+19875bd587aaa640704ccc25db9b8dcc840bed30a3995953dfa53a903871c250 Order27.Shared <- Order27.SharedBound Order27.Stability
+1e99ad88dc2e0dddc14b36e346539043ffb688f7cd1b1852b44a96214f510b99 Order27.OneException <- Order27.FixedCorners Order27.Disjoint Order27.Shared Order27.Exceptions
+1c00cb708486a76a38ba69bc103c480d1095ca4a1f98c86986198b957da5a2e1 Order27.TriTest <- Order27.DuoTest
+0f5dc5821709ce342edab7d0729bfc76f7dbfcc3a3d379a9fdebe9549017d52a Order27.PairTest <- Order27.TriTest
+86d373d84f71e347994b26fff3b32b817b2153cf4871ad8f96a00fdee63a5563 Order27.PairBindings <- Order27.PairTest Order27.DuoSize Order27.DuoCode Order27.Bindings Archive27.Matrix
+3145a75d90ea4164ac37be423c0720e34e30c8a45364752342e7f3410990946e Order27.PairTable <- Order27.PairTest
+1b7fc7655b87da70bbc122b577c2847c78a7e9d048780845b671724f3f98d0be Order27.PairBind00 <- Order27.PairBindings Order27.PairTable
+ded18b9b27b785be549b6ef3825dba15f498c2ff5137d666b6c76fd2b39ce4ac Order27.PairBind01 <- Order27.PairBindings Order27.PairTable
+a79df8787a76c73bc269766385f9838195dd2eda149f8075266f83fb39a61c52 Order27.PairBind02 <- Order27.PairBindings Order27.PairTable
+e98ede0ac7f3364101430358fdc0bacd30b82f69056ee43355f03da0045872bf Order27.PairBind03 <- Order27.PairBindings Order27.PairTable
+277e2946418113a4e28862f86209d00f9b4ff7de14f5c4af5e1986bef3ac9d81 Order27.PairSearch <- Order27.PairTest
+0eb043bf97c491238270e2dfa3cdea08148cc64725dc32c98ba91e78925800fe Order27.PairPart00 <- Order27.PairTable
+7588ab1b415ac962e74246003420798d3edbf82d4accfe04be1009725ea028fc Order27.PairPart01 <- Order27.PairTable
+8b89fb2ac5bc97c2ea13f4f265ec64afb6c3521e896a5bbc5dbc817e807cf5d0 Order27.PairPart02 <- Order27.PairTable
+ee723b0af1afb1287064c8a27d73456e502cbc4f997dd5fc2baadd260c753931 Order27.PairPart03 <- Order27.PairTable
+e0f968a3957075c8dbf9356d92146e864dbf36aa0aff08b393a2c3b493304dbb Order27.PairPart04 <- Order27.PairTable
+05440d15091ec701613280267ca27518844e980197a97423ff99b778533f0da9 Order27.PairPart05 <- Order27.PairTable
+b55ab95bab5843c290399bd163759ab4217e87851db86cf643a6c603d0310493 Order27.PairPart06 <- Order27.PairTable
+4916ae90afee0db159d75d332f64486e1209b2364164d35d5fb07692b59a342f Order27.PairPart07 <- Order27.PairTable
+2a6cfbb11958c517fd5f77c9435131652149bf8fe7cc6cc300ac7105d3b88373 Order27.PairPart08 <- Order27.PairTable
+534e9e798305ce7e7383cc8157d3915fea012575096bf95ce68a66bcc35dd8f1 Order27.PairPart09 <- Order27.PairTable
+f46c1fdbbead98e86ea36387e7141f86b3a5c8ee6a5a7a14ea8870ff9ef620ef Order27.PairPart10 <- Order27.PairTable
+f3c3790d72dec91ed59b1a891cfe2204c72ef243852c4656dd4a060368f4457e Order27.PairChecked <- Order27.PairSearch Order27.PairPart00 Order27.PairPart01 Order27.PairPart02 Order27.PairPart03 Order27.PairPart04 Order27.PairPart05 Order27.PairPart06 Order27.PairPart07 Order27.PairPart08 Order27.PairPart09 Order27.PairPart10
+9e130273157c9d3b7e37ede18e414d43e9a7dbc40bcdb0044aa73020adf068d0 Order27.PairExcluded <- Order27.PairBind00 Order27.PairBind01 Order27.PairBind02 Order27.PairBind03
+a0a920f4cba960e122142afa8e2e943470dcc45ebab455d4e02079c7f1f5ee94 Order27.TriSchur <- Order27.TriTest Order27.Values
+3aad885465b7678446f50e8372d2cde8892cdd528dbd7239626c6e3a4ee53304 Order27.TriColumns <- Order27.TriTest Order27.DuoGate Order27.DuoSize
+238d7f440e76710743a96d5b806d33eef1ebbccbf4226dc8e9cff3d9d823ae36 Order27.TriOrder <- Order27.TriTest
+9c153b9d7f7dd55201164bcac179487fe4ced51270ad8f1105831298c9c8a1bc Order27.TriSearch <- Order27.TriOrder Order27.DuoSurvey
+ef89ae73843f2428ce97e52d6856ef07ad0a811aa865630c68476a29d31d912a Order27.TriLinks <- Order27.TriSchur Order27.TriColumns Order27.TriSearch
+ddc1e61a69b0b82b87c2e4d6c8db0ecbf51e30bf6a3013cb98a59ac2ac8ad06f Order27.PairPool <- Order27.PairSearch Order27.TriLinks
+dbbe4264060db8e84a500e304bec7c6e2d9924b52f76f68011e139efd79fd68a Order27.PairTransfer <- Order27.PairPool Order27.PairBindings Order27.DuoTransfer
+99ef1b4794aaef88e2d7da5198ac49f5d393b54264d6ffa9a2d7388b7db62237 Order27.TriTable <- Order27.TriTest
+739d91c5cdb3b13d71986b930cd915ce7beeef5812fb70f0e2778ae95305e822 Order27.TriPart00 <- Order27.TriTable
+f06d8cd7970bb2cdedebe97f3fafe1547998e403bf65153a335023ab6693da03 Order27.TriPart01 <- Order27.TriTable
+ade5dc705074147ef5e56c2b8ee21ef8f6bd8e2987b47ab687e0914060991e4b Order27.TriPart02 <- Order27.TriTable
+157379fac188ddf6e9a6245782a2a58ebcbed94b82cf76489750a3224ff5bbc9 Order27.TriPart03 <- Order27.TriTable
+05e317feedbd6cc8a09fda9e74c372c5e1cc1dba277d1547cb35113519bd8276 Order27.TriPart04 <- Order27.TriTable
+5c3cb9f16c08cd8dfc9cd3da6b0f556c44f63165caba83d9fd5608ff96182bc7 Order27.TriPart05 <- Order27.TriTable
+3f6e1997d8555e8fa514f444fbeedce441a77eeed97fe7ada48198a907b977d0 Order27.TriPart06 <- Order27.TriTable
+d257afb0ed7c3a318c343193ffbfd2871db9cedfe36a34fe53ceabab63da057e Order27.TriPart07 <- Order27.TriTable
+4379bebe225bb80ee9dd33e4a2f295d02947f649383bedf4c194b26cc1831d7f Order27.TriPart08 <- Order27.TriTable
+cbe174787355c04715571ff35a666f0597f2a5ca0046d4c244e9d7a4a397ba4e Order27.TriColor00 <- Order27.TriTable Order27.DuoBinding
+8086b16f40faf6c1bb21212fd786a3859042bc6aa498c7e275b8a03e2493bd83 Order27.TriPool <- Order27.TriColumns Order27.TriOrder
+f94ef96ba622b81191b297f1c4efc24264a7510a1f19e5c895a00dee62a5e1af Order27.TriJoint <- Order27.Repair Order27.TriLinks Order27.TriPool
+0ae3a4bfb2ec59210d9fed948de5bcd37feee5a82bd3938197b659f6bb6220dc Order27.TriDepth <- Order27.FixedCorners Order27.DuoDepth
+7f387270bfca94b42b9015ffd22d3308cd81b01b2f3033287bfdf28e4480a12c Order27.TriCanon <- Order27.TriDepth Order27.TriSchur Order27.TriColumns
+e6c56bbbce5201d61a5bab42e5fedee16c9e5d25f8a1a902c7df588698cdefc4 Order27.TriProjection <- Order27.TriJoint Order27.TriCanon Order27.DuoBinding
+d57c80af9d3a965e429e33e986e12dde4b6812155a26c656dc358cadb9c82141 Order27.TriSparse <- Order27.Orbit
+046e43c2ab11964bc0e1ef0087d514bef65877c1c72c63785e70a6a7d6db138f Order27.TriUnique <- Order27.TriJoint Order27.TriSparse
+939b35fd25331eb14730be22edd38d45d1d4ee3dcc27a3d34d99f97c4b547385 Order27.TriWitness <- Order27.TriUnique
+3135ef388b4a5cc20ee7eb88113b22934a6d6558f701398af3d88a81a935cb98 Order27.TriObstruction <- Order27.TriUnique Order27.DuoDepth
+bf71f056a6b752e592346c9a75325ac346cb6f7b04fafa597278167efaf5ad92 Order27.Single <- Order27.OneException
+07eeb817f35b406ca1bfa0d5dc76906b832859869176d17d9472bc840802aef8 Order27.SmoothCompare <- Order27.BalanceFinal
+64645defde5699bbc5945583b6bf8dfff777e28c37685c9d23feb0c53b4840b6 Order27.SmoothValue <- Order27.SmoothCompare
+f5a7a7fa7c05bf00e32be5178f1080c3d65ce13c803f3d2d4fb73cb805ec01cd Order27.SmoothCohn <- Order27.SmoothValue Order27.LocalStrict
+614569f4ed5d2dea29b3b9c8d4cb1deb2065c9ebade5dead87e2f1e0bf67f4a0 Order27.Witnesses <- Order27.Single
+c17dc6d20839df24cc923993e7e6eaefd3bb5a88e4bdebd792c7b57aed06d8f2 Order27.Residual <- Order27.TriSearch Order27.TriPart00 Order27.TriPart01 Order27.TriPart02 Order27.TriPart03 Order27.TriPart04 Order27.TriPart05 Order27.TriPart06 Order27.TriPart07 Order27.TriPart08 Order27.TriColor00 Order27.TriProjection Order27.TriWitness Order27.TriObstruction Order27.PairTransfer Order27.PairChecked Order27.PairExcluded Order27.Deletion Order27.Single Archive27.Main Order27.DuoUpper Order27.SmoothCohn Order27.Witnesses
+54cbedff8087d7ad688ead2d8d7c2cf9416d5c02c89d2057e4c0bb754d4bd441 Panel26.Hull.Attain <- Order29.Panel.Bound
+140a91b38dd79b9fd1c23606366eb2069a5e52ab636e84f47caf0e979aaf1f56 Panel26.Hull.Discrete <- Panel26.Constant
+a5aacefd95dce8724f429c1d863d63ced12de245ff705bacd9e982447da144bc Panel26.Hull.Cap <- Panel26.Hull.Discrete
+5889e96b0889451235f18a1b138950861008aa51b1310347b6d5b8549d552aac Panel26.Hull.Sharp <- Panel26.Hull.Attain Panel26.Hull.Cap Panel26.Hull.Bound Panel26.Projection

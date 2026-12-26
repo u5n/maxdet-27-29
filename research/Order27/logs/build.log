@@ -1,0 +1,2551 @@
+Compilation logs verified for 219 modules as of 2026-12-26T00:21:22+00:00.
+Completed independent kernel replay groups cover 219 of the compiled modules.
+Missing strict build logs among current source files: none
+Compiled modules outside fully replayed groups: none
+
+Lean 4.36.0, -j1 -DwarningAsError=true, per-job memory limits varied.
+Each listed object was at least as recent as its source.
+
+module Order27.AllCertified
+source_SHA256=65f0bf064c8b88cb0900a48f16c89b46385e57ff1d8a0757873165861ff0a86b
+object_SHA256=4c997c2237fdb3a363da65fe54ffb2a9570190cb33a815d49387d9c22a75d35f
+object_mtime=2026-12-25T21:08:15+00:00
+2026-12-25T21:07:20Z
+
+real	0m54.700s
+user	0m4.857s
+sys	0m7.574s
+
+module Order27.BalanceCert
+source_SHA256=2ee5d075da374f7308ce44288f2844a87f8202ebab3c9fc594cf4c6f34a4140b
+object_SHA256=8465e8989780e2aa14ffc1092d34042bd06d3fd3cd2dd3ba84aa319939f7316f
+object_mtime=2026-12-25T20:37:52+00:00
+2026-12-25T20:37:38Z
+
+real	0m14.340s
+user	0m3.468s
+sys	0m2.221s
+
+module Order27.BalanceFinal
+source_SHA256=46b03fc55ee795123127009253d4c5a5e78bcd0cc213241d162a566c1fcb4089
+object_SHA256=ae3fd03ad7f77ae21e137e470cd264ba75af649a5be90aa943803d9da915426c
+object_mtime=2026-12-25T20:38:43+00:00
+2026-12-25T20:38:39Z
+
+real	0m4.192s
+user	0m2.498s
+sys	0m0.590s
+
+module Order27.BalanceFinite
+source_SHA256=a1f6a7ae49041f476e65ff320a7b196e8eb06d7eda9acce6b9f11ee0fe5ae1e4
+object_SHA256=430bf58727d76b3259baa487905c16faf1cca9e310c62207b8530c449fd649e7
+object_mtime=2026-12-25T20:37:57+00:00
+2026-12-25T20:37:52Z
+
+real	0m4.863s
+user	0m2.818s
+sys	0m0.834s
+
+module Order27.BalanceMaximum
+source_SHA256=f13146cbb06b9d9212d71fc71fe0806defb53ed547d704e74ed4316ce475bcf2
+object_SHA256=46fe515099862824e823ed6d10d56cf65cfbd420846ca85e1d2ff6128c31a5d2
+object_mtime=2026-12-25T20:36:52+00:00
+2026-12-25T20:36:48Z
+
+real	0m4.218s
+user	0m2.337s
+sys	0m0.769s
+
+module Order27.BalanceOrder
+source_SHA256=7f5f75192a59258a458c4a64bf13fb1b8952a6580339d8857610fa46d5e2a1d3
+object_SHA256=6525d678f4c1549d171b4046b17c45b6517b307ced3f3e5acd6c64b48d167767
+object_mtime=2026-12-25T20:33:30+00:00
+2026-12-25T20:33:22Z
+
+real	0m7.728s
+user	0m2.777s
+sys	0m1.440s
+
+module Order27.BalancePair
+source_SHA256=a5cf41421d69d2a013b045bb06506fcbd227d0c2c4237452c61305f59f891574
+object_SHA256=47d783dedfbadac2f6d9e2b66f8956d2b066e1e4cd77742a2e174fafbc1962a6
+object_mtime=2026-12-25T20:31:48+00:00
+2026-12-25T20:31:41Z
+
+real	0m7.998s
+user	0m2.747s
+sys	0m0.708s
+
+module Order27.BalancePeriod
+source_SHA256=2627d86ef30c748d509763677d37d14971c91388193b0dd3f2190524e91db3a8
+object_SHA256=64bb167e75a757a6a4666574b86c253aacbd521260dd7c71dd9cf25b71311e2a
+object_mtime=2026-12-25T20:38:18+00:00
+2026-12-25T20:37:57Z
+
+real	0m21.037s
+user	0m14.263s
+sys	0m4.322s
+
+module Order27.BalancePoly
+source_SHA256=52d1c94da6e1cc4a52fcba1d1086366ccf0edc22a192969819f1d63633c84487
+object_SHA256=fda8370a91dff02b1739e1507889384ce0eccb7e0d7b7bb25b61622301047bd6
+object_mtime=2026-12-25T20:36:56+00:00
+2026-12-25T20:36:52Z
+
+real	0m4.200s
+user	0m2.763s
+sys	0m0.854s
+
+module Order27.BalanceRigid
+source_SHA256=404ae70e216c8a806d8c6de16347195f80200a651b3f1f75c809a81410f5f80c
+object_SHA256=a38f2bc47e78c2cd1af86dd9512c9129cce6f5647cf5abdf452d3c024da0d2ba
+object_mtime=2026-12-25T20:33:04+00:00
+2026-12-25T20:32:42Z
+
+real	0m21.480s
+user	0m3.367s
+sys	0m3.052s
+
+module Order27.BalanceSeven
+source_SHA256=492b30a0be27d96f518d0da6120681ed29c169defc69594c210caf3477fec423
+object_SHA256=223ef550c469ec03cfd63bd6f0f95770e816472b2fd54c0207c9cc2d8bb6f1da
+object_mtime=2026-12-25T20:33:40+00:00
+2026-12-25T20:33:30Z
+
+real	0m10.459s
+user	0m2.830s
+sys	0m1.637s
+
+module Order27.BalanceShape
+source_SHA256=85f7d2c299aa4488db03f7d70b4a7faf9fa241749b6e65ef1a290ce843a19511
+object_SHA256=ea41e6b5523685205b33cca37ae98cbb68f4ec57bc6b73c2a24515b79710f03b
+object_mtime=2026-12-25T20:37:18+00:00
+2026-12-25T20:37:14Z
+
+real	0m4.483s
+user	0m2.531s
+sys	0m0.792s
+
+module Order27.BalanceWeight
+source_SHA256=b61a1debe14ea4fe49c96160bd13fc88d5d6ab66f45878601791aa86118397bb
+object_SHA256=151562de79d66c59c43e966ff83000548b666553895947c9a1baf31d25901111
+object_mtime=2026-12-25T20:31:40+00:00
+2026-12-25T20:31:30Z
+
+real	0m10.154s
+user	0m3.356s
+sys	0m0.761s
+
+module Order27.BalanceWinners
+source_SHA256=5bfc85307d6de2a820c7ea87be1a8d8b0051c64904ab1ffaa6580c5d9dea8bf4
+object_SHA256=2c9d05d37e3c709836ac11f15b033b268c8439311363ed1d319f65425beb60fc
+object_mtime=2026-12-25T20:38:24+00:00
+2026-12-25T20:38:18Z
+
+real	0m6.239s
+user	0m2.262s
+sys	0m0.975s
+
+module Order27.Bind00
+source_SHA256=e565edbc7e68b91ab09456518bcec70511f6045a90f0b10711e13f9759fbe344
+object_SHA256=da9804a8362ed4f7675a038992562b29a48fab3c1d37edcd1f83b590645275ef
+object_mtime=2026-12-25T19:12:18+00:00
+2026-12-25T19:11:41Z
+
+real	0m37.989s
+user	0m19.157s
+sys	0m1.224s
+
+module Order27.Bind01
+source_SHA256=211b92bf0713ad189473d60352eb79219bda9963edce4dddeab182b7cdc4c9df
+object_SHA256=091d73dbad7363e41c0044c52065b0b5711d1ae0236c7eebec422b9350eb4957
+object_mtime=2026-12-25T20:22:10+00:00
+2026-12-25T20:21:41Z
+
+real	0m28.724s
+user	0m22.437s
+sys	0m1.885s
+
+module Order27.Bind02
+source_SHA256=d8b4321b1987e377623b2ac0d97e28e57292a1eba9a260d4f9e5d8ae53a44ea3
+object_SHA256=0d0f75e0068ec8bf691dd909cbdb083fa18f5700ee8ad1013f31be590fc5fa4c
+object_mtime=2026-12-25T20:43:47+00:00
+2026-12-25T20:41:58Z
+
+real	1m49.084s
+user	0m26.762s
+sys	0m13.935s
+
+module Order27.Bind03
+source_SHA256=a65184566b1609559b6f03fc715829e4bb6210bf37f4d84988f38f75b0ea7fa0
+object_SHA256=117ad4d2dd119b375172a98f477e5a95875442c34cc42919360ec925b4cfdb39
+object_mtime=2026-12-25T19:42:18+00:00
+2026-12-25T19:41:55Z
+
+real	0m23.070s
+user	0m19.094s
+sys	0m0.878s
+
+module Order27.Bind04
+source_SHA256=3ac605e66aa5a509b7148a7badf7aad1fd7819e7ace8ce986be3d669a832e5a8
+object_SHA256=9eff28a9190dc80b53a736ef46f06922d3887c7e2ac3284ae2e37f4d8b715450
+object_mtime=2026-12-25T20:47:14+00:00
+2026-12-25T20:46:24Z
+
+real	0m49.899s
+user	0m25.001s
+sys	0m4.027s
+
+module Order27.Bind05
+source_SHA256=b306a35da0ca0bbf099e3c08ea78d3e4f346a0b4f8e18cb2c1afe9230e9cd9f3
+object_SHA256=419b52e86bc4a9d674966df1f8e20d6d78d546d2b87df415c0ee29bd8c817289
+object_mtime=2026-12-25T21:01:09+00:00
+2026-12-25T21:00:20Z
+
+real	0m49.177s
+user	0m27.483s
+sys	0m4.055s
+
+module Order27.Bind06
+source_SHA256=a5e21a7760e54e5a1311b08a4fbc9d506c6c3269e4667d079eefe05dfa74c5bd
+object_SHA256=6d82bee1449af367700de57080207f90f1eccfb2969159e75e630996a5d11134
+object_mtime=2026-12-25T20:22:45+00:00
+2026-12-25T20:22:10Z
+
+real	0m35.094s
+user	0m21.531s
+sys	0m3.120s
+
+module Order27.Bind07
+source_SHA256=a62be506d66d1ae4d6a257fc735125b852dc50f9817e939ab7f4e7b7c0bf9f54
+object_SHA256=9868595e6d35b081d44ec51581762c8c0dd7b30df2e66887f9421e3d96c3bd0e
+object_mtime=2026-12-25T20:23:19+00:00
+2026-12-25T20:22:45Z
+
+real	0m34.307s
+user	0m23.816s
+sys	0m1.963s
+
+module Order27.Bind08
+source_SHA256=a356c1a6076c6176a11038d7f55a893a6e675aa34bc84dd515572c5ced16fa7c
+object_SHA256=2c1e8f489d3822ec9068a1c30e77c4b6716f9941c9b0434a9bfaece46c95d427
+object_mtime=2026-12-25T20:40:02+00:00
+2026-12-25T20:39:35Z
+
+real	0m27.720s
+user	0m21.429s
+sys	0m1.730s
+
+module Order27.Bind09
+source_SHA256=36f4ab7597a21257da193cc2eed55ebc6134441bb46e02e2f083d74be6e52a7b
+object_SHA256=cf0df5b17a06d96a40da60a4f257eb1f62b32fd32e2397901514ef7572075e94
+object_mtime=2026-12-25T20:49:00+00:00
+2026-12-25T20:48:28Z
+
+real	0m32.056s
+user	0m23.784s
+sys	0m1.974s
+
+module Order27.Bind10
+source_SHA256=b60cb6d5f7504f609db8b9ff4835f82f493b730ad9609460ecd5e55560d7890e
+object_SHA256=fcc0abcacd3535e8cf58d84ac3469df968042e68c61e6872fb294b00ca35346d
+object_mtime=2026-12-25T20:50:20+00:00
+2026-12-25T20:49:22Z
+
+real	0m58.255s
+user	0m21.739s
+sys	0m8.353s
+
+module Order27.Bind11
+source_SHA256=03c4d58a3225904d986d4130cca415076c086a8781416d8cea4f6339fb231fbb
+object_SHA256=78b8413e78a4118e8ae11dde1c9ff490428429c3736c6e1c7bfb5d7fe3871603
+object_mtime=2026-12-25T20:31:30+00:00
+2026-12-25T20:30:42Z
+
+real	0m48.561s
+user	0m24.545s
+sys	0m1.982s
+
+module Order27.Bind12
+source_SHA256=66d6db9059cd8abcdd55a9a37fd18313bca7f9d76cdc9bb0f129b1342a2f8b99
+object_SHA256=f6734d959be741a37ed6363b3fcf490a7ef10a4e6c9a5b9587b545a62f9b45ac
+object_mtime=2026-12-25T20:25:05+00:00
+2026-12-25T20:23:19Z
+
+real	1m45.480s
+user	0m23.897s
+sys	0m16.232s
+
+module Order27.Bind13
+source_SHA256=151e03baa34794dbf912a0752cf8598756e04f1e4a9ca23082991fcbe56a0269
+object_SHA256=9771dba13802e93a14dc452a1f795854dfd840f3295807302f3ff95d2745e36e
+object_mtime=2026-12-25T20:52:32+00:00
+2026-12-25T20:50:59Z
+
+real	1m33.411s
+user	0m25.610s
+sys	0m12.243s
+
+module Order27.Bind14
+source_SHA256=cee10e804976ef763b32de4939628a9119e57eeb7d4ecd463178b7815ac4e73a
+object_SHA256=755ef9d7beab0b3d46f513fa8b95efd684e24772453c3e9b48cf4d9d305e0831
+object_mtime=2026-12-25T20:54:15+00:00
+2026-12-25T20:52:32Z
+
+real	1m43.573s
+user	0m26.718s
+sys	0m10.216s
+
+module Order27.Bind15
+source_SHA256=3f53ca63c69d4903f69aca6179b79a7342023e3e6d1da8f9c4397709665b93d8
+object_SHA256=574da1670b96d628fd54cd4ce3b50ef4d7117da8fd01c77fcfd39da938256f23
+object_mtime=2026-12-25T20:58:15+00:00
+2026-12-25T20:56:20Z
+
+real	1m55.627s
+user	0m32.615s
+sys	0m15.034s
+
+module Order27.Bind16
+source_SHA256=f9628c2170bc852f708213e77448c641a7322e50cf2e86cd46dddf1aff98ec02
+object_SHA256=d4b521e8a7cdf2d348b5a0d98ba03f14b3977aeef9e7867094a5f3cf70d01408
+object_mtime=2026-12-25T21:07:20+00:00
+2026-12-25T21:05:06Z
+
+real	2m14.354s
+user	0m25.602s
+sys	0m15.456s
+
+module Order27.Bindings
+source_SHA256=0e52e27215cbf3b632f076428908420ddf86b4ccdb42ab70cd2e36d3c08bc927
+object_SHA256=4a75e423325aab78d99f33ef562d418ed6f06158ccfa78e7b591e1c6bd2c5901
+object_mtime=2026-12-25T19:10:59+00:00
+2026-12-25T19:10:52Z
+
+real	0m6.874s
+user	0m2.215s
+sys	0m0.807s
+
+module Order27.BlockData
+source_SHA256=d949cbb1333829447264e4dd405a1f1a006daf6cec7bfb257fcfd29e6be06fc4
+object_SHA256=fe2440f4a66c7c92881cd762e8479af222fbe09e00426d67b2c44c4486f30103
+object_mtime=2026-12-25T18:13:06+00:00
+2026-12-25T18:13:03Z
+
+real	0m3.274s
+user	0m2.560s
+sys	0m0.596s
+
+module Order27.BlockInvariant
+source_SHA256=4dd6e0b4f528b9c3537327de4addd529e98bf3dfcc32014f566088a7ce986c78
+object_SHA256=c45d8e83f5f41fa97d66c8c645a1364b1ca3610feefeafc14072adb813193ddf
+object_mtime=2026-12-25T18:36:17+00:00
+2026-12-25T18:36:09Z
+
+real	0m8.702s
+user	0m3.135s
+sys	0m1.657s
+
+module Order27.Boxes
+source_SHA256=a9ac44aec99506b2f04db2ad239d80406c7d2da339d208a8ed85cacaa832e6d2
+object_SHA256=7c1abfd637e3295190ac302c7395e9b52985a317748cadca2a8a6028422fa401
+object_mtime=2026-12-25T19:06:10+00:00
+2026-12-25T19:06:05Z
+
+real	0m5.637s
+user	0m2.009s
+sys	0m1.004s
+
+module Order27.Canonical
+source_SHA256=5de873fd93cf2056edd1addec05842aed5e60cec9ac441526bc9a813ec03ac96
+object_SHA256=9876c14b075cc1f87926054448022f256515bb06883b424289dab0aacad62664
+object_mtime=2026-12-25T18:17:23+00:00
+2026-12-25T18:17:21Z
+
+real	0m2.778s
+user	0m2.024s
+sys	0m0.610s
+
+module Order27.CheckedWalk
+source_SHA256=459aca38f2b8fa77510ab4509e73faa8dc7101e229bde6118d770c237ede7897
+object_SHA256=83dc641f242acfc41abc78a3c5065c2aad2d383d8b399f102f03e3aee7d0af67
+object_mtime=2026-12-25T19:36:59+00:00
+2026-12-25T19:36:54Z
+
+real	0m5.399s
+user	0m3.818s
+sys	0m0.768s
+
+module Order27.Clone
+source_SHA256=4fe09a8cbf5007c5e94b21c22cc8274149685e7494f0605cf645b7f8a93740fc
+object_SHA256=eed67f1e3668528ab5f7b52ed7f38a2aad62f012c97ce239a23f8f2f54e74d04
+object_mtime=2026-12-25T18:52:38+00:00
+2026-12-25T18:52:28Z
+
+real	0m10.858s
+user	0m3.840s
+sys	0m1.132s
+
+module Order27.ClusteredOptimum
+source_SHA256=03ef2daa541033234d9b1515cfe0c7b706343a7542040968a992c91372133b38
+object_SHA256=8e5f19e90f141f576743f8fe8dcd2db7ff8455c26d6d3292cf27379dde4c5717
+object_mtime=2026-12-25T18:37:42+00:00
+2026-12-25T18:37:37Z
+
+real	0m5.488s
+user	0m4.780s
+sys	0m0.495s
+
+module Order27.Clusters
+source_SHA256=9198231265120bc656b621c11b69e0f4714d1cfbc933a8c9ffdaa1ee616937e0
+object_SHA256=1bf866687e8b5307975f48e27b800db4d92066e5b73fa3d25b8315033ac36228
+object_mtime=2026-12-25T18:10:19+00:00
+2026-12-25T18:10:16Z
+
+real	0m2.975s
+user	0m2.154s
+sys	0m0.689s
+
+module Order27.Column
+source_SHA256=7cba4bb24f878bcfabb260834eb5c79eb5d1d097fe5b477910862c6391a3d44f
+object_SHA256=4a63ba49043c5e470046408f2e3fe6107c3781fd90e973f9818a1a66cd476e59
+object_mtime=2026-12-25T18:46:09+00:00
+2026-12-25T18:46:03Z
+
+real	0m6.361s
+user	0m2.706s
+sys	0m1.002s
+
+module Order27.Compatible
+source_SHA256=5e07793dbb8fb3d5456ca5ad8815d1fd6b6b07abed17056ecba0113634266028
+object_SHA256=6b0842a7a301bce804af08afd5f1f694f59acf11a46f600a78d60497bc83d3fd
+object_mtime=2026-12-25T18:49:16+00:00
+2026-12-25T18:49:02Z
+
+real	0m14.489s
+user	0m2.768s
+sys	0m1.917s
+
+module Order27.Congruence
+source_SHA256=284b053cf540b5f0dd790c751708354295466bd7ea2f849e0c458a4148dd8d0d
+object_SHA256=73a40cd982656952d942dd5c6d1c6009252dd4285adf0f1e6387a0f9722f8ab4
+object_mtime=2026-12-25T18:35:52+00:00
+2026-12-25T18:34:47Z
+
+real	1m4.628s
+user	0m4.908s
+sys	0m20.571s
+
+module Order27.Coordinates
+source_SHA256=afc1d9f1d7153260d950f92f98fa33a0de1331a7783ea9050797e6fe55a33c72
+object_SHA256=c49342ac45e68fdedd279902a93227afb05f21acbad8602fd0aab98af4ba95f5
+object_mtime=2026-12-25T18:07:47+00:00
+2026-12-25T18:07:43Z
+
+real	0m3.943s
+user	0m2.213s
+sys	0m0.774s
+
+module Order27.Correction
+source_SHA256=3a365258799c7f6c0184f8734d15fb1738ede050f6059bcdd603b6776db607c1
+object_SHA256=6778af8728d08b48ac62a87cbe4f6341ab1bcbe851f9dc5ecdf17e8f0312e70c
+object_mtime=2026-12-25T18:22:59+00:00
+2026-12-25T18:22:56Z
+
+real	0m3.086s
+user	0m2.403s
+sys	0m0.631s
+
+module Order27.Coupling
+source_SHA256=c309b525b6c2bf4cefebd999c226f29a588ba3b300f394cc9e0b86fb2f6fb44e
+object_SHA256=ee0d0c77c985375576ea4f52e8380202e3fbad86541218fc5496bd596dce7cc6
+object_mtime=2026-12-25T19:31:56+00:00
+2026-12-25T19:31:46Z
+
+real	0m10.052s
+user	0m3.587s
+sys	0m0.861s
+
+module Order27.Deletion
+source_SHA256=7bdfc901c4bb704261e712445b6ba935c66e4cb350a4f0962fba8c05760232eb
+object_SHA256=7d5947dbc9988fa43793c3a195a80e74008b3d122265b784a5b5f556e9d52c62
+object_mtime=2026-12-25T21:09:52+00:00
+2026-12-25T21:09:09Z
+
+real	0m43.852s
+user	0m3.613s
+sys	0m6.899s
+
+module Order27.DeletionCore
+source_SHA256=221be4ca56e7c8e4ba407921678a83e1fd362aa7c34f056986f45bfa1141c345
+object_SHA256=8dc08d1d0578a3d98dbeccb24a3b36ea97fe7d967f990b3e1c0a3872dbb56637
+object_mtime=2026-12-25T19:13:43+00:00
+2026-12-25T19:13:21Z
+
+real	0m23.020s
+user	0m4.406s
+sys	0m2.700s
+
+module Order27.Disjoint
+source_SHA256=f251937b1f9b805af40713a3c4427e8f3fc9ad17cb95582b149309eb3d1edc0a
+object_SHA256=f5a10509a906d3d49dba24b3c4bf10fe682bec775e43c4930cfdeff1eb7cfa20
+object_mtime=2026-12-25T19:37:10+00:00
+2026-12-25T19:37:05Z
+
+real	0m6.007s
+user	0m2.990s
+sys	0m0.808s
+
+module Order27.DuoBinding
+source_SHA256=c38f11f8ba1726a4f1cc9028a1058fef81142e7a10f51f62bd78c31be497430b
+object_SHA256=c0d273523409829a823c8db3b06f102a6a67863c5115b228c495bbe053ad752d
+object_mtime=2026-12-25T19:58:53+00:00
+2026-12-25T19:58:49Z
+
+real	0m4.025s
+user	0m2.155s
+sys	0m0.675s
+
+module Order27.DuoChecked
+source_SHA256=648ca1744d69eb043993a912380c790a1b68cbf885522ce140b8346d1ec326e3
+object_SHA256=8f67f25e3aff2e0b7cba2497703a9b8187acc535de305564e45a6ab708a3f5b0
+object_mtime=2026-12-25T19:54:04+00:00
+2026-12-25T19:53:58Z
+
+real	0m6.504s
+user	0m2.818s
+sys	0m0.792s
+
+module Order27.DuoCode
+source_SHA256=5b248fc01cc2cf3703f3c8d391d09f366cbcf0b1c182a262eb0d6558b7d55ffd
+object_SHA256=e67e5f9406e68127e7d444b8d1e64d7e9c6d944885c6586a8a9c8f76c7f8da5e
+object_mtime=2026-12-25T19:49:19+00:00
+2026-12-25T19:49:12Z
+
+real	0m7.024s
+user	0m3.772s
+sys	0m0.730s
+
+module Order27.DuoColors
+source_SHA256=7d9a3315012df032f327366cbe274a18b3dddea283f78a729edfc315903f56aa
+object_SHA256=bf996fa8881a7d020686fc5b302c5bf96de78578f35be9a9c5ae4e9997db2e0e
+object_mtime=2026-12-25T19:56:00+00:00
+2026-12-25T19:55:22Z
+
+real	0m37.582s
+user	0m30.281s
+sys	0m1.579s
+
+module Order27.DuoDepth
+source_SHA256=a0ad46b8c36132ba3db920b5a15caa3ee17878c05d7f7e9eeb3f2ba1959f72c9
+object_SHA256=d0b9a72bdc9a09ec2df0297dfebf67b21eb0be6688a2c85db3f33f5ede937c81
+object_mtime=2026-12-25T19:53:50+00:00
+2026-12-25T19:53:47Z
+
+real	0m3.616s
+user	0m2.275s
+sys	0m0.804s
+
+module Order27.DuoEnergy
+source_SHA256=bb194d3660fe39df838f92bd0c746dbf8fefe106e4059981681c833a299de942
+object_SHA256=5660bbf4ed47bb686c8e33cb52049cad84a48f83e163e562e1ace1c81045b68d
+object_mtime=2026-12-25T19:50:56+00:00
+2026-12-25T19:50:51Z
+
+real	0m5.128s
+user	0m2.649s
+sys	0m0.780s
+
+module Order27.DuoGate
+source_SHA256=c71acd5d8887ec3be4cd74a129d9a9ce3dcac8f65b9d1ab0a033d6be6305bd81
+object_SHA256=c561d6966b4949d747d3c137ac2915813c134fac56986550b1c888e50ecca7cb
+object_mtime=2026-12-25T19:52:20+00:00
+2026-12-25T19:52:14Z
+
+real	0m5.995s
+user	0m3.537s
+sys	0m1.125s
+
+module Order27.DuoGlobal
+source_SHA256=67bc69c3badd8c9290ad5a4a61bb8b509240b0f76478f1ec16997a594ee3a2de
+object_SHA256=36023e4a3e799c00be0a311e1e21c073664a1422033019b7338e9716397f27b2
+object_mtime=2026-12-25T19:56:23+00:00
+2026-12-25T19:56:19Z
+
+real	0m4.211s
+user	0m2.377s
+sys	0m0.841s
+
+module Order27.DuoPart00
+source_SHA256=4a9c415479fa67276b4e7a23a3802a9476f4782eb632ac49edc510895fe346cc
+object_SHA256=261f01e2a4e4d8c9914e23d0db10ebe409d2d49cefc46ffbfb8a30284368e9fa
+object_mtime=2026-12-25T19:49:09+00:00
+2026-12-25T19:48:14Z
+
+real	0m54.987s
+user	0m26.795s
+sys	0m1.972s
+
+module Order27.DuoPart01
+source_SHA256=af0d9ac93e8cc46f03749a999472849e01d377be802e7dfc3f91018c887c8b2f
+object_SHA256=abd07c3833c59c71268cb7c8956f637d4dfeaa086d5bc4f0acdc11a46998f696
+object_mtime=2026-12-25T19:49:55+00:00
+2026-12-25T19:49:19Z
+
+real	0m35.691s
+user	0m21.382s
+sys	0m2.437s
+
+module Order27.DuoPart02
+source_SHA256=d44db2731703a9923b12533c2a2be3a2f503261e66ac7d270b082ae491513bcc
+object_SHA256=67c8da9f12d696642fdf0900ee7b72fa5b96b5e2534b6b7fadd501facea7f001
+object_mtime=2026-12-25T19:50:51+00:00
+2026-12-25T19:50:09Z
+
+real	0m41.686s
+user	0m17.885s
+sys	0m2.124s
+
+module Order27.DuoPart03
+source_SHA256=61b4e5645950b4dede9b21eb9c459219664845852ed45e63f1d327338d8f9822
+object_SHA256=2a2b3d6ed99620463d9337dedcf74a217122611ac6c857a354672b1dea621e94
+object_mtime=2026-12-25T19:51:30+00:00
+2026-12-25T19:50:56Z
+
+real	0m34.287s
+user	0m25.530s
+sys	0m1.886s
+
+module Order27.DuoPart04
+source_SHA256=83ee13629456e9d96fb43a01da2ef6c7efd3517747b528da4e6fc094d4a20f5a
+object_SHA256=a26a25287ef551dcddc52c347d3df57bef45f576b4e8ea848e54d687b5b5f999
+object_mtime=2026-12-25T19:52:06+00:00
+2026-12-25T19:51:36Z
+
+real	0m30.347s
+user	0m21.816s
+sys	0m1.677s
+
+module Order27.DuoPart05
+source_SHA256=f2181bef0ba283652ce9f419ca29a9b0d6306f8cc402112c2438b08cf8b54879
+object_SHA256=8c961b751c40cc51176a6c76e2263b79f6bf1cc40ab5d0a7bdd1b382f6e32223
+object_mtime=2026-12-25T19:52:51+00:00
+2026-12-25T19:52:26Z
+
+real	0m25.349s
+user	0m18.951s
+sys	0m1.732s
+
+module Order27.DuoPart06
+source_SHA256=f34bc2f94beab48d0b097c1fb51062756433973647b679d381711aecfedb05cf
+object_SHA256=e495041223b9f34565d578088f88ebd85efc78250f3b6624cef99f867ba697b8
+object_mtime=2026-12-25T19:53:31+00:00
+2026-12-25T19:52:52Z
+
+real	0m39.574s
+user	0m24.130s
+sys	0m1.851s
+
+module Order27.DuoPart07
+source_SHA256=7923de82566e394e3950bdfe1954b73c354ea94d7756c423f02cd9f129062219
+object_SHA256=7e4e8fcb942ae07ee105f6dc483a6935e4e905cea5ce39d310d68b55776d7ada
+object_mtime=2026-12-25T19:53:42+00:00
+2026-12-25T19:53:36Z
+
+real	0m6.608s
+user	0m4.500s
+sys	0m0.804s
+
+module Order27.DuoPart08
+source_SHA256=82aa7ba4037ee1fa6e1105962122530ffec44184cac73adb918d26acbd0d154c
+object_SHA256=db32f232808cfccd1587991b0b6e7ccc31e2710f3b1566c798e71470ea1e81d3
+object_mtime=2026-12-25T19:53:47+00:00
+2026-12-25T19:53:42Z
+
+real	0m4.293s
+user	0m2.544s
+sys	0m0.640s
+
+module Order27.DuoPart09
+source_SHA256=eab57956803cc0da45ac0adf227cbd9e4948a12d78286a2b450321fa9906c160
+object_SHA256=5e322af5b7856f5f787244129e5282a142afbe1b74dbcfd1483f85db4c7e27ea
+object_mtime=2026-12-25T19:53:54+00:00
+2026-12-25T19:53:50Z
+
+real	0m4.012s
+user	0m1.900s
+sys	0m0.674s
+
+module Order27.DuoSize
+source_SHA256=3a3101559c80e67e4de09d62cd2b1a68e4e1a301e18cbb4093ff7e5a77299888
+object_SHA256=d99a926b3302e48773309cba9cd4d0cc145821f6e407cbd98ba83c296a5a4bb7
+object_mtime=2026-12-25T19:52:26+00:00
+2026-12-25T19:52:20Z
+
+real	0m6.063s
+user	0m2.889s
+sys	0m1.111s
+
+module Order27.DuoSurvey
+source_SHA256=2d6f9e34d45d3fe5c1343f05cd7ce540f08ef33b176dceffb4b2b71ac7f81f28
+object_SHA256=210dc1d3127eda8d8ef865e1524dfe1e9f4279b20892444547812421e0880799
+object_mtime=2026-12-25T19:47:29+00:00
+2026-12-25T19:47:13Z
+
+real	0m17.012s
+user	0m3.988s
+sys	0m1.893s
+
+module Order27.DuoTable
+source_SHA256=8ff9b7b4c319dd52ea723196cd5627e264befa7b20854d239e17b1998555125c
+object_SHA256=13fc72603b858d5b964899175ce8a8386386bb7e4b99899930fc1eb465f1f947
+object_mtime=2026-12-25T19:48:14+00:00
+2026-12-25T19:48:08Z
+
+real	0m6.620s
+user	0m2.260s
+sys	0m0.742s
+
+module Order27.DuoTest
+source_SHA256=54fd5ea308adecc07ccee8914643b1f71c3b4d307c94993cd19fe4745b549748
+object_SHA256=5f0b4f338210c66fe0fd5e544390c7d06462ed81eb2c039e1b25e4eff822be25
+object_mtime=2026-12-25T19:46:16+00:00
+2026-12-25T19:45:58Z
+
+real	0m18.760s
+user	0m3.050s
+sys	0m2.817s
+
+module Order27.DuoTransfer
+source_SHA256=1cf834a43b2919313184f36cd267b973cafcc34b73237bb164d781cbda109910
+object_SHA256=4a9c8f671540e6e716e4ff9af6a0337043cff51fa971e9354da456a213d15b07
+object_mtime=2026-12-25T19:55:22+00:00
+2026-12-25T19:55:18Z
+
+real	0m3.697s
+user	0m1.999s
+sys	0m0.779s
+
+module Order27.DuoUpper
+source_SHA256=2b06cf9b803e8ca67b21e3b1967ce302e767122feb7833beaafd0d8bc03de18f
+object_SHA256=099bc77d546fc60b8b2ea75fbc74932209f99c7e07f7bd274b38ad29cd4dbe5b
+object_mtime=2026-12-25T19:56:38+00:00
+2026-12-25T19:56:34Z
+
+real	0m4.398s
+user	0m2.690s
+sys	0m0.772s
+
+module Order27.DuoWitness
+source_SHA256=f050b7bcb0737657dcc1147eb29f7b029999845cd3cfa648e7068ab2b36f5c85
+object_SHA256=6e7461fb2ea0225cd574f5e43400363818c73382d6142343b8e1c96e017ec0e8
+object_mtime=2026-12-25T19:55:18+00:00
+2026-12-25T19:55:14Z
+
+real	0m4.736s
+user	0m2.815s
+sys	0m0.651s
+
+module Order27.Energy
+source_SHA256=13b28f84ac14a72a1a5869b89ff3222b19c41980e4fc4ed56780a67d77f0cddc
+object_SHA256=1686bdf701863aa1e62f10dff0699c6c61e6659a2dd8a53c5f26bdfeb04e6c16
+object_mtime=2026-12-25T18:43:04+00:00
+2026-12-25T18:43:00Z
+
+real	0m4.244s
+user	0m2.584s
+sys	0m0.823s
+
+module Order27.Exceptions
+source_SHA256=bd7e977312fb61bf5f3fdcf867e0c125d080d3da9216732146fbaedb4fcdcfe5
+object_SHA256=5cf354920d83cee12620ffa01693de657d9b3ebf21573946e4018f4c398de626
+object_mtime=2026-12-25T18:24:03+00:00
+2026-12-25T18:23:59Z
+
+real	0m3.412s
+user	0m2.818s
+sys	0m0.573s
+
+module Order27.ExtensionCensus
+source_SHA256=d340e026e6c830d7d759cbdc859e8d3a63a051bd7b01554ad33c9a61d1ff8494
+object_SHA256=675460e6b6a704fa845a440464d5843c2be9271b943f3c5a1bde8e5c01f82cac
+object_mtime=2026-12-25T18:45:41+00:00
+2026-12-25T18:44:59Z
+
+real	0m42.356s
+user	0m23.793s
+sys	0m5.081s
+
+module Order27.ExtensionData
+source_SHA256=14a2844807bc9495f7b23bb14bf20cdf7d3fb3122fc1fc5b41c581f41f992053
+object_SHA256=1d6e2fb48b90d8406ad9d9651ad7010e6b87156ba8afa104222346f6b83923cd
+object_mtime=2026-12-25T18:43:54+00:00
+2026-12-25T18:43:51Z
+
+real	0m3.210s
+user	0m1.950s
+sys	0m0.671s
+
+module Order27.ExtensionDet
+source_SHA256=a73e505ea8d890ee56054a11160d532fa1c129d373be8fc57c9eb5b8aacbf320
+object_SHA256=c261f1d511e247d20530bf65d8cccc219c64a169cbd23d35469cbc36ba0f02c6
+object_mtime=2026-12-25T18:47:43+00:00
+2026-12-25T18:47:36Z
+
+real	0m6.684s
+user	0m2.994s
+sys	0m0.965s
+
+module Order27.ExtensionScan
+source_SHA256=14128a32b10021b0bcd0083539488649c9e8369be70ef034d08afb2f9cf31c46
+object_SHA256=1af829a8c23b30b6a34cff9bd5029a0311d05a217fb7e701ba37832cb3d55e72
+object_mtime=2026-12-25T18:44:45+00:00
+2026-12-25T18:44:42Z
+
+real	0m3.653s
+user	0m2.251s
+sys	0m0.685s
+
+module Order27.Extremum
+source_SHA256=34aa9b24c6ad8a62e8160d6bb47cf757a21c6617136662fedfb3a5013accec76
+object_SHA256=c2e93eadff8b68ce4b2704295c57d3028bf9c21b43215542e6132d9275fa48fe
+object_mtime=2026-12-25T18:18:31+00:00
+2026-12-25T18:18:16Z
+
+real	0m15.049s
+user	0m2.737s
+sys	0m2.669s
+
+module Order27.Fischer
+source_SHA256=da2907533566904ce2f0e7e62edc11694ffc13615916f3f66a06b48350c34314
+object_SHA256=47676ad0171f3e2921338e4128e8116af1c21fe6cb63b0847b0a13eb92e3396a
+object_mtime=2026-12-25T19:35:25+00:00
+2026-12-25T19:35:16Z
+
+real	0m9.967s
+user	0m3.516s
+sys	0m1.027s
+
+module Order27.FixedCorners
+source_SHA256=1517d5862afd23c69ee98a099aa6a40fd4337a19247952720c5c67404395cc67
+object_SHA256=c03f7f15394ae7bb309a7af2b673f33e628cd57e5a6fa3d78e0dc73a2e07a132
+object_mtime=2026-12-25T19:36:46+00:00
+2026-12-25T19:36:41Z
+
+real	0m5.341s
+user	0m2.726s
+sys	0m0.863s
+
+module Order27.FourEnergy
+source_SHA256=4cd3952b5c78e04cb1535d29f852a59f9c3f40e58bd17f3382e73ae4c687b983
+object_SHA256=e160037e92f2dc299255bff3346586112e2a101564cf8179c02d29fff55b95e4
+object_mtime=2026-12-25T19:08:11+00:00
+2026-12-25T19:07:27Z
+
+real	0m44.298s
+user	0m5.266s
+sys	0m5.366s
+
+module Order27.FourFormula
+source_SHA256=e4befa617a16cd32a332da86e23ad65b76eb08addf0ce8322023fa6c2809b5d9
+object_SHA256=cc853bf20ce14249dd13ecf755a27533cf755cf21169c9acae156ffad4346b17
+object_mtime=2026-12-25T19:09:11+00:00
+2026-12-25T19:09:02Z
+
+real	0m8.961s
+user	0m3.410s
+sys	0m1.995s
+
+module Order27.FourKeys
+source_SHA256=8832beb55215dfd278186f07079e8b6fa5407b9cbee40e90b57a7d1dd3bf0e71
+object_SHA256=1ce873d4e58b67706133be17240385295004512c8aa5da1e2d93716fc69ef3b8
+object_mtime=2026-12-25T21:03:17+00:00
+2026-12-25T21:03:07Z
+
+real	0m10.315s
+user	0m3.284s
+sys	0m1.027s
+
+module Order27.FourProof
+source_SHA256=c5354679b37bfb788c78bb8b2fdf8b3bf70b4789be41739a6c8192ea848560ff
+object_SHA256=035c25ef900ab6da78f4d5f98761a98d9e559f82bf5bd94bca9a0177ac55ede7
+object_mtime=2026-12-25T19:03:19+00:00
+2026-12-25T19:03:14Z
+
+real	0m5.278s
+user	0m2.685s
+sys	0m0.680s
+
+module Order27.FourSearch
+source_SHA256=967df8f02dd46d81651deb3b545d13f840290556eb109a1113e2008c71f03b01
+object_SHA256=b79892276c6764b0b33502eb87320974305dc25d9c37a5adf9153f3b2f1b347b
+object_mtime=2026-12-25T19:00:40+00:00
+2026-12-25T19:00:33Z
+
+real	0m7.616s
+user	0m2.347s
+sys	0m0.716s
+
+module Order27.FourWalk
+source_SHA256=b2125951ef4afcff1f9bbb10ec69163729ebaf7bf4ccefd1a15eac85be344d89
+object_SHA256=43b594565b51af27d0b5b983454ac99041653920e5678652153df1e5b9a4b289
+object_mtime=2026-12-25T19:05:03+00:00
+2026-12-25T19:04:55Z
+
+real	0m7.820s
+user	0m2.657s
+sys	0m0.872s
+
+module Order27.Frontier
+source_SHA256=835c0d1a4665c7132f90c97e044d054af03298673e11dddf7f89384df3e328b2
+object_SHA256=7bcaa16d572d4060c627f3081777d7f3cc404e3614a978cb047aef6685e57c9f
+object_mtime=2026-12-26T00:19:42+00:00
+2026-12-26T00:14:31Z
+Order27.Frontier.maximize {ι : Type} {G : Order27.Mat ι} {k : ℕ} [Fintype ι] [DecidableEq ι] (h : Order27.High G)
+  (n : ¬Order27.Frontier.Within G k) :
+  ∃ H,
+    Order27.High H ∧
+      Order27.Frontier.NextLayer H k ∧
+        Matrix.det G ≤ Matrix.det H ∧
+          ∀ (B : Order27.Mat ι), Order27.Relax 27 B → Matrix.det H < Matrix.det B → Order27.Frontier.Within B k
+'Order27.Frontier.maximize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Frontier.cap_iff {ι : Type} [Fintype ι] [DecidableEq ι] (k : ℕ) (u : ℚ) :
+  (∀ (G : Order27.Mat ι), Order27.High G → ¬Order27.Frontier.Within G k → Matrix.det G ≤ u) ↔
+    ∀ (G : Order27.Mat ι), Order27.High G → Order27.Frontier.NextLayer G k → Matrix.det G ≤ u
+'Order27.Frontier.cap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Frontier.strict {ι : Type} {G : Order27.Mat ι} {k : ℕ} [Fintype ι] [DecidableEq ι] (h : Order27.High G)
+  (n : ¬Order27.Frontier.Within G (k + 1)) {u : ℚ}
+  (bound : ∀ (B : Order27.Mat ι), Order27.High B → Order27.Frontier.NextLayer B k → Matrix.det B ≤ u) : Matrix.det G < u
+'Order27.Frontier.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Frontier.all_within_iff {ι : Type} [Fintype ι] [DecidableEq ι] (k : ℕ) :
+  (∀ (G : Order27.Mat ι), Order27.High G → Order27.Frontier.Within G k) ↔
+    ¬∃ G, Order27.High G ∧ Order27.Frontier.NextLayer G k
+'Order27.Frontier.all_within_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	5m10.790s
+user	0m6.497s
+sys	1m0.059s
+2026-12-26T00:19:42Z
+
+module Order27.Gains
+source_SHA256=f1f8a1caeff124088cb0cd7838f4df1a4256821a31bd78a85a87844a85acb2e1
+object_SHA256=d1add05cd23bffeddcfbdee07fe010291396dcc3bc6dc8659504d169a1389036
+object_mtime=2026-12-25T18:21:30+00:00
+2026-12-25T18:21:26Z
+
+real	0m4.036s
+user	0m3.451s
+sys	0m0.480s
+
+module Order27.Growth
+source_SHA256=dd8bdadb1d00077b6f95799b625e2dc5fc7f5d80e35dd81008971d22fb88abb7
+object_SHA256=72df5e4dade936e111cba516fc081c4ae5dff0ae64c641ff4f2abc667862eb24
+object_mtime=2026-12-25T18:09:43+00:00
+2026-12-25T18:09:41Z
+
+real	0m2.118s
+user	0m1.560s
+sys	0m0.513s
+
+module Order27.High
+source_SHA256=759a715c5bfc399c71b55d56e5f3bcdf33a38c6f086a46b399705a6fb8ebeb62
+object_SHA256=bbf0785f12dc838848a2913f2bc5b304a8fa2937823d683959829ce9875c452f
+object_mtime=2026-12-25T18:22:06+00:00
+2026-12-25T18:22:03Z
+
+real	0m3.224s
+user	0m2.533s
+sys	0m0.589s
+
+module Order27.Integral
+source_SHA256=7284bc2a44c6adde012160809d953d634e937bb5b0da087a07488371ddc7833a
+object_SHA256=a633956355f31d1c982440eaf73c1a3052689c14909a8532fc268a1a47ccaec9
+object_mtime=2026-12-25T18:21:18+00:00
+2026-12-25T18:21:09Z
+
+real	0m8.775s
+user	0m2.542s
+sys	0m1.402s
+
+module Order27.Invariant
+source_SHA256=f3ca001fec26c141075984f8a799d5e49b807bd79b5860a8179da7ac2a68ea98
+object_SHA256=0d66c57d4bda196cf848d21cacc0de4f52b9b239a5636731e55ba851150f55f5
+object_mtime=2026-12-25T18:33:57+00:00
+2026-12-25T18:33:52Z
+
+real	0m4.794s
+user	0m2.474s
+sys	0m0.746s
+
+module Order27.LocalBlock
+source_SHA256=b2a9d38c998aa7c0805aeddf3c9d346120f8c1aaccd4ea9cf8cb05552cee98fb
+object_SHA256=5b2b63f006effe762d41ac3ccd8aee6533a84b703089714d4400b09bc43a3487
+object_mtime=2026-12-25T20:47:39+00:00
+2026-12-25T20:47:29Z
+
+real	0m10.044s
+user	0m3.576s
+sys	0m0.837s
+
+module Order27.LocalCertificate
+source_SHA256=fa075d01c474c401f8e7d5a28279c39ed19263545a2bcf75d28e803274d2a02a
+object_SHA256=6845aff675feedada49361b52efe46ff300b8b70c8d38f52b3115fbca38ff418
+object_mtime=2026-12-25T20:47:28+00:00
+2026-12-25T20:47:14Z
+
+real	0m14.491s
+user	0m3.218s
+sys	0m1.936s
+
+module Order27.LocalChar
+source_SHA256=6c1cb968114a6e44559b25361053e2f1f1adf952aefb76d169d481acf39d9ce4
+object_SHA256=3a0573faafda8be7352e5b1627c4fc4fd9e0b9224920d8777e8d7fccd3c97077
+object_mtime=2026-12-25T20:40:37+00:00
+2026-12-25T20:40:31Z
+
+real	0m6.054s
+user	0m1.709s
+sys	0m0.758s
+
+module Order27.LocalForms
+source_SHA256=9d97799d9461c853b78d9f6b4bbf251e5b21ff6179cdc9763be4c40c1764a9cd
+object_SHA256=cf0a73a5f98279d8f503b128b628a164bcee6ef70422b86c95293263aa6aa4bb
+object_mtime=2026-12-25T20:46:04+00:00
+2026-12-25T20:45:40Z
+
+real	0m24.637s
+user	0m3.856s
+sys	0m2.384s
+
+module Order27.LocalNat
+source_SHA256=5ebea15ed4319e467215f1f6ea1d8359d4211fc65348f237e739a6b55278d9bc
+object_SHA256=2cdae2df0a9ac5038962cc90b1e86093d6452440bbc12ba48c4a88ef0adbff0a
+object_mtime=2026-12-25T20:44:57+00:00
+2026-12-25T20:43:48Z
+
+real	1m9.264s
+user	0m3.704s
+sys	0m8.576s
+
+module Order27.LocalRat
+source_SHA256=74ee13b05945bf9103d3581133d26bb80ed6b36aae6c109b9074e5c191ca942a
+object_SHA256=ab7a6e3dba0c803d21208a11052a80d2a854067e71c2efbfc7feb63f55b53672
+object_mtime=2026-12-25T20:45:08+00:00
+2026-12-25T20:44:57Z
+
+real	0m11.320s
+user	0m3.097s
+sys	0m1.204s
+
+module Order27.LocalSquares
+source_SHA256=6e61d4d9be2ba87fb5ab925bb0f600d59dbd7e5fadb3581246f8672400460677
+object_SHA256=fcdce6170fbeacace775f281ad17c715862241e27c296242fea06798ce46dbc8
+object_mtime=2026-12-25T20:45:39+00:00
+2026-12-25T20:45:08Z
+
+real	0m31.400s
+user	0m12.159s
+sys	0m2.715s
+
+module Order27.LocalStrict
+source_SHA256=88fd325ccab557883a2fa29cf6909e51dad8bae038d1c1e9b2809d67b718ddd1
+object_SHA256=60ea17715a120da43d39f1bdbaa1ca6495f1680c12b0fd3cd39921dfcad248e5
+object_mtime=2026-12-25T20:48:15+00:00
+2026-12-25T20:47:39Z
+
+real	0m35.802s
+user	0m5.025s
+sys	0m4.517s
+
+module Order27.MeanForm
+source_SHA256=cda28bea11c4ff63ad02793447d4086d6496388d01770ea881b22634345ee88a
+object_SHA256=d1c151a76f4aab3a5db326da8357890a5b53afd74c0841cd02b15f8a817124cd
+object_mtime=2026-12-25T19:23:59+00:00
+2026-12-25T19:23:51Z
+
+real	0m8.321s
+user	0m3.780s
+sys	0m0.753s
+
+module Order27.MinorMark
+source_SHA256=617d019444b986b3f34b4d670f474f81c53b8d1b64d877bb4d303e3c90afa067
+object_SHA256=3342002cb1704a33984c29366e18806f8784eec6932b59fe89172998262ff6fe
+object_mtime=2026-12-25T19:03:11+00:00
+2026-12-25T19:03:01Z
+
+real	0m9.647s
+user	0m3.120s
+sys	0m0.797s
+
+module Order27.OneException
+source_SHA256=1e99ad88dc2e0dddc14b36e346539043ffb688f7cd1b1852b44a96214f510b99
+object_SHA256=0c48d1d63ca2ff5768ade9716056f91e416624b4977ccc14fe3f7e7a47ad4088
+object_mtime=2026-12-25T19:39:07+00:00
+2026-12-25T19:39:03Z
+
+real	0m3.767s
+user	0m2.572s
+sys	0m0.805s
+
+module Order27.Orbit
+source_SHA256=8124b4eeab5fcce0182330801e6fc670642555af26e67d334f9c7c29ca6d2876
+object_SHA256=ac2e017212a400b7dbb859ed88c7d1c4003d6d6b1219c97aa2002f0761034c10
+object_mtime=2026-12-25T18:49:33+00:00
+2026-12-25T18:49:29Z
+
+real	0m5.049s
+user	0m2.133s
+sys	0m0.696s
+
+module Order27.Orthogonal
+source_SHA256=9e9e5111e0343a7a2f7510867d690f803cc8fc2187f4815639c8b21436165816
+object_SHA256=d46d356cb4935cd8629d3b7ed5fcea5ec2085fe9a7c94042be1092728d1089a6
+object_mtime=2026-12-25T18:33:02+00:00
+2026-12-25T18:32:57Z
+
+real	0m4.720s
+user	0m2.849s
+sys	0m0.976s
+
+module Order27.PackedEnergy
+source_SHA256=b08c62de1a0653e3c528d909f50ab80c6bf9f2d4ebb985c952113de3b3b7a624
+object_SHA256=91f5c4fd7ecfddbeafe034cfd2b597e75bbcd8999f4eca13998aebe096d2300b
+object_mtime=2026-12-25T18:46:49+00:00
+2026-12-25T18:46:45Z
+
+real	0m5.166s
+user	0m3.186s
+sys	0m0.941s
+
+module Order27.PairBind00
+source_SHA256=1b7fc7655b87da70bbc122b577c2847c78a7e9d048780845b671724f3f98d0be
+object_SHA256=3837d6f7b257b82c62c525056f614f1ae6401a8c92ede3019faf98c62cd3fb81
+object_mtime=2026-12-25T20:26:52+00:00
+2026-12-25T20:26:14Z
+
+real	0m37.294s
+user	0m16.002s
+sys	0m3.374s
+
+module Order27.PairBind01
+source_SHA256=ded18b9b27b785be549b6ef3825dba15f498c2ff5137d666b6c76fd2b39ce4ac
+object_SHA256=e4e8fcf6b3f03f29dea6d6ee4724a4cb4f74ae19dc2118e5bdc21597f4fcbe23
+object_mtime=2026-12-25T20:28:39+00:00
+2026-12-25T20:28:17Z
+
+real	0m22.156s
+user	0m14.766s
+sys	0m1.393s
+
+module Order27.PairBind02
+source_SHA256=a79df8787a76c73bc269766385f9838195dd2eda149f8075266f83fb39a61c52
+object_SHA256=c543fa84c002d409feb539b86d9a35f0b3a2cb06f2c6ac67519df4c564bc4d75
+object_mtime=2026-12-25T20:29:28+00:00
+2026-12-25T20:28:52Z
+
+real	0m36.527s
+user	0m16.479s
+sys	0m3.608s
+
+module Order27.PairBind03
+source_SHA256=e98ede0ac7f3364101430358fdc0bacd30b82f69056ee43355f03da0045872bf
+object_SHA256=95609193e319a2277000d796a34f9bb2c6433b3a07c8f6ddc7b897a611c3c575
+object_mtime=2026-12-25T20:29:55+00:00
+2026-12-25T20:29:29Z
+
+real	0m26.779s
+user	0m15.090s
+sys	0m1.693s
+
+module Order27.PairBindings
+source_SHA256=86d373d84f71e347994b26fff3b32b817b2153cf4871ad8f96a00fdee63a5563
+object_SHA256=2d848f679c090631fbdb3d6e3ff2afb6cbc7820d1e483075a8dea1626b3323ee
+object_mtime=2026-12-25T20:25:58+00:00
+2026-12-25T20:25:36Z
+
+real	0m22.286s
+user	0m3.608s
+sys	0m3.834s
+
+module Order27.PairChecked
+source_SHA256=f3c3790d72dec91ed59b1a891cfe2204c72ef243852c4656dd4a060368f4457e
+object_SHA256=07ee98829b5619004bd694a1ce09f10028fce591e7b6f2e3b1bb3044deb2e032
+object_mtime=2026-12-25T20:40:31+00:00
+2026-12-25T20:40:03Z
+
+real	0m28.290s
+user	0m4.122s
+sys	0m4.265s
+
+module Order27.PairExcluded
+source_SHA256=9e130273157c9d3b7e37ede18e414d43e9a7dbc40bcdb0044aa73020adf068d0
+object_SHA256=2be696316ec54ec42158989bda6fa380e93d7477f1584086e215f9b17102de90
+object_mtime=2026-12-25T20:31:59+00:00
+2026-12-25T20:31:53Z
+
+real	0m6.273s
+user	0m2.494s
+sys	0m0.795s
+
+module Order27.PairPart00
+source_SHA256=0eb043bf97c491238270e2dfa3cdea08148cc64725dc32c98ba91e78925800fe
+object_SHA256=9b30b32589b1d9c110579a415dbb7a7e6a67b82ef7ecd0fd1fdb1f6b58c50ba5
+object_mtime=2026-12-25T20:27:39+00:00
+2026-12-25T20:26:52Z
+
+real	0m47.383s
+user	0m10.169s
+sys	0m6.610s
+
+module Order27.PairPart01
+source_SHA256=7588ab1b415ac962e74246003420798d3edbf82d4accfe04be1009725ea028fc
+object_SHA256=312132922f025485e9d5b1c4220b45ab2e4e4ac6c7612fbb53bfc401837b3c83
+object_mtime=2026-12-25T20:32:42+00:00
+2026-12-25T20:31:59Z
+
+real	0m43.183s
+user	0m9.262s
+sys	0m7.185s
+
+module Order27.PairPart02
+source_SHA256=8b89fb2ac5bc97c2ea13f4f265ec64afb6c3521e896a5bbc5dbc817e807cf5d0
+object_SHA256=4b8024bee9a1925c43b80b2982ef9b3c125fcdc43a5a84d55c43043879df19f6
+object_mtime=2026-12-25T20:33:22+00:00
+2026-12-25T20:33:04Z
+
+real	0m18.136s
+user	0m10.480s
+sys	0m1.665s
+
+module Order27.PairPart03
+source_SHA256=ee723b0af1afb1287064c8a27d73456e502cbc4f997dd5fc2baadd260c753931
+object_SHA256=74509bbb0cec017162e76c5441b036bf0362839e0137abf5ef0c53a49e1d0ea4
+object_mtime=2026-12-25T20:34:27+00:00
+2026-12-25T20:33:41Z
+
+real	0m46.500s
+user	0m12.051s
+sys	0m7.467s
+
+module Order27.PairPart04
+source_SHA256=e0f968a3957075c8dbf9356d92146e864dbf36aa0aff08b393a2c3b493304dbb
+object_SHA256=b4b1ccea46aa42a37a1a5a8ccc86df40f7d291c124a3208dda325580fa9b5da5
+object_mtime=2026-12-25T20:37:10+00:00
+2026-12-25T20:36:57Z
+
+real	0m13.247s
+user	0m9.630s
+sys	0m1.189s
+
+module Order27.PairPart05
+source_SHA256=05440d15091ec701613280267ca27518844e980197a97423ff99b778533f0da9
+object_SHA256=0604a6358caa37d42a9e42e3bd383e5246b8bcdb84f90bfc9a179497d0e24fc8
+object_mtime=2026-12-25T20:37:37+00:00
+2026-12-25T20:37:22Z
+
+real	0m15.089s
+user	0m10.148s
+sys	0m2.850s
+
+module Order27.PairPart06
+source_SHA256=b55ab95bab5843c290399bd163759ab4217e87851db86cf643a6c603d0310493
+object_SHA256=b5869fb7b435c86db098089c41cf359cc298e4d78c84edbebf564d496a31e9f5
+object_mtime=2026-12-25T20:38:38+00:00
+2026-12-25T20:38:24Z
+
+real	0m14.324s
+user	0m9.836s
+sys	0m1.000s
+
+module Order27.PairPart07
+source_SHA256=4916ae90afee0db159d75d332f64486e1209b2364164d35d5fb07692b59a342f
+object_SHA256=9cffad8422985cdb1b66b4f60ce51589a00517661c02c8ec802c767351df4a6e
+object_mtime=2026-12-25T20:39:03+00:00
+2026-12-25T20:38:43Z
+
+real	0m20.418s
+user	0m13.435s
+sys	0m1.571s
+
+module Order27.PairPart08
+source_SHA256=2a6cfbb11958c517fd5f77c9435131652149bf8fe7cc6cc300ac7105d3b88373
+object_SHA256=2fbea3416c02cefa5f36f561b9f73b4cfcc61fb24e04fb5957270ce0711af8ef
+object_mtime=2026-12-25T20:39:23+00:00
+2026-12-25T20:39:03Z
+
+real	0m19.984s
+user	0m9.354s
+sys	0m1.371s
+
+module Order27.PairPart09
+source_SHA256=534e9e798305ce7e7383cc8157d3915fea012575096bf95ce68a66bcc35dd8f1
+object_SHA256=05d45d1e6056ac273691e4dc0ce878f695a1e441cf0b01c4a27e4d510593922b
+object_mtime=2026-12-25T20:39:31+00:00
+2026-12-25T20:39:23Z
+
+real	0m7.397s
+user	0m4.093s
+sys	0m0.843s
+
+module Order27.PairPart10
+source_SHA256=f46c1fdbbead98e86ea36387e7141f86b3a5c8ee6a5a7a14ea8870ff9ef620ef
+object_SHA256=99d690f97f7dac647d9014ae6efa2df20522ff1602dad93181ab82c90eb81a08
+object_mtime=2026-12-25T20:39:35+00:00
+2026-12-25T20:39:31Z
+
+real	0m4.068s
+user	0m2.562s
+sys	0m0.846s
+
+module Order27.PairPool
+source_SHA256=ddc1e61a69b0b82b87c2e4d6c8db0ecbf51e30bf6a3013cb98a59ac2ac8ad06f
+object_SHA256=ccde98ddab6464b6ba1b6be606314c70a283bb3fbbd15eafe82da8f1f2780779
+object_mtime=2026-12-25T20:28:17+00:00
+2026-12-25T20:27:56Z
+
+real	0m21.566s
+user	0m3.631s
+sys	0m3.997s
+
+module Order27.PairSearch
+source_SHA256=277e2946418113a4e28862f86209d00f9b4ff7de14f5c4af5e1986bef3ac9d81
+object_SHA256=b906a64aa836878c870c5f894c57fb957db53eb928813518428a47d929b0cc3c
+object_mtime=2026-12-25T20:26:05+00:00
+2026-12-25T20:25:59Z
+
+real	0m6.931s
+user	0m2.599s
+sys	0m1.350s
+
+module Order27.PairTable
+source_SHA256=3145a75d90ea4164ac37be423c0720e34e30c8a45364752342e7f3410990946e
+object_SHA256=5a9e78c042343c54d4771a5f4d3a0a6963b1f0154b41022f2241388fb031764c
+object_mtime=2026-12-25T20:26:09+00:00
+2026-12-25T20:26:06Z
+
+real	0m3.994s
+user	0m2.449s
+sys	0m0.613s
+
+module Order27.PairTest
+source_SHA256=0f5dc5821709ce342edab7d0729bfc76f7dbfcc3a3d379a9fdebe9549017d52a
+object_SHA256=5515842f0c66c62b0613bb67dbeddd34542fb4fed0eaa028ed16c41b31c5e451
+object_mtime=2026-12-25T20:25:23+00:00
+2026-12-25T20:25:05Z
+
+real	0m18.191s
+user	0m2.666s
+sys	0m2.740s
+
+module Order27.PairTransfer
+source_SHA256=dbbe4264060db8e84a500e304bec7c6e2d9924b52f76f68011e139efd79fd68a
+object_SHA256=548fb42ec19bd96afe76f3cb1257bee6dc59b6477d1ba966258bcceb85ec5511
+object_mtime=2026-12-25T20:28:52+00:00
+2026-12-25T20:28:46Z
+
+real	0m6.498s
+user	0m3.083s
+sys	0m0.806s
+
+module Order27.Partition
+source_SHA256=bce14e0e825ed8022b844f467869760f1442c8eddd0ae31363c700d3169e5dd9
+object_SHA256=214b88a1aaac78f61ca08f643c7c21178274a3d8e37b2df9be375e54e44ee41a
+object_mtime=2026-12-25T18:17:42+00:00
+2026-12-25T18:17:39Z
+
+real	0m2.856s
+user	0m2.002s
+sys	0m0.642s
+
+module Order27.PermuteBlocks
+source_SHA256=664502efd8fcc02ffbfd2c9e62002bee11521b60aedc319de7caab02941e361a
+object_SHA256=7e4ebac64526febe1ac8a1bff4e6387ae69958f4c68bd29ebefa5de730b01a56
+object_mtime=2026-12-25T19:09:18+00:00
+2026-12-25T19:09:11Z
+
+real	0m6.891s
+user	0m3.373s
+sys	0m1.596s
+
+module Order27.Projection
+source_SHA256=ab6ded5c7e8e8abef67ff6b26933295c065004bb9a782aca7da4958b4234415b
+object_SHA256=c522a8de5177615aab4c4396d964e17bfad44edfac467e48c68b6a32c44958e3
+object_mtime=2026-12-25T19:31:01+00:00
+2026-12-25T19:30:52Z
+
+real	0m9.521s
+user	0m3.159s
+sys	0m1.740s
+
+module Order27.Punctured
+source_SHA256=6368e6acda19d6cd7b18cd69b851ddd68c5259927c40a08fe444969a4a204ece
+object_SHA256=288b14ee84ccfa9646fc31b687a1d17730ef5be077fd103338cd9e8d3fe525fd
+object_mtime=2026-12-25T18:50:45+00:00
+2026-12-25T18:50:39Z
+
+real	0m6.427s
+user	0m2.630s
+sys	0m1.098s
+
+module Order27.Pure
+source_SHA256=ba51553ba81606d6ec099142c51c111c0fcc90e12ec68e258f5e5fbb05cb1849
+object_SHA256=5620e6976432583a605423b21bf4a62ffb1d8dc6eb04324e93b33a9499ab9003
+object_mtime=2026-12-25T19:26:14+00:00
+2026-12-25T19:26:08Z
+
+real	0m6.909s
+user	0m2.820s
+sys	0m1.187s
+
+module Order27.RankOne
+source_SHA256=2bfbc9f5bf0d5d13243388f865c28979de5f912eb71ad3b001b521152c75aecc
+object_SHA256=43ed628830a00f47daba61eaf0c78a2eb2757550f81e3bae3ea31e43c4256ce8
+object_mtime=2026-12-25T18:11:12+00:00
+2026-12-25T18:11:10Z
+
+real	0m2.835s
+user	0m2.181s
+sys	0m0.516s
+
+module Order27.Relaxation
+source_SHA256=4c6c8e9401e11b8a28af39c3a0ccaccb3a447aa72cdcb36216e31fc2e5ac38d9
+object_SHA256=501e8ed675e830f2023faf4984debef9f7274c7e5f679fb2c5a727ce2f608e00
+object_mtime=2026-12-25T18:08:44+00:00
+2026-12-25T18:08:41Z
+
+real	0m2.805s
+user	0m2.072s
+sys	0m0.607s
+
+module Order27.Repair
+source_SHA256=c3d38b4c18b53be18454dbf7aec6c04e9757e3344df94ef25fd54b9fdabd9a58
+object_SHA256=e2bad9266bc2406e030006691f56e6312fdf1f0e9e5b0f35da597f94b813a804
+object_mtime=2026-12-25T18:53:22+00:00
+2026-12-25T18:53:16Z
+
+real	0m6.480s
+user	0m2.456s
+sys	0m0.660s
+
+module Order27.Residual
+source_SHA256=c17dc6d20839df24cc923993e7e6eaefd3bb5a88e4bdebd792c7b57aed06d8f2
+object_SHA256=72446bda1d04ff83179502cca6bccd286a01e1dc9fb07b0c76f120f7155c7728
+object_mtime=2026-12-25T23:53:06+00:00
+2026-12-25T23:17:44Z
+Order27.block_extremum {h j : ℕ} (hh : 0 < h) (small : j ≤ 4 * h + 3) (u : ℚ) :
+  (∀ (A : Order27.Mat (Fin j)), Order27.Relax (4 * h + 3) A → 4 * Matrix.det A ≤ 4 ^ j * u) ↔
+    ∀ (L : List ℕ), Exact.Blocks.fits j L = true → L.sum = j → Order27.blockExpr h L ≤ u
+'Order27.block_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.extremum25 :
+  (∀ (A : Order27.Mat (Fin 25)), Order27.Relax 27 A → Matrix.det A ≤ 4 ^ 24 * Order27.V) ∧
+    ∃ A, Order27.Relax 27 A ∧ Matrix.det A = 4 ^ 24 * Order27.V
+'Order27.extremum25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.extremum27 :
+  (∀ (A : Order27.Mat (Fin 27)), Order27.Relax 27 A → Matrix.det A ≤ 4 ^ 26 * Order27.U) ∧
+    ∃ A, Order27.Relax 27 A ∧ Matrix.det A = 4 ^ 26 * Order27.U
+'Order27.extremum27' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.integer_bound {ι : Type} {A : Matrix ι ι ℤ} [Fintype ι] [DecidableEq ι] (size : Fintype.card ι = 27)
+  (p : A.PosDef) (diag : ∀ (i : ι), A i i = 27) (off : ∀ (i j : ι), i ≠ j → 4 ∣ A i j + 1) :
+  A.det ≤ 4 ^ 26 * 41939062234274385100800
+'Order27.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.upper_ehlich : Exact.Upper 27 (2 ^ 26 * 204790288427)
+'Order27.upper_ehlich' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.exceptional_pairs {ι : Type} [Fintype ι] [LinearOrder ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) (large : 4 ^ 26 * Order27.R ^ 2 ≤ Matrix.det G) :
+  (∀ (i j : ι), i ≠ j → G i j = -5 ∨ G i j = -1 ∨ G i j = 3 ∨ G i j = 7) ∧
+    (Order27.exceptional G).card ≤ 2 ∧ ∀ (i j : ι), i < j → G i j = 7 → Order27.exceptional G = {(i, j)}
+'Order27.exceptional_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.candidate_exceptions {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k)) (hk : 198087192576 ≤ k) :
+  (∀ (i j : Fin 27), i ≠ j → A i j = -5 ∨ A i j = -1 ∨ A i j = 3 ∨ A i j = 7) ∧
+    (Order27.exceptional (Order27.liftQ A)).card ≤ 2 ∧
+      ∀ (i j : Fin 27), i < j → A i j = 7 → Order27.exceptional (Order27.liftQ A) = {(i, j)}
+'Order27.candidate_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.candidate_tiers {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k)) (hk : 198087192576 ≤ k) :
+  (1 ≤ (Order27.exceptional (Order27.liftQ A)).card → k ≤ 202149174131) ∧
+    (2 ≤ (Order27.exceptional (Order27.liftQ A)).card → k ≤ 199897400695) ∧
+      ∀ (i j : Fin 27), i ≠ j → A i j = 7 → k ≤ 200329286719
+'Order27.candidate_tiers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Three.invariant {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] {d : ι → ℚ} {w : κ → ℚ}
+  {X : ι → κ → ℚ} (r : Order27.Three.Rows d w X) (pd : ∀ (j : ι), 0 < d j) (pw : ∀ (k : κ), 0 < w k)
+  (size : Fintype.card ι = Fintype.card κ) : ∑ j, Order27.Three.mark (d j) = ∑ k, Order27.Three.mark (w k)
+'Order27.Three.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Three.block_obstruction {h cap : ℕ} {L : List ℕ} (hh : 0 < h) (valid : Exact.Blocks.fits cap L = true)
+  (small : L.sum ≤ 4 * h + 3) (p : Order27.RationalGram (Order27.model h L)) : Order27.Three.blockMark h L = 0
+'Order27.Three.block_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.summit_classification {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) (big : Order27.barrier ≤ Matrix.det G) :
+  (∃ e, Matrix.submatrix G ⇑e ⇑e = Order27.model 6 Order27.summit) ∧ Matrix.det G = 4 ^ 26 * Order27.U
+'Order27.summit_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.upper_stability : Exact.Upper 27 (2 ^ 26 * 204699999999)
+'Order27.upper_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.clustered_rigidity {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k)) (hk : 198087192576 ≤ k)
+  (cl : Order27.Clustered (Order27.liftQ A)) : k = 198087192576 ∧ ∃ e, Matrix.submatrix A ⇑e ⇑e = Order27.target
+'Order27.clustered_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.clustered_sides {k : ℕ} {X : Exact.Sq 27} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (hk : 198087192576 ≤ k)
+  (left : Order27.Clustered (Order27.liftQ (Exact.gram X)))
+  (right : Order27.Clustered (Order27.liftQ (Exact.gram (Matrix.transpose X)))) :
+  k = 198087192576 ∧
+    (∃ e, (Exact.gram X).submatrix ⇑e ⇑e = Order27.target) ∧
+      ∃ f, (Exact.gram (Matrix.transpose X)).submatrix ⇑f ⇑f = Order27.target
+'Order27.clustered_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.better_clone {ι : Type} [DecidableEq ι] {G : Order27.Mat ι} {i j : ι} [Fintype ι]
+  (p : Order27.High G) (ij : i ≠ j) (e : G i j = 3) (ne : Order27.profile G i j i ≠ Order27.profile G i j j) :
+  ∃ a b,
+    (a = i ∧ b = j ∨ a = j ∧ b = i) ∧
+      Order27.Relax 27 (Order27.Extensions.clone G a b) ∧
+        Order27.Extensions.jump (Order27.level G) ≤ Order27.level (Order27.Extensions.clone G a b)
+'Order27.Extensions.better_clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.jump_improves {h : ℚ} (large : Order27.low ≤ h) : h < Order27.Extensions.jump h
+'Order27.Extensions.jump_improves' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.one_step {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (p : Order27.High G)
+  (nc : ¬Order27.Clustered G) :
+  ∃ H,
+    Order27.High H ∧
+      Order27.Extensions.jump (Order27.level G) ≤ Order27.level H ∧ ∃ i, Order27.front G i = Order27.front H i
+'Order27.Extensions.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.defect_det : Matrix.det Order27.Extensions.defect = Order27.Extensions.cutoff
+'Order27.Extensions.defect_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.defect_relax : Order27.Relax 27 Order27.Extensions.defect
+'Order27.Extensions.defect_relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.nonclustered_extremum {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι}
+  (r : Order27.Relax 27 G) (size : Fintype.card ι = 27) :
+  ¬Order27.Clustered G ∧ Order27.Extensions.cutoff ≤ Matrix.det G ↔ Order27.Extensions.Orbit G Order27.Extensions.defect
+'Order27.Extensions.nonclustered_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.upper_gap : Exact.Upper 27 (2 ^ 26 * 204263954849)
+'Order27.Extensions.upper_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Three.deletion_obstruction {h cap : ℕ} {L : List ℕ} (hh : 0 < h) (valid : Exact.Blocks.fits cap L = true)
+  (small : L.sum ≤ 4 * h + 3) (x : Fin L.sum → ℚ) {n : ℚ} (pd : Matrix.PosDef (Order27.face (Order27.model h L) x n))
+  (g : Order27.RationalGram (Order27.face (Order27.model h L) x n)) : Order27.Three.deletionMark h L = 0
+'Order27.Three.deletion_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.checked_walk : Order27.Four.walk 53 26 26 [] = true
+'Order27.Four.checked_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.deletion_transfer {X : Exact.Sq 27} {k : ℕ} (all : Order27.Four.walk 53 26 26 [] = true)
+  (cert : ∀ z ∈ Order27.Four.catalogue, Order27.Four.Certified z) (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (big : 198087192576 ≤ k)
+  (one :
+    Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X)) ∨
+      Order27.Four.OneDeletion (Order27.liftQ (Exact.gram (Matrix.transpose X)))) :
+  k = 198087192576 ∧
+    (∃ e, (Exact.gram X).submatrix ⇑e ⇑e = Order27.target) ∧
+      ∃ f, (Exact.gram (Matrix.transpose X)).submatrix ⇑f ⇑f = Order27.target
+'Order27.Four.deletion_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Forced.canonical_corner {ι κ : Type} {e : κ ↪ ι} {G : Order27.Mat ι} [DecidableEq ι] [Fintype ι] [Fintype κ]
+  [DecidableEq κ] (p : Order27.High G) (clean : Order27.Forced.Clean e G) :
+  ∃ L X,
+    Order27.Forced.Core L ∧
+      L.sum + Fintype.card κ = 27 ∧
+        (∀ (k : κ), Order27.Extensions.Ordinary (X.col k)) ∧
+          Order27.High (Matrix.fromBlocks (Order27.model 6 L) X X.transpose (Matrix.submatrix G ⇑e ⇑e)) ∧
+            Matrix.det G ≤ (Matrix.fromBlocks (Order27.model 6 L) X X.transpose (Matrix.submatrix G ⇑e ⇑e)).det
+'Order27.Forced.canonical_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Forced.fischer_loss {A C E : Order27.Mat (Fin 2)} (a : Matrix.PosDef A) (c : Matrix.PosDef C)
+  (p : (Matrix.fromBlocks A E (Matrix.transpose E) C).PosDef) (u : A 0 0 ≤ 129 / 5) (v : C 0 0 ≤ 129 / 5)
+  (gap : 39 / 50 ≤ |E 0 0|) :
+  184900 * (Matrix.fromBlocks A E (Matrix.transpose E) C).det ≤ (184900 - 169) * Matrix.det A * Matrix.det C
+'Order27.Forced.fischer_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Forced.two_disjoint {L : List ℕ} (c : Order27.Forced.Core L) (size : L.sum = 23)
+  {X : Matrix (Fin L.sum) Order27.Forced.FourPts ℚ} {F : Order27.Mat Order27.Forced.FourPts}
+  (ordinary : ∀ (k : Order27.Forced.FourPts), Order27.Extensions.Ordinary (X.col k))
+  (p : Order27.High (Matrix.fromBlocks (Order27.model 6 L) X X.transpose F)) (left : F (Sum.inl 0) (Sum.inl 1) = -5)
+  (right : F (Sum.inr 0) (Sum.inr 1) = -5) (cross : F (Sum.inl 0) (Sum.inr 0) = -1 ∨ F (Sum.inl 0) (Sum.inr 0) = 3) :
+  False
+'Order27.Forced.two_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Forced.two_shared {L : List ℕ} (c : Order27.Forced.Core L) (size : L.sum = 24)
+  {X : Matrix (Fin L.sum) Order27.Forced.ThreePts ℚ} {F : Order27.Mat Order27.Forced.ThreePts}
+  (ordinary : ∀ (k : Order27.Forced.ThreePts), Order27.Extensions.Ordinary (X.col k))
+  (p : Order27.High (Matrix.fromBlocks (Order27.model 6 L) X X.transpose F)) (left : F (Sum.inl ()) (Sum.inr 0) = -5)
+  (right : F (Sum.inl ()) (Sum.inr 1) = -5) (cross : F (Sum.inr 0) (Sum.inr 1) = -1 ∨ F (Sum.inr 0) (Sum.inr 1) = 3) :
+  False
+'Order27.Forced.two_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.High.at_most_one {ι : Type} [Fintype ι] [LinearOrder ι] {G : Order27.Mat ι} (p : Order27.High G) :
+  (Order27.exceptional G).card ≤ 1
+'Order27.High.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.candidate_exception_bounds {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k)) :
+  (198087192576 ≤ k → (Order27.exceptional (Order27.liftQ A)).card ≤ 1) ∧
+    (∀ (i j : Fin 27), i ≠ j → A i j = -5 → k ≤ 201048595523) ∧ ∀ (i j : Fin 27), i ≠ j → A i j = 7 → k ≤ 200292781905
+'Order27.candidate_exception_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.exceptional_extremum {t : ℚ} (e : t = -5 ∨ t = 7) :
+  (∀ (G : Order27.Mat (Fin 27)),
+      Order27.Relax 27 G → (∃ i j, i ≠ j ∧ G i j = t) → Matrix.det G ≤ 4 ^ 26 * ↑(Order27.Forced.maximumFor t)) ∧
+    Order27.Forced.Attained t (Order27.Forced.maximumFor t)
+'Order27.exceptional_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.all_certified (k : Order27.Four.Record) : k ∈ Order27.Four.catalogue → Order27.Four.Certified k
+'Order27.Four.all_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.deletion_rigidity {X : Exact.Sq 27} {k : ℕ} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (big : 198087192576 ≤ k)
+  (one :
+    Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X)) ∨
+      Order27.Four.OneDeletion (Order27.liftQ (Exact.gram (Matrix.transpose X)))) :
+  k = 198087192576 ∧
+    (∃ e, (Exact.gram X).submatrix ⇑e ⇑e = Order27.target) ∧
+      ∃ f, (Exact.gram (Matrix.transpose X)).submatrix ⇑f ⇑f = Order27.target
+'Order27.Four.deletion_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.deletion_iff {X : Exact.Sq 27} {k : ℕ} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (big : 198087192576 ≤ k) :
+  Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X)) ∨
+      Order27.Four.OneDeletion (Order27.liftQ (Exact.gram (Matrix.transpose X))) ↔
+    k = 198087192576 ∧
+      (∃ e, (Exact.gram X).submatrix ⇑e ⇑e = Order27.target) ∧
+        ∃ f, (Exact.gram (Matrix.transpose X)).submatrix ⇑f ⇑f = Order27.target
+'Order27.Four.deletion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.one_candidate {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k))
+  (one : Order27.Four.OneDeletion (Order27.liftQ A)) : k ≤ 203166351360
+'Order27.Four.one_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.survey25 : Order27.Duo.survey Order27.Duo.table 51 25 25 [] = true
+'Order27.Duo.survey25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.all_good (k : Order27.Duo.Key) : k ∈ Order27.Duo.table → Order27.Duo.Good k
+'Order27.Duo.all_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.defect2_det : Matrix.det Order27.Duo.defect2 = Order27.Duo.cutoff
+'Order27.Duo.defect2_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.defect2_relax : Order27.Relax 27 Order27.Duo.defect2
+'Order27.Duo.defect2_relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.defect2_deep : ¬Order27.Four.OneDeletion Order27.Duo.defect2
+'Order27.Duo.defect2_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.deep_bound {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) (n : ¬Order27.Four.OneDeletion G) : Matrix.det G ≤ Order27.Duo.cutoff
+'Order27.Duo.deep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.deep_extremum {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) :
+  ¬Order27.Four.OneDeletion G ∧ Order27.Duo.cutoff ≤ Matrix.det G ↔ Order27.Extensions.Orbit G Order27.Duo.defect2
+'Order27.Duo.deep_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.upper : Exact.Upper 27 (2 ^ 26 * 203711811596)
+'Order27.Duo.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.survey24 : Order27.Tri.survey Order27.Tri.table 49 24 24 [] = true
+'Order27.Tri.survey24' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.all_good (k : Order27.Tri.Label) : k ∈ Order27.Tri.table → Order27.Duo.Good k
+'Order27.Tri.all_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.defect3_det : Order27.Tri.defect3.det = Order27.Tri.cutoff
+'Order27.Tri.defect3_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.defect3_relax : Order27.Relax 27 Order27.Tri.defect3
+'Order27.Tri.defect3_relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.defect3_deep : ¬Order27.Duo.TwoDeletion Order27.Tri.defect3
+'Order27.Tri.defect3_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.deep_bound {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) (n : ¬Order27.Duo.TwoDeletion G) : Matrix.det G ≤ Order27.Tri.cutoff
+'Order27.Tri.deep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.deep_extremum {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) :
+  ¬Order27.Duo.TwoDeletion G ∧ Order27.Tri.cutoff ≤ Matrix.det G ↔ Order27.Extensions.Orbit G Order27.Tri.defect3
+'Order27.Tri.deep_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.PairBound.survey25 : Order27.PairBound.survey Order27.PairBound.table 51 25 25 [] = true
+'Order27.PairBound.survey25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.PairBound.all_excluded (k : Order27.Tri.Label) : k ∈ Order27.PairBound.table → Order27.PairBound.Excluded k
+'Order27.PairBound.all_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.PairBound.below {X : Exact.Sq 27} {k : ℕ} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) : k ^ 2 < Order27.Tri.third
+'Order27.PairBound.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.PairBound.upper : Exact.Upper 27 (2 ^ 26 * 203133168717)
+'Order27.PairBound.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.Top.balanced {h : ℕ} {L : List ℕ} (p : Order27.Balance.Top h L) (hh : 0 < h)
+  (pos : Order27.Balance.Positive L) (size : L.sum = 4 * h + 3) : Order27.Balance.Balanced L
+'Order27.Balance.Top.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.Top.seven {h : ℕ} {L : List ℕ} (p : Order27.Balance.Top h L) (hh : 0 < h)
+  (pos : Order27.Balance.Positive L) (size : L.sum = 4 * h + 3) : L.length ≤ 7
+'Order27.Balance.Top.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.maximum_iff {h : ℕ} {L : List ℕ} (hh : 0 < h) (v : Exact.Blocks.fits (4 * h + 3) L = true)
+  (s : L.sum = 4 * h + 3) :
+  Order27.Balance.Top h L ↔ Order27.Balance.Wins h L.length ∧ L = Order27.Balance.shape (4 * h + 3) L.length
+'Order27.Balance.maximum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.relaxed_bound {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) : Matrix.det G ≤ Order27.Balance.bound h
+'Order27.Balance.relaxed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.equality_iff {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) :
+  Matrix.det G = Order27.Balance.bound h ↔
+    ∃ k, Order27.Balance.Wins h k ∧ Order27.Extensions.Orbit G (Order27.model h (Order27.Balance.shape (4 * h + 3) k))
+'Order27.Balance.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.sharp {h : ℕ} (hh : 0 < h) :
+  (∀ (G : Order27.Mat (Fin (4 * h + 3))), Order27.Relax (4 * h + 3) G → Matrix.det G ≤ Order27.Balance.bound h) ∧
+    ∃ G, Order27.Relax (4 * h + 3) G ∧ Matrix.det G = Order27.Balance.bound h
+'Order27.Balance.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.integral_bound {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {A : Matrix ι ι ℤ} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (p : A.PosDef) (diag : ∀ (i : ι), A i i = ↑(4 * h + 3))
+  (off : ∀ (i j : ι), i ≠ j → 4 ∣ A i j + 1) : A.det ≤ 4 ^ (4 * h + 2) * ↑(Order27.Balance.maximum h)
+'Order27.Balance.integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.sign_bound {h : ℕ} (hh : 0 < h) {X : Exact.Sq (4 * h + 3)} (s : Exact.Signs X) :
+  (Matrix.det X).natAbs ^ 2 ≤ 4 ^ (4 * h + 2) * Order27.Balance.maximum h
+'Order27.Balance.sign_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Local.Character.invariant (C : Order27.Local.Character) {ι κ : Type} [DecidableEq ι] [DecidableEq κ] [Fintype κ]
+  {d : ι → ℚ} {w : κ → ℚ} {X : ι → κ → ℚ} [Fintype ι] (r : Order27.Three.Rows d w X) (pd : ∀ (j : ι), 0 < d j)
+  (pw : ∀ (k : κ), 0 < w k) (size : Fintype.card ι = Fintype.card κ) : ∑ j, C.mark (d j) = ∑ k, C.mark (w k)
+'Order27.Local.Character.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Local.Character.block_obstruction (C : Order27.Local.Character) {h cap : ℕ} {L : List ℕ} (hh : 0 < h)
+  (valid : Exact.Blocks.fits cap L = true) (small : L.sum ≤ 4 * h + 3) (p : Order27.RationalGram (Order27.model h L)) :
+  C.blockMark h L = 0
+'Order27.Local.Character.block_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.square_orders {h y : ℕ} (hh : 0 < h) (small : 4 * h + 3 < 511)
+  (eq : y ^ 2 = Order27.Balance.fullMax h) : h = 22 ∨ h = 36 ∨ h = 99
+'Order27.Balance.square_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.equality_local {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) (p : Order27.RationalGram G)
+  (eq : Matrix.det G = Order27.Balance.bound h) :
+  ∃ k,
+    Order27.Balance.Wins h k ∧ ∀ (C : Order27.Local.Character), C.blockMark h (Order27.Balance.shape (4 * h + 3) k) = 0
+'Order27.Balance.equality_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.three_failures :
+  Order27.Local.eleven.blockMark 22 (Order27.Balance.shape 91 7) ≠ 0 ∧
+    Order27.Local.three.blockMark 36 (Order27.Balance.shape 147 7) ≠ 0 ∧
+      Order27.Local.eleven.blockMark 99 (Order27.Balance.shape 399 7) ≠ 0
+'Order27.Balance.three_failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.equality_lower_order {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) (p : Order27.RationalGram G)
+  (eq : Matrix.det G = Order27.Balance.bound h) : 511 ≤ 4 * h + 3
+'Order27.Balance.equality_lower_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.rational_strict {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (small : 4 * h + 3 < 511) (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G)
+  (p : Order27.RationalGram G) : Matrix.det G < Order27.Balance.bound h
+'Order27.Balance.rational_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.sign_strict {h : ℕ} (hh : 0 < h) (small : 4 * h + 3 < 511) {X : Exact.Sq (4 * h + 3)}
+  (s : Exact.Signs X) : (Matrix.det X).natAbs ^ 2 < Order27.Balance.fullMax h
+'Order27.Balance.sign_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.smooth_comparison {h : ℕ} (large : 15 ≤ h) :
+  Order27.Balance.bound h ≤ Order27.Balance.smooth h ∧
+    (Order27.Balance.bound h = Order27.Balance.smooth h ↔ 7 ∣ 4 * h + 3)
+'Order27.Balance.smooth_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.smooth_bound {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (large : 15 ≤ h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) : Matrix.det G ≤ Order27.Balance.smooth h
+'Order27.Balance.smooth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.smooth_iff {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (large : 15 ≤ h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) :
+  Matrix.det G = Order27.Balance.smooth h ↔ Matrix.det G = Order27.Balance.bound h ∧ 7 ∣ 4 * h + 3
+'Order27.Balance.smooth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.cohn_order {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (large : 15 ≤ h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) (p : Order27.RationalGram G)
+  (eq : Matrix.det G = Order27.Balance.smooth h) :
+  ∃ t, 4 * h + 3 = 112 * t ^ 2 + 28 * t + 7 ∨ 4 * h + 3 + 28 * t = 112 * t ^ 2 + 7
+'Order27.Balance.cohn_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.residual_side {X : Exact.Sq 27} {k : ℕ} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (big : 198087192576 < k) : Order27.ResidualSide X k
+'Order27.residual_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.residual_of_improvement {X : Exact.Sq 27} (s : Exact.Signs X)
+  (big : 13293406466724593664 < (Matrix.det X).natAbs) : ∃ Y k, Order27.Residual Y k
+'Order27.residual_of_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.optimal_iff_empty : Exact.Optimal 27 13293406466724593664 ↔ ¬∃ X k, Order27.Residual X k
+'Order27.optimal_iff_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure Order27.ResidualSide (X : Exact.Sq 27) (k : ℕ) : Prop
+number of parameters: 2
+fields:
+  Order27.ResidualSide.candidate : Exact.Candidate (Exact.gram X) (2 ^ 26 * k)
+  Order27.ResidualSide.safe : Exact.Safe (Exact.gram X) (2 ^ 26 * k)
+  Order27.ResidualSide.pair : Exact.Match (Exact.gram X) (Exact.gram (Matrix.transpose X)) (2 ^ 26 * k)
+  Order27.ResidualSide.alphabet : ∀ (i j : Fin 27),
+      i ≠ j → Exact.gram X i j = -5 ∨ Exact.gram X i j = -1 ∨ Exact.gram X i j = 3 ∨ Exact.gram X i j = 7
+  Order27.ResidualSide.sparse : (Order27.exceptional (Order27.liftQ (Exact.gram X))).card ≤ 1
+  Order27.ResidualSide.negative : ∀ (i j : Fin 27), i ≠ j → Exact.gram X i j = -5 → k ≤ 201048595523
+  Order27.ResidualSide.positive : ∀ (i j : Fin 27), i ≠ j → Exact.gram X i j = 7 → k ≤ 200292781905
+  Order27.ResidualSide.deep : ¬Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X))
+  Order27.ResidualSide.outside : ¬Archive27.Listed Archive27.archive (Exact.gram X)
+constructor:
+  Order27.ResidualSide.mk {X : Exact.Sq 27} {k : ℕ} (candidate : Exact.Candidate (Exact.gram X) (2 ^ 26 * k))
+    (safe : Exact.Safe (Exact.gram X) (2 ^ 26 * k))
+    (pair : Exact.Match (Exact.gram X) (Exact.gram (Matrix.transpose X)) (2 ^ 26 * k))
+    (alphabet :
+      ∀ (i j : Fin 27),
+        i ≠ j → Exact.gram X i j = -5 ∨ Exact.gram X i j = -1 ∨ Exact.gram X i j = 3 ∨ Exact.gram X i j = 7)
+    (sparse : (Order27.exceptional (Order27.liftQ (Exact.gram X))).card ≤ 1)
+    (negative : ∀ (i j : Fin 27), i ≠ j → Exact.gram X i j = -5 → k ≤ 201048595523)
+    (positive : ∀ (i j : Fin 27), i ≠ j → Exact.gram X i j = 7 → k ≤ 200292781905)
+    (deep : ¬Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X)))
+    (outside : ¬Archive27.Listed Archive27.archive (Exact.gram X)) : Order27.ResidualSide X k
+structure Order27.Residual (X : Exact.Sq 27) (k : ℕ) : Prop
+number of parameters: 2
+fields:
+  Order27.Residual.signs : Exact.Signs X
+  Order27.Residual.normal : Exact.Normal X
+  Order27.Residual.scale : (Matrix.det X).natAbs = 2 ^ 26 * k
+  Order27.Residual.improves : 198087192576 < k
+  Order27.Residual.ceiling : k ≤ 203133168717
+  Order27.Residual.row : Order27.ResidualSide X k
+  Order27.Residual.column : Order27.ResidualSide (Matrix.transpose X) k
+constructor:
+  Order27.Residual.mk {X : Exact.Sq 27} {k : ℕ} (signs : Exact.Signs X) (normal : Exact.Normal X)
+    (scale : (Matrix.det X).natAbs = 2 ^ 26 * k) (improves : 198087192576 < k) (ceiling : k ≤ 203133168717)
+    (row : Order27.ResidualSide X k) (column : Order27.ResidualSide (Matrix.transpose X) k) : Order27.Residual X k
+Order27.optimal_if_empty (empty : ¬∃ X k, Order27.Residual X k) : Exact.Optimal 27 13293406466724593664
+'Order27.optimal_if_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.optimal_if_empty target=27 optimalType=false standardAxioms=true binders=1 bodyOptimal=true
+
+real	2122s
+exit=0
+2026-12-25T23:53:06Z
+
+module Order27.Schur
+source_SHA256=a6eafbc29fa19398433b7d9e5f80d242de52becdd56ab9521a247fce6df0101b
+object_SHA256=44b1aa56acd5136cc6fe598c9bd81fd4d8f427fedb1b251958f28bce39d70cf0
+object_mtime=2026-12-25T18:06:44+00:00
+2026-12-25T18:06:38Z
+
+real	0m6.903s
+user	0m3.530s
+sys	0m0.764s
+
+module Order27.Shared
+source_SHA256=19875bd587aaa640704ccc25db9b8dcc840bed30a3995953dfa53a903871c250
+object_SHA256=665dd8056cf570940eacaf4e3526f04f409e796c7d91630b0c626e98436553ef
+object_mtime=2026-12-25T19:37:50+00:00
+2026-12-25T19:37:45Z
+
+real	0m4.986s
+user	0m3.226s
+sys	0m0.792s
+
+module Order27.SharedBound
+source_SHA256=b26c063b95d361f923bd267152fb7486cfb9eb57139f11f88163b37046bd1a98
+object_SHA256=854d3256cc6156166dfde70b88568547d58dd9b6b761aa495d77cf44447baab1
+object_mtime=2026-12-25T19:31:07+00:00
+2026-12-25T19:31:02Z
+
+real	0m5.448s
+user	0m3.917s
+sys	0m0.738s
+
+module Order27.Sharp
+source_SHA256=b2a88d1175490cae203a166e9864dc947a35392839c2bea340686a326403aa92
+object_SHA256=08d8fbc51b55e7599dbf4ba67087a16400f745336a17e5185fcff7a50bf4bd0d
+object_mtime=2026-12-25T18:54:17+00:00
+2026-12-25T18:53:47Z
+
+real	0m30.718s
+user	0m4.108s
+sys	0m4.123s
+
+module Order27.Single
+source_SHA256=bf71f056a6b752e592346c9a75325ac346cb6f7b04fafa597278167efaf5ad92
+object_SHA256=00163284553548a03d9f5060cc91201ced6b987c1895343735b68675144b3b9e
+object_mtime=2026-12-25T19:40:11+00:00
+2026-12-25T19:40:06Z
+
+real	0m5.747s
+user	0m3.587s
+sys	0m0.947s
+
+module Order27.SingleTests
+source_SHA256=1c5f15fa334c3c86eeb88575c47f6cc0d4d252eb0f3899dad45053f390dfb8a9
+object_SHA256=3c301511604d02a977f61d37ec1fd1ac5c2e1f50cd607aac7127a8b1537a2bbb
+object_mtime=2026-12-25T19:32:46+00:00
+2026-12-25T19:32:40Z
+
+real	0m5.589s
+user	0m3.380s
+sys	0m0.694s
+
+module Order27.SmoothCohn
+source_SHA256=f5a7a7fa7c05bf00e32be5178f1080c3d65ce13c803f3d2d4fb73cb805ec01cd
+object_SHA256=7bbd61fad397db93662c820910e90c1c01838a088fa9aa2a63f35f156918f5ec
+object_mtime=2026-12-25T20:56:19+00:00
+2026-12-25T20:55:33Z
+
+real	0m46.332s
+user	0m8.235s
+sys	0m4.787s
+
+module Order27.SmoothCompare
+source_SHA256=07eeb817f35b406ca1bfa0d5dc76906b832859869176d17d9472bc840802aef8
+object_SHA256=1fb185a40d4d35eaabfbf132c2c53bd353576160697ac89a943b953a7e4edae1
+object_mtime=2026-12-25T20:48:28+00:00
+2026-12-25T20:48:15Z
+
+real	0m13.386s
+user	0m4.093s
+sys	0m1.398s
+
+module Order27.SmoothValue
+source_SHA256=64645defde5699bbc5945583b6bf8dfff777e28c37685c9d23feb0c53b4840b6
+object_SHA256=516e672e919d9d4a756b04cbc7a610d14f209812f7a820ef119c813b2de674ea
+object_mtime=2026-12-25T20:49:22+00:00
+2026-12-25T20:49:01Z
+
+real	0m21.300s
+user	0m3.910s
+sys	0m3.084s
+
+module Order27.SortProfiles
+source_SHA256=43931525a43a1a224b2a10272c74894d043aef6945ef17b69c346c67c7608c25
+object_SHA256=9e43e98f85112871a0f628c08785250f6dddc5c3a7755f92bee2e111a93b1e91
+object_mtime=2026-12-25T19:11:03+00:00
+2026-12-25T19:10:59Z
+
+real	0m3.542s
+user	0m2.278s
+sys	0m0.578s
+
+module Order27.SquareParts
+source_SHA256=799985529e8b0125bfa5c49376a52ed01cdc13ac0fe1d3408f1b92473f03f064
+object_SHA256=ba93d3761a3020ad56f143baa65ba76bdd9a9005900a2b4c10b8443090ce6fad
+object_mtime=2026-12-25T18:26:53+00:00
+2026-12-25T18:26:44Z
+
+real	0m9.452s
+user	0m8.350s
+sys	0m0.828s
+
+module Order27.Stability
+source_SHA256=77db001f259f89761d711b214bf0b3e6219b8e8a6ec09005738a9c9df0308780
+object_SHA256=4137b710cace28d8bc9b46d58d0c8ef951dec583279442ffbda2814c14bbc643
+object_mtime=2026-12-25T18:26:01+00:00
+2026-12-25T18:25:52Z
+
+real	0m9.547s
+user	0m8.308s
+sys	0m0.779s
+
+module Order27.Tangent
+source_SHA256=dd55abcbfe305f2122d35ea666155367174725afe6f29f88d232c3b265d7c5aa
+object_SHA256=0f365b349b1f9adcd14d89b705d9ed31ef84350df8b62b932f9b21bea985f75a
+object_mtime=2026-12-25T19:26:19+00:00
+2026-12-25T19:26:15Z
+
+real	0m4.982s
+user	0m3.153s
+sys	0m0.721s
+
+module Order27.ThreeNat
+source_SHA256=48391c3ea1e95dc034710604d575151fc6ab5b877248d0e28e61c4abfe5d2527
+object_SHA256=49e04077fde993cde7ed3019c59b819d0539fc13f962eda58539cc63b74e3378
+object_mtime=2026-12-25T18:31:14+00:00
+2026-12-25T18:30:44Z
+
+real	0m30.718s
+user	0m4.317s
+sys	0m6.472s
+
+module Order27.ThreeRat
+source_SHA256=4305e2d590099ea3c124a1fdd06d9606434b9b7bd8233844b154a21a53fb08f7
+object_SHA256=31068d800ef46f26be3024fb2785d77a71ae696eae3b588be5e0020c8099ef45
+object_mtime=2026-12-25T18:31:55+00:00
+2026-12-25T18:31:50Z
+
+real	0m5.154s
+user	0m2.263s
+sys	0m1.071s
+
+module Order27.Threshold
+source_SHA256=87569277effbd38a811664bb2b7b4816bee8b510a6f39596b3bf033a42c4b1e3
+object_SHA256=70657376b8e930789a1fb76bdfd8d64d1f887d577d7a75209d5ee81b6c1062b7
+object_mtime=2026-12-25T19:28:14+00:00
+2026-12-25T19:28:09Z
+
+real	0m4.682s
+user	0m2.560s
+sys	0m0.775s
+
+module Order27.ThresholdCheck
+source_SHA256=942a1de1f0a7c99979f2b5ef11a67591ddd6b3058750510aa2c6825ba4b30cd6
+object_SHA256=5c130765f92b9579204e4731b3e9dafc137fdff39c331c2c80dd80af8ab2d6f3
+object_mtime=2026-12-25T19:28:31+00:00
+2026-12-25T19:28:14Z
+
+real	0m16.572s
+user	0m13.474s
+sys	0m1.068s
+
+module Order27.TriCanon
+source_SHA256=7f387270bfca94b42b9015ffd22d3308cd81b01b2f3033287bfdf28e4480a12c
+object_SHA256=215299b7c309cc3116efc3f26e6970ae33bf9f6d5a3769716ef3848e70865f6b
+object_mtime=2026-12-25T20:19:17+00:00
+2026-12-25T20:19:12Z
+
+real	0m5.346s
+user	0m2.599s
+sys	0m1.015s
+
+module Order27.TriColor00
+source_SHA256=cbe174787355c04715571ff35a666f0597f2a5ca0046d4c244e9d7a4a397ba4e
+object_SHA256=268b7431124344a70941ef413587317b6ad044ddeaf861651ed88304acc842fb
+object_mtime=2026-12-25T20:08:29+00:00
+2026-12-25T20:08:01Z
+
+real	0m28.558s
+user	0m20.643s
+sys	0m1.104s
+
+module Order27.TriColumns
+source_SHA256=3aad885465b7678446f50e8372d2cde8892cdd528dbd7239626c6e3a4ee53304
+object_SHA256=867d303dbc636597e67128d469109808134ee5625125d9abf18fff939fd2b1b2
+object_mtime=2026-12-25T20:06:53+00:00
+2026-12-25T20:06:49Z
+
+real	0m4.340s
+user	0m2.461s
+sys	0m0.959s
+
+module Order27.TriDepth
+source_SHA256=0ae3a4bfb2ec59210d9fed948de5bcd37feee5a82bd3938197b659f6bb6220dc
+object_SHA256=a14fab166284a470ec72a8ffdd7e4c4b9b27207958d8c1acfd0c16ac3a1d03fe
+object_mtime=2026-12-25T20:15:50+00:00
+2026-12-25T20:14:24Z
+
+real	1m25.917s
+user	0m6.216s
+sys	0m13.286s
+
+module Order27.TriJoint
+source_SHA256=f94ef96ba622b81191b297f1c4efc24264a7510a1f19e5c895a00dee62a5e1af
+object_SHA256=b266862899336f4fffa8af500baeb7f8ecd110bc55c39d17db857b33a533aa41
+object_mtime=2026-12-25T20:20:37+00:00
+2026-12-25T20:20:33Z
+
+real	0m4.523s
+user	0m2.469s
+sys	0m0.744s
+
+module Order27.TriLinks
+source_SHA256=ef89ae73843f2428ce97e52d6856ef07ad0a811aa865630c68476a29d31d912a
+object_SHA256=8a78295fccd371317224e709f3d9576d07ba01a801291cd8c73fab9888dba352
+object_mtime=2026-12-25T20:18:09+00:00
+2026-12-25T20:18:02Z
+
+real	0m6.865s
+user	0m2.773s
+sys	0m1.152s
+
+module Order27.TriObstruction
+source_SHA256=3135ef388b4a5cc20ee7eb88113b22934a6d6558f701398af3d88a81a935cb98
+object_SHA256=24f5f2231e6b2d0d6716293e44db68d70d272e4e0949cafe4eafa327627087c7
+object_mtime=2026-12-25T20:28:45+00:00
+2026-12-25T20:28:39Z
+
+real	0m6.024s
+user	0m2.499s
+sys	0m1.335s
+
+module Order27.TriOrder
+source_SHA256=238d7f440e76710743a96d5b806d33eef1ebbccbf4226dc8e9cff3d9d823ae36
+object_SHA256=675475bec370577a915189ce3abf493d7a53eebfa33cd4679b8d070ffab877c3
+object_mtime=2026-12-25T20:06:56+00:00
+2026-12-25T20:06:53Z
+
+real	0m3.008s
+user	0m1.890s
+sys	0m0.674s
+
+module Order27.TriPart00
+source_SHA256=739d91c5cdb3b13d71986b930cd915ce7beeef5812fb70f0e2778ae95305e822
+object_SHA256=d3fb439081b3245557438c0832265054aa78a672f7d78c28f3aaac35bb9644dd
+object_mtime=2026-12-25T20:09:03+00:00
+2026-12-25T20:08:30Z
+
+real	0m34.122s
+user	0m14.331s
+sys	0m4.125s
+
+module Order27.TriPart01
+source_SHA256=f06d8cd7970bb2cdedebe97f3fafe1547998e403bf65153a335023ab6693da03
+object_SHA256=270752a5c9e842418e65736113f8e6a1d1cb26b07acf697e2e406c49c4327759
+object_mtime=2026-12-25T20:40:54+00:00
+2026-12-25T20:40:42Z
+
+real	0m11.528s
+user	0m8.001s
+sys	0m1.229s
+
+module Order27.TriPart02
+source_SHA256=ade5dc705074147ef5e56c2b8ee21ef8f6bd8e2987b47ab687e0914060991e4b
+object_SHA256=96527711a93eed790f5b24d359efb88a36d8911620d1aca2a3869b6ffa76f633
+object_mtime=2026-12-25T20:41:13+00:00
+2026-12-25T20:40:54Z
+
+real	0m19.659s
+user	0m10.961s
+sys	0m2.370s
+
+module Order27.TriPart03
+source_SHA256=157379fac188ddf6e9a6245782a2a58ebcbed94b82cf76489750a3224ff5bbc9
+object_SHA256=1ac9a3df1b656665d53b394aac3f6e68a810d14e1b30bbf80f448f0499a7a5ef
+object_mtime=2026-12-25T20:41:58+00:00
+2026-12-25T20:41:23Z
+
+real	0m35.143s
+user	0m10.403s
+sys	0m3.904s
+
+module Order27.TriPart04
+source_SHA256=05e317feedbd6cc8a09fda9e74c372c5e1cc1dba277d1547cb35113519bd8276
+object_SHA256=5660797d50d8eb9b7bf4f3091dc42c62462404cb55aa8fa7237bd26633d5517a
+object_mtime=2026-12-25T21:01:46+00:00
+2026-12-25T21:01:09Z
+
+real	0m37.055s
+user	0m11.058s
+sys	0m5.255s
+
+module Order27.TriPart05
+source_SHA256=5c3cb9f16c08cd8dfc9cd3da6b0f556c44f63165caba83d9fd5608ff96182bc7
+object_SHA256=1cd51add3598e54a2d1622f5f3d0b5d738563792ee9dffe14e4d2132ce6fc3a9
+object_mtime=2026-12-25T21:02:14+00:00
+2026-12-25T21:01:46Z
+
+real	0m28.013s
+user	0m8.685s
+sys	0m3.069s
+
+module Order27.TriPart06
+source_SHA256=3f6e1997d8555e8fa514f444fbeedce441a77eeed97fe7ada48198a907b977d0
+object_SHA256=4264a28e658740b7e5645b689e9fa52f179db0a17d04a0925aa11d82869cf5ab
+object_mtime=2026-12-25T21:03:52+00:00
+2026-12-25T21:03:17Z
+
+real	0m34.717s
+user	0m9.345s
+sys	0m3.701s
+
+module Order27.TriPart07
+source_SHA256=d257afb0ed7c3a318c343193ffbfd2871db9cedfe36a34fe53ceabab63da057e
+object_SHA256=0c40a20e58c51b209a9495692ea451b42454016c8cf9a9ef5de2bdf77596e4d4
+object_mtime=2026-12-25T21:09:09+00:00
+2026-12-25T21:08:15Z
+
+real	0m53.415s
+user	0m10.040s
+sys	0m7.521s
+
+module Order27.TriPart08
+source_SHA256=4379bebe225bb80ee9dd33e4a2f295d02947f649383bedf4c194b26cc1831d7f
+object_SHA256=d9ee474888dd9168f0bc68821ef8921af60dcd4030fc93eae9dcd0a4808b412d
+object_mtime=2026-12-25T21:11:22+00:00
+2026-12-25T21:09:53Z
+
+real	1m29.793s
+user	0m15.019s
+sys	0m14.444s
+
+module Order27.TriPool
+source_SHA256=8086b16f40faf6c1bb21212fd786a3859042bc6aa498c7e275b8a03e2493bd83
+object_SHA256=cf3d87f0ca7ed64d7178c42434daff0832f91321797b871c17d12b9a49df6214
+object_mtime=2026-12-25T20:10:16+00:00
+2026-12-25T20:09:58Z
+
+real	0m18.239s
+user	0m3.206s
+sys	0m2.497s
+
+module Order27.TriProjection
+source_SHA256=e6c56bbbce5201d61a5bab42e5fedee16c9e5d25f8a1a902c7df588698cdefc4
+object_SHA256=5719a2564db23164ff48b9eff4c269be4a2e617e0846c4cde33181869ad21f0c
+object_mtime=2026-12-25T20:20:41+00:00
+2026-12-25T20:20:37Z
+
+real	0m4.174s
+user	0m2.502s
+sys	0m0.549s
+
+module Order27.TriSchur
+source_SHA256=a0a920f4cba960e122142afa8e2e943470dcc45ebab455d4e02079c7f1f5ee94
+object_SHA256=ba1c94cce7b287f228c837782567d9ca7e4a2c4eac011d8ba8b458241b48c691
+object_mtime=2026-12-25T20:09:58+00:00
+2026-12-25T20:09:32Z
+
+real	0m25.363s
+user	0m4.568s
+sys	0m3.569s
+
+module Order27.TriSearch
+source_SHA256=9c153b9d7f7dd55201164bcac179487fe4ced51270ad8f1105831298c9c8a1bc
+object_SHA256=fe8aad9aa46c649eb636a6fe76abbe0223e0457c132d1b9aa818ae2db9393349
+object_mtime=2026-12-25T20:17:12+00:00
+2026-12-25T20:15:50Z
+
+real	1m22.861s
+user	0m5.969s
+sys	0m12.195s
+
+module Order27.TriSparse
+source_SHA256=d57c80af9d3a965e429e33e986e12dde4b6812155a26c656dc358cadb9c82141
+object_SHA256=dbdda85fc6d45843af86d2fdc96260a564fdc25aa3a38686299a68f6fff3e1a4
+object_mtime=2026-12-25T20:17:52+00:00
+2026-12-25T20:17:13Z
+
+real	0m39.150s
+user	0m3.542s
+sys	0m5.899s
+
+module Order27.TriTable
+source_SHA256=99ef1b4794aaef88e2d7da5198ac49f5d393b54264d6ffa9a2d7388b7db62237
+object_SHA256=43b53fbbaaf264bd487551e885fbffe87def8e0baecda458b71bb1a160eacfa9
+object_mtime=2026-12-25T20:07:13+00:00
+2026-12-25T20:07:00Z
+
+real	0m13.533s
+user	0m5.748s
+sys	0m2.670s
+
+module Order27.TriTest
+source_SHA256=1c00cb708486a76a38ba69bc103c480d1095ca4a1f98c86986198b957da5a2e1
+object_SHA256=a6da0165152c55d8b8b5d9dc54d4850917842cb9c1072b9a1fb975b8f5a2798b
+object_mtime=2026-12-25T20:05:14+00:00
+2026-12-25T20:04:59Z
+
+real	0m15.485s
+user	0m3.935s
+sys	0m2.400s
+
+module Order27.TriUnique
+source_SHA256=046e43c2ab11964bc0e1ef0087d514bef65877c1c72c63785e70a6a7d6db138f
+object_SHA256=c3009b51d3c897b51bb6da0c875dafee696e8740e4abf2d70b1f79ed0a12bd57
+object_mtime=2026-12-25T20:25:36+00:00
+2026-12-25T20:25:23Z
+
+real	0m12.945s
+user	0m3.423s
+sys	0m1.876s
+
+module Order27.TriWitness
+source_SHA256=939b35fd25331eb14730be22edd38d45d1d4ee3dcc27a3d34d99f97c4b547385
+object_SHA256=57cf265c3ca5111f7720aa6e30273837826b9bad1f74711964ea7af9150b11cd
+object_mtime=2026-12-25T20:27:55+00:00
+2026-12-25T20:27:46Z
+
+real	0m9.397s
+user	0m4.811s
+sys	0m1.456s
+
+module Order27.Upper
+source_SHA256=0850f2c84ee162c9ed29974896d3148c07d2415102e80516a089c9c8fa39eea2
+object_SHA256=41b281d3a02b66570b0ea64dae2ac99914335dfdad7c70efe69b13709875cf90
+object_mtime=2026-12-25T18:27:38+00:00
+2026-12-25T18:27:35Z
+
+real	0m2.534s
+user	0m1.874s
+sys	0m0.553s
+
+module Order27.Values
+source_SHA256=5590ea4b2b27ac200219159636f6be5e0977c5754f0ff072cb39cd7afd9dea10
+object_SHA256=08fc136ace6ae13896237808849dfc84a4884808eba99f33ee46e82939f5734c
+object_mtime=2026-12-25T19:29:27+00:00
+2026-12-25T19:29:22Z
+
+real	0m4.767s
+user	0m3.476s
+sys	0m0.719s
+
+module Order27.Walk00
+source_SHA256=85aa881ccfa6a05fbd25e43bb94e07f94dc4565258d3f1a2cf45b0581cb5ed7a
+object_SHA256=be7e3441148902ef0010da086cf5eb37973c6fe4ec4d2fe3b354c2c1dfdf597a
+object_mtime=2026-12-25T19:05:56+00:00
+2026-12-25T19:05:03Z
+
+real	0m53.085s
+user	0m29.005s
+sys	0m3.079s
+
+module Order27.Walk01
+source_SHA256=22cb2cbd1f01b38b0ce83c8df206aead28c068f39bd43bd296fb7eebba410581
+object_SHA256=428c973f2170d4f0d53f3891dda22e249c7dad91cfdc3221ad3bdaba95e3f1dc
+object_mtime=2026-12-25T19:07:27+00:00
+2026-12-25T19:06:11Z
+
+real	1m15.849s
+user	0m42.911s
+sys	0m9.471s
+
+module Order27.Walk02
+source_SHA256=162d0327a86abcb4a52ed856ff6571a9e7da2b6bd89c6c45a4109c94493ee0b2
+object_SHA256=af29a2d57218d51d68981487f71c2c06557df2916af1ddce68239f0108099b39
+object_mtime=2026-12-25T19:10:52+00:00
+2026-12-25T19:09:18Z
+
+real	1m34.216s
+user	0m44.298s
+sys	0m7.933s
+
+module Order27.Walk03
+source_SHA256=ba464ca760c855d509a6506c1b6070fdc18e6ddf97cbf075c182669fc59a9076
+object_SHA256=c29a8a88a3f9973d04b95113b5ff585f907c95998aca9aab8da7daf017b5543b
+object_mtime=2026-12-25T19:13:20+00:00
+2026-12-25T19:12:19Z
+
+real	1m1.753s
+user	0m39.108s
+sys	0m3.265s
+
+module Order27.Walk04
+source_SHA256=d1a3b4ab1afb6e6715eff4bc78bfdab9eb00c2cc673e18743652610354c7ac21
+object_SHA256=69bfb47d8084d8da52bb8100e366a43f35443b187cf6ae246dedd3d1c428f6d7
+object_mtime=2026-12-25T19:15:13+00:00
+2026-12-25T19:13:45Z
+
+real	1m28.119s
+user	0m43.491s
+sys	0m4.669s
+
+module Order27.Walk05
+source_SHA256=925635d72c114f9f2cf35446b23dd95841e8d8c6c25d19248f32887399b683cc
+object_SHA256=96cc00db63e3e5da5dfc72baf78d1dc2de1d7df3e0b1840fc1e845795157132e
+object_mtime=2026-12-25T19:16:01+00:00
+2026-12-25T19:15:14Z
+
+real	0m48.036s
+user	0m34.899s
+sys	0m2.905s
+
+module Order27.Walk06
+source_SHA256=15950e7c2ec32b2b54f6017e942ac893b6aea9d6a80d22718942edb2b61d062d
+object_SHA256=30c20aacdcfc4cfb3dec180c1b6e22c3df9d14f2fc6bddd5e58cca47088f0442
+object_mtime=2026-12-25T19:16:39+00:00
+2026-12-25T19:16:02Z
+
+real	0m37.672s
+user	0m30.516s
+sys	0m1.815s
+
+module Order27.Walk07
+source_SHA256=75c00ec022503f1f3030d2c73b857bf2a08461a2231d5edd50d0667a54298c09
+object_SHA256=684c181874ce7fd6a47c5e8475d690158749f34fdee261e2b1ad8cc4184ccc2b
+object_mtime=2026-12-25T19:17:25+00:00
+2026-12-25T19:16:39Z
+
+real	0m46.194s
+user	0m35.422s
+sys	0m2.311s
+
+module Order27.Walk08
+source_SHA256=cf69f6415e7d063d849af4dd19707af82de2316a452720c53dfe4c861efa6592
+object_SHA256=279d331999a79bea1be71395e4b654c00490c3f79c4a502e79d5d7e01658fbfb
+object_mtime=2026-12-25T19:18:20+00:00
+2026-12-25T19:17:26Z
+
+real	0m54.781s
+user	0m34.343s
+sys	0m3.290s
+
+module Order27.Walk09
+source_SHA256=36ba3ae3977069271fe881220a485a2d367d1845051dcc08c2cbb79bf026f43b
+object_SHA256=85bf0a4389e2fbcee77c37e635ddb5090d4e7cefe0c955b18fc27376d4602130
+object_mtime=2026-12-25T19:19:45+00:00
+2026-12-25T19:18:21Z
+
+real	1m24.346s
+user	0m42.895s
+sys	0m11.650s
+
+module Order27.Walk10
+source_SHA256=54755c977104f07b4e02e3c85261ab6f120edb6b59eb18adbfaa3b7690ed2828
+object_SHA256=d659140d3862af07cf50567f1660945e539b8415ec5df170effe4acd55b10176
+object_mtime=2026-12-25T19:20:49+00:00
+2026-12-25T19:19:45Z
+
+real	1m3.771s
+user	0m32.052s
+sys	0m4.688s
+
+module Order27.Walk11
+source_SHA256=2156afee84c71eec339b98bd7cb2e7596c5eb4be24a8d50190e09dd4be7c83df
+object_SHA256=14b8e662cc0f7a37159d64b0dcce0ee77aa83fd5bc6d821a51fe19e653678957
+object_mtime=2026-12-25T19:21:58+00:00
+2026-12-25T19:20:49Z
+
+real	1m9.309s
+user	0m37.172s
+sys	0m4.678s
+
+module Order27.Walk12
+source_SHA256=8aaba902dd2497ce82a13c4c7c0de355e08e7efa474ac7f3a0fbd0773e9eb4d2
+object_SHA256=6afa3556b800dc011c61b71dc33164d546cd8c4903e16ac3b544326bfc97b68d
+object_mtime=2026-12-25T19:23:31+00:00
+2026-12-25T19:21:58Z
+
+real	1m32.726s
+user	0m41.020s
+sys	0m5.142s
+
+module Order27.Walk13
+source_SHA256=1e774fb355ab33ff3b2c8f363f77ca912ca68c87427de924aaffc8eec8c98b58
+object_SHA256=eceaad359ca5d1debd7b77a9ff4f0fb2f1bbecb1eeb9e290d2ca1698936d0bd6
+object_mtime=2026-12-25T19:25:06+00:00
+2026-12-25T19:23:59Z
+
+real	1m6.620s
+user	0m42.503s
+sys	0m2.476s
+
+module Order27.Walk14
+source_SHA256=fd4f9052bd9d0f88b479655861af865a0387135f33fe94a81a915695a1ac5ce8
+object_SHA256=b5e8818c3cdf7ce405a57574cc5447748e1029669d452cdc77174472318e83c2
+object_mtime=2026-12-25T19:26:07+00:00
+2026-12-25T19:25:21Z
+
+real	0m46.991s
+user	0m33.077s
+sys	0m2.216s
+
+module Order27.Walk15
+source_SHA256=622413dcf6d04c8ee53637c9577ddc26b68c4d5444ba87c77cc902dcdb48f668
+object_SHA256=2737d0cdd982471d994e58ee3507810f72611b6537e63d45582603b354801297
+object_mtime=2026-12-25T19:27:10+00:00
+2026-12-25T19:26:20Z
+
+real	0m50.443s
+user	0m33.396s
+sys	0m1.627s
+
+module Order27.Walk16
+source_SHA256=e624594024f84325f7def79b43c92595e436ebcd59f2008dec151e433e16879a
+object_SHA256=eea8b1f6e9cab576e839bdf2795b621d348b344722ecabf4e18ab475f425305b
+object_mtime=2026-12-25T19:28:09+00:00
+2026-12-25T19:27:17Z
+
+real	0m51.980s
+user	0m39.025s
+sys	0m2.531s
+
+module Order27.Walk17
+source_SHA256=b0db4e677b4648a884e0152849f02f146d8937aed5837c54295ad6b217978e1f
+object_SHA256=20c402ca9320fa2ab3b13550ee23ca240039ddbea71cee6ff5ba5ca49dd6f46d
+object_mtime=2026-12-25T19:29:22+00:00
+2026-12-25T19:28:36Z
+
+real	0m46.184s
+user	0m34.757s
+sys	0m1.585s
+
+module Order27.Walk18
+source_SHA256=c6670478d01cec606eca68b669d7ab8a99d31ff4d59de85dbd0ceb1ba5fd460c
+object_SHA256=90f795a86151b94635bdc508f93096400a92e69f4705d67b4dce80ae78632220
+object_mtime=2026-12-25T19:30:03+00:00
+2026-12-25T19:29:27Z
+
+real	0m36.326s
+user	0m27.607s
+sys	0m1.547s
+
+module Order27.Walk19
+source_SHA256=29ed72d9e4c0697d57d83c85498d6f77583a735c5b28a38d370c71d102913131
+object_SHA256=0c3a7edf9d67dfd58cbceb1ca85a180f542a0e44cd7a064f98e82fce2a281aca
+object_mtime=2026-12-25T19:30:52+00:00
+2026-12-25T19:30:09Z
+
+real	0m43.375s
+user	0m36.852s
+sys	0m1.218s
+
+module Order27.Walk20
+source_SHA256=fafe5b35fa6c54a4e509859ad262fa0e05ed92822772aaec2008ac2b1ae09966
+object_SHA256=7f01ffb155ee80758f3197828e8c0f49faca69dfcff21de68eaf009d54db2757
+object_mtime=2026-12-25T19:31:46+00:00
+2026-12-25T19:31:07Z
+
+real	0m38.886s
+user	0m31.039s
+sys	0m1.945s
+
+module Order27.Walk21
+source_SHA256=fae64ccb21cea9774ca18ec215ab6f403ea735e157d86e9f2c818defb9d0e473
+object_SHA256=aaa4f2374d7cb1c0e981165016322b7e5575eef73c724c43a1e769797613cc95
+object_mtime=2026-12-25T19:32:40+00:00
+2026-12-25T19:31:56Z
+
+real	0m44.156s
+user	0m35.057s
+sys	0m1.382s
+
+module Order27.Walk22
+source_SHA256=db7d7eb8ba9cc9c22f3d98237441a84090d59d5d6b8c19aefd14f84e73bafd6e
+object_SHA256=ec7dd41dfb6f7bfbe0aa593e2e0d59fede54350a3c5c07434135615f7699b99b
+object_mtime=2026-12-25T19:33:18+00:00
+2026-12-25T19:32:46Z
+
+real	0m31.841s
+user	0m25.376s
+sys	0m1.146s
+
+module Order27.Walk23
+source_SHA256=9aee28d38dcdee15f7a9a33254abc5892499636ac6ec82ccb7d820412ef3a0fe
+object_SHA256=151ddc881ca3a3339617c273756829d87477df569c0a91d51f122a92659aec21
+object_mtime=2026-12-25T19:35:15+00:00
+2026-12-25T19:34:33Z
+
+real	0m42.499s
+user	0m31.343s
+sys	0m2.289s
+
+module Order27.Walk24
+source_SHA256=c967b2abb619a580c9dfa81060b7864a927a81249f69239d8abccfb3c10306df
+object_SHA256=c737e6e88f93ed6fdb8e5636f7198052c8aebc7d2aceb8d83dc1de4a4ef82e0f
+object_mtime=2026-12-25T19:35:46+00:00
+2026-12-25T19:35:26Z
+
+real	0m20.331s
+user	0m16.224s
+sys	0m1.099s
+
+module Order27.Walk25
+source_SHA256=e2e58e5cd543dbbb7cecb779d85417c28c6df4d239df4098f7800a71aa0d6abb
+object_SHA256=bba174f5b9936eeec20f1927bff8f8fd1807ebaa77e0bc8a268d55542aef4cf2
+object_mtime=2026-12-25T19:35:59+00:00
+2026-12-25T19:35:46Z
+
+real	0m13.554s
+user	0m8.702s
+sys	0m1.013s
+
+module Order27.Walk26
+source_SHA256=9056ac393e05e8c1322addd9200f85698a1e3b49349e075612b29f6cd6e540c7
+object_SHA256=3a596582e5bd5b8bb328784af8a98a3cd17f990c8d9bf95641de44e05b9fb142
+object_mtime=2026-12-25T19:36:13+00:00
+2026-12-25T19:36:05Z
+
+real	0m8.277s
+user	0m6.406s
+sys	0m0.626s
+
+module Order27.Walk27
+source_SHA256=df84d5bf1227c1c8947c1456c7656e0a88f87c9ab7aa6f0b3de7fe02a3a97feb
+object_SHA256=0b5405b1529b6e0ca89a516c6d240ded582400c7563bf81180120efb4175642e
+object_mtime=2026-12-25T19:36:18+00:00
+2026-12-25T19:36:14Z
+
+real	0m4.463s
+user	0m3.111s
+sys	0m0.763s
+
+module Order27.Walk28
+source_SHA256=5a37d375de88b16fcc8601c4b97e20d5e73c9429465f4012e8da056e71c3fcaa
+object_SHA256=b7f21c19c393c9ea4006a47e383a3494c4ddea92fc656552df2331292fce967c
+object_mtime=2026-12-25T19:36:22+00:00
+2026-12-25T19:36:18Z
+
+real	0m3.891s
+user	0m2.460s
+sys	0m0.623s
+
+module Order27.Walk29
+source_SHA256=0e9b0258f310098fa419ada68486203795fcaacf3cf3d612841dd3fe9b2bb314
+object_SHA256=9974a810801085d142f376e344e688b6d79373ebab221711949de4534086be99
+object_mtime=2026-12-25T19:36:26+00:00
+2026-12-25T19:36:22Z
+
+real	0m4.381s
+user	0m2.597s
+sys	0m0.958s
+
+module Order27.Walk30
+source_SHA256=04b80973f1886e6a94de454581924acd76dbb0c4bc1eabeda390176742d1aad3
+object_SHA256=fd7d3847b7ad699cfe1fb41dcb51a282840741d910b06dbbfddb67b3fa5b41e3
+object_mtime=2026-12-25T19:36:30+00:00
+2026-12-25T19:36:27Z
+
+real	0m3.937s
+user	0m2.413s
+sys	0m1.011s
+
+module Order27.Weights
+source_SHA256=a439b4eb2144452315f36c604699cdfc6fc93945a0eda8801848286447624c1c
+object_SHA256=ac8ad95cfdcb07cd911571299999937ac794b8662392485bd2c5de765428dfc4
+object_mtime=2026-12-25T18:11:57+00:00
+2026-12-25T18:11:54Z
+
+real	0m3.194s
+user	0m2.465s
+sys	0m0.577s
+
+module Order27.Witnesses
+source_SHA256=614569f4ed5d2dea29b3b9c8d4cb1deb2065c9ebade5dead87e2f1e0bf67f4a0
+object_SHA256=cd51784c2b619a90a4fc9d9558d6c7b0c8f3732d8ac74083db52f54afe656666
+object_mtime=2026-12-25T19:41:27+00:00
+2026-12-25T19:41:16Z
+
+real	0m11.379s
+user	0m7.489s
+sys	0m1.074s

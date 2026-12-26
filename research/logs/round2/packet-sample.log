@@ -1,0 +1,30 @@
+2026-12-26T07:32:48+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:32:48+00:00 build Cover.Packets.J000 source_SHA256=d32a2ec45ee03e2f513313d4c7d53b527f0df93ce14fc85bdeef8af2abc05c86
+2026-12-26T07:32:48+00:00 $ lean -j1 -M2200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Packets/J000.olean Cover/Packets/J000.lean
+2026-12-26T07:32:53+00:00 exit 0 Cover.Packets.J000 wall 4.34 cpu 1.67 peak-rss-KiB 530876
+2026-12-26T07:32:53+00:00 output_SHA256=bb17fde5eeaa20de8f4616bbce98aa84d322d237c86d3e2a499e5a03dd4fd7aa Cover.Packets.J000
+2026-12-26T07:32:53+00:00 build Cover.Pilot.Z0005 source_SHA256=2479a3deb88a6f6646a7341086849abed68a678745fc6a771a648bad66862298
+2026-12-26T07:32:53+00:00 $ lean -j1 -M2200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pilot/Z0005.olean Cover/Pilot/Z0005.lean
+2026-12-26T07:32:53+00:00 exit 0 Cover.Pilot.Z0005 wall 0.8 cpu 0.38 peak-rss-KiB 530876
+2026-12-26T07:32:53+00:00 output_SHA256=abe7e9207483d1bdb46116c3514d46705e315cb7bdbac21ea12e8f30713bd777 Cover.Pilot.Z0005
+2026-12-26T07:32:53+00:00 build Cover.Pilot.Z0021 source_SHA256=17a94fd3f4081deb5438bd9b0761d5f53b80d2b7bf410fc5978534c9bc869239
+2026-12-26T07:32:53+00:00 $ lean -j1 -M2200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pilot/Z0021.olean Cover/Pilot/Z0021.lean
+2026-12-26T07:32:55+00:00 exit 0 Cover.Pilot.Z0021 wall 1.26 cpu 0.42 peak-rss-KiB 530876
+2026-12-26T07:32:55+00:00 output_SHA256=445a37c3b795c2e655cd9de198529f5a7ab05f5b0f5583e66a42891ad7039559 Cover.Pilot.Z0021
+2026-12-26T07:32:55+00:00 build Cover.Packets.J006 source_SHA256=ddb168f73cd8aa4bef67601b46e931222327448e7de23ab939ed78e0a394f3fc
+2026-12-26T07:32:55+00:00 $ lean -j1 -M2200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Packets/J006.olean Cover/Packets/J006.lean
+2026-12-26T07:32:57+00:00 exit 0 Cover.Packets.J006 wall 1.92 cpu 1.4 peak-rss-KiB 530876
+2026-12-26T07:32:57+00:00 output_SHA256=93a15c5e02815f784032a6d8a28f3b8554429b8b2af0193f9211714c8646a2a6 Cover.Packets.J006
+2026-12-26T07:32:57+00:00 build Cover.Pilot.Z0314 source_SHA256=cf5e025ae5d5cbb89bc61934d48167b0d547db8432f7ed13f29f0b1b2ed3a13f
+2026-12-26T07:32:57+00:00 $ lean -j1 -M2200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pilot/Z0314.olean Cover/Pilot/Z0314.lean
+2026-12-26T07:33:15+00:00 exit 0 Cover.Pilot.Z0314 wall 18.66 cpu 9.57 peak-rss-KiB 764912
+2026-12-26T07:33:15+00:00 output_SHA256=f29307d5f01789af6f925ebda68d23bd704eb188c74024684a93be34d3554cb1 Cover.Pilot.Z0314
+2026-12-26T07:33:15+00:00 build Cover.Packets.J008 source_SHA256=d5de32c625c266aeca71749011a2c4bc284f134aa917defc6d4ad9ed40aab084
+2026-12-26T07:33:15+00:00 $ lean -j1 -M2200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Packets/J008.olean Cover/Packets/J008.lean
+2026-12-26T07:33:17+00:00 exit 0 Cover.Packets.J008 wall 2.23 cpu 0.86 peak-rss-KiB 764912
+2026-12-26T07:33:18+00:00 output_SHA256=d2159579cc2e0af806b0e09eb2088e8db125c03327b5b3f67a8ad03b753d134f Cover.Packets.J008
+2026-12-26T07:33:18+00:00 build Cover.Pilot.Z0392 source_SHA256=ea858f3615b471f7c5046b7f6660ae8f1d1084acf065116f501c801acf91913f
+2026-12-26T07:33:18+00:00 $ lean -j1 -M2200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pilot/Z0392.olean Cover/Pilot/Z0392.lean
+2026-12-26T07:33:25+00:00 exit 0 Cover.Pilot.Z0392 wall 7.58 cpu 3.12 peak-rss-KiB 764912
+2026-12-26T07:33:25+00:00 output_SHA256=166dc808797c76fd6a999aaeade93b03d2d69b15bc046f9f28a1fe8139b334d5 Cover.Pilot.Z0392
+2026-12-26T07:33:25+00:00 total 7 failures []

@@ -1,0 +1,41 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 9647 modules, selected 7
+2026-12-26T10:46:59+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:46:59+00:00 exit=0 elapsed=0.06
+2026-12-26T10:46:59+00:00 replay 1/7 Global27.Tile source_SHA256=d22f985a6f5aa41400d1838fcbbfa287980de9366d87349d4bd2bb02773a71e1
+passed Global27.Tile
+Kernel replay passed 1
+2026-12-26T10:47:01+00:00 replay elapsed=2.65 Global27.Tile
+2026-12-26T10:47:01+00:00 replay 2/7 Global27.Triangular source_SHA256=57b80bf15c0ff1a27f3b1f5082ee8606188fcdd8dcd5651b8dc0484f88e72439
+passed Global27.Triangular
+Kernel replay passed 1
+2026-12-26T10:47:05+00:00 replay elapsed=3.70 Global27.Triangular
+2026-12-26T10:47:05+00:00 replay 3/7 Global27.Obstruction source_SHA256=3bfeb48c4c1ce9c4c50f5f9ffa599f6af622f0818f79453441fe5fadacbb2ba7
+passed Global27.Obstruction
+Kernel replay passed 1
+2026-12-26T10:47:08+00:00 replay elapsed=3.28 Global27.Obstruction
+2026-12-26T10:47:08+00:00 replay 4/7 Global27.Period source_SHA256=8dc0ef8d40b101c20847609726a6d4758d067cdf70bcc874c5129c6e37f13187
+passed Global27.Period
+Kernel replay passed 1
+2026-12-26T10:47:13+00:00 replay elapsed=4.43 Global27.Period
+2026-12-26T10:47:13+00:00 replay 5/7 Global27.Preflight source_SHA256=4e14c2c587e76942c7115f150683040999f013030e07b1ca2de5d173325ed6aa
+passed Global27.Preflight
+Kernel replay passed 1
+2026-12-26T10:47:17+00:00 replay elapsed=4.45 Global27.Preflight
+2026-12-26T10:47:17+00:00 replay 6/7 Global27.Prune source_SHA256=79ab72d87ba156d5222961c82b05bf874051cdcb9d319e49bcbcbad6a5a58790
+passed Global27.Prune
+Kernel replay passed 1
+2026-12-26T10:47:22+00:00 replay elapsed=4.40 Global27.Prune
+2026-12-26T10:47:22+00:00 replay 7/7 Global27.PreflightExamples source_SHA256=3512eadf306853e3ea7eec13469ae165d9bbc77bc7ea3c845f3df1fec3e14dc1
+passed Global27.PreflightExamples
+Kernel replay passed 1
+2026-12-26T10:47:27+00:00 replay elapsed=5.13 Global27.PreflightExamples
+2026-12-26T10:47:27+00:00 replay passed 7
+2026-12-26T10:47:27+00:00 completed wall=28.05

@@ -1,0 +1,8 @@
+2026-12-26T08:06:14+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:06:14+00:00 build Cover.Reports.Y000 source_SHA256=1802500e3e55f014618d2756ceee5c1f3e5eea5f6d940647cddefbda1dc8cec2
+2026-12-26T08:06:14+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/Y000.olean Cover/Reports/Y000.lean
+Cover/Reports/Y000.lean:211:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+2026-12-26T08:11:38+00:00 exit 1 Cover.Reports.Y000 wall 324.86 cpu 20.46 peak-rss-KiB 1918788
+2026-12-26T08:11:38+00:00 total 1 failures ['Y000.lean']

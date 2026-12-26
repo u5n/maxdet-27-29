@@ -1,0 +1,39 @@
+2026-12-26T10:20:29+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:20:29+00:00 command research/Cover/stream.py --mem 6500 --pause ../work/round2/pauseAxes --stop ../work/round2/stopAxes Segment25* Lift26 Ascent Decks/G* Decks Reports Conclusion
+2026-12-26T10:20:29+00:00 build Cover.Decks.G009 source_SHA256=25d0db74996a5228be488d08d569e8411ba0740c30bd898a071cea03eeba1b1d
+2026-12-26T10:20:29+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G009.olean Cover/Decks/G009.lean
+2026-12-26T10:21:14+00:00 exit 0 Cover.Decks.G009 wall 45.09 cpu 9.47 peak-rss-KiB 2479412
+2026-12-26T10:21:14+00:00 output_SHA256=a30125373e86b55ea78793702c249649c4319551e8ca1abba8bc73603cba1e07 Cover.Decks.G009
+2026-12-26T10:21:14+00:00 build Cover.Segment25_10 source_SHA256=5bfd807702cd435d7f170b49f0790f383f26a1661f1f34afd13ad0a2b9f1458e
+2026-12-26T10:21:14+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Segment25_10.olean Cover/Segment25_10.lean
+2026-12-26T10:21:27+00:00 exit 0 Cover.Segment25_10 wall 13.34 cpu 3.7 peak-rss-KiB 2479412
+2026-12-26T10:21:27+00:00 output_SHA256=e1f7a5030d635a32e323d35e4efed40b8856d4150de2409608cbafa421b59c10 Cover.Segment25_10
+2026-12-26T10:21:27+00:00 build Cover.Decks.G014 source_SHA256=300eae822bb4d89c6dab0e88d628de382d4baf0a0eef12c595b303524fa4ae74
+2026-12-26T10:21:27+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G014.olean Cover/Decks/G014.lean
+2026-12-26T10:23:04+00:00 exit 0 Cover.Decks.G014 wall 96.99 cpu 8.71 peak-rss-KiB 2627852
+2026-12-26T10:23:04+00:00 output_SHA256=9db8933141794690467a881378a9ce8337820e0ed16bec0c2114e1e24890f0b7 Cover.Decks.G014
+2026-12-26T10:23:04+00:00 build Cover.Lift26 source_SHA256=0f4c840883d06f66ff59defbd02ca63a598451e9cb6e865ec2d01d5f9cb20f60
+2026-12-26T10:23:04+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Lift26.olean Cover/Lift26.lean
+2026-12-26T10:23:18+00:00 exit 0 Cover.Lift26 wall 13.79 cpu 4.25 peak-rss-KiB 2669736
+2026-12-26T10:23:18+00:00 output_SHA256=dff34cd52718eaf853f092af2a9dd8b887e1a44dbd26514c70f6ee705fa7427d Cover.Lift26
+2026-12-26T10:23:18+00:00 build Cover.Decks.G020 source_SHA256=6af7bfcbd4eca37c339a04d3eb7b4c7a55f7c96fa5f4260022dc8bb208a869f5
+2026-12-26T10:23:18+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G020.olean Cover/Decks/G020.lean
+2026-12-26T10:23:42+00:00 exit 0 Cover.Decks.G020 wall 23.68 cpu 4.91 peak-rss-KiB 2669736
+2026-12-26T10:23:42+00:00 output_SHA256=79c7459b6fe5ba0ce75aaf6d664bc0e6f15173d5b76135783b996088a727d65a Cover.Decks.G020
+2026-12-26T10:23:42+00:00 build Cover.Ascent source_SHA256=9e729abcfa747f34b5e0d3a743a732dfe455bc21d13e7da6d9227c00609d8bae
+2026-12-26T10:23:42+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Ascent.olean Cover/Ascent.lean
+2026-12-26T10:24:08+00:00 exit 0 Cover.Ascent wall 25.9 cpu 3.6 peak-rss-KiB 2797800
+2026-12-26T10:24:08+00:00 output_SHA256=7ba062030d0ca06267f0d26b3f5d466e00b7ee9abb1dbc54e816fc391b64e688 Cover.Ascent
+2026-12-26T10:24:08+00:00 build Cover.Decks source_SHA256=fedc3ed99ac92061b74d3fb2f895d8796f29cbc43c1d4abf14b6e75dda09b8ac
+2026-12-26T10:24:08+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks.olean Cover/Decks.lean
+2026-12-26T10:26:20+00:00 exit 0 Cover.Decks wall 132.52 cpu 13.63 peak-rss-KiB 2797800
+2026-12-26T10:26:20+00:00 output_SHA256=f2282280887b9944e1f85b8e98acbc33f1b20cc205439d17003a3660eeda2c13 Cover.Decks
+2026-12-26T10:29:40+00:00 build Cover.Reports source_SHA256=af35209ab7a5655b558a942a9a872fc010ef08edc27560a02543c7fa47a5014c
+2026-12-26T10:29:40+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports.olean Cover/Reports.lean
+2026-12-26T10:31:07+00:00 exit 0 Cover.Reports wall 87.0 cpu 82.59 peak-rss-KiB 3384044
+2026-12-26T10:31:07+00:00 output_SHA256=d4cbe12a6c8428d98041de120164a3e26807c928c66dfb85acdd4be29c7dede1 Cover.Reports
+2026-12-26T10:31:27+00:00 build Cover.Conclusion source_SHA256=d217690cab3a43ed42066c215361bf673f0467610482e2f7b4102ee6d60754d1
+2026-12-26T10:31:27+00:00 $ lean -j1 -M6500 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Conclusion.olean Cover/Conclusion.lean
+Cover/Conclusion.lean:14:8: error: `Upper29.Cover.Ends.Fast.residual` has already been declared
+2026-12-26T10:31:36+00:00 exit 1 Cover.Conclusion wall 8.22 cpu 3.02 peak-rss-KiB 3649168
+2026-12-26T10:31:36+00:00 total 9 failures ['Conclusion.lean'] remaining 0

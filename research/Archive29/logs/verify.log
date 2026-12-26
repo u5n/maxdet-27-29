@@ -1,0 +1,7 @@
+order29.txt.gz SHA256 75729e7c87c2594e5459cdeec1a988f7703280b6bdf441ca69849b227fe2949f
+Rejected all 6 damaged descriptors (index, root, labels, B, shift, C).
+uncompressed SHA256 40a1122c8d5438117d6a44385dc0fe77f2d0437a87f75a383b30e1679e1d389e
+1988/1988 selected triangles and scaled determinants verified, no reordering.
+Methods {0: 5, 1: 1983} grid positions 99695870
+External byte comparison passed. This does not establish selection completeness.
+elapsed 13.716 s, user 6.947 s, max RSS 66048 KiB

@@ -1,0 +1,10 @@
+source_SHA256=f79a7dbd79114ac272864d6e92c24b819b8564a34b12bc240b7255b8fc4e53f1 Upper29.Tail3
+source_SHA256=c6adb84ca4983f3ca701655398d875521e704be532bbb90aa6445880d55cec65 Upper29.Stem
+source_SHA256=33272f08e443c6654d704e45dcd020f68c1003dc322bf3cc42ae4a35a0323df9 Upper29.Result
+2026-12-26T00:13:32+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+external environment loaded, 62 direct imports, 3 targets
+passed Upper29.Tail3 174 entries 253ms
+passed Upper29.Stem 204 entries 710ms
+passed Upper29.Result 5 entries 133ms
+batch passed 3
+2026-12-26T00:16:19+00:00 batch replay completed 3 elapsed 167.38

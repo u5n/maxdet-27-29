@@ -1,0 +1,9 @@
+2026-12-26 06:52:41 UTC
+7d2f164c5966fcdccdb1a838d73cc4f710b6fe5359ea9708281937f1b61224e1  Global29/SchurTree.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurTree.olean Global29/SchurTree.lean
+
+real	0m1.455s
+user	0m0.372s
+sys	0m0.088s
+BUILD SUCCESS
+2026-12-26 06:52:43 UTC

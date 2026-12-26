@@ -1,0 +1,442 @@
+2026-12-26T10:07:09+00:00 verified final strict-build hashes and scanned 112 modules
+2026-12-26T10:07:09+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-hfkby1ag/Inspect.lean
+2026-12-26T10:13:51+00:00 exit 0
+Global27.complete {k : ℕ} {G : Exact.Sq 27} (c : Exact.Candidate G (2 ^ 26 * k)) (hk : 198087192576 ≤ k) :
+  Global27.Covers Global27.leaves G
+'Global27.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.both {X : Exact.Sq 27} (signs : Exact.Signs X) (normal : Exact.Normal X)
+  (record : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  Global27.Covers Global27.leaves (Exact.gram X) ∧ Global27.Covers Global27.leaves (Exact.gram (Matrix.transpose X))
+'Global27.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Witt.Certificate.zero {C : Global27.Witt} {ι : Type} [Fintype ι] [DecidableEq ι] {A : Order27.Mat ι}
+  {s : Fin 4} (c : C.Certificate A s) (fact : Order27.RationalGram A) : s = 0
+'Global27.Witt.Certificate.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Two.relation {m n : ℕ} (hm : 0 < m) (hn : 0 < n) :
+  Global27.Two.score (Global27.Two.tag m) + Global27.Two.score (Global27.Two.tag n) =
+    Global27.Two.score (Global27.Two.tag (m + n)) + Global27.Two.score (Global27.Two.tag (m * n * (m + n)))
+'Global27.Two.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Residue.relation (B : Global27.Residue) (m n : ℕ) (hm : 0 < m) (hn : 0 < n) :
+  Global27.Residue.score B.neg (B.tag m) + Global27.Residue.score B.neg (B.tag n) =
+    Global27.Residue.score B.neg (B.tag (m + n)) + Global27.Residue.score B.neg (B.tag (m * n * (m + n)))
+'Global27.Residue.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.two_sides {X : Exact.Sq 27} (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  Global27.Covers Global27.reduced (Exact.gram X) ∧ Global27.Covers Global27.reduced (Exact.gram (Matrix.transpose X))
+'Global27.two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Place.precheck {g : Global27.Block} {d : ℕ} {G : Exact.Sq 27} {s : Global27.Set27} {f : Fin 25 → Global27.I}
+  {i j : Global27.I} (h : Global27.Place G s (Global27.mat g 25) f) (c : Exact.Candidate G d) (hi : i ∉ s) (hj : j ∉ s)
+  (ne : i ≠ j) (full : insert j (insert i s) = Finset.univ) (tests : List Global27.Witt) :
+  Global27.front tests (Global27.setup g 25) 25 (Exact.vol G (insert i s)) = true
+'Global27.Place.precheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.harvest_complete {k : ℕ} {G : Exact.Sq 27} (c : Exact.Candidate G (2 ^ 26 * k)) (hk : 198087192576 ≤ k) :
+  Global27.Covers (Global27.harvest (Global27.layer 25)) G
+'Global27.harvest_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.harvest_both {X : Exact.Sq 27} (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  Global27.Covers (Global27.harvest (Global27.layer 25)) (Exact.gram X) ∧
+    Global27.Covers (Global27.harvest (Global27.layer 25)) (Exact.gram (Matrix.transpose X))
+'Global27.harvest_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.fast_optimal (check : Global27.audit25 (Global27.layer 25) = true) : Exact.Optimal 27 13293406466724593664
+'Global27.fast_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.fast_rigidity {X : Exact.Sq 27} (check : Global27.audit25 (Global27.layer 25) = true) (s : Exact.Signs X)
+  (n : Exact.Normal X) (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (Matrix.det X).natAbs = 13293406466724593664 ∧
+    (∃ e, Exact.gram X = Matrix.submatrix Archive27.winner ⇑e ⇑e) ∧
+      ∃ e, Exact.gram (Matrix.transpose X) = Matrix.submatrix Archive27.winner ⇑e ⇑e
+'Global27.fast_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.optimal (ok : Global27.audit = true) : Exact.Optimal 27 13293406466724593664
+'Global27.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.rigidity {X : Exact.Sq 27} (ok : Global27.audit = true) (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (Matrix.det X).natAbs = 13293406466724593664 ∧
+    (∃ e, Exact.gram X = Matrix.submatrix Archive27.winner ⇑e ⇑e) ∧
+      ∃ e, Exact.gram (Matrix.transpose X) = Matrix.submatrix Archive27.winner ⇑e ⇑e
+'Global27.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Hull.coarsen {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (p : Order27.High G) :
+  ∃ f, Global27.Hull.Summit G f ∧ Matrix.det G ≤ Matrix.det (Global27.Hull.pull G f)
+'Global27.Hull.coarsen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Hull.pinned {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (p : Order27.High G) (S : Finset ι) :
+  ∃ f, Global27.Hull.Pinned G S f
+'Global27.Hull.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Hull.pack_limits {ι β : Type} [Fintype ι] [DecidableEq β] {u : ι → β} [DecidableEq ι] {G : Order27.Mat ι}
+  (p : Order27.High G) (big : Global27.Hull.Above G) (c : Global27.Hull.Cliques G u) (S : Finset ι) :
+  ((Finset.image u S).card ≤ 1 → S.card ≤ 11) ∧
+    ((Finset.image u S).card ≤ 2 → S.card ≤ 17) ∧
+      ((Finset.image u S).card ≤ 3 → S.card ≤ 22) ∧ ((Finset.image u S).card ≤ 4 → S.card ≤ 26)
+'Global27.Hull.pack_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Hull.both_anchors {X : Exact.Sq 27} (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 < (Matrix.det X).natAbs) :
+  (∃ a, Global27.Hull.Anchor (Exact.gram X) a) ∧ ∃ b, Global27.Hull.Anchor (Exact.gram (Matrix.transpose X)) b
+'Global27.Hull.both_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Width.bound {α : Type} [Fintype α] [DecidableEq α] {S : Finset α} {G : Order27.Mat α} (p : Order27.High G)
+  (a : Global27.Width.Calm G S) : S.card ≤ 14
+'Global27.Width.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Width.both {X : Exact.Sq 27} (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (∀ (t : Global27.Set27), Global27.Width.Independent (Exact.gram X) t → Finset.card t ≤ 14) ∧
+    ∀ (t : Global27.Set27), Global27.Width.Independent (Exact.gram (Matrix.transpose X)) t → Finset.card t ≤ 14
+'Global27.Width.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Width.two_bases {X : Exact.Sq 27} (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 < (Matrix.det X).natAbs) :
+  (∃ S, Global27.Width.Broad (Exact.gram X) S) ∧ ∃ S, Global27.Width.Broad (Exact.gram (Matrix.transpose X)) S
+'Global27.Width.two_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Width.Broad.enough {G : Exact.Sq 27} {S T : Global27.Set27} (h : Global27.Width.Broad G S)
+  (sym : Matrix.transpose G = G) (out : ∀ i ∈ T, i ∉ S) (ind : Global27.Width.Independent G T) :
+  Finset.card T ≤ Finset.card (Global27.Width.neighbours G S T)
+'Global27.Width.Broad.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Width.reject {r : ℕ} {A : List ℕ} {L : List (ℕ × ℕ)}
+  (ok : (List.map Prod.fst L == A && L.all fun t => Global27.Width.clash r t.1 t.2) = true) : Global27.Packed.Solved r A
+'Global27.Width.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Spacing.all_cases {g : Global27.Block} {r : ℕ} {G : Exact.Sq 27} {s : Global27.Set27} {f : Fin r → Global27.I}
+  (h : Global27.Place G s (Global27.mat g r) f) (p : Global27.Sparse G) : Global27.Spacing.Multiple g r 840
+'Global27.Spacing.all_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Spacing.captures {g : Global27.Block} {v : Global27.Spacing.Faces} {G : Exact.Sq 27} {d : ℕ}
+  {s : Global27.Set27} {i j : Global27.I} {f : Fin 25 → Global27.I} (ok : Global27.Spacing.Complete g v)
+  (h : Global27.Place G s (Global27.mat g 25) f) (c : Exact.Candidate G d) (p : Global27.Sparse G)
+  (high : Global27.cut < Matrix.det G) (gi : Exact.Greedy G s i) (gj : Exact.Greedy G s j) (ne : i ≠ j)
+  (full : insert j (insert i s) = Finset.univ)
+  (pair : Global27.cut * Exact.vol G s < Exact.vol G (insert i s) * Exact.vol G (insert j s))
+  (ord : Exact.vol G (insert j s) ≤ Exact.vol G (insert i s))
+  (large : Global27.cut * Exact.vol G s < Exact.vol G (insert i s) ^ 2) : Global27.Covers (Global27.Spacing.run g v) G
+'Global27.Spacing.captures' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.preflight {S : List Global27.Sensor} {L : List Global27.Packed.Box} {A : List ℕ}
+  (ok : (List.map Global27.Packed.Box.small L == A && L.all (Global27.Packed.Box.veto S)) = true) :
+  Global27.Packed.Solved 25 A
+'Global27.Packed.preflight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.Pages.frontier11 : Global27.Packed.Frontier 11 Global27.Packed.Pages.Level11
+'Global27.Packed.Pages.frontier11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.rapid {r : ℕ} {A B : List ℕ} {V : List Global27.Packed.Page}
+  (h : Global27.Packed.rapidCheck r V A B = true) : Global27.Packed.Transfer r A B
+'Global27.Packed.rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.ticket_optimal {A : List ℕ} (f : Global27.Packed.Frontier 25 A) (h : Global27.Packed.Closed A) :
+  Exact.Optimal 27 13293406466724593664
+'Global27.Packed.ticket_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.solved_optimal {r : ℕ} {A : List ℕ} (hi : r ≤ 25) (front : Global27.Packed.Frontier r A)
+  (done : Global27.Packed.Solved r A) : Exact.Optimal 27 13293406466724593664
+'Global27.Packed.solved_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Checkpoint.count : Global27.Packed.Pages.Level11.length = 890
+'Global27.Checkpoint.count' does not depend on any axioms
+Global27.Checkpoint.maximum {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) (card : Finset.card s = 11) (h : Upper29.Cover.Maximum G s) :
+  Global27.Packed.Held G s 11 Global27.Packed.Pages.Level11
+'Global27.Checkpoint.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Checkpoint.every {G : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k)) (hk : 198087192576 ≤ k) :
+  ∃ s,
+    Global27.Packed.Active G s ∧
+      Exact.Reach G Global27.cut s ∧ Finset.card s = 11 ∧ Global27.Packed.Held G s 11 Global27.Packed.Pages.Level11
+'Global27.Checkpoint.every' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Checkpoint.compute_optimal (ok : Global27.Spacing.closeFrom 11 Global27.Packed.Pages.Level11 = true) :
+  Exact.Optimal 27 13293406466724593664
+'Global27.Checkpoint.compute_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Checkpoint.compute_rigidity {X : Exact.Sq 27}
+  (ok : Global27.Spacing.closeFrom 11 Global27.Packed.Pages.Level11 = true) (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (Matrix.det X).natAbs = 13293406466724593664 ∧
+    (∃ e, Exact.gram X = Matrix.submatrix Archive27.winner ⇑e ⇑e) ∧
+      ∃ e, Exact.gram (Matrix.transpose X) = Matrix.submatrix Archive27.winner ⇑e ⇑e
+'Global27.Checkpoint.compute_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Checkpoint.verify_optimal (jobs : Global27.Packed.Solved 11 Global27.Packed.Pages.Level11) :
+  Exact.Optimal 27 13293406466724593664
+'Global27.Checkpoint.verify_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Checkpoint.verify_rigidity {X : Exact.Sq 27} (jobs : Global27.Packed.Solved 11 Global27.Packed.Pages.Level11)
+  (s : Exact.Signs X) (n : Exact.Normal X) (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (Matrix.det X).natAbs = 13293406466724593664 ∧
+    (∃ e, Exact.gram X = Matrix.submatrix Archive27.winner ⇑e ⇑e) ∧
+      ∃ e, Exact.gram (Matrix.transpose X) = Matrix.submatrix Archive27.winner ⇑e ⇑e
+'Global27.Checkpoint.verify_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.Deep.solveRoot : Global27.Packed.Solved 24 Global27.Packed.Deep.LabelRoot
+'Global27.Packed.Deep.solveRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.Examples.solvedLocal1507_0_0 : Global27.Packed.Solved 25 Global27.Packed.Examples.Local1507_0_0
+'Global27.Packed.Examples.solvedLocal1507_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.Examples.solvedLocal1507_0_3 : Global27.Packed.Solved 25 Global27.Packed.Examples.Local1507_0_3
+'Global27.Packed.Examples.solvedLocal1507_0_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.maximum_prune {G : Exact.Sq 27} {s : Global27.Set27} {r k : ℕ} {A B : List ℕ} (lo : r ≤ 26)
+  (f : Global27.Packed.Frontier r A) (edge : Global27.Packed.Transfer r B []) (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) (z : Finset.card s = r) (m : Upper29.Cover.Maximum G s) :
+  Global27.Packed.Held G s r (Global27.Packed.prune A B)
+'Global27.Packed.maximum_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Packed.Dead.jump {r : ℕ} {A B : List ℕ} (lo : r < 25) (edge : Global27.Packed.Transfer r A B)
+  (dead : Global27.Packed.Dead (r + 1) B) : Global27.Packed.Dead r A
+'Global27.Packed.Dead.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Bands.product {α β : Type} [Fintype α] [DecidableEq α] [DecidableEq β] {H : Order27.Mat α} {u : α → β}
+  {d : ℚ} [Fintype β] (c : Global27.Envelope.Bands H u d) :
+  Matrix.det H ≤ 24 ^ Fintype.card α * Global27.Envelope.volume u d
+'Global27.Envelope.Bands.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Tail.upper {α β γ : Type} [Fintype α] [DecidableEq α] [DecidableEq β] [Fintype γ] [DecidableEq γ]
+  {u : α → β} {Y : Order27.Mat α} {B : Order27.Mat γ} {X : Matrix γ α ℚ} {d : ℚ} [Fintype β]
+  (c : Global27.Envelope.Tail B X Y u d) :
+  (Matrix.fromBlocks B X X.transpose Y).det ≤
+    Matrix.det B * (24 ^ Fintype.card α * (Global27.Envelope.volume u d * (1 - Global27.Envelope.bill u)))
+'Global27.Envelope.Tail.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rate.fold {α β : Type} [Fintype α] [Fintype β] [DecidableEq β] {p : Global27.Envelope.Rate} {m : ℕ}
+  (v : p.valid m) (u : α → β) (size : Fintype.card α = m) (left : 0 ≤ 1 - Global27.Envelope.bill u) :
+  Global27.Envelope.volume u p.d * (1 - Global27.Envelope.bill u) ≤ p.a ^ m * p.b
+'Global27.Envelope.Rate.fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.density {G : Exact.Sq 27} {s : Global27.Set27} {d : ℕ} {p : Global27.Envelope.Rate}
+  (c : Exact.Candidate G d) (h : Global27.cut < Matrix.det G) (valid : p.valid (27 - Finset.card s))
+  (cap : ∀ j ∉ s, ↑(Exact.vol G (insert j s)) ≤ ↑(Exact.vol G s) * (23 + p.d)) :
+  ↑(Matrix.det G) ≤ ↑(Exact.vol G s) * p.bound (27 - Finset.card s)
+'Global27.Envelope.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.pool {r : ℕ} {A B C : List ℕ} (front : Global27.Packed.Frontier r A)
+  (removed : Global27.Envelope.Reject r B) (left : Global27.Packed.included (Global27.Packed.prune A B) C = true) :
+  Global27.Envelope.Pool r C
+'Global27.Envelope.pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.optimal {r : ℕ} {A : List ℕ} (hr : r ≤ 27) (cp : Global27.Envelope.Pool r A)
+  (done : Global27.Envelope.Settled r A) : Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.rigidity {X : Exact.Sq 27} {r : ℕ} {A : List ℕ} (hr : r ≤ 27) (cp : Global27.Envelope.Pool r A)
+  (done : Global27.Envelope.Settled r A) (sg : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (Matrix.det X).natAbs = 13293406466724593664 ∧
+    (∃ e, Exact.gram X = Matrix.submatrix Archive27.winner ⇑e ⇑e) ∧
+      ∃ e, Exact.gram (Matrix.transpose X) = Matrix.submatrix Archive27.winner ⇑e ⇑e
+'Global27.Envelope.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.remaining {G : Exact.Sq 27} {s t : Global27.Set27} {d : ℕ} {p : Global27.Envelope.Rate}
+  (c : Exact.Candidate G d) (high : Global27.cut < Matrix.det G) (valid : p.valid (27 - Finset.card t)) (sub : s ⊆ t)
+  (cap : Global27.Envelope.Limit G s t p) : ↑Global27.cut < ↑(Exact.vol G t) * p.bound (27 - Finset.card t)
+'Global27.Envelope.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.column_bound {G : Exact.Sq 27} {s : Global27.Set27} {d : ℕ} {p : Global27.Envelope.Rate}
+  {i : Global27.I} (c : Exact.Candidate G d) (high : Global27.cut < Matrix.det G) (valid : p.valid (26 - Finset.card s))
+  (cap : Global27.Envelope.Limit G s s p) (fresh : i ∉ s) :
+  ↑Global27.cut < ↑(Exact.vol G (insert i s)) * p.bound (26 - Finset.card s)
+'Global27.Envelope.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.pair_bound {G : Exact.Sq 27} {s : Global27.Set27} {d : ℕ} {p : Global27.Envelope.Rate}
+  {i j : Global27.I} (c : Exact.Candidate G d) (high : Global27.cut < Matrix.det G)
+  (valid : p.valid (25 - Finset.card s)) (cap : Global27.Envelope.Limit G s s p) (fi : i ∉ s) (fj : j ∉ s)
+  (ne : i ≠ j) :
+  ↑Global27.cut * ↑(Exact.vol G s) <
+    (↑(Exact.vol G (insert i s)) * ↑(Exact.vol G (insert j s)) - ↑(Exact.mixed G s i j) ^ 2) *
+      p.bound (25 - Finset.card s)
+'Global27.Envelope.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.next_threshold {G : Exact.Sq 27} {s t : Global27.Set27} {d : ℕ} {p : Global27.Envelope.Rate}
+  {j : Global27.I} (c : Exact.Candidate G d) (high : Global27.cut < Matrix.det G) (valid : p.valid (27 - Finset.card t))
+  (sub : s ⊆ t) (test : ↑(Exact.vol G t) * p.bound (27 - Finset.card t) ≤ ↑Global27.cut)
+  (best : ∀ i ∉ t, Exact.vol G (insert i s) ≤ Exact.vol G (insert j s)) :
+  ↑(Exact.vol G s) * (23 + p.d) < ↑(Exact.vol G (insert j s))
+'Global27.Envelope.next_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.profile {G : Exact.Sq 27} {s : Global27.Set27} {d : ℕ} {p : Global27.Envelope.Rate} {i : Global27.I}
+  {b : Global27.Packed.Box} {f : Fin b.r → Global27.I} {lo : ℕ} (c : Exact.Candidate G d) (q : Global27.Sparse G)
+  (high : Global27.cut < Matrix.det G) (valid : p.valid (26 - Finset.card s)) (cap : Global27.Envelope.Limit G s s p)
+  (ok : b.ready = true) (test : ↑lo * p.bound (26 - Finset.card s) ≤ ↑Global27.cut)
+  (z : Global27.Place G s (Global27.mat b.g b.r) f) (top : Upper29.Cover.Maximum G s) (fresh : i ∉ s) :
+  ∃ w,
+    Global27.Place G s (Global27.mat b.g b.r) w ∧
+      Global27.Packed.Box.encode (Global27.column G w i) b.r ∈ b.entriesFrom lo
+'Global27.Envelope.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.ordered_settled {r : ℕ} {A : List ℕ} {L : List Global27.Envelope.Book} (le : r ≤ 25)
+  (ok : Global27.Envelope.auditBooks r A L = true) (jobs : Global27.Envelope.Decided r L) :
+  Global27.Envelope.Settled r A
+'Global27.Envelope.ordered_settled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.ordered_optimal {r : ℕ} {A : List ℕ} {L : List Global27.Envelope.Book} (le : r ≤ 25)
+  (cp : Global27.Envelope.Pool r A) (ok : Global27.Envelope.auditBooks r A L = true)
+  (jobs : Global27.Envelope.Decided r L) : Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.ordered_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.completeBooks {G : Exact.Sq 27} {s : Global27.Set27} {d r : ℕ} {A : List ℕ}
+  {L : List Global27.Envelope.Book} (le : r ≤ 25) (ok : Global27.Envelope.auditBooks r A L = true)
+  (c : Exact.Candidate G d) (sp : Global27.Sparse G) (high : Global27.cut < Matrix.det G)
+  (top : Upper29.Cover.Maximum G s) (size : Finset.card s = r) (rep : Global27.Packed.Held G s r A) :
+  Global27.Envelope.Ordered G s L
+'Global27.Envelope.completeBooks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.next_product {G : Exact.Sq 27} {s t : Global27.Set27} {d : ℕ} {p : Global27.Envelope.Rate}
+  {j : Global27.I} (c : Exact.Candidate G d) (high : Global27.cut < Matrix.det G) (away : ∀ i ∈ t, i ∉ s)
+  (valid : p.valid (27 - Finset.card (s ∪ t)))
+  (test :
+    ↑(Exact.vol G s * ∏ i ∈ t, Exact.vol G (insert i s)) * p.bound (27 - Finset.card (s ∪ t)) ≤
+      ↑Global27.cut * ↑(Exact.vol G s) ^ Finset.card t)
+  (best : ∀ i ∉ s ∪ t, Exact.vol G (insert i s) ≤ Exact.vol G (insert j s)) :
+  ↑(Exact.vol G s) * (23 + p.d) < ↑(Exact.vol G (insert j s))
+'Global27.Envelope.next_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.match_roots {G : Exact.Sq 27} {s : Global27.Set27} {i j : Global27.I} {d x y : ℕ}
+  {b : Global27.Packed.Box} (c : Exact.Candidate G d) (p : Global27.Sparse G)
+  (order : Global27.Envelope.Highest G s i j) (eq : Global27.Envelope.Match G s i j b x y) :
+  Global27.Envelope.Roots G s b.r (Global27.Envelope.arrangements b x y)
+'Global27.Envelope.match_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.roots {G : Exact.Sq 27} {s : Global27.Set27} {d r : ℕ} {A : List ℕ} {L : List Global27.Envelope.Book}
+  (ok : Global27.Envelope.auditBooks r A L = true) (c : Exact.Candidate G d) (p : Global27.Sparse G)
+  (o : Global27.Envelope.Ordered G s L) : Global27.Envelope.Roots G s r (Global27.Envelope.layouts L)
+'Global27.Envelope.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.from_roots {r : ℕ} {A : List ℕ} {L : List Global27.Envelope.Book} (le : r ≤ 25)
+  (cp : Global27.Envelope.Pool r A) (ok : Global27.Envelope.auditBooks r A L = true)
+  (jobs : Global27.Envelope.Checked r (Global27.Envelope.layouts L)) : Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.from_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel07.count : Global27.Envelope.Panel07.labels.length = 4
+'Global27.Envelope.Panel07.count' does not depend on any axioms
+Global27.Envelope.Panel07.maximum {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) (size : Finset.card s = 7) (m : Upper29.Cover.Maximum G s) :
+  Global27.Packed.Held G s 7 Global27.Envelope.Panel07.labels
+'Global27.Envelope.Panel07.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel07.keep : Global27.Envelope.Pool 7 Global27.Envelope.Panel07.labels
+'Global27.Envelope.Panel07.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel07.choose {G : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) :
+  ∃ s, Upper29.Cover.Maximum G s ∧ Finset.card s = 7 ∧ Global27.Packed.Held G s 7 Global27.Envelope.Panel07.labels
+'Global27.Envelope.Panel07.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel07.verify (jobs : Global27.Envelope.Settled 7 Global27.Envelope.Panel07.labels) :
+  Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.Panel07.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel07.classify {X : Exact.Sq 27}
+  (jobs : Global27.Envelope.Settled 7 Global27.Envelope.Panel07.labels) (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (Matrix.det X).natAbs = 13293406466724593664 ∧
+    (∃ e, Exact.gram X = Matrix.submatrix Archive27.winner ⇑e ⇑e) ∧
+      ∃ e, Exact.gram (Matrix.transpose X) = Matrix.submatrix Archive27.winner ⇑e ⇑e
+'Global27.Envelope.Panel07.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel08.count : Global27.Envelope.Panel08.labels.length = 8
+'Global27.Envelope.Panel08.count' does not depend on any axioms
+Global27.Envelope.Panel08.maximum {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) (size : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) :
+  Global27.Packed.Held G s 8 Global27.Envelope.Panel08.labels
+'Global27.Envelope.Panel08.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel08.keep : Global27.Envelope.Pool 8 Global27.Envelope.Panel08.labels
+'Global27.Envelope.Panel08.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel08.choose {G : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) :
+  ∃ s, Upper29.Cover.Maximum G s ∧ Finset.card s = 8 ∧ Global27.Packed.Held G s 8 Global27.Envelope.Panel08.labels
+'Global27.Envelope.Panel08.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel08.verify (jobs : Global27.Envelope.Settled 8 Global27.Envelope.Panel08.labels) :
+  Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.Panel08.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Panel08.classify {X : Exact.Sq 27}
+  (jobs : Global27.Envelope.Settled 8 Global27.Envelope.Panel08.labels) (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (Matrix.det X).natAbs = 13293406466724593664 ∧
+    (∃ e, Exact.gram X = Matrix.submatrix Archive27.winner ⇑e ⇑e) ∧
+      ∃ e, Exact.gram (Matrix.transpose X) = Matrix.submatrix Archive27.winner ⇑e ⇑e
+'Global27.Envelope.Panel08.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Duo08.heads : (List.flatMap Global27.Envelope.Book.rows Global27.Envelope.Duo08.books).length = 19
+'Global27.Envelope.Duo08.heads' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Duo08.pairs :
+  (List.flatMap Global27.Envelope.Row.allowed
+        (List.flatMap Global27.Envelope.Book.rows Global27.Envelope.Duo08.books)).length =
+    61
+'Global27.Envelope.Duo08.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Duo08.accepted :
+  Global27.Envelope.auditBooks 8 Global27.Envelope.Panel08.labels Global27.Envelope.Duo08.books = true
+'Global27.Envelope.Duo08.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Duo08.every {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) (size : Finset.card s = 8) (top : Upper29.Cover.Maximum G s) :
+  Global27.Envelope.Ordered G s Global27.Envelope.Duo08.books
+'Global27.Envelope.Duo08.every' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Duo08.verify (jobs : Global27.Envelope.Decided 8 Global27.Envelope.Duo08.books) :
+  Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.Duo08.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.every_eight {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) (size : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) :
+  Order27.Clustered (Global27.Envelope.core G s)
+'Global27.Envelope.every_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.both_eight {X : Exact.Sq 27} (x : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (∀ (s : Global27.Set27),
+      Finset.card s = 8 →
+        Upper29.Cover.Maximum (Exact.gram X) s → Order27.Clustered (Global27.Envelope.core (Exact.gram X) s)) ∧
+    ∀ (s : Global27.Set27),
+      Finset.card s = 8 →
+        Upper29.Cover.Maximum (Exact.gram (Matrix.transpose X)) s →
+          Order27.Clustered (Global27.Envelope.core (Exact.gram (Matrix.transpose X)) s)
+'Global27.Envelope.both_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Layout08.count : Global27.Envelope.Layout08.templates.length = 276
+'Global27.Envelope.Layout08.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Layout08.every {G : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k)) (hk : 198087192576 ≤ k)
+  {s : Global27.Set27} (size : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) :
+  Global27.Envelope.Roots G s 8 Global27.Envelope.Layout08.templates
+'Global27.Envelope.Layout08.every' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Layout08.verify (jobs : Global27.Envelope.Checked 8 Global27.Envelope.Layout08.templates) :
+  Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.Layout08.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Layout08.classify {X : Exact.Sq 27}
+  (jobs : Global27.Envelope.Checked 8 Global27.Envelope.Layout08.templates) (s : Exact.Signs X) (n : Exact.Normal X)
+  (big : 13293406466724593664 ≤ (Matrix.det X).natAbs) :
+  (Matrix.det X).natAbs = 13293406466724593664 ∧
+    (∃ e, Exact.gram X = Matrix.submatrix Archive27.winner ⇑e ⇑e) ∧
+      ∃ e, Exact.gram (Matrix.transpose X) = Matrix.submatrix Archive27.winner ⇑e ⇑e
+'Global27.Envelope.Layout08.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.start {G : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k)) (hk : 198087192576 < k) :
+  Global27.Envelope.Rise.Tall G 5 14137088
+'Global27.Envelope.Rise.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.lift {G : Exact.Sq 27} {r k : ℕ} {L U : ℤ} {A : List ℕ}
+  {steps : List Global27.Envelope.Rise.Step} (hr : r ≤ 25) (pool : Global27.Envelope.Pool r A)
+  (ok : Global27.Envelope.Rise.confirm r L U A steps = true) (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 ≤ k) (lower : Global27.Envelope.Rise.Tall G r L) : Global27.Envelope.Rise.Tall G (r + 1) U
+'Global27.Envelope.Rise.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.strong {x y z : List Global27.Envelope.Rise.Step}
+  (a : Global27.Envelope.Rise.confirm 5 14137088 373586688 Global27.Packed.Pages.Level5 x = true)
+  (b : Global27.Envelope.Rise.confirm 6 373586688 9885050930 Global27.Packed.Pages.Level6 y = true)
+  (e : Global27.Envelope.Rise.confirm 7 9885050930 261257803334 Global27.Envelope.Panel07.labels z = true) :
+  Global27.Envelope.Rise.Strong
+'Global27.Envelope.Rise.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.usable :
+  Global27.Envelope.auditBooks 8 Global27.Envelope.Rise.labels Global27.Envelope.Rise.books = true
+'Global27.Envelope.Rise.usable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.chosen {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (step : Global27.Envelope.Rise.Strong)
+  (c : Exact.Candidate G (2 ^ 26 * k)) (hk : 198087192576 < k) (size : Finset.card s = 8)
+  (top : Upper29.Cover.Maximum G s) : Global27.Envelope.Ordered G s Global27.Envelope.Rise.books
+'Global27.Envelope.Rise.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.matching_of {G : Exact.Sq 27} {s : Global27.Set27} {r : ℕ} {A : List ℕ}
+  (test : A.all (Global27.Envelope.Rise.matching r) = true) (h : Global27.Packed.Held G s r A) :
+  Global27.Envelope.Rise.Matching G s
+'Global27.Envelope.Rise.matching_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.count : Global27.Envelope.Rise.labels.length = 4
+'Global27.Envelope.Rise.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.first : (List.flatMap Global27.Envelope.Book.rows Global27.Envelope.Rise.books).length = 11
+'Global27.Envelope.Rise.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.pairs :
+  (List.flatMap Global27.Envelope.Row.allowed
+        (List.flatMap Global27.Envelope.Book.rows Global27.Envelope.Rise.books)).length =
+    38
+'Global27.Envelope.Rise.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.verify (step : Global27.Envelope.Rise.Strong) (remaining : Global27.Envelope.Rise.Tasks) :
+  Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.Rise.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.established : Global27.Envelope.Rise.Strong
+'Global27.Envelope.Rise.established' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.maximum {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 < k) (z : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) :
+  261257803334 ≤ Exact.vol G s ∧
+    Global27.Packed.Held G s 8 Global27.Envelope.Rise.labels ∧
+      Global27.Envelope.Rise.Matching G s ∧
+        Global27.Envelope.Ordered G s Global27.Envelope.Rise.books ∧
+          Global27.Envelope.Roots G s 8 (Global27.Envelope.layouts Global27.Envelope.Rise.books)
+'Global27.Envelope.Rise.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.matched {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 < k) (z : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) : Global27.Envelope.Rise.Matching G s
+'Global27.Envelope.Rise.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.both {X : Exact.Sq 27} (x : Exact.Signs X) (n : Exact.Normal X)
+  (h : 13293406466724593664 < (Matrix.det X).natAbs) :
+  (∀ (t : Global27.Set27),
+      Finset.card t = 8 →
+        Upper29.Cover.Maximum (Exact.gram X) t →
+          Global27.Envelope.Rise.Matching (Exact.gram X) t ∧
+            Global27.Envelope.Ordered (Exact.gram X) t Global27.Envelope.Rise.books) ∧
+    ∀ (t : Global27.Set27),
+      Finset.card t = 8 →
+        Upper29.Cover.Maximum (Exact.gram (Matrix.transpose X)) t →
+          Global27.Envelope.Rise.Matching (Exact.gram (Matrix.transpose X)) t ∧
+            Global27.Envelope.Ordered (Exact.gram (Matrix.transpose X)) t Global27.Envelope.Rise.books
+'Global27.Envelope.Rise.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.optimal (remaining : Global27.Envelope.Rise.Tasks) : Exact.Optimal 27 13293406466724593664
+'Global27.Envelope.Rise.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.six {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 < k) (z : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) :
+  Global27.Envelope.Rise.Has G 6 ↔ 263428973446 ≤ Exact.vol G s
+'Global27.Envelope.Rise.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.seven {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 < k) (z : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) :
+  Global27.Envelope.Rise.Has G 7 ↔ 265591431599 ≤ Exact.vol G s
+'Global27.Envelope.Rise.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.eight {G : Exact.Sq 27} {s : Global27.Set27} {k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 < k) (z : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) :
+  Global27.Envelope.Rise.Has G 8 ↔ 269858570240 ≤ Exact.vol G s
+'Global27.Envelope.Rise.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.captures {G : Exact.Sq 27} {s : Global27.Set27} {r k : ℕ} (c : Exact.Candidate G (2 ^ 26 * k))
+  (hk : 198087192576 < k) (z : Finset.card s = 8) (m : Upper29.Cover.Maximum G s) (le : r ≤ 8) :
+  Global27.Envelope.Rise.Has G r ↔ Global27.Envelope.Rise.InsideSet G s r
+'Global27.Envelope.Rise.captures' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.positions : (Global27.Envelope.layouts Global27.Envelope.Rise.books).length = 184
+'Global27.Envelope.Rise.positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global27.Envelope.Rise.controls {X : Exact.Sq 27} (x : Exact.Signs X) (n : Exact.Normal X)
+  (high : 13293406466724593664 < (Matrix.det X).natAbs) :
+  Global27.Envelope.Rise.Controlled (Exact.gram X) ∧ Global27.Envelope.Rise.Controlled (Exact.gram (Matrix.transpose X))
+'Global27.Envelope.Rise.controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-26T10:13:51+00:00 printed and verified 104 declarations
+2026-12-26T10:13:51+00:00 checks completed

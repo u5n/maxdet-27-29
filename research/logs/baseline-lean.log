@@ -1,0 +1,106 @@
+Fri Dec 25 18:03:19 UTC 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Source scan passed for 32 Lean modules
+Greedy ordering sample 27 index 573 k 201090345984 words 12899450880000 class automorphisms 2 different arrays 6449725440000
+Archive 27 rows 3868 above 3479 old verified 619 additional 2 distinct k 2
+Exact Bareiss and raw matrix agreement [(1557, 201715163136), (1576, 201674852352)]
+Greedy ordering sample 29 index 15000 k 4438989006816 words 2346549004800 class automorphisms 1 different arrays 2346549004800
+Archive 29 rows 1062989 above 1062989 old verified 512 additional 6 distinct k 4
+Exact Bareiss and raw matrix agreement [(866783, 4913656956355), (866823, 4941339530757), (866848, 4872133094752), (866851, 4844450520350), (866869, 4941339530757), (866871, 4844450520350)]
+build Exact.Basics
+'Exact.attained27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.attained29' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Exact.Pair
+build Exact.Checks
+'Exact.impossible27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.impossible29' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Exact.Search
+build Exact.Partition
+build Exact.Layer27
+'Exact.checked27i616' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Exact.Layer29
+'Exact.checked29i508' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Exact.Residual
+build Exact.Replay
+build Exact
+Exact.attained27 : Attained 27 13293406466724593664
+Exact.attained29 : Attained 29 1188957517256767569920
+Exact.interval27 : Attained 27 13293406466724593664 ∧ Upper 27 (2 ^ 26 * 308234319090)
+Exact.interval29 : Attained 29 1188957517256767569920 ∧ Upper 29 (2 ^ 28 * 5870798230210)
+Exact.assemble27 (L : Catalogue 27) (hl : Listed 27 198087192576 L) (hx : Excluded 27 L) :
+  Optimal 27 13293406466724593664
+Exact.assemble29 (L : Catalogue 29) (hl : Listed 29 4429211904320 L) (hx : Excluded 29 L) :
+  Optimal 29 1188957517256767569920
+Exact.Blocks.best25 : Blocks.Best 25 1036520917757853696000
+Exact.Blocks.best27 : Blocks.Best 27 41939062234274385100800
+Exact.count27 : removed27.length = 619
+Exact.count29 : removed29.length = 512
+Exact.refuted27 : Refuted 27 removed27
+Exact.refuted29 : Refuted 29 removed29
+Exact.via_replay27 (L : Catalogue 27) (hl : Split 27 198087192576 308234319090 removed27 L) (hx : Replay 27 L) :
+  Optimal 27 13293406466724593664
+Exact.via_replay29 (L : Catalogue 29) (hl : Split 29 4429211904320 5870798230210 removed29 L) (hx : Replay 29 L) :
+  Optimal 29 1188957517256767569920
+'Exact.attained27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.attained29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.interval27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.interval29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.assemble27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.assemble29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.prefix_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.start27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.start29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.actual_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.sound_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.checked27i616' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.checked29i508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Blocks.best25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Blocks.best27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Blocks.record' depends on axioms: [propext]
+'Exact.count27' does not depend on any axioms
+'Exact.count29' does not depend on any axioms
+'Exact.refuted27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.refuted29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.blocked_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.replay_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.via_replay27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.via_replay29' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Closure.Bareiss
+build Closure.Transport
+build Closure.Rows
+build Closure.Trees
+build Closure.Split
+build Closure.Border
+build Closure.Layout
+build Closure.Sharper
+build Closure.Panel
+build Closure.Scale
+build Closure.Meet
+build Closure.Support
+build Closure.Pairs
+build Closure.Quadratic
+build Closure.Certificate
+build Closure.Congruence
+build Closure.Orbits
+build Closure.Wide29
+build Closure.Wide27
+
+Traceback (most recent call last):
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 353, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 298, in main
+    if not o.existing:build(o.dest.resolve(),mods)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 61, in build
+    log=run(["lean",threads,"-DwarningAsError=true","-o",out,src.relative_to(where)],where)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 30, in run
+    raise RuntimeError(f"{args} returned {p.returncode}")
+RuntimeError: ['lean', '-j4', '-DwarningAsError=true', '-o', PosixPath('/workspace/scratch/e6d7a8ce649b/work/basebuild/Closure/Wide27.olean'), PosixPath('Closure/Wide27.lean')] returned -9
+rc=1
+Fri Dec 25 18:17:10 UTC 2026

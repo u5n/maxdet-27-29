@@ -1,0 +1,6 @@
+2026-12-26T05:01:25+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:01:25+00:00 build Cover.Prices source_SHA256=f1a9f46ebc5955a16c16a1cc278b94b017173f8549c3c23b7a67f64fec4ea6c4
+2026-12-26T05:01:25+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Prices.olean Cover/Prices.lean
+2026-12-26T05:01:34+00:00 exit 0 Cover.Prices wall 9.63 cpu 2.9 peak-rss-KiB 2539936
+2026-12-26T05:01:34+00:00 output_SHA256=8ea09b517fe3c3100ed9ab666d78da5407339f82754b797b556522356c61d4df Cover.Prices
+2026-12-26T05:01:34+00:00 total 1 failures []

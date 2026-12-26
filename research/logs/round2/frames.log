@@ -1,0 +1,98 @@
+2026-12-26T04:17:45+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:17:45+00:00 build Cover.Frames01 source_SHA256=79806a300614c311fd19129e05bda7b84ab6f74c86266d9631c0303e1ebd9e31
+2026-12-26T04:17:45+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames01.olean Cover/Frames01.lean
+2026-12-26T04:17:47+00:00 exit 0 Cover.Frames01 wall 1.73 cpu 0.5 peak-rss-KiB 486268
+2026-12-26T04:17:47+00:00 output_SHA256=41cb66143d972dcedea6afc1794e9c97624f76e322e9b162c7cc814b1c43d559 Cover.Frames01
+2026-12-26T04:17:47+00:00 build Cover.Frames02 source_SHA256=32db2d1da861a0e09090c7f70d7489928138834fc081a3bf8d0d8013a0f191b4
+2026-12-26T04:17:47+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames02.olean Cover/Frames02.lean
+2026-12-26T04:17:47+00:00 exit 0 Cover.Frames02 wall 0.26 cpu 0.15 peak-rss-KiB 490348
+2026-12-26T04:17:47+00:00 output_SHA256=5104b09c5b001b3069f5fefddda621a26a87ac4926ee1486cda90c9842392d6f Cover.Frames02
+2026-12-26T04:17:47+00:00 build Cover.Frames03 source_SHA256=1584b2879b72e022fe31a82fe1cdcf5e5f7148cb4f28dd6e8989e0a0dda7048a
+2026-12-26T04:17:47+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames03.olean Cover/Frames03.lean
+2026-12-26T04:17:47+00:00 exit 0 Cover.Frames03 wall 0.37 cpu 0.21 peak-rss-KiB 490348
+2026-12-26T04:17:47+00:00 output_SHA256=d3063151d5b3161b8b75c4912a4645b85f4933540d2aaffe9aea8111b236419e Cover.Frames03
+2026-12-26T04:17:47+00:00 build Cover.Frames04 source_SHA256=ae484fbbe6c0ad94f145a4e9afec3dfc61c0f962ccc1873044158e656a293f03
+2026-12-26T04:17:47+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames04.olean Cover/Frames04.lean
+2026-12-26T04:17:48+00:00 exit 0 Cover.Frames04 wall 0.32 cpu 0.22 peak-rss-KiB 492448
+2026-12-26T04:17:48+00:00 output_SHA256=28773be9575620c1054c974fea3dc6930c3ab3728ac0bd2f6c196c315cfef344 Cover.Frames04
+2026-12-26T04:17:48+00:00 build Cover.Frames05 source_SHA256=86f9e917e82195d1569a26ff1c921fb9753fe9c64b22009fc7ddbcc2e62c508e
+2026-12-26T04:17:48+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames05.olean Cover/Frames05.lean
+2026-12-26T04:17:48+00:00 exit 0 Cover.Frames05 wall 0.29 cpu 0.22 peak-rss-KiB 492460
+2026-12-26T04:17:48+00:00 output_SHA256=59788d4094ae3b7d1f538039316454937b8a73bb08ec0ac8db1ae8e324fe5c1d Cover.Frames05
+2026-12-26T04:17:48+00:00 build Cover.Frames06 source_SHA256=474a2c338b7a41232203e571d7caeecbdcd96eaca5c7ccca01b527973ab4aa41
+2026-12-26T04:17:48+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames06.olean Cover/Frames06.lean
+2026-12-26T04:17:48+00:00 exit 0 Cover.Frames06 wall 0.23 cpu 0.16 peak-rss-KiB 492480
+2026-12-26T04:17:48+00:00 output_SHA256=921c692c8af96cc448eabcd030e81259c031e61c446f792004b98c46b7f161e4 Cover.Frames06
+2026-12-26T04:17:48+00:00 build Cover.Frames07 source_SHA256=4dfe994b47c79e07e386c1f1bcdfeae68adda96560e9a238fbaef5d484664e0e
+2026-12-26T04:17:48+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames07.olean Cover/Frames07.lean
+2026-12-26T04:17:49+00:00 exit 0 Cover.Frames07 wall 0.28 cpu 0.2 peak-rss-KiB 492480
+2026-12-26T04:17:49+00:00 output_SHA256=1c866b2ee05e1123f030d9b7ed4d88508832cd53c76954a6252bae00b46cbf34 Cover.Frames07
+2026-12-26T04:17:49+00:00 build Cover.Frames08 source_SHA256=d0f3256e17213b5ac9c72f6aacdb93d311ec7a544af1d08f53e361724b557fe0
+2026-12-26T04:17:49+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames08.olean Cover/Frames08.lean
+2026-12-26T04:17:49+00:00 exit 0 Cover.Frames08 wall 0.27 cpu 0.18 peak-rss-KiB 492480
+2026-12-26T04:17:49+00:00 output_SHA256=48b60cf202db578e8e2cb60c9f565dd944eb6b91f5b9f1ba4fa1821b5bd8d9fc Cover.Frames08
+2026-12-26T04:17:49+00:00 build Cover.Frames09 source_SHA256=a1f1a16c98f67e17aacecd6846344a4dbf314d2ebdd0b45bede077afd9a2ba26
+2026-12-26T04:17:49+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames09.olean Cover/Frames09.lean
+2026-12-26T04:17:49+00:00 exit 0 Cover.Frames09 wall 0.31 cpu 0.21 peak-rss-KiB 492480
+2026-12-26T04:17:49+00:00 output_SHA256=f4b6bcd02ac5c383df1a13cf376b41da5cccf28d0376893e741a7e55d7eb8865 Cover.Frames09
+2026-12-26T04:17:49+00:00 build Cover.Frames10 source_SHA256=9f5a00faa5e60cf86b0547e84a0ea3d6ed9912de1cd0082f2ec1618f65190fb0
+2026-12-26T04:17:49+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames10.olean Cover/Frames10.lean
+2026-12-26T04:17:49+00:00 exit 0 Cover.Frames10 wall 0.33 cpu 0.23 peak-rss-KiB 492480
+2026-12-26T04:17:49+00:00 output_SHA256=14cca208eaf6d83df4e65c1078374e9b518aa6804ed79e29df878cea2f854fd5 Cover.Frames10
+2026-12-26T04:17:49+00:00 build Cover.Frames11 source_SHA256=d7bba35c724ea5841341b16b331a38f11c8dd29420cce3b3148499692e9de1e9
+2026-12-26T04:17:49+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames11.olean Cover/Frames11.lean
+2026-12-26T04:17:50+00:00 exit 0 Cover.Frames11 wall 0.33 cpu 0.25 peak-rss-KiB 492480
+2026-12-26T04:17:50+00:00 output_SHA256=4fe7c3d2257856ecbee2110db9fc2559ebfaee9d32750c64475ab40784f0a651 Cover.Frames11
+2026-12-26T04:17:50+00:00 build Cover.Frames12 source_SHA256=0a9861db98d5a8994e48262158933d1352d304b82906cb4d3c12ff25d3803a44
+2026-12-26T04:17:50+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames12.olean Cover/Frames12.lean
+2026-12-26T04:17:50+00:00 exit 0 Cover.Frames12 wall 0.33 cpu 0.25 peak-rss-KiB 494584
+2026-12-26T04:17:50+00:00 output_SHA256=15aa77280b194f7a2199ca5e1681d5c6e490f8f651b2020f68b3483092b9ced0 Cover.Frames12
+2026-12-26T04:17:50+00:00 build Cover.Frames13 source_SHA256=82fe462d406cdb3c32ae26f93e605dd6554c06c23a5590f85d1ef2d9e6a5355c
+2026-12-26T04:17:50+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames13.olean Cover/Frames13.lean
+2026-12-26T04:17:50+00:00 exit 0 Cover.Frames13 wall 0.36 cpu 0.26 peak-rss-KiB 494588
+2026-12-26T04:17:50+00:00 output_SHA256=f1f82c9e9cc3878a62265f8bbc37fa5d22cb612ea3627792a1de69a70a0eef62 Cover.Frames13
+2026-12-26T04:17:50+00:00 build Cover.Frames14 source_SHA256=e2235a9ebccda8528c15fa1bfd668dd278c1b755f0e5ef0cc003ae0809e1a3c3
+2026-12-26T04:17:50+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames14.olean Cover/Frames14.lean
+2026-12-26T04:17:51+00:00 exit 0 Cover.Frames14 wall 0.28 cpu 0.21 peak-rss-KiB 496748
+2026-12-26T04:17:51+00:00 output_SHA256=e0d44cd51f4a4e0e789fdfceb723da9286dd9c25962c6d799b8b5f76e71f8b45 Cover.Frames14
+2026-12-26T04:17:51+00:00 build Cover.Frames15 source_SHA256=ecb03f3581552af42494477ca7d9eeddf3ec8fd10cbc18622058499917d7fd00
+2026-12-26T04:17:51+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames15.olean Cover/Frames15.lean
+2026-12-26T04:17:51+00:00 exit 0 Cover.Frames15 wall 0.31 cpu 0.22 peak-rss-KiB 496748
+2026-12-26T04:17:51+00:00 output_SHA256=5f3dcd7d27b928a7984f5a02c17b4045f6e23175b5152a1962ac40a9ccf56dc8 Cover.Frames15
+2026-12-26T04:17:51+00:00 build Cover.Frames16 source_SHA256=e4899dfc93fcc229afc6bd3d2788eeaeaf5dbbe2aced8124e9aa02cf75c03fcc
+2026-12-26T04:17:51+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames16.olean Cover/Frames16.lean
+2026-12-26T04:17:52+00:00 exit 0 Cover.Frames16 wall 0.45 cpu 0.36 peak-rss-KiB 496748
+2026-12-26T04:17:52+00:00 output_SHA256=80fe0a14a196ad1d8cf28652198331300db75d4bf443d5586cf05b5a1724aa25 Cover.Frames16
+2026-12-26T04:17:52+00:00 build Cover.Frames17 source_SHA256=8080ba44f52d5a9a486bcb481c61b49b9351f042f6a2a81bb12e81eb10cff312
+2026-12-26T04:17:52+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames17.olean Cover/Frames17.lean
+2026-12-26T04:17:52+00:00 exit 0 Cover.Frames17 wall 0.42 cpu 0.33 peak-rss-KiB 496748
+2026-12-26T04:17:52+00:00 output_SHA256=cc76e8eb3369a8cd571dab1b9c782eb56924e9efe68fdfd7070ab5203db663a3 Cover.Frames17
+2026-12-26T04:17:52+00:00 build Cover.Frames18 source_SHA256=9d8b8148dad7f5096226531f46239709274814de40aad1cf3e8d6c8b3996429e
+2026-12-26T04:17:52+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames18.olean Cover/Frames18.lean
+2026-12-26T04:17:52+00:00 exit 0 Cover.Frames18 wall 0.45 cpu 0.38 peak-rss-KiB 498928
+2026-12-26T04:17:52+00:00 output_SHA256=b0bac13c29e7df2da026101ea0973ba40f1ddd2ab2aca51c01a5f44dc6857b44 Cover.Frames18
+2026-12-26T04:17:52+00:00 build Cover.Frames19 source_SHA256=26d55909dbf14cf3db38e16061bcc53c97a359bf858ab5cace8fdf56b3ee002c
+2026-12-26T04:17:52+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames19.olean Cover/Frames19.lean
+2026-12-26T04:17:53+00:00 exit 0 Cover.Frames19 wall 0.57 cpu 0.47 peak-rss-KiB 501112
+2026-12-26T04:17:53+00:00 output_SHA256=672ef4bacd834ee56da27fee085d8af874b35fa770af66f6210b843a47da479c Cover.Frames19
+2026-12-26T04:17:53+00:00 build Cover.Frames20 source_SHA256=e90a91ed52db6c4aef46bafda202d386ad2697565cdbe82007b4c104c329bf50
+2026-12-26T04:17:53+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames20.olean Cover/Frames20.lean
+2026-12-26T04:17:54+00:00 exit 0 Cover.Frames20 wall 0.74 cpu 0.63 peak-rss-KiB 513688
+2026-12-26T04:17:54+00:00 output_SHA256=6b8262b42c6658ca2899c1deb6116b6a1d00e6e8e5dd55c4c78ebd12400a01f0 Cover.Frames20
+2026-12-26T04:17:54+00:00 build Cover.Frames21 source_SHA256=4e5749ba33c61b6b59d31da7dfeb4e424771585210590e729763434a567ac33a
+2026-12-26T04:17:54+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames21.olean Cover/Frames21.lean
+2026-12-26T04:17:55+00:00 exit 0 Cover.Frames21 wall 1.5 cpu 1.39 peak-rss-KiB 531592
+2026-12-26T04:17:55+00:00 output_SHA256=f5d4a7dfa4d90c2ec8bdd8301a83a0d4797b1278bde1a5fcbf78813522b50f64 Cover.Frames21
+2026-12-26T04:17:55+00:00 build Cover.Frames22 source_SHA256=994b670b8c46dcd82821cf23ace223a8b9f00485ec1966446f05f3cc8d7daef6
+2026-12-26T04:17:55+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames22.olean Cover/Frames22.lean
+2026-12-26T04:17:58+00:00 exit 0 Cover.Frames22 wall 3.25 cpu 3.11 peak-rss-KiB 579912
+2026-12-26T04:17:58+00:00 output_SHA256=b4d32675b0cb011788ba6f074fe0d6122fe0de344a59a34939a1905e53085138 Cover.Frames22
+2026-12-26T04:17:58+00:00 build Cover.Frames23 source_SHA256=23d65b073ff811cff7df5e2130a6a2be6b112c5f55728dcf3d96427462bf8424
+2026-12-26T04:17:58+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames23.olean Cover/Frames23.lean
+2026-12-26T04:18:06+00:00 exit 0 Cover.Frames23 wall 7.99 cpu 7.81 peak-rss-KiB 699264
+2026-12-26T04:18:06+00:00 output_SHA256=7868f1b0e4678fcb28635de9ca902da5001bda121b5dae6c517532870606f0f5 Cover.Frames23
+2026-12-26T04:18:06+00:00 build Cover.Frames24 source_SHA256=02230d2604de45c358313a7013baeba03aebaa5017f218a6821ec6fa0d98147c
+2026-12-26T04:18:06+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Frames24.olean Cover/Frames24.lean
+2026-12-26T04:18:26+00:00 exit 0 Cover.Frames24 wall 19.15 cpu 18.75 peak-rss-KiB 1052656
+2026-12-26T04:18:26+00:00 output_SHA256=4782f985cc4f5ba37aacc8180326f6926488eccef842a8ec885fcf809926f771 Cover.Frames24
+2026-12-26T04:18:26+00:00 total 24 failures []

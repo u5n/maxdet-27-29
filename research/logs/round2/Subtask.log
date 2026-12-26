@@ -1,0 +1,6 @@
+2026-12-26T07:50:00+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:50:00+00:00 build Cover.Subtask source_SHA256=dcf70a5b99a2b8d2243bf6ef9cca87eee0be2d2923152effd098c0f2e7757a4d
+2026-12-26T07:50:00+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Subtask.olean Cover/Subtask.lean
+2026-12-26T07:50:04+00:00 exit 0 Cover.Subtask wall 3.74 cpu 0.59 peak-rss-KiB 524884
+2026-12-26T07:50:04+00:00 output_SHA256=f62cd22fb3d15a38947df8634be012e1167edbf63ab4090343e86e5262420528 Cover.Subtask
+2026-12-26T07:50:04+00:00 total 1 failures []

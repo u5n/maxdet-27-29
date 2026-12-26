@@ -1,0 +1,12 @@
+2026-12-26 08:14:24 UTC
+638ca42e9583dc896bab5c3c869fd69f0a92f9f8c7ed6a0e6c1a0d2d04b306c9  Global29/Schur47.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Schur47.olean Global29/Schur47.lean
+Global29.Schur.reject47 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 47) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject47' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m54.529s
+user	0m5.201s
+sys	0m6.075s
+BUILD SUCCESS
+2026-12-26 08:15:19 UTC

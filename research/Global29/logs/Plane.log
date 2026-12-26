@@ -1,0 +1,14 @@
+2026-12-26 05:06:40 UTC
+529b4ba49b5f6de58f28cbb0f60eb26305c1b3163ac78a9de103bd0ef525bcfb  Global29/Plane.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Plane.olean Global29/Plane.lean
+Global29.Trim.centered {n : ℕ} {U : SetN n} {P B : Q n} (t : Trim B U P) (a : Anchor B U) : Projection (center U - P)
+Global29.odd_upper {n : ℕ} {U : SetN n} {X : Sq n} (s : Signs X) (o : Odd (Finset.card U)) (V : SetN n) :
+  ↑(Finset.card U) * Projection.energy (center U) (rat X) (mask V) + ↑(Finset.card V) ≤
+    ↑(Finset.card U) * (↑(Finset.card U) * ↑(Finset.card V))
+'Global29.odd_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.083s
+user	0m2.781s
+sys	0m1.064s
+BUILD SUCCESS
+2026-12-26 05:06:44 UTC

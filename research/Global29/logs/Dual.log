@@ -1,0 +1,13 @@
+2026-12-26 04:51:57 UTC
+7e0e6ea9ba12c5ceff58c885da646ff03becf7db3d0639cbbeaf21f6384c44a4  Global29/Dual.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Dual.olean Global29/Dual.lean
+Global29.cap_from_dual {r f n i data : ℕ} {g : Raw} {C : ℤ} {G : Sq 29} {R : FSet} {w : Fin r → I}
+  (place : Place G R (g.mat r) w) {d : ℕ} (c : Candidate G d) (limit : Limit G R) (h : blank g f = true)
+  (size : f + n = r) (ok : dual g f n i data C = true) (j : Fin 29) : j ∈ Rᶜ → scale * vol G (insert j R) ≤ vol G R * C
+'Global29.cap_from_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.611s
+user	0m2.703s
+sys	0m0.867s
+BUILD SUCCESS
+2026-12-26 04:52:01 UTC

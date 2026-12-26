@@ -1,0 +1,14 @@
+2026-12-26 05:08:57 UTC
+3e8e24927bac80ec16e8bd53d20b9a4ed02613148dde28d936a468a2a4bf1eef  Global29/Odd.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Odd.olean Global29/Odd.lean
+Global29.divides_odd {n : ℕ} {U V : SetN n} {X : Sq n} {P S B C : Q n} (s : Signs X) (o : Odd (Finset.card U))
+  (len : Finset.card V = Finset.card U) (low : Projection.energy P (rat X) S = ↑(Finset.card U) ^ 2 - 1)
+  (t : Trim B U P) (a : Anchor B U) (l : Trim C V S) (h : Anchor C V)
+  (cubic : P * rat X * S * (P * rat X * S)ᵀ * (P * rat X * S) = 28 • (P * rat X * S)) : ↑(Finset.card U) ∣ 27
+'Global29.divides_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.963s
+user	0m3.246s
+sys	0m0.622s
+BUILD SUCCESS
+2026-12-26 05:09:01 UTC

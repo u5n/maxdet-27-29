@@ -1,0 +1,26 @@
+2026-12-26T06:28:44+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:28:44+00:00 lean -j1 -DElab.async=false -DwarningAsError=true -M1550
+2026-12-26T06:28:44+00:00 build Global29/Schur41.lean src 0159139a2d49a04d2cbde1c64ba4b551e6fbcff5e382b00ed9a74a6be583cf8a
+2026-12-26T06:34:33+00:00 pilot Schur41 canceled by operator after 340 s, monolithic 6466-trial checker. Lower cutoff and ray checks revised in following version.
+2026-12-26T06:58:48+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:58:48+00:00 lean -j1 -DElab.async=false -DwarningAsError=true -M1550
+2026-12-26T06:58:48+00:00 build Global29/Schur8.lean src 7bf7f3c5f784e01a5ee65be39a81c90a011dccd796710de70798f28d048cfc37
+2026-12-26T06:58:54+00:00 status 0 Global29/Schur8.lean wall 5.476 cpu 3.774 maxrssKiB 745656 olean 583d76a42ab0d08f3adf98f954630ababe21a06de617fc292af2fff59d22093e
+2026-12-26T06:58:54+00:00 build Global29/Schur11.lean src f5cdbcea07776ee5c43f21139ee3dc83301f9b303a11a8863c7ec3d29f56d929
+2026-12-26T06:58:59+00:00 status 0 Global29/Schur11.lean wall 5.862 cpu 4.209 maxrssKiB 746840 olean 4a9d1bff8617f31de42fa6d620a118a51c92086842ba0c4d08b8c597b64b6fed
+2026-12-26T06:58:59+00:00 build Global29/Schur41.lean src f3f322303b2bf5bf51988c477a21923ad9f938fffbf4b078252a9625354f7bfa
+2026-12-26T06:59:14+00:00 status 0 Global29/Schur41.lean wall 14.214 cpu 11.303 maxrssKiB 748032 olean e4761f04463d48f17f88f0a43e47517ab1237b3e97c3697cd98db8726454e58b
+2026-12-26T06:59:14+00:00 total_requested 3 errors []
+2026-12-26T06:59:42+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:59:42+00:00 lean -j1 -DElab.async=false -DwarningAsError=true -M1550
+2026-12-26T06:59:42+00:00 build Global29/Schur43.lean src 460e2e39a580873d69ad73220512fc4c53044daf7ee6f7c8384700745ddbf54e
+2026-12-26T07:00:11+00:00 status 0 Global29/Schur43.lean wall 28.738 cpu 18.118 maxrssKiB 743776 olean 57f55f74b53f78052624e00302c924cabbfc46c520becf6a455b9728ea062b0f
+2026-12-26T07:00:11+00:00 build Global29/Schur48.lean src f18783443c798b44bfd897ece0b1e914eb1e4d108bd0ffe9d84865eefb6007db
+2026-12-26T07:00:32+00:00 status 0 Global29/Schur48.lean wall 20.95 cpu 13.653 maxrssKiB 743776 olean 4650be3fa3c6abf1638a2f832ad476ce1ef2ceb2c5e76aa3d7897106aa417985
+2026-12-26T07:00:32+00:00 build Global29/Schur51.lean src b8e41d3159ad43b52bf157add43afacd4b2b0fd0d28da889351ed35944d554e7
+2026-12-26T07:00:59+00:00 status 0 Global29/Schur51.lean wall 27.7 cpu 11.977 maxrssKiB 743920 olean 27b69d1881b97576d668f85164193043fdc76559fd39b776d1d9e376b449e73d
+2026-12-26T07:00:59+00:00 build Global29/Schur92.lean src 77dcd4a3df884c7f53bf5184053d4433bb917c98c34d5d512e0b75b3164c5f50
+2026-12-26T07:02:33+00:00 status 0 Global29/Schur92.lean wall 93.464 cpu 70.2 maxrssKiB 743920 olean 4e197494dbcf9e853aa2bfbafb58bd6c3d8a29426ef80c6c9f5cc49b7093d561
+2026-12-26T07:02:33+00:00 build Global29/Schur93.lean src 9e3c8ebba99315326cf2fd8c3340b36c6b3d82341fe28f56ed990b58a202aa67
+2026-12-26T07:06:17+00:00 status 0 Global29/Schur93.lean wall 223.905 cpu 117.02 maxrssKiB 813724 olean 3ff2ec44537c7c1f313c3b99e02f1d329bcd31e00955eccff354c99f38cea233
+2026-12-26T07:06:17+00:00 total_requested 5 errors []

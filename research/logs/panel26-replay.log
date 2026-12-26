@@ -1,0 +1,101 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 686 modules, selected 22
+2026-12-25T20:08:56+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T20:08:56+00:00 exit=0 elapsed=0.24
+2026-12-25T20:08:56+00:00 replay 1/22 Panel26.Algebra source_SHA256=d198e2635dcdd6218029a364be64b34f20ba2581af0921c8097514c8faaf0f79
+passed Panel26.Algebra
+Kernel replay passed 1
+2026-12-25T20:09:23+00:00 replay elapsed=27.22 Panel26.Algebra
+2026-12-25T20:09:23+00:00 replay 2/22 Panel26.Volume source_SHA256=33304781b46c97c9f932b71a2ed6afbc92714a784f8d11abb983c59b7209d7a8
+passed Panel26.Volume
+Kernel replay passed 1
+2026-12-25T20:09:48+00:00 replay elapsed=24.90 Panel26.Volume
+2026-12-25T20:09:48+00:00 replay 3/22 Panel26.Box source_SHA256=6186fc29189f4a10411da42fe38d6bc2007ca8ebb17b8118e6c364e365031053
+passed Panel26.Box
+Kernel replay passed 1
+2026-12-25T20:10:13+00:00 replay elapsed=24.70 Panel26.Box
+2026-12-25T20:10:13+00:00 replay 4/22 Panel26.Constant source_SHA256=8e245e1d8a780cc28c5a81ef4dc9d35bf55d13debfdb8985bdc66f103473fd62
+passed Panel26.Constant
+Kernel replay passed 1
+2026-12-25T20:10:29+00:00 replay elapsed=16.19 Panel26.Constant
+2026-12-25T20:10:29+00:00 replay 5/22 Panel26.Counts.Grid source_SHA256=d5d77c07f768efc31260111a41d02d59f5e8b7e42bfcb2d1bc05891a45faffcd
+passed Panel26.Counts.Grid
+Kernel replay passed 1
+2026-12-25T20:10:38+00:00 replay elapsed=8.76 Panel26.Counts.Grid
+2026-12-25T20:10:38+00:00 replay 6/22 Panel26.Counts.Rules source_SHA256=292ccc5d3d43a63ae922c69638fd000bdaf051c7f8e6a0980ca26143b2db4f87
+passed Panel26.Counts.Rules
+Kernel replay passed 1
+2026-12-25T20:10:43+00:00 replay elapsed=4.54 Panel26.Counts.Rules
+2026-12-25T20:10:43+00:00 replay 7/22 Panel26.Counts.Check10 source_SHA256=81cd6276f98f5782555ca54ac5d40b1d47276621fcf587178ef2eaaad263dc52
+passed Panel26.Counts.Check10
+Kernel replay passed 1
+2026-12-25T20:10:50+00:00 replay elapsed=7.40 Panel26.Counts.Check10
+2026-12-25T20:10:50+00:00 replay 8/22 Panel26.Counts.Check8 source_SHA256=c2b3d0109cf07d65150fa89c83ef40147bac246a4603aeb0333c20e4778c1400
+passed Panel26.Counts.Check8
+Kernel replay passed 1
+2026-12-25T20:10:59+00:00 replay elapsed=9.39 Panel26.Counts.Check8
+2026-12-25T20:10:59+00:00 replay 9/22 Panel26.Counts.Check9 source_SHA256=404cfff5781d1e4bf62158cc5eead18def3afd242b3cc6133fb152c58f96f701
+passed Panel26.Counts.Check9
+Kernel replay passed 1
+2026-12-25T20:11:17+00:00 replay elapsed=17.95 Panel26.Counts.Check9
+2026-12-25T20:11:17+00:00 replay 10/22 Panel26.Counts.Walk source_SHA256=481cc2713376b4961c3178befa9fff6b7e5cdcb9437391301697ef04e57c9fb6
+passed Panel26.Counts.Walk
+Kernel replay passed 1
+2026-12-25T20:12:20+00:00 replay elapsed=62.64 Panel26.Counts.Walk
+2026-12-25T20:12:20+00:00 replay 11/22 Panel26.Counts.Frequency source_SHA256=fc898d788e4637d9a692432a48984ee4ee3e370f599e9c6c8419ad6579f7d476
+passed Panel26.Counts.Frequency
+Kernel replay passed 1
+2026-12-25T20:12:31+00:00 replay elapsed=11.01 Panel26.Counts.Frequency
+2026-12-25T20:12:31+00:00 replay 12/22 Panel26.Scaled source_SHA256=eb8b0b8f0b2fdd5a857c557349b57810b36ed1d9af5a9c357ae0aee62a92cf18
+passed Panel26.Scaled
+Kernel replay passed 1
+2026-12-25T20:14:23+00:00 replay elapsed=112.39 Panel26.Scaled
+2026-12-25T20:14:23+00:00 replay 13/22 Panel26.Frame source_SHA256=a8b147d25dd83f79d6fad70214492c51ea8cc381922ddca2bafd70603baa4170
+passed Panel26.Frame
+Kernel replay passed 1
+2026-12-25T20:15:28+00:00 replay elapsed=65.06 Panel26.Frame
+2026-12-25T20:15:28+00:00 replay 14/22 Panel26.Moments source_SHA256=790612f13a4bc30ad2960196e77b4742b58e5372065d070ee474c64fe58477b7
+passed Panel26.Moments
+Kernel replay passed 1
+2026-12-25T20:16:33+00:00 replay elapsed=64.68 Panel26.Moments
+2026-12-25T20:16:33+00:00 replay 15/22 Panel26.Minors source_SHA256=05ddd8533de5b19d1b953d5205f3c2ad9f8ec7ee869498e91d6a12cc46a727e5
+passed Panel26.Minors
+Kernel replay passed 1
+2026-12-25T20:17:11+00:00 replay elapsed=38.09 Panel26.Minors
+2026-12-25T20:17:11+00:00 replay 16/22 Panel26.Directions source_SHA256=d1e3020455ad2121737bc637f7f2789366514d6abdf39f8bb32065255b8897b8
+passed Panel26.Directions
+Kernel replay passed 1
+2026-12-25T20:17:42+00:00 replay elapsed=31.28 Panel26.Directions
+2026-12-25T20:33:18+00:00 replay 17/22 Panel26.Shapes source_SHA256=98707ee498afb2ea2b8096a45023346b68dc1fb3cbdfc7f644c8b82b122fcbf4
+passed Panel26.Shapes
+Kernel replay passed 1
+2026-12-25T20:33:28+00:00 replay elapsed=10.48 Panel26.Shapes
+2026-12-25T20:33:28+00:00 replay 18/22 Panel26.Counts.Source source_SHA256=f83883b18479a4c0bcbd8cf612ef1758e3e2a88949987f066a7d9657af8970f1
+passed Panel26.Counts.Source
+Kernel replay passed 1
+2026-12-25T20:33:37+00:00 replay elapsed=8.38 Panel26.Counts.Source
+2026-12-25T20:33:37+00:00 replay 19/22 Panel26.Counts.Pack source_SHA256=831396872c7662bf274db5cceda2503cdc6ebc9d214af638a45e99f314623e89
+passed Panel26.Counts.Pack
+Kernel replay passed 1
+2026-12-25T20:33:54+00:00 replay elapsed=17.33 Panel26.Counts.Pack
+2026-12-25T20:33:54+00:00 replay 20/22 Panel26.Counts.Measure source_SHA256=7d77bb6ddb13a2e77f1011b99baadae438bcfd84fc2a337a68a59ccb16c18822
+passed Panel26.Counts.Measure
+Kernel replay passed 1
+2026-12-25T20:34:36+00:00 replay elapsed=42.35 Panel26.Counts.Measure
+2026-12-25T20:34:36+00:00 replay 21/22 Panel26.Projection source_SHA256=b083c40c9ca56c2953728df67c5ae1459f22c02c3d573584ba873f6071e4c45c
+passed Panel26.Projection
+Kernel replay passed 1
+2026-12-25T20:35:46+00:00 replay elapsed=69.22 Panel26.Projection
+2026-12-25T20:35:46+00:00 replay 22/22 Panel26.Witness source_SHA256=673bea6b4e0124295859090582e01ef6a1383351c2b420778b489bf5b0d9eeef
+passed Panel26.Witness
+Kernel replay passed 1
+2026-12-25T20:36:42+00:00 replay elapsed=56.49 Panel26.Witness
+2026-12-25T20:36:42+00:00 replay passed 22
+2026-12-25T20:36:42+00:00 completed wall=1666.02

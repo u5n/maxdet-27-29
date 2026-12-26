@@ -1,0 +1,9 @@
+2026-12-26 06:40:34 UTC
+7490f3a0cef18984a411d228cc442544c9e4178878fe07966ffde47b64dfe59c  Global29/SchurKernel.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurKernel.olean Global29/SchurKernel.lean
+
+real	0m2.649s
+user	0m1.005s
+sys	0m0.195s
+BUILD SUCCESS
+2026-12-26 06:40:37 UTC

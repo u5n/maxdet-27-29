@@ -1,0 +1,14 @@
+2026-12-25T23:50:15Z
+g++ (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+6356671ad0c764e65edff63d59759d198f94b64e12d0c0e576ed6a2803968393  all.cpp
+6b1ff04cd4981526afca2726643c86038f430408acf1b57a54053a1a733bd9b7  all.sh
+d88bb54e08c2835c1460a13a9efee9b1eb8739cadd397c2034ec84e8c6bd6190  columns.txt
+4456af5d6e9779850c09620454d9046dc2486574198e3883c507f930d721c69e  leaders.txt
+Checked both Grams, line profiles and normalization on 819510 representatives
+Types (10,24) 771410 and (21,24) 48100
+Gram determinant = 28^26 * 32400 = (2^28 * 315 * 7^12)^2
+2026-12-25T23:50:20Z

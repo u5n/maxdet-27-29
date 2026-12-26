@@ -1,0 +1,42 @@
+2026-12-26T00:04:31+00:00 Tetra/Sharp 8efbbc046af011b6cb9a887974a6b671717e80052fa7e370d4aa9d4d6f7a9f0b  Tetra/Sharp.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	  255184 kB VmRSS:	  209940 kB RssAnon:	   24764 kB Threads:	4 read_bytes: 5604458496
+elapsed=60.0 State:	S (sleeping) VmHWM:	  943680 kB VmRSS:	  439420 kB RssAnon:	   92200 kB Threads:	4 read_bytes: 13844377600
+elapsed=90.0 State:	S (sleeping) VmHWM:	  943680 kB VmRSS:	  323752 kB RssAnon:	  110568 kB Threads:	4 read_bytes: 21483524096
+elapsed=120.0 State:	S (sleeping) VmHWM:	  943680 kB VmRSS:	  796648 kB RssAnon:	  110568 kB Threads:	4 read_bytes: 26920828928
+elapsed=150.0 State:	S (sleeping) VmHWM:	 2296296 kB VmRSS:	 1178260 kB RssAnon:	  176572 kB Threads:	4 read_bytes: 31685754880
+def Tetra.Listed : Sq 29 → Prop :=
+fun X => ∃ g ∈ inputs, ∃ p, Blocks g p X
+def Tetra.Coverage : Prop :=
+∀ (Y : Sq 29), Signs Y → Exact.Normal Y → Overlap.rank29 Y ≤ 4 → target ≤ (det Y).natAbs → Listed Y
+Tetra.value_and_rank {X : Sq 29} (s : Signs X) (n : Exact.Normal X) (a : Listed X) (b : Listed Xᵀ) :
+  (det X).natAbs = target ∧ Overlap.rank29 X = 3
+Tetra.williamson_attained :
+  ∃ X p q, Signs X ∧ Exact.Normal X ∧ Blocks g10 p X ∧ Blocks g24 q Xᵀ ∧ (det X).natAbs = target ∧ Overlap.rank29 X = 3
+Tetra.paley_attained :
+  ∃ X p q, Signs X ∧ Exact.Normal X ∧ Blocks g21 p X ∧ Blocks g24 q Xᵀ ∧ (det X).natAbs = target ∧ Overlap.rank29 X = 3
+Tetra.low_rank_if_covered {X : Sq 29} (cover : Coverage) (s : Signs X) (n : Exact.Normal X) (r : Overlap.rank29 X ≤ 4)
+  (high : target ≤ (det X).natAbs) : (det X).natAbs = target ∧ Overlap.rank29 X = 3
+'Tetra.value_and_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tetra.williamson_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tetra.paley_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tetra.low_rank_if_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tetra.five_if_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tetra.extremal_panels {X : Sq 29} (s : Signs X) (r : Overlap.rank29 X ≤ 3)
+  (high : 2 ^ 28 * 315 * 7 ^ 12 ≤ (det X).natAbs) :
+  (det X).natAbs = 2 ^ 28 * 315 * 7 ^ 12 ∧
+    Overlap.rank29 X = 3 ∧
+      (∃ T, 26 ≤ Finset.card T ∧ DoublePanel.Panel X T) ∧ ∃ T, 26 ≤ Finset.card T ∧ DoublePanel.Panel Xᵀ T
+'Tetra.extremal_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tetra.three_sharp :
+  (∀ (X : Sq 29), Signs X → Overlap.rank29 X ≤ 3 → (det X).natAbs ≤ 2 ^ 28 * 315 * 7 ^ 12) ∧
+    ∃ X, Signs X ∧ Overlap.rank29 X = 3 ∧ (det X).natAbs = 2 ^ 28 * 315 * 7 ^ 12
+Tetra.at_least_four {X : Sq 29} (s : Signs X) (high : 1188957517256767569920 ≤ (det X).natAbs) : 4 ≤ Overlap.rank29 X
+Tetra.four_sharp_if_covered (cover : Coverage) :
+  (∀ (X : Sq 29), Signs X → Overlap.rank29 X ≤ 4 → (det X).natAbs ≤ 2 ^ 28 * 315 * 7 ^ 12) ∧
+    (∀ (X : Sq 29), Signs X → Overlap.rank29 X ≤ 4 → (det X).natAbs = 2 ^ 28 * 315 * 7 ^ 12 → Overlap.rank29 X = 3) ∧
+      ∃ X, Signs X ∧ Overlap.rank29 X = 3 ∧ (det X).natAbs = 2 ^ 28 * 315 * 7 ^ 12
+'Tetra.three_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tetra.at_least_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tetra.four_sharp_if_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=2296296 time=154.1 user=10.9 sys=35.9 exit=0
+Sat Dec 26 00:07:05 UTC 2026

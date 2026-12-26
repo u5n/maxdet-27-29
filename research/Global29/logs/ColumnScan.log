@@ -1,0 +1,9 @@
+2026-12-26 08:31:23 UTC
+2d93b352c9090215a34583e6cab8c5a4804c767240d3d4583e528d052735e589  Global29/ColumnScan.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ColumnScan.olean Global29/ColumnScan.lean
+
+real	0m14.353s
+user	0m3.953s
+sys	0m1.625s
+BUILD SUCCESS
+2026-12-26 08:31:37 UTC

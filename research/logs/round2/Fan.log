@@ -1,0 +1,6 @@
+2026-12-26T06:35:52+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:35:52+00:00 build Cover.Fan source_SHA256=fbee4a79609324c593e0be389a6ca5163f79b95a023c194e0dd418674ed08708
+2026-12-26T06:35:52+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Fan.olean Cover/Fan.lean
+2026-12-26T06:36:03+00:00 exit 0 Cover.Fan wall 11.46 cpu 3.7 peak-rss-KiB 2531988
+2026-12-26T06:36:03+00:00 output_SHA256=dcccf7f6b2f41b8a9fdee810b6b89a9d5edb9a3be7b9ba102a512dfa72a3d65e Cover.Fan
+2026-12-26T06:36:03+00:00 total 1 failures []

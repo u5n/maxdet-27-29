@@ -1,0 +1,27 @@
+Fri Dec 25 23:23:02 UTC 2026
+Python 3.12.16
+g++ (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+order27.txt.gz SHA256 1c1762511039fb467576433b2abadf800ca6b5ed4f92e80f819ff7b2f772d7dc
+uncompressed SHA256 3451291736f664de9b745348b6bf17a5077a7382edc8829c8e6a7d5efd5ced37
+Rejected all 5 damaged-descriptor controls (index, root, labels, B, C).
+2761 verified against the raw triangle and the rotated transpose of Exact.rows27.
+3198 scalar check profiles=212 min=0 max=242 target=-588
+One exceptional edge (zero-based index, actual value) [(488, -5), (1103, 7), (2389, -5), (2549, -5), (2953, -5), (3429, -5), (3500, -5), (3504, -5), (3715, -5), (3798, -5), (3807, -5)]
+3868/3868 triangles and scaled determinant labels verified, strict=3479 equality=389.
+Excluded-record descriptors=3867 {0: 1228, 1: 2638, 2: 1} grid positions 3030565200
+Source comparison passed. This is external to Lean and does not establish coverage.
+Generated 3867 certificates across 81 modules.
+All 22 auxiliary matrices and determinant labels verified, 6 empty, 16 mod 31.
+Extension Lean source matches the checked input data.
+95 distinct path steps 31 codes. Longest path 12
+Seed.lean checked
+Paths.lean checked
+31 selected endpoints 17 corner types 31 oriented line profiles 21 up to transposition
+Distinct row-triple keys across 96 nodes and their transposes 192
+lines.csv 33137 bytes SHA-256 3d2988c1f1039c331e4146f0dc984035e88f1b157c5bab38738a757db5572b58
+Archive27 generator round trip passed.
+Fri Dec 25 23:23:59 UTC 2026

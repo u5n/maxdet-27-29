@@ -1,0 +1,7 @@
+source_SHA256=20e05e1006a7490c318d3430aa513c93e59ab84982bfb3a8851babd1eb879743 Six29.Scan.B00
+2026-12-26T00:41:59+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+external environment loaded, 2 direct imports, 1 targets
+passed Six29.Scan.B00 20 entries 98820ms
+batch passed 1
+2026-12-26T00:43:41+00:00 batch replay completed 1 elapsed 101.43
+exit=0

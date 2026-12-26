@@ -1,0 +1,223 @@
+2026-12-25T20:06:41Z Research directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T20:06:41Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T20:06:42Z exit=0 elapsed=0.483s peak_child_RSS_so_far=89196KiB
+2026-12-25T20:06:52Z Panel26/AnchorCounts.lean source_SHA256=8732d07b2f1189137efe00847c3fc266452d4a200f3abab769809f7f2c870def
+2026-12-25T20:06:52Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/AnchorCounts.olean Panel26/AnchorCounts.lean
+2026-12-25T20:06:56Z exit=0 elapsed=4.024s peak_child_RSS_so_far=2502096KiB
+2026-12-25T20:06:56Z Panel26/Anchors.lean source_SHA256=8299f9eae47b784d3406df9f65fc43c6998aa67ca69a69c68d5ccc368b4494f6
+2026-12-25T20:06:56Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Anchors.olean Panel26/Anchors.lean
+'Panel26.Anchor.Data.anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:07:02Z exit=0 elapsed=6.202s peak_child_RSS_so_far=2502096KiB
+2026-12-25T20:07:02Z Panel26/Divide.lean source_SHA256=80b6a117a4941ff433b0067de07287e47b47f9c7b2425b5db64996843bbce6c0
+2026-12-25T20:07:02Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Divide.olean Panel26/Divide.lean
+'Panel26.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:07:13Z exit=0 elapsed=10.518s peak_child_RSS_so_far=2502096KiB
+2026-12-25T20:07:13Z Panel26/Hull/Cells.lean source_SHA256=9da60cb50cc6564bed171240dce1e4680a4175a28f46c8fb1d054714fc9645c4
+2026-12-25T20:07:13Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Cells.olean Panel26/Hull/Cells.lean
+2026-12-25T20:07:13Z exit=0 elapsed=0.435s peak_child_RSS_so_far=2502096KiB
+2026-12-25T20:07:13Z Panel26/Hull/Core.lean source_SHA256=4aa6a08d2b5568fe7d410aac13583923d7bfeb6ddca337f8c11a69bcf8ebad71
+2026-12-25T20:07:13Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Core.olean Panel26/Hull/Core.lean
+2026-12-25T20:07:14Z exit=0 elapsed=0.570s peak_child_RSS_so_far=2502096KiB
+2026-12-25T20:07:14Z Panel26/Hull/Profiles.lean source_SHA256=51cce81ed1f2fdf6e4fa80fd13c0d53fdcf62a098046017978ca033e7f0aa75f
+2026-12-25T20:07:14Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Profiles.olean Panel26/Hull/Profiles.lean
+2026-12-25T20:07:16Z exit=0 elapsed=2.417s peak_child_RSS_so_far=2502096KiB
+2026-12-25T20:07:54Z Panel26/Hull/Family.lean source_SHA256=dd2f2e967106b2111da4a95c2bdb89bc8b2ed4cc9b5d921620235418330102ce
+2026-12-25T20:07:54Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Family.olean Panel26/Hull/Family.lean
+2026-12-25T20:08:02Z exit=0 elapsed=7.974s peak_child_RSS_so_far=2502096KiB
+2026-12-25T20:08:02Z Panel26/Hull/Sound.lean source_SHA256=d9d20c32d70df75e12695454be48c57b814087a19c60c026494bc60d3f22770f
+2026-12-25T20:08:02Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Sound.olean Panel26/Hull/Sound.lean
+'Panel26.Hull.from_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:08:07Z exit=0 elapsed=4.507s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:08:07Z Panel26/Hull/Batch00.lean source_SHA256=341c0323095dcfbb3c5a3fe386ce22db340b0063ff7f4ce1f503e0ca6a5f7f42
+2026-12-25T20:08:07Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch00.olean Panel26/Hull/Batch00.lean
+2026-12-25T20:08:37Z exit=0 elapsed=30.670s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:10:00Z Panel26/Hull/Batch01.lean source_SHA256=3a037e4d8d9d33b63c92ad38dbb64459adfdea346873e294abec70c5b6c32217
+2026-12-25T20:10:00Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch01.olean Panel26/Hull/Batch01.lean
+2026-12-25T20:10:59Z exit=0 elapsed=59.408s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:10:59Z Panel26/Hull/Batch02.lean source_SHA256=7e3f7b8f809d6a6215cb186d85496f79336e68f210fb566026f5a7288340db77
+2026-12-25T20:10:59Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch02.olean Panel26/Hull/Batch02.lean
+2026-12-25T20:11:51Z exit=0 elapsed=51.527s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:11:51Z Panel26/Hull/Batch03.lean source_SHA256=e142ad8f399f0d735a6e891a7e7566e45f5a766571ad05f0fe9281fc6b471674
+2026-12-25T20:11:51Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch03.olean Panel26/Hull/Batch03.lean
+2026-12-25T20:12:22Z exit=0 elapsed=31.894s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:12:22Z Panel26/Hull/Batch04.lean source_SHA256=1c48399b39cad65b87930a432292e66b5fa3a23c128567be3d9ed5385c039363
+2026-12-25T20:12:23Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch04.olean Panel26/Hull/Batch04.lean
+2026-12-25T20:12:51Z exit=0 elapsed=28.774s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:12:51Z Panel26/Hull/Batch05.lean source_SHA256=243a893f3b91959f68d70532b0e2cef8f773ed3ea204f7b0d6981f21e3aa6109
+2026-12-25T20:12:51Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch05.olean Panel26/Hull/Batch05.lean
+2026-12-25T20:13:11Z exit=0 elapsed=20.189s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:13:11Z Panel26/Hull/Batch06.lean source_SHA256=35e7157c873a87870b70f98f21202562a2451affe3d338e03b48bf1bc4366a13
+2026-12-25T20:13:11Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch06.olean Panel26/Hull/Batch06.lean
+2026-12-25T20:13:29Z exit=0 elapsed=17.188s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:13:29Z Panel26/Hull/Batch07.lean source_SHA256=2e9615942c7afee11a08130fa656366321be4abffd156831776191e7091f3af6
+2026-12-25T20:13:29Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch07.olean Panel26/Hull/Batch07.lean
+2026-12-25T20:13:53Z exit=0 elapsed=24.599s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:13:53Z Panel26/Hull/Batch08.lean source_SHA256=700db161d7ae423ba3b925cc4e6b2ea19e6a6db7b39f92c4d52f38e90bf42093
+2026-12-25T20:13:53Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch08.olean Panel26/Hull/Batch08.lean
+2026-12-25T20:14:19Z exit=0 elapsed=26.091s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:14:19Z Panel26/Hull/Batch09.lean source_SHA256=ef54d0b28aebe0db3e8329ae993267b69d62c1be0b7cd51b78573baa07cd1b71
+2026-12-25T20:14:19Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch09.olean Panel26/Hull/Batch09.lean
+2026-12-25T20:14:50Z exit=0 elapsed=31.043s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:14:50Z Panel26/Hull/Batch10.lean source_SHA256=15349f547666a6358c679d714f3c8b318a438632ec2168ab8f571b7fe126b7d4
+2026-12-25T20:14:50Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch10.olean Panel26/Hull/Batch10.lean
+2026-12-25T20:15:42Z exit=0 elapsed=51.930s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:15:42Z Panel26/Hull/Batch11.lean source_SHA256=036da3bb1b73cc841e4903581889fdaa4f957ffc671ecda0c4034fe849243376
+2026-12-25T20:15:42Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch11.olean Panel26/Hull/Batch11.lean
+2026-12-25T20:16:23Z exit=0 elapsed=40.947s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:16:23Z Panel26/Hull/Batch12.lean source_SHA256=6d178a5d8d51d86508c4b095cf0ce11ecb40ae8129e6b9a838aaf8f6df0bd335
+2026-12-25T20:16:23Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch12.olean Panel26/Hull/Batch12.lean
+2026-12-25T20:17:27Z exit=0 elapsed=64.027s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:17:27Z Panel26/Hull/Batch13.lean source_SHA256=5222cdf495af30ac0e06f0cd5ed21c5d1db9ad712456e0a266488c7583d1a1c7
+2026-12-25T20:17:27Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch13.olean Panel26/Hull/Batch13.lean
+2026-12-25T20:18:02Z exit=0 elapsed=34.647s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:18:02Z Panel26/Hull/Batch14.lean source_SHA256=259636484173b82e65c99a4d6c41bcb9eea3b45e187b2fb0ceb5bda6fe0d4e55
+2026-12-25T20:18:02Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch14.olean Panel26/Hull/Batch14.lean
+2026-12-25T20:18:17Z exit=0 elapsed=14.716s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:18:17Z Panel26/Hull/Batch15.lean source_SHA256=481b3fa00d96bd9f70dbd5cd053ba8a894bb5fb8b9760bd0c9fcea20a6d17774
+2026-12-25T20:18:17Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch15.olean Panel26/Hull/Batch15.lean
+2026-12-25T20:18:45Z exit=0 elapsed=27.911s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:18:45Z Panel26/Hull/Batch16.lean source_SHA256=9b35f5bb62d25cc46d614c829e1bbadcabf4eeee6484800e906577cebc7774f6
+2026-12-25T20:18:45Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Batch16.olean Panel26/Hull/Batch16.lean
+2026-12-25T20:18:59Z exit=0 elapsed=14.407s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:18:59Z Panel26/Hull/Bound.lean source_SHA256=ebd82147460a006ca2d1a90e3219790337411697186bf68b8350c287bf13d8c3
+2026-12-25T20:18:59Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Bound.olean Panel26/Hull/Bound.lean
+'Panel26.Hull.all_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Hull.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:19:17Z exit=0 elapsed=18.020s peak_child_RSS_so_far=2534916KiB
+2026-12-25T20:19:17Z build passed 26 modules
+2026-12-25T20:19:17Z Research directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T20:19:17Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T20:19:17Z exit=0 elapsed=0.140s peak_child_RSS_so_far=89064KiB
+2026-12-25T20:19:17Z Panel26/AnchorCounts.lean source_SHA256=8732d07b2f1189137efe00847c3fc266452d4a200f3abab769809f7f2c870def
+2026-12-25T20:19:17Z Closure/check.py replay(['Panel26.AnchorCounts'], jobs=1)
+passed Panel26.AnchorCounts
+Kernel replay passed 1
+2026-12-25T20:19:27Z replay exit=0 elapsed=10.024s peak_child_RSS_so_far=2519184KiB
+2026-12-25T20:21:02Z Panel26/Anchors.lean source_SHA256=8299f9eae47b784d3406df9f65fc43c6998aa67ca69a69c68d5ccc368b4494f6
+2026-12-25T20:21:02Z Closure/check.py replay(['Panel26.Anchors'], jobs=1)
+passed Panel26.Anchors
+Kernel replay passed 1
+2026-12-25T20:21:36Z replay exit=0 elapsed=34.321s peak_child_RSS_so_far=2679084KiB
+2026-12-25T20:21:52Z Panel26/Divide.lean source_SHA256=80b6a117a4941ff433b0067de07287e47b47f9c7b2425b5db64996843bbce6c0
+2026-12-25T20:21:52Z Closure/check.py replay(['Panel26.Divide'], jobs=1)
+passed Panel26.Divide
+Kernel replay passed 1
+2026-12-25T20:22:12Z replay exit=0 elapsed=19.576s peak_child_RSS_so_far=2679084KiB
+2026-12-25T20:22:12Z Panel26/Hull/Cells.lean source_SHA256=9da60cb50cc6564bed171240dce1e4680a4175a28f46c8fb1d054714fc9645c4
+2026-12-25T20:22:12Z Closure/check.py replay(['Panel26.Hull.Cells'], jobs=1)
+passed Panel26.Hull.Cells
+Kernel replay passed 1
+2026-12-25T20:22:17Z replay exit=0 elapsed=4.942s peak_child_RSS_so_far=2679084KiB
+2026-12-25T20:22:17Z Panel26/Hull/Core.lean source_SHA256=4aa6a08d2b5568fe7d410aac13583923d7bfeb6ddca337f8c11a69bcf8ebad71
+2026-12-25T20:22:17Z Closure/check.py replay(['Panel26.Hull.Core'], jobs=1)
+passed Panel26.Hull.Core
+Kernel replay passed 1
+2026-12-25T20:22:20Z replay exit=0 elapsed=3.083s peak_child_RSS_so_far=2679084KiB
+2026-12-25T20:22:20Z Panel26/Hull/Profiles.lean source_SHA256=51cce81ed1f2fdf6e4fa80fd13c0d53fdcf62a098046017978ca033e7f0aa75f
+2026-12-25T20:22:20Z Closure/check.py replay(['Panel26.Hull.Profiles'], jobs=1)
+passed Panel26.Hull.Profiles
+Kernel replay passed 1
+2026-12-25T20:22:22Z replay exit=0 elapsed=2.532s peak_child_RSS_so_far=2679084KiB
+2026-12-25T20:22:22Z Panel26/Hull/Family.lean source_SHA256=dd2f2e967106b2111da4a95c2bdb89bc8b2ed4cc9b5d921620235418330102ce
+2026-12-25T20:22:22Z Closure/check.py replay(['Panel26.Hull.Family'], jobs=1)
+passed Panel26.Hull.Family
+Kernel replay passed 1
+2026-12-25T20:22:43Z replay exit=0 elapsed=20.691s peak_child_RSS_so_far=2679084KiB
+2026-12-25T20:22:43Z Panel26/Hull/Sound.lean source_SHA256=d9d20c32d70df75e12695454be48c57b814087a19c60c026494bc60d3f22770f
+2026-12-25T20:22:43Z Closure/check.py replay(['Panel26.Hull.Sound'], jobs=1)
+passed Panel26.Hull.Sound
+Kernel replay passed 1
+2026-12-25T20:22:51Z replay exit=0 elapsed=8.509s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:22:51Z Panel26/Hull/Batch00.lean source_SHA256=341c0323095dcfbb3c5a3fe386ce22db340b0063ff7f4ce1f503e0ca6a5f7f42
+2026-12-25T20:22:51Z Closure/check.py replay(['Panel26.Hull.Batch00'], jobs=1)
+passed Panel26.Hull.Batch00
+Kernel replay passed 1
+2026-12-25T20:23:16Z replay exit=0 elapsed=24.438s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:23:16Z Panel26/Hull/Batch01.lean source_SHA256=3a037e4d8d9d33b63c92ad38dbb64459adfdea346873e294abec70c5b6c32217
+2026-12-25T20:23:16Z Closure/check.py replay(['Panel26.Hull.Batch01'], jobs=1)
+passed Panel26.Hull.Batch01
+Kernel replay passed 1
+2026-12-25T20:23:53Z replay exit=0 elapsed=37.319s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:23:53Z Panel26/Hull/Batch02.lean source_SHA256=7e3f7b8f809d6a6215cb186d85496f79336e68f210fb566026f5a7288340db77
+2026-12-25T20:23:53Z Closure/check.py replay(['Panel26.Hull.Batch02'], jobs=1)
+passed Panel26.Hull.Batch02
+Kernel replay passed 1
+2026-12-25T20:24:23Z replay exit=0 elapsed=29.973s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:24:41Z Panel26/Hull/Batch03.lean source_SHA256=e142ad8f399f0d735a6e891a7e7566e45f5a766571ad05f0fe9281fc6b471674
+2026-12-25T20:24:41Z Closure/check.py replay(['Panel26.Hull.Batch03'], jobs=1)
+passed Panel26.Hull.Batch03
+Kernel replay passed 1
+2026-12-25T20:25:05Z replay exit=0 elapsed=23.953s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:25:25Z Panel26/Hull/Batch04.lean source_SHA256=1c48399b39cad65b87930a432292e66b5fa3a23c128567be3d9ed5385c039363
+2026-12-25T20:25:25Z Closure/check.py replay(['Panel26.Hull.Batch04'], jobs=1)
+passed Panel26.Hull.Batch04
+Kernel replay passed 1
+2026-12-25T20:25:42Z replay exit=0 elapsed=16.385s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:25:42Z Panel26/Hull/Batch05.lean source_SHA256=243a893f3b91959f68d70532b0e2cef8f773ed3ea204f7b0d6981f21e3aa6109
+2026-12-25T20:25:42Z Closure/check.py replay(['Panel26.Hull.Batch05'], jobs=1)
+passed Panel26.Hull.Batch05
+Kernel replay passed 1
+2026-12-25T20:25:59Z replay exit=0 elapsed=16.961s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:26:09Z Panel26/Hull/Batch06.lean source_SHA256=35e7157c873a87870b70f98f21202562a2451affe3d338e03b48bf1bc4366a13
+2026-12-25T20:26:09Z Closure/check.py replay(['Panel26.Hull.Batch06'], jobs=1)
+passed Panel26.Hull.Batch06
+Kernel replay passed 1
+2026-12-25T20:26:21Z replay exit=0 elapsed=12.352s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:26:21Z Panel26/Hull/Batch07.lean source_SHA256=2e9615942c7afee11a08130fa656366321be4abffd156831776191e7091f3af6
+2026-12-25T20:26:21Z Closure/check.py replay(['Panel26.Hull.Batch07'], jobs=1)
+passed Panel26.Hull.Batch07
+Kernel replay passed 1
+2026-12-25T20:26:33Z replay exit=0 elapsed=12.201s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:26:33Z Panel26/Hull/Batch08.lean source_SHA256=700db161d7ae423ba3b925cc4e6b2ea19e6a6db7b39f92c4d52f38e90bf42093
+2026-12-25T20:26:33Z Closure/check.py replay(['Panel26.Hull.Batch08'], jobs=1)
+passed Panel26.Hull.Batch08
+Kernel replay passed 1
+2026-12-25T20:26:45Z replay exit=0 elapsed=11.466s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:26:45Z Panel26/Hull/Batch09.lean source_SHA256=ef54d0b28aebe0db3e8329ae993267b69d62c1be0b7cd51b78573baa07cd1b71
+2026-12-25T20:26:45Z Closure/check.py replay(['Panel26.Hull.Batch09'], jobs=1)
+passed Panel26.Hull.Batch09
+Kernel replay passed 1
+2026-12-25T20:26:57Z replay exit=0 elapsed=12.375s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:26:57Z Panel26/Hull/Batch10.lean source_SHA256=15349f547666a6358c679d714f3c8b318a438632ec2168ab8f571b7fe126b7d4
+2026-12-25T20:26:57Z Closure/check.py replay(['Panel26.Hull.Batch10'], jobs=1)
+passed Panel26.Hull.Batch10
+Kernel replay passed 1
+2026-12-25T20:27:22Z replay exit=0 elapsed=24.555s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:27:22Z Panel26/Hull/Batch11.lean source_SHA256=036da3bb1b73cc841e4903581889fdaa4f957ffc671ecda0c4034fe849243376
+2026-12-25T20:27:22Z Closure/check.py replay(['Panel26.Hull.Batch11'], jobs=1)
+passed Panel26.Hull.Batch11
+Kernel replay passed 1
+2026-12-25T20:27:46Z replay exit=0 elapsed=23.731s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:27:46Z Panel26/Hull/Batch12.lean source_SHA256=6d178a5d8d51d86508c4b095cf0ce11ecb40ae8129e6b9a838aaf8f6df0bd335
+2026-12-25T20:27:46Z Closure/check.py replay(['Panel26.Hull.Batch12'], jobs=1)
+passed Panel26.Hull.Batch12
+Kernel replay passed 1
+2026-12-25T20:28:24Z replay exit=0 elapsed=38.134s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:28:36Z Panel26/Hull/Batch13.lean source_SHA256=5222cdf495af30ac0e06f0cd5ed21c5d1db9ad712456e0a266488c7583d1a1c7
+2026-12-25T20:28:36Z Closure/check.py replay(['Panel26.Hull.Batch13'], jobs=1)
+passed Panel26.Hull.Batch13
+Kernel replay passed 1
+2026-12-25T20:29:05Z replay exit=0 elapsed=29.270s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:29:13Z Panel26/Hull/Batch14.lean source_SHA256=259636484173b82e65c99a4d6c41bcb9eea3b45e187b2fb0ceb5bda6fe0d4e55
+2026-12-25T20:29:13Z Closure/check.py replay(['Panel26.Hull.Batch14'], jobs=1)
+passed Panel26.Hull.Batch14
+Kernel replay passed 1
+2026-12-25T20:29:30Z replay exit=0 elapsed=17.320s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:29:30Z Panel26/Hull/Batch15.lean source_SHA256=481b3fa00d96bd9f70dbd5cd053ba8a894bb5fb8b9760bd0c9fcea20a6d17774
+2026-12-25T20:29:30Z Closure/check.py replay(['Panel26.Hull.Batch15'], jobs=1)
+passed Panel26.Hull.Batch15
+Kernel replay passed 1
+2026-12-25T20:29:51Z replay exit=0 elapsed=20.984s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:29:51Z Panel26/Hull/Batch16.lean source_SHA256=9b35f5bb62d25cc46d614c829e1bbadcabf4eeee6484800e906577cebc7774f6
+2026-12-25T20:29:51Z Closure/check.py replay(['Panel26.Hull.Batch16'], jobs=1)
+passed Panel26.Hull.Batch16
+Kernel replay passed 1
+2026-12-25T20:30:10Z replay exit=0 elapsed=18.987s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:30:10Z Panel26/Hull/Bound.lean source_SHA256=ebd82147460a006ca2d1a90e3219790337411697186bf68b8350c287bf13d8c3
+2026-12-25T20:30:10Z Closure/check.py replay(['Panel26.Hull.Bound'], jobs=1)
+passed Panel26.Hull.Bound
+Kernel replay passed 1
+2026-12-25T20:30:20Z replay exit=0 elapsed=9.555s peak_child_RSS_so_far=2875116KiB
+2026-12-25T20:30:20Z replay passed 26 modules

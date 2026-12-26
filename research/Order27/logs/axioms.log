@@ -1,0 +1,364 @@
+2026-12-25T23:17:44Z
+Order27.block_extremum {h j : ℕ} (hh : 0 < h) (small : j ≤ 4 * h + 3) (u : ℚ) :
+  (∀ (A : Order27.Mat (Fin j)), Order27.Relax (4 * h + 3) A → 4 * Matrix.det A ≤ 4 ^ j * u) ↔
+    ∀ (L : List ℕ), Exact.Blocks.fits j L = true → L.sum = j → Order27.blockExpr h L ≤ u
+'Order27.block_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.extremum25 :
+  (∀ (A : Order27.Mat (Fin 25)), Order27.Relax 27 A → Matrix.det A ≤ 4 ^ 24 * Order27.V) ∧
+    ∃ A, Order27.Relax 27 A ∧ Matrix.det A = 4 ^ 24 * Order27.V
+'Order27.extremum25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.extremum27 :
+  (∀ (A : Order27.Mat (Fin 27)), Order27.Relax 27 A → Matrix.det A ≤ 4 ^ 26 * Order27.U) ∧
+    ∃ A, Order27.Relax 27 A ∧ Matrix.det A = 4 ^ 26 * Order27.U
+'Order27.extremum27' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.integer_bound {ι : Type} {A : Matrix ι ι ℤ} [Fintype ι] [DecidableEq ι] (size : Fintype.card ι = 27)
+  (p : A.PosDef) (diag : ∀ (i : ι), A i i = 27) (off : ∀ (i j : ι), i ≠ j → 4 ∣ A i j + 1) :
+  A.det ≤ 4 ^ 26 * 41939062234274385100800
+'Order27.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.upper_ehlich : Exact.Upper 27 (2 ^ 26 * 204790288427)
+'Order27.upper_ehlich' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.exceptional_pairs {ι : Type} [Fintype ι] [LinearOrder ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) (large : 4 ^ 26 * Order27.R ^ 2 ≤ Matrix.det G) :
+  (∀ (i j : ι), i ≠ j → G i j = -5 ∨ G i j = -1 ∨ G i j = 3 ∨ G i j = 7) ∧
+    (Order27.exceptional G).card ≤ 2 ∧ ∀ (i j : ι), i < j → G i j = 7 → Order27.exceptional G = {(i, j)}
+'Order27.exceptional_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.candidate_exceptions {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k)) (hk : 198087192576 ≤ k) :
+  (∀ (i j : Fin 27), i ≠ j → A i j = -5 ∨ A i j = -1 ∨ A i j = 3 ∨ A i j = 7) ∧
+    (Order27.exceptional (Order27.liftQ A)).card ≤ 2 ∧
+      ∀ (i j : Fin 27), i < j → A i j = 7 → Order27.exceptional (Order27.liftQ A) = {(i, j)}
+'Order27.candidate_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.candidate_tiers {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k)) (hk : 198087192576 ≤ k) :
+  (1 ≤ (Order27.exceptional (Order27.liftQ A)).card → k ≤ 202149174131) ∧
+    (2 ≤ (Order27.exceptional (Order27.liftQ A)).card → k ≤ 199897400695) ∧
+      ∀ (i j : Fin 27), i ≠ j → A i j = 7 → k ≤ 200329286719
+'Order27.candidate_tiers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Three.invariant {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] {d : ι → ℚ} {w : κ → ℚ}
+  {X : ι → κ → ℚ} (r : Order27.Three.Rows d w X) (pd : ∀ (j : ι), 0 < d j) (pw : ∀ (k : κ), 0 < w k)
+  (size : Fintype.card ι = Fintype.card κ) : ∑ j, Order27.Three.mark (d j) = ∑ k, Order27.Three.mark (w k)
+'Order27.Three.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Three.block_obstruction {h cap : ℕ} {L : List ℕ} (hh : 0 < h) (valid : Exact.Blocks.fits cap L = true)
+  (small : L.sum ≤ 4 * h + 3) (p : Order27.RationalGram (Order27.model h L)) : Order27.Three.blockMark h L = 0
+'Order27.Three.block_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.summit_classification {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) (big : Order27.barrier ≤ Matrix.det G) :
+  (∃ e, Matrix.submatrix G ⇑e ⇑e = Order27.model 6 Order27.summit) ∧ Matrix.det G = 4 ^ 26 * Order27.U
+'Order27.summit_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.upper_stability : Exact.Upper 27 (2 ^ 26 * 204699999999)
+'Order27.upper_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.clustered_rigidity {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k)) (hk : 198087192576 ≤ k)
+  (cl : Order27.Clustered (Order27.liftQ A)) : k = 198087192576 ∧ ∃ e, Matrix.submatrix A ⇑e ⇑e = Order27.target
+'Order27.clustered_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.clustered_sides {k : ℕ} {X : Exact.Sq 27} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (hk : 198087192576 ≤ k)
+  (left : Order27.Clustered (Order27.liftQ (Exact.gram X)))
+  (right : Order27.Clustered (Order27.liftQ (Exact.gram (Matrix.transpose X)))) :
+  k = 198087192576 ∧
+    (∃ e, (Exact.gram X).submatrix ⇑e ⇑e = Order27.target) ∧
+      ∃ f, (Exact.gram (Matrix.transpose X)).submatrix ⇑f ⇑f = Order27.target
+'Order27.clustered_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.better_clone {ι : Type} [DecidableEq ι] {G : Order27.Mat ι} {i j : ι} [Fintype ι]
+  (p : Order27.High G) (ij : i ≠ j) (e : G i j = 3) (ne : Order27.profile G i j i ≠ Order27.profile G i j j) :
+  ∃ a b,
+    (a = i ∧ b = j ∨ a = j ∧ b = i) ∧
+      Order27.Relax 27 (Order27.Extensions.clone G a b) ∧
+        Order27.Extensions.jump (Order27.level G) ≤ Order27.level (Order27.Extensions.clone G a b)
+'Order27.Extensions.better_clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.jump_improves {h : ℚ} (large : Order27.low ≤ h) : h < Order27.Extensions.jump h
+'Order27.Extensions.jump_improves' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.one_step {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (p : Order27.High G)
+  (nc : ¬Order27.Clustered G) :
+  ∃ H,
+    Order27.High H ∧
+      Order27.Extensions.jump (Order27.level G) ≤ Order27.level H ∧ ∃ i, Order27.front G i = Order27.front H i
+'Order27.Extensions.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.defect_det : Matrix.det Order27.Extensions.defect = Order27.Extensions.cutoff
+'Order27.Extensions.defect_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.defect_relax : Order27.Relax 27 Order27.Extensions.defect
+'Order27.Extensions.defect_relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.nonclustered_extremum {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι}
+  (r : Order27.Relax 27 G) (size : Fintype.card ι = 27) :
+  ¬Order27.Clustered G ∧ Order27.Extensions.cutoff ≤ Matrix.det G ↔ Order27.Extensions.Orbit G Order27.Extensions.defect
+'Order27.Extensions.nonclustered_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Extensions.upper_gap : Exact.Upper 27 (2 ^ 26 * 204263954849)
+'Order27.Extensions.upper_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Three.deletion_obstruction {h cap : ℕ} {L : List ℕ} (hh : 0 < h) (valid : Exact.Blocks.fits cap L = true)
+  (small : L.sum ≤ 4 * h + 3) (x : Fin L.sum → ℚ) {n : ℚ} (pd : Matrix.PosDef (Order27.face (Order27.model h L) x n))
+  (g : Order27.RationalGram (Order27.face (Order27.model h L) x n)) : Order27.Three.deletionMark h L = 0
+'Order27.Three.deletion_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.checked_walk : Order27.Four.walk 53 26 26 [] = true
+'Order27.Four.checked_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.deletion_transfer {X : Exact.Sq 27} {k : ℕ} (all : Order27.Four.walk 53 26 26 [] = true)
+  (cert : ∀ z ∈ Order27.Four.catalogue, Order27.Four.Certified z) (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (big : 198087192576 ≤ k)
+  (one :
+    Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X)) ∨
+      Order27.Four.OneDeletion (Order27.liftQ (Exact.gram (Matrix.transpose X)))) :
+  k = 198087192576 ∧
+    (∃ e, (Exact.gram X).submatrix ⇑e ⇑e = Order27.target) ∧
+      ∃ f, (Exact.gram (Matrix.transpose X)).submatrix ⇑f ⇑f = Order27.target
+'Order27.Four.deletion_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Forced.canonical_corner {ι κ : Type} {e : κ ↪ ι} {G : Order27.Mat ι} [DecidableEq ι] [Fintype ι] [Fintype κ]
+  [DecidableEq κ] (p : Order27.High G) (clean : Order27.Forced.Clean e G) :
+  ∃ L X,
+    Order27.Forced.Core L ∧
+      L.sum + Fintype.card κ = 27 ∧
+        (∀ (k : κ), Order27.Extensions.Ordinary (X.col k)) ∧
+          Order27.High (Matrix.fromBlocks (Order27.model 6 L) X X.transpose (Matrix.submatrix G ⇑e ⇑e)) ∧
+            Matrix.det G ≤ (Matrix.fromBlocks (Order27.model 6 L) X X.transpose (Matrix.submatrix G ⇑e ⇑e)).det
+'Order27.Forced.canonical_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Forced.fischer_loss {A C E : Order27.Mat (Fin 2)} (a : Matrix.PosDef A) (c : Matrix.PosDef C)
+  (p : (Matrix.fromBlocks A E (Matrix.transpose E) C).PosDef) (u : A 0 0 ≤ 129 / 5) (v : C 0 0 ≤ 129 / 5)
+  (gap : 39 / 50 ≤ |E 0 0|) :
+  184900 * (Matrix.fromBlocks A E (Matrix.transpose E) C).det ≤ (184900 - 169) * Matrix.det A * Matrix.det C
+'Order27.Forced.fischer_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Forced.two_disjoint {L : List ℕ} (c : Order27.Forced.Core L) (size : L.sum = 23)
+  {X : Matrix (Fin L.sum) Order27.Forced.FourPts ℚ} {F : Order27.Mat Order27.Forced.FourPts}
+  (ordinary : ∀ (k : Order27.Forced.FourPts), Order27.Extensions.Ordinary (X.col k))
+  (p : Order27.High (Matrix.fromBlocks (Order27.model 6 L) X X.transpose F)) (left : F (Sum.inl 0) (Sum.inl 1) = -5)
+  (right : F (Sum.inr 0) (Sum.inr 1) = -5) (cross : F (Sum.inl 0) (Sum.inr 0) = -1 ∨ F (Sum.inl 0) (Sum.inr 0) = 3) :
+  False
+'Order27.Forced.two_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Forced.two_shared {L : List ℕ} (c : Order27.Forced.Core L) (size : L.sum = 24)
+  {X : Matrix (Fin L.sum) Order27.Forced.ThreePts ℚ} {F : Order27.Mat Order27.Forced.ThreePts}
+  (ordinary : ∀ (k : Order27.Forced.ThreePts), Order27.Extensions.Ordinary (X.col k))
+  (p : Order27.High (Matrix.fromBlocks (Order27.model 6 L) X X.transpose F)) (left : F (Sum.inl ()) (Sum.inr 0) = -5)
+  (right : F (Sum.inl ()) (Sum.inr 1) = -5) (cross : F (Sum.inr 0) (Sum.inr 1) = -1 ∨ F (Sum.inr 0) (Sum.inr 1) = 3) :
+  False
+'Order27.Forced.two_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.High.at_most_one {ι : Type} [Fintype ι] [LinearOrder ι] {G : Order27.Mat ι} (p : Order27.High G) :
+  (Order27.exceptional G).card ≤ 1
+'Order27.High.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.candidate_exception_bounds {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k)) :
+  (198087192576 ≤ k → (Order27.exceptional (Order27.liftQ A)).card ≤ 1) ∧
+    (∀ (i j : Fin 27), i ≠ j → A i j = -5 → k ≤ 201048595523) ∧ ∀ (i j : Fin 27), i ≠ j → A i j = 7 → k ≤ 200292781905
+'Order27.candidate_exception_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.exceptional_extremum {t : ℚ} (e : t = -5 ∨ t = 7) :
+  (∀ (G : Order27.Mat (Fin 27)),
+      Order27.Relax 27 G → (∃ i j, i ≠ j ∧ G i j = t) → Matrix.det G ≤ 4 ^ 26 * ↑(Order27.Forced.maximumFor t)) ∧
+    Order27.Forced.Attained t (Order27.Forced.maximumFor t)
+'Order27.exceptional_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.all_certified (k : Order27.Four.Record) : k ∈ Order27.Four.catalogue → Order27.Four.Certified k
+'Order27.Four.all_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.deletion_rigidity {X : Exact.Sq 27} {k : ℕ} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (big : 198087192576 ≤ k)
+  (one :
+    Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X)) ∨
+      Order27.Four.OneDeletion (Order27.liftQ (Exact.gram (Matrix.transpose X)))) :
+  k = 198087192576 ∧
+    (∃ e, (Exact.gram X).submatrix ⇑e ⇑e = Order27.target) ∧
+      ∃ f, (Exact.gram (Matrix.transpose X)).submatrix ⇑f ⇑f = Order27.target
+'Order27.Four.deletion_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.deletion_iff {X : Exact.Sq 27} {k : ℕ} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (big : 198087192576 ≤ k) :
+  Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X)) ∨
+      Order27.Four.OneDeletion (Order27.liftQ (Exact.gram (Matrix.transpose X))) ↔
+    k = 198087192576 ∧
+      (∃ e, (Exact.gram X).submatrix ⇑e ⇑e = Order27.target) ∧
+        ∃ f, (Exact.gram (Matrix.transpose X)).submatrix ⇑f ⇑f = Order27.target
+'Order27.Four.deletion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Four.one_candidate {A : Exact.Sq 27} {k : ℕ} (c : Exact.Candidate A (2 ^ 26 * k))
+  (one : Order27.Four.OneDeletion (Order27.liftQ A)) : k ≤ 203166351360
+'Order27.Four.one_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.survey25 : Order27.Duo.survey Order27.Duo.table 51 25 25 [] = true
+'Order27.Duo.survey25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.all_good (k : Order27.Duo.Key) : k ∈ Order27.Duo.table → Order27.Duo.Good k
+'Order27.Duo.all_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.defect2_det : Matrix.det Order27.Duo.defect2 = Order27.Duo.cutoff
+'Order27.Duo.defect2_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.defect2_relax : Order27.Relax 27 Order27.Duo.defect2
+'Order27.Duo.defect2_relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.defect2_deep : ¬Order27.Four.OneDeletion Order27.Duo.defect2
+'Order27.Duo.defect2_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.deep_bound {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) (n : ¬Order27.Four.OneDeletion G) : Matrix.det G ≤ Order27.Duo.cutoff
+'Order27.Duo.deep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.deep_extremum {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) :
+  ¬Order27.Four.OneDeletion G ∧ Order27.Duo.cutoff ≤ Matrix.det G ↔ Order27.Extensions.Orbit G Order27.Duo.defect2
+'Order27.Duo.deep_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Duo.upper : Exact.Upper 27 (2 ^ 26 * 203711811596)
+'Order27.Duo.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.survey24 : Order27.Tri.survey Order27.Tri.table 49 24 24 [] = true
+'Order27.Tri.survey24' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.all_good (k : Order27.Tri.Label) : k ∈ Order27.Tri.table → Order27.Duo.Good k
+'Order27.Tri.all_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.defect3_det : Order27.Tri.defect3.det = Order27.Tri.cutoff
+'Order27.Tri.defect3_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.defect3_relax : Order27.Relax 27 Order27.Tri.defect3
+'Order27.Tri.defect3_relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.defect3_deep : ¬Order27.Duo.TwoDeletion Order27.Tri.defect3
+'Order27.Tri.defect3_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.deep_bound {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) (n : ¬Order27.Duo.TwoDeletion G) : Matrix.det G ≤ Order27.Tri.cutoff
+'Order27.Tri.deep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Tri.deep_extremum {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (r : Order27.Relax 27 G)
+  (size : Fintype.card ι = 27) :
+  ¬Order27.Duo.TwoDeletion G ∧ Order27.Tri.cutoff ≤ Matrix.det G ↔ Order27.Extensions.Orbit G Order27.Tri.defect3
+'Order27.Tri.deep_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.PairBound.survey25 : Order27.PairBound.survey Order27.PairBound.table 51 25 25 [] = true
+'Order27.PairBound.survey25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.PairBound.all_excluded (k : Order27.Tri.Label) : k ∈ Order27.PairBound.table → Order27.PairBound.Excluded k
+'Order27.PairBound.all_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.PairBound.below {X : Exact.Sq 27} {k : ℕ} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) : k ^ 2 < Order27.Tri.third
+'Order27.PairBound.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.PairBound.upper : Exact.Upper 27 (2 ^ 26 * 203133168717)
+'Order27.PairBound.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.Top.balanced {h : ℕ} {L : List ℕ} (p : Order27.Balance.Top h L) (hh : 0 < h)
+  (pos : Order27.Balance.Positive L) (size : L.sum = 4 * h + 3) : Order27.Balance.Balanced L
+'Order27.Balance.Top.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.Top.seven {h : ℕ} {L : List ℕ} (p : Order27.Balance.Top h L) (hh : 0 < h)
+  (pos : Order27.Balance.Positive L) (size : L.sum = 4 * h + 3) : L.length ≤ 7
+'Order27.Balance.Top.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.maximum_iff {h : ℕ} {L : List ℕ} (hh : 0 < h) (v : Exact.Blocks.fits (4 * h + 3) L = true)
+  (s : L.sum = 4 * h + 3) :
+  Order27.Balance.Top h L ↔ Order27.Balance.Wins h L.length ∧ L = Order27.Balance.shape (4 * h + 3) L.length
+'Order27.Balance.maximum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.relaxed_bound {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) : Matrix.det G ≤ Order27.Balance.bound h
+'Order27.Balance.relaxed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.equality_iff {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) :
+  Matrix.det G = Order27.Balance.bound h ↔
+    ∃ k, Order27.Balance.Wins h k ∧ Order27.Extensions.Orbit G (Order27.model h (Order27.Balance.shape (4 * h + 3) k))
+'Order27.Balance.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.sharp {h : ℕ} (hh : 0 < h) :
+  (∀ (G : Order27.Mat (Fin (4 * h + 3))), Order27.Relax (4 * h + 3) G → Matrix.det G ≤ Order27.Balance.bound h) ∧
+    ∃ G, Order27.Relax (4 * h + 3) G ∧ Matrix.det G = Order27.Balance.bound h
+'Order27.Balance.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.integral_bound {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {A : Matrix ι ι ℤ} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (p : A.PosDef) (diag : ∀ (i : ι), A i i = ↑(4 * h + 3))
+  (off : ∀ (i j : ι), i ≠ j → 4 ∣ A i j + 1) : A.det ≤ 4 ^ (4 * h + 2) * ↑(Order27.Balance.maximum h)
+'Order27.Balance.integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.sign_bound {h : ℕ} (hh : 0 < h) {X : Exact.Sq (4 * h + 3)} (s : Exact.Signs X) :
+  (Matrix.det X).natAbs ^ 2 ≤ 4 ^ (4 * h + 2) * Order27.Balance.maximum h
+'Order27.Balance.sign_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Local.Character.invariant (C : Order27.Local.Character) {ι κ : Type} [DecidableEq ι] [DecidableEq κ] [Fintype κ]
+  {d : ι → ℚ} {w : κ → ℚ} {X : ι → κ → ℚ} [Fintype ι] (r : Order27.Three.Rows d w X) (pd : ∀ (j : ι), 0 < d j)
+  (pw : ∀ (k : κ), 0 < w k) (size : Fintype.card ι = Fintype.card κ) : ∑ j, C.mark (d j) = ∑ k, C.mark (w k)
+'Order27.Local.Character.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Local.Character.block_obstruction (C : Order27.Local.Character) {h cap : ℕ} {L : List ℕ} (hh : 0 < h)
+  (valid : Exact.Blocks.fits cap L = true) (small : L.sum ≤ 4 * h + 3) (p : Order27.RationalGram (Order27.model h L)) :
+  C.blockMark h L = 0
+'Order27.Local.Character.block_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.square_orders {h y : ℕ} (hh : 0 < h) (small : 4 * h + 3 < 511)
+  (eq : y ^ 2 = Order27.Balance.fullMax h) : h = 22 ∨ h = 36 ∨ h = 99
+'Order27.Balance.square_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.equality_local {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) (p : Order27.RationalGram G)
+  (eq : Matrix.det G = Order27.Balance.bound h) :
+  ∃ k,
+    Order27.Balance.Wins h k ∧ ∀ (C : Order27.Local.Character), C.blockMark h (Order27.Balance.shape (4 * h + 3) k) = 0
+'Order27.Balance.equality_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.three_failures :
+  Order27.Local.eleven.blockMark 22 (Order27.Balance.shape 91 7) ≠ 0 ∧
+    Order27.Local.three.blockMark 36 (Order27.Balance.shape 147 7) ≠ 0 ∧
+      Order27.Local.eleven.blockMark 99 (Order27.Balance.shape 399 7) ≠ 0
+'Order27.Balance.three_failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.equality_lower_order {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) (p : Order27.RationalGram G)
+  (eq : Matrix.det G = Order27.Balance.bound h) : 511 ≤ 4 * h + 3
+'Order27.Balance.equality_lower_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.rational_strict {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (hh : 0 < h)
+  (small : 4 * h + 3 < 511) (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G)
+  (p : Order27.RationalGram G) : Matrix.det G < Order27.Balance.bound h
+'Order27.Balance.rational_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.sign_strict {h : ℕ} (hh : 0 < h) (small : 4 * h + 3 < 511) {X : Exact.Sq (4 * h + 3)}
+  (s : Exact.Signs X) : (Matrix.det X).natAbs ^ 2 < Order27.Balance.fullMax h
+'Order27.Balance.sign_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.smooth_comparison {h : ℕ} (large : 15 ≤ h) :
+  Order27.Balance.bound h ≤ Order27.Balance.smooth h ∧
+    (Order27.Balance.bound h = Order27.Balance.smooth h ↔ 7 ∣ 4 * h + 3)
+'Order27.Balance.smooth_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.smooth_bound {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (large : 15 ≤ h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) : Matrix.det G ≤ Order27.Balance.smooth h
+'Order27.Balance.smooth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.smooth_iff {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (large : 15 ≤ h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) :
+  Matrix.det G = Order27.Balance.smooth h ↔ Matrix.det G = Order27.Balance.bound h ∧ 7 ∣ 4 * h + 3
+'Order27.Balance.smooth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Balance.cohn_order {h : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι] {G : Order27.Mat ι} (large : 15 ≤ h)
+  (size : Fintype.card ι = 4 * h + 3) (r : Order27.Relax (4 * h + 3) G) (p : Order27.RationalGram G)
+  (eq : Matrix.det G = Order27.Balance.smooth h) :
+  ∃ t, 4 * h + 3 = 112 * t ^ 2 + 28 * t + 7 ∨ 4 * h + 3 + 28 * t = 112 * t ^ 2 + 7
+'Order27.Balance.cohn_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.residual_side {X : Exact.Sq 27} {k : ℕ} (s : Exact.Signs X) (n : Exact.Normal X)
+  (size : (Matrix.det X).natAbs = 2 ^ 26 * k) (big : 198087192576 < k) : Order27.ResidualSide X k
+'Order27.residual_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.residual_of_improvement {X : Exact.Sq 27} (s : Exact.Signs X)
+  (big : 13293406466724593664 < (Matrix.det X).natAbs) : ∃ Y k, Order27.Residual Y k
+'Order27.residual_of_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.optimal_iff_empty : Exact.Optimal 27 13293406466724593664 ↔ ¬∃ X k, Order27.Residual X k
+'Order27.optimal_iff_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure Order27.ResidualSide (X : Exact.Sq 27) (k : ℕ) : Prop
+number of parameters: 2
+fields:
+  Order27.ResidualSide.candidate : Exact.Candidate (Exact.gram X) (2 ^ 26 * k)
+  Order27.ResidualSide.safe : Exact.Safe (Exact.gram X) (2 ^ 26 * k)
+  Order27.ResidualSide.pair : Exact.Match (Exact.gram X) (Exact.gram (Matrix.transpose X)) (2 ^ 26 * k)
+  Order27.ResidualSide.alphabet : ∀ (i j : Fin 27),
+      i ≠ j → Exact.gram X i j = -5 ∨ Exact.gram X i j = -1 ∨ Exact.gram X i j = 3 ∨ Exact.gram X i j = 7
+  Order27.ResidualSide.sparse : (Order27.exceptional (Order27.liftQ (Exact.gram X))).card ≤ 1
+  Order27.ResidualSide.negative : ∀ (i j : Fin 27), i ≠ j → Exact.gram X i j = -5 → k ≤ 201048595523
+  Order27.ResidualSide.positive : ∀ (i j : Fin 27), i ≠ j → Exact.gram X i j = 7 → k ≤ 200292781905
+  Order27.ResidualSide.deep : ¬Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X))
+  Order27.ResidualSide.outside : ¬Archive27.Listed Archive27.archive (Exact.gram X)
+constructor:
+  Order27.ResidualSide.mk {X : Exact.Sq 27} {k : ℕ} (candidate : Exact.Candidate (Exact.gram X) (2 ^ 26 * k))
+    (safe : Exact.Safe (Exact.gram X) (2 ^ 26 * k))
+    (pair : Exact.Match (Exact.gram X) (Exact.gram (Matrix.transpose X)) (2 ^ 26 * k))
+    (alphabet :
+      ∀ (i j : Fin 27),
+        i ≠ j → Exact.gram X i j = -5 ∨ Exact.gram X i j = -1 ∨ Exact.gram X i j = 3 ∨ Exact.gram X i j = 7)
+    (sparse : (Order27.exceptional (Order27.liftQ (Exact.gram X))).card ≤ 1)
+    (negative : ∀ (i j : Fin 27), i ≠ j → Exact.gram X i j = -5 → k ≤ 201048595523)
+    (positive : ∀ (i j : Fin 27), i ≠ j → Exact.gram X i j = 7 → k ≤ 200292781905)
+    (deep : ¬Order27.Four.OneDeletion (Order27.liftQ (Exact.gram X)))
+    (outside : ¬Archive27.Listed Archive27.archive (Exact.gram X)) : Order27.ResidualSide X k
+structure Order27.Residual (X : Exact.Sq 27) (k : ℕ) : Prop
+number of parameters: 2
+fields:
+  Order27.Residual.signs : Exact.Signs X
+  Order27.Residual.normal : Exact.Normal X
+  Order27.Residual.scale : (Matrix.det X).natAbs = 2 ^ 26 * k
+  Order27.Residual.improves : 198087192576 < k
+  Order27.Residual.ceiling : k ≤ 203133168717
+  Order27.Residual.row : Order27.ResidualSide X k
+  Order27.Residual.column : Order27.ResidualSide (Matrix.transpose X) k
+constructor:
+  Order27.Residual.mk {X : Exact.Sq 27} {k : ℕ} (signs : Exact.Signs X) (normal : Exact.Normal X)
+    (scale : (Matrix.det X).natAbs = 2 ^ 26 * k) (improves : 198087192576 < k) (ceiling : k ≤ 203133168717)
+    (row : Order27.ResidualSide X k) (column : Order27.ResidualSide (Matrix.transpose X) k) : Order27.Residual X k
+Order27.optimal_if_empty (empty : ¬∃ X k, Order27.Residual X k) : Exact.Optimal 27 13293406466724593664
+'Order27.optimal_if_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.optimal_if_empty target=27 optimalType=false standardAxioms=true binders=1 bodyOptimal=true
+
+real	2122s
+exit=0
+2026-12-25T23:53:06Z
+2026-12-26T00:14:31Z
+Order27.Frontier.maximize {ι : Type} {G : Order27.Mat ι} {k : ℕ} [Fintype ι] [DecidableEq ι] (h : Order27.High G)
+  (n : ¬Order27.Frontier.Within G k) :
+  ∃ H,
+    Order27.High H ∧
+      Order27.Frontier.NextLayer H k ∧
+        Matrix.det G ≤ Matrix.det H ∧
+          ∀ (B : Order27.Mat ι), Order27.Relax 27 B → Matrix.det H < Matrix.det B → Order27.Frontier.Within B k
+'Order27.Frontier.maximize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Frontier.cap_iff {ι : Type} [Fintype ι] [DecidableEq ι] (k : ℕ) (u : ℚ) :
+  (∀ (G : Order27.Mat ι), Order27.High G → ¬Order27.Frontier.Within G k → Matrix.det G ≤ u) ↔
+    ∀ (G : Order27.Mat ι), Order27.High G → Order27.Frontier.NextLayer G k → Matrix.det G ≤ u
+'Order27.Frontier.cap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Frontier.strict {ι : Type} {G : Order27.Mat ι} {k : ℕ} [Fintype ι] [DecidableEq ι] (h : Order27.High G)
+  (n : ¬Order27.Frontier.Within G (k + 1)) {u : ℚ}
+  (bound : ∀ (B : Order27.Mat ι), Order27.High B → Order27.Frontier.NextLayer B k → Matrix.det B ≤ u) : Matrix.det G < u
+'Order27.Frontier.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Order27.Frontier.all_within_iff {ι : Type} [Fintype ι] [DecidableEq ι] (k : ℕ) :
+  (∀ (G : Order27.Mat ι), Order27.High G → Order27.Frontier.Within G k) ↔
+    ¬∃ G, Order27.High G ∧ Order27.Frontier.NextLayer G k
+'Order27.Frontier.all_within_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	5m10.790s
+user	0m6.497s
+sys	1m0.059s
+2026-12-26T00:19:42Z

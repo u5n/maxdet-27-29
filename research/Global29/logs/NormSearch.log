@@ -1,0 +1,9 @@
+2026-12-26 05:42:25 UTC
+035d9ef9f8bc227584ebfb14b7a2bc5440c569357dc55714b5c626a2d9f42b70  Global29/NormSearch.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/NormSearch.olean Global29/NormSearch.lean
+
+real	0m23.345s
+user	0m5.904s
+sys	0m3.574s
+BUILD SUCCESS
+2026-12-26 05:42:48 UTC

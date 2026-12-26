@@ -1,0 +1,11 @@
+index 22566 classes 22559 maximum 3
+records 5000 {'odd': 1718, 'rank': 3236, 'mod': 42, 'old': 4} used 957 time 36.29
+records 10000 {'odd': 4109, 'rank': 5742, 'mod': 119, 'old': 30} used 2678 time 44.63
+records 15000 {'odd': 6110, 'rank': 8703, 'mod': 155, 'old': 32} used 4018 time 52.32
+records 20000 {'odd': 8090, 'rank': 11695, 'mod': 183, 'old': 32} used 5906 time 60.31
+records 25000 {'odd': 10480, 'rank': 14245, 'mod': 227, 'old': 48} used 7524 time 68.23
+records 30000 {'odd': 12789, 'rank': 16896, 'mod': 263, 'old': 52} used 9648 time 72.11
+records 35000 {'odd': 15901, 'rank': 18710, 'mod': 328, 'old': 61} used 12378 time 76.42
+records 40000 {'odd': 18959, 'rank': 20181, 'mod': 705, 'old': 141, 'ineq': 10, 'small': 4} used 15450 time 81.02
+records 45000 {'odd': 21688, 'rank': 22326, 'mod': 825, 'old': 145, 'ineq': 12, 'small': 4} used 17722 time 85.21
+total 48872 {'odd': 23176, 'rank': 24667, 'mod': 861, 'old': 152, 'ineq': 12, 'small': 4} used 19014 time 88.01

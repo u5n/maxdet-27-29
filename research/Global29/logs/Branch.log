@@ -1,0 +1,13 @@
+2026-12-26 07:25:19 UTC
+9b57c2b63f57a617dc0be9bfbdbf80212111b5360df24d7db239dac19a577f0b  Global29/Branch.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Branch.olean Global29/Branch.lean
+Global29.Branch.safe {g : Raw} {X : Sq 29} {R : FSet} {j : I} {w : Fin 27 → I} {b : Input} {a : Branch}
+  (ok : a.check g = true) (fit : Fits X) (new : j ∉ R) (place : Place (gram X) R (g.mat 27) w) (h : Page.Cap g b 27)
+  (x : Upper29.row (gram X) w j = values b 27) : a.allow (tag b 27) = true
+'Global29.Branch.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m16.346s
+user	0m3.945s
+sys	0m2.012s
+BUILD SUCCESS
+2026-12-26 07:25:35 UTC

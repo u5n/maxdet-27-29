@@ -1,0 +1,18 @@
+manifest OK 24 files
+27 visits 177845745682 pairs 596403113
+29 visits 56480224049 pairs 92702122213
+> /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -B -u /workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean/maps.py 27 /workspace/scratch/e6d7a8ce649b/maxdet-27-29/tmpm3pv_gpb/reference/order27.txt.gz /workspace/scratch/e6d7a8ce649b/maxdet-27-29/tmpm3pv_gpb/new27.bin /workspace/scratch/e6d7a8ce649b/maxdet-27-29/tmpm3pv_gpb/out27.map --rebuild
+reference 27 3868 distinct roots 1014 LF sha256 3451291736f664de9b745348b6bf17a5077a7382edc8829c8e6a7d5efd5ced37
+checked 3868 maps and 1357668 off-diagonal pairs
+checked 3887 maps and 1364337 off-diagonal pairs
+generated 3887 sha256 76476e8884b3f3996bcf827b06a6aacfdbb2a9c66ebe02cba975d888368f6740
+maps 7755 sha256 e3a5afaabea42f2a80bc9abd826a20016c8b95fe09c5cf4314480913af2da1b8
+PASS both directions
+> /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -B -u /workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean/maps.py 29 /workspace/scratch/e6d7a8ce649b/maxdet-27-29/tmpm3pv_gpb/reference/order29.txt.gz /workspace/scratch/e6d7a8ce649b/maxdet-27-29/tmpm3pv_gpb/new29.bin /workspace/scratch/e6d7a8ce649b/maxdet-27-29/tmpm3pv_gpb/out29.map --rebuild
+reference 29 1062989 distinct roots 26281 LF sha256 40a1122c8d5438117d6a44385dc0fe77f2d0437a87f75a383b30e1679e1d389e
+checked 1062989 maps and 431573534 off-diagonal pairs
+checked 1095969 maps and 444963414 off-diagonal pairs
+generated 1095969 sha256 5cf089af64fb977863f315a34cf36ec1eb31fc975fa4949bbf41ec9f3af1b484
+maps 2158958 sha256 9c104b3143f60d416bf8d18fc1f612beaf6807024aaf9c37e61b4529a99e04bb
+PASS both directions
+PASS Namespace(reference=None, jobs=6, replay_modules=False, maps=True, full=False, terminal=False, lifts=False, controls=False, lean=False)

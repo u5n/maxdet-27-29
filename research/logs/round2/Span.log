@@ -1,0 +1,9 @@
+2026-12-26T05:59:47+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:59:47+00:00 build Cover.Span source_SHA256=9b67adbc37b7ae201fc8c54a3351ef937c7b6ba2d3e6fdaf8c24449c79261ab5
+2026-12-26T05:59:47+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Span.olean Cover/Span.lean
+2026-12-26T05:59:50+00:00 exit 0 Cover.Span wall 3.68 cpu 1.56 peak-rss-KiB 484168
+2026-12-26T05:59:50+00:00 output_SHA256=72099b899c6fbfe7d16066c8bc030d2d8aea0db73f3f6957e3408e3b036396ad Cover.Span
+2026-12-26T05:59:50+00:00 build Cover.Rates source_SHA256=c8debc7306a7e1894b5de34eeac8331bf9d9c60c7cf6e04f121380b80cc44c06
+2026-12-26T05:59:50+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Rates.olean Cover/Rates.lean
+2026-12-26T06:00:54+00:00 exit 0 Cover.Rates wall 63.29 cpu 8.16 peak-rss-KiB 2528000
+2026-12-26T06:00:54+00:00 output_SHA256=fdeb776cbbafe37b9ed644d4a219a53d284a036de53033f784d3116a48d82ad4 Cover.Rates

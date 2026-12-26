@@ -1,0 +1,102 @@
+2026-12-26T10:13:55+00:00 verified final strict-build hashes and scanned 112 modules
+2026-12-26T10:13:55+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/pages.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data 7 /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels07.lean
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels07.lean d119e024e190407062d01d0e486ecfea4705870303e61c539a488cfca473abf3 68984
+2026-12-26T10:13:57+00:00 exit 0
+2026-12-26T10:13:57+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/pages.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data 8 /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels08.lean 7
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels08.lean 562c1c92ea2d45006927d473b324c80c2b52c2ca12a3040f9b98d42e77783b79 111500
+2026-12-26T10:13:58+00:00 exit 0
+2026-12-26T10:13:58+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/pages.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data 9 /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels09.lean 8
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels09.lean 81d2745ad721bf39e7f81a33fafbe50aa9df6c3b5725163a255d05486f5ee102 327668
+2026-12-26T10:14:01+00:00 exit 0
+2026-12-26T10:14:01+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/pages.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data 10 /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels10.lean 9
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels10.lean 4be8c134d4ed8cbcac36c0b6eed9c15715213e044f4a1e02cde1e9747d46a714 815889
+2026-12-26T10:14:04+00:00 exit 0
+2026-12-26T10:14:04+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/shards.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data 11 /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw 56
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part11_000.lean 1e62b18446b56db3dd33621ecf8dc1fc3dc090b42cebf33811404113ab1e3097 416159
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part11_001.lean f498eb30764e3776e52f8beabe58f7e7f9fbf0ca7d802a857c23c3288b13d37e 280576
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part11_002.lean 8c6f68a449eb331ab62dd2d60fd33a75bda50bb9108a099b485b5aa41f6ae65c 319985
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part11_003.lean f7cab89a2fbb83ffab75512f8d045263e98d5b7ad1b7bec8d7a0a19be2ab9fb3 254425
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part11_004.lean 1e87d909167f514c94c9f92cbf4263c7c49894b77e3fc81477808620adb6840d 236598
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part11_005.lean 55d28c3342461e1e7aad8ab0307596b982c12329b48296f5b5c94eb151239646 240760
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part11_006.lean 77e17a531ba8d550c3dbabd754271c2f13ea6ae1cbf27006a010bc3000fa9755 216669
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part11_007.lean 9dd3ef5554306c739fe4d22baf3f89505491a560efb2030b30b2af72735fd04a 154785
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels11.lean 0eaddc8e1859b9434c97bca4f8c4995dc7211ed83899ffe60d87030b0d96233e 167171
+2026-12-26T10:14:16+00:00 exit 0
+2026-12-26T10:14:16+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/shards.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data 12 /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw 48
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_000.lean bafacdb655156067e48689d7d6b6e5fd785605382de9e49c9ba904846f88c249 494521
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_001.lean ac7ad07dd99eb16937d8a2ce4ad61d68bbf29b595941d13a1620e4fc78678c70 372529
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_002.lean 239aeabfdc4cc8549562db8598d54d0f999a7394446ed2d1ee037a7e9a1d6756 344713
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_003.lean 447d61395e7fa13ce6a2258797f7b7b1233adf16edf2c5eee075d2d256144cbb 294449
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_004.lean 1de7be3bed7ea87faada284bb353b5f664883b999a551a1d030a04e8b7a81ad3 298829
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_005.lean 5b3055a885b13f3d3e1d9b3eab691842ea14d293238beff957dc30731b7f528a 411065
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_006.lean 56055b581fba5910ba614ddb265323aa5f9994b75a45396b4d289ed151dbafd4 333969
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_007.lean ba2354fff7c5fe701ca057aeb0f5c18e0b747d1fc50c47fac1edb5946e0ecb05 271025
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_008.lean bcb19f2e891edfdc126360a7e82de8133f176b8ff74756e2123b739d188e8cfa 288117
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_009.lean 57878ff3bb1ddb7e2262d67665aa1c01b1b2a0c212919ecd864867236c42996d 279311
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_010.lean d398721cbdbfd21fefa66c3f0ab1ad42bd83a412391dd2825bb621a54158fdc1 287133
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_011.lean e71f4dbda60722033fb306058906e528c96deee7614fd3434e2e7acf549165d4 249561
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_012.lean 5aa6f788911e2e0fe6d5aeb4563303d529a4429b641942c9a2e48137414754a9 275909
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_013.lean ad09d77b2b4cf027926141310b511100e6f4261d66242eae3010e793a54ef8d1 249089
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_014.lean 5359058f6414bd0d0f48ac2b05492e808e87fe3313e92cf81c1b0acae6ee7c19 273467
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_015.lean a3065ec788e4226aa03cd0c38f46673b5098927bbcb072c96ab8150c71aaf724 241257
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_016.lean f15ad43a7047986ae203fe2d55baadd2540e714ce4d681a04e71c67e7c54c0f4 235385
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_017.lean 10ff3c1d39d0ff3f76629dd4f9c2408af6d1930ebef017b42d9c965156f79fea 257319
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Part12_018.lean 68946d28260541a9a3706e70c3b8f38fed376565bf62bf22fb8124a4aaf239c8 125981
+/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Levels12.lean 8d7f058abade0730a4da6197a9a002934c433441af804352b2c96f575729d24f 442769
+2026-12-26T10:14:39+00:00 exit 0
+2026-12-26T10:14:39+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/caps.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw 07 08
+order 7 total 50 kept 4 groups 2 {'diagonal': 44, 'scan': 2} hints 46
+Panel07.lean 990e6a1ce6440ba993dd2e925d4ca8624306dd88a8f4433c4e6e3bf6985a12f8 57807
+order 8 total 109 kept 8 groups 1 {'diagonal': 95, 'scan': 6} hints 101
+Panel08.lean b9cf6e17d3f38ee72773da22f703d3d255eda9f266dc35f4e09e41a8025eb730 176536
+2026-12-26T10:14:45+00:00 exit 0
+2026-12-26T10:14:45+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/duo.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw 08
+order 8 total 109 kept 8 groups 1 {'diagonal': 95, 'scan': 6} hints 101
+row 8 0 2 5
+row 8 1 2 6
+row 8 2 3 10
+row 8 3 1 2
+row 8 4 4 17
+row 8 5 2 4
+row 8 6 4 16
+row 8 7 1 1
+total 8 19 61
+Duo08.lean 0a4a2114a2a05111136453fae389c896494899ca1514e305aa3297fe18dc31d4 16682
+2026-12-26T10:14:49+00:00 exit 0
+2026-12-26T10:14:49+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/ladder.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Ladder.lean
+row 5 14137088 ⟨1713/500,2239103/2000000,9/20,1/40⟩ 373586687
+row 6 378628096 ⟨667/200,2792099/2500000,19/40,1/40⟩ 9971170908
+row 6 375115776 ⟨419/125,11173477/10000000,19/40,1/40⟩ 9885050929
+order 7 total 50 kept 4 groups 2 {'diagonal': 44, 'scan': 2} hints 46
+row 7 10119696384 ⟨649/200,11141379/10000000,1/2,1/40⟩ 265591431598
+row 7 10031185920 ⟨3261/1000,2786549/2500000,1/2,1/40⟩ 263428973445
+row 7 9942073344 ⟨1639/500,2787827/2500000,1/2,1/40⟩ 261257803333
+Ladder.lean 929a7316d3d8af34ad056152fbea4124a0db4c82ef58ccad039f464874ec26b8 34739
+2026-12-26T10:14:50+00:00 exit 0
+2026-12-26T10:14:50+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/caps.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/trial 7 8 9 10 11
+2026-12-26T10:15:09+00:00 exit 0
+2026-12-26T10:15:09+00:00 caps matched 10 output lines
+2026-12-26T10:15:09+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/tails.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data 7 8 9 10 11
+2026-12-26T10:16:35+00:00 exit 0
+2026-12-26T10:16:35+00:00 tails matched 98 output lines
+2026-12-26T10:16:36+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/ordered.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data 8 11
+2026-12-26T10:18:33+00:00 exit 0
+2026-12-26T10:18:33+00:00 ordered matched 52 output lines
+2026-12-26T10:18:33+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/duo.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/trial 8
+2026-12-26T10:18:34+00:00 exit 0
+2026-12-26T10:18:34+00:00 duo matched 11 output lines
+2026-12-26T10:18:34+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/chain.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data
+2026-12-26T10:19:04+00:00 exit 0
+2026-12-26T10:19:04+00:00 chain matched 10 output lines
+2026-12-26T10:19:04+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/arrange.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/edges.data
+2026-12-26T10:19:09+00:00 exit 0
+2026-12-26T10:19:09+00:00 arrange matched 10 output lines
+2026-12-26T10:19:09+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/deep.py 1507 25 24 9000 /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/Deep.lean
+order 24 visits 5235 terminal jobs 2 single profiles 2 bytes 124262
+2026-12-26T10:19:18+00:00 exit 0
+2026-12-26T10:19:18+00:00 cwd=/workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Global27/repro/preflight.py /workspace/scratch/e6d7a8ce649b/work/round2_27/Global27-wwra9wsw/PreflightExamples.lean 1507,0,0 1507,0,3
+job 1507 0 0 excluded by 11
+job 1507 0 3 excluded by 2
+2026-12-26T10:19:19+00:00 exit 0
+2026-12-26T10:19:19+00:00 regenerated and compared 21 Lean files
+2026-12-26T10:19:19+00:00 checks completed

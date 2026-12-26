@@ -1,0 +1,32 @@
+2026-12-25T20:31:07+00:00 Python 3.12.16
+2026-12-25T20:31:07+00:00 checking profiles.py
+Profiles by parameter tuple Counter({(2, 1, 2, 4): 39, (2, 3, 2, 5): 34, (0, 3, 3, 3): 29})
+Profiles.lean checked 102
+2026-12-25T20:31:07+00:00 checking generate.py
+Batch00.lean 30985
+Batch01.lean 51252
+Batch02.lean 37077
+Batch03.lean 22914
+Batch04.lean 21918
+Batch05.lean 18583
+Batch06.lean 12685
+Batch07.lean 15728
+Batch08.lean 11950
+Batch09.lean 16223
+Batch10.lean 30268
+Batch11.lean 34132
+Batch12.lean 57379
+Batch13.lean 37274
+Batch14.lean 19984
+Batch15.lean 29707
+Batch16.lean 14277
+profiles 102 maxima (cells, vertices, endpoints, floor(score/(224*r^3))) (10, 38, 512, 315)
+covered endpoints 18320
+checked pairs 30520
+floor(score/(224*r^3)) histogram [(270, 6), (277, 4), (279, 4), (285, 6), (286, 6), (301, 13), (315, 63)]
+2026-12-25T20:31:09+00:00 checking attain.py
+Rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+Columns [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 28]
+Absolute determinant 1170380056049630576640
+Attain.lean checked
+2026-12-25T20:31:09+00:00 all Hull sources regenerated identically

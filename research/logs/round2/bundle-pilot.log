@@ -1,0 +1,10 @@
+2026-12-26T05:47:37+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:47:37+00:00 build Cover.Odd.Bundle source_SHA256=0856cc0757e70f52514dd6448a3fcccb765da31c99281e2b4606a536b53c1ce3
+2026-12-26T05:47:37+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundle.olean Cover/Odd/Bundle.lean
+2026-12-26T05:47:37+00:00 exit 0 Cover.Odd.Bundle wall 0.36 cpu 0.21 peak-rss-KiB 481548
+2026-12-26T05:47:37+00:00 output_SHA256=e3ce67d81686505b9970573b9921701dcace4e3524d81674be90f693b643a75a Cover.Odd.Bundle
+2026-12-26T05:47:37+00:00 build Cover.Odd.Bundles.U000 source_SHA256=6302a146fb7ada0eb726bb1a2fc2ae6350228eeceb3cd78b161e84bbe2232672
+2026-12-26T05:47:37+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U000.olean Cover/Odd/Bundles/U000.lean
+2026-12-26T05:47:38+00:00 exit 0 Cover.Odd.Bundles.U000 wall 1.12 cpu 0.81 peak-rss-KiB 493360
+2026-12-26T05:47:38+00:00 output_SHA256=51c1708beffdbacf80b8b7b0cd96402caf05bd51454b64be911311bae0c05e65 Cover.Odd.Bundles.U000
+2026-12-26T05:47:38+00:00 total 2 failures []

@@ -1,0 +1,10 @@
+2026-12-26T05:36:14+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:36:14+00:00 build Cover.OddKernel source_SHA256=f4df349f81fc8a0bc6bf52a4163a8761cba17aa95bf1346f6e3381f4f254a02e
+2026-12-26T05:36:14+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/OddKernel.olean Cover/OddKernel.lean
+2026-12-26T05:36:15+00:00 exit 0 Cover.OddKernel wall 1.44 cpu 0.95 peak-rss-KiB 482332
+2026-12-26T05:36:15+00:00 output_SHA256=d536e43c0b82e41563ab466a7afc4d1639faaf1dca577c882118ff13fcbd3f0d Cover.OddKernel
+2026-12-26T05:36:15+00:00 build Cover.OddCheck source_SHA256=0f5a02718d321d342dcc8dd52add2c8e1738722352634e719097dcfcafcdf10d
+2026-12-26T05:36:15+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/OddCheck.olean Cover/OddCheck.lean
+2026-12-26T05:36:37+00:00 exit 0 Cover.OddCheck wall 22.06 cpu 5.66 peak-rss-KiB 2300512
+2026-12-26T05:36:37+00:00 output_SHA256=2c3212d8ab617fd3d3f49d6cc4229e129caf101e3af2300742f4bbc5fbb71345 Cover.OddCheck
+2026-12-26T05:36:37+00:00 total 2 failures []

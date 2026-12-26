@@ -1,0 +1,10 @@
+2026-12-26 07:22:49 UTC
+d5ebc673c6d7080e03eb12aec8d9d5e4b5571b4a72a30dadd8803071a0a866c7  Global29/BranchCount.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/BranchCount.olean Global29/BranchCount.lean
+'Global29.Fence.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.205s
+user	0m6.049s
+sys	0m2.791s
+BUILD SUCCESS
+2026-12-26 07:23:21 UTC

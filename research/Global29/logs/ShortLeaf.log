@@ -1,0 +1,9 @@
+2026-12-26 07:57:05 UTC
+16a9ea1a28786d011d871861d164407ec257871229f074171bce07e7b4b3db2e  Global29/ShortLeaf.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortLeaf.olean Global29/ShortLeaf.lean
+
+real	0m37.731s
+user	0m6.798s
+sys	0m4.837s
+BUILD SUCCESS
+2026-12-26 07:57:42 UTC

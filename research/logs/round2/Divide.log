@@ -1,0 +1,6 @@
+2026-12-26T05:55:10+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:55:10+00:00 build Cover.Divide source_SHA256=6e8b2a8c61ed45ea3679ce01776808b6785e421f99a168f1ac2ce78280f03aac
+2026-12-26T05:55:10+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Divide.olean Cover/Divide.lean
+2026-12-26T05:55:26+00:00 exit 0 Cover.Divide wall 16.07 cpu 4.9 peak-rss-KiB 2580436
+2026-12-26T05:55:26+00:00 output_SHA256=b648da6a7b4f22a9eb4e905f2632007edbd5a35b84ae0a3120bbd5d10b2140ce Cover.Divide
+2026-12-26T05:55:26+00:00 total 1 failures []

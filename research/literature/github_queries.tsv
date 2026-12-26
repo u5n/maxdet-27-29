@@ -1,0 +1,11 @@
+query	matches	repositories
+"maximal determinant" Hadamard	7	Brsanch/hadamard-maxdet yurug/hadamard mizopl/hadamard-maxdet elijahsarte/aimath wobuzhidaoqishememingzi/Hadamard-Determinant-Research ivan-fr/hadamard-maxdet-records-lean4 vibemathing/problem-wikipedia-50981f4c3e66fe45
+maxdet-27-29	1	u5n/maxdet-27-29
+maxdet language:Lean	6	kami9811/maxdet70-reproduction mizopl/hadamard-maxdet u5n/maxdet-27-29 ivan-fr/hadamard-maxdet-records-lean4 ddy314/order15-mu3-maxdet ivan-fr/hadamard-maxdet-51-lean4
+D-optimal design Gram	0	
+4429211904320	0	
+Hadamard maximal determinant pushed:>=2026-11-25	5	Brsanch/hadamard-maxdet wobuzhidaoqishememingzi/Hadamard-Determinant-Research mizopl/hadamard-maxdet elijahsarte/aimath ivan-fr/hadamard-maxdet-records-lean4
+hadamard-maxdet	6	Brsanch/hadamard-maxdet Math-AI-Caltech/hadamard-maxdet mizopl/hadamard-maxdet edda-labs/hadamard-maxdet-agent ivan-fr/hadamard-maxdet-records-lean4 ivan-fr/hadamard-maxdet-51-lean4
+user:PalomarArchive Hadamard	10	PalomarArchive/L-iet--HadamardBound--887c6734621c PalomarArchive/L-iet--HadamardTensorStability--3d17a3af6acc PalomarArchive/L-iet--HadamardPhaseGeometry--e344a5d87fc8 PalomarArchive/JD-Jones-ASES--Hadamard-formal--de9ae797e429 PalomarArchive/Arthur742Ramos--hadamard-668-lean--1a5279bbab33 PalomarArchive/yooeonwoo--butson-hadamard-lean--0d307f19bf95 PalomarArchive/Paul-Lez--hadamard-668-comparator--2b123e0fb883 PalomarArchive/zblore--butson-hadamard-lean--f2e714e23c28 PalomarArchive/JD-Jones-ASES--Hadamard-B-Formal--531cc34ea6ea PalomarArchive/0thernes--barker-hadamard-frontier--fae3a05dd51e
+user:PalomarArchive maxdet	0	
+user:PalomarArchive determinant	4	PalomarArchive/mmislan--palomar-p038-futile-cycle-child-selections--c80de064fed9 PalomarArchive/jjtripodo-lgtm--sparse-binary-determinant-bounds-lean--2e46957d0282 PalomarArchive/jasondavies--pierce-length-bound--4a53bbe4aa12 PalomarArchive/RBarish-UTokyo--FastGaussianElimination-Lean4--ed1f476985a1

@@ -1,0 +1,11 @@
+2026-12-26 06:56:49 UTC
+73d9e0e9b1f1d8276c81f4890dc98706c27db698c16e5db2ab772ae535c1abe1  Global29/SchurScalar.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurScalar.olean Global29/SchurScalar.lean
+'Global29.Schur.Data.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Schur.Data.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.947s
+user	0m5.273s
+sys	0m4.525s
+BUILD SUCCESS
+2026-12-26 06:57:26 UTC

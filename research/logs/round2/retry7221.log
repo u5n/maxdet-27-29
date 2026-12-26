@@ -1,0 +1,6 @@
+2026-12-26T10:01:08+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:01:08+00:00 build Cover.Tails.T7221 source_SHA256=92b9a265b4fdb88caee719a9e513de45499dc2760a3d57ba0242f1ae6762dd9d
+2026-12-26T10:01:08+00:00 $ lean -j1 -M2650 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T7221.olean Cover/Tails/T7221.lean
+2026-12-26T10:04:41+00:00 exit 0 Cover.Tails.T7221 wall 213.36 cpu 78.12 peak-rss-KiB 2529712
+2026-12-26T10:04:41+00:00 output_SHA256=2fb8c7e11577ac19472f61c0fefe687ba5ae9f6237ece0d1d730b9458fe6a19d Cover.Tails.T7221
+2026-12-26T10:04:41+00:00 total 1 failures []

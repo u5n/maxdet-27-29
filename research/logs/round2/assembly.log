@@ -1,0 +1,40 @@
+2026-12-26T09:38:48+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T09:38:48+00:00 command research/Cover/stream.py --mem 5700 --pause ../work/round2/pauseAxes --stop ../work/round2/stopAxes Decks/G* Segment25* Lift26 Flows/F* Axis Ascent Decks Reports/U* Reports/B* Reports Conclusion
+2026-12-26T09:38:48+00:00 build Cover.Decks.G000 source_SHA256=a233ef7501aba9f8116cc3589b50b09a1dc01fbce02cc95c85de4b680786df55
+2026-12-26T09:38:48+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G000.olean Cover/Decks/G000.lean
+2026-12-26T09:39:10+00:00 exit 0 Cover.Decks.G000 wall 22.22 cpu 5.5 peak-rss-KiB 2591384
+2026-12-26T09:39:10+00:00 output_SHA256=bc45c3e628f7b1d7a405f7119f19b21d7d1b896cffe99c833a85405201687c15 Cover.Decks.G000
+2026-12-26T09:39:10+00:00 build Cover.Decks.G001 source_SHA256=bb954f3ad2dc8fb263a95ea629b7829ce15101507263241186afa77201740ff5
+2026-12-26T09:39:10+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G001.olean Cover/Decks/G001.lean
+2026-12-26T09:39:23+00:00 exit 0 Cover.Decks.G001 wall 12.61 cpu 5.04 peak-rss-KiB 2591384
+2026-12-26T09:39:23+00:00 output_SHA256=4a7d69d12d4a1906a1c649cb56a7ba7a4d249d348ca924499f94dde1fe2e1a93 Cover.Decks.G001
+2026-12-26T09:39:23+00:00 build Cover.Decks.G002 source_SHA256=afe1993127e25a4f904c3886574591d199b454206bc08f73bc77c493a8e33a53
+2026-12-26T09:39:23+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G002.olean Cover/Decks/G002.lean
+2026-12-26T09:39:39+00:00 exit 0 Cover.Decks.G002 wall 16.25 cpu 4.88 peak-rss-KiB 2598468
+2026-12-26T09:39:39+00:00 output_SHA256=76c15ec127c13a5138aa5abd356d4ca9c80c80e63ce840b91aea6fd75f3ede3d Cover.Decks.G002
+2026-12-26T09:39:39+00:00 build Cover.Decks.G003 source_SHA256=d5aa912e0305ed16c4a70c26400d7533623bb3fb076ece8b6fb01ab18397ce9b
+2026-12-26T09:39:39+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G003.olean Cover/Decks/G003.lean
+2026-12-26T09:40:45+00:00 exit 0 Cover.Decks.G003 wall 65.9 cpu 9.05 peak-rss-KiB 2598468
+2026-12-26T09:40:45+00:00 output_SHA256=4ef96b2516b902765c33bbbbfef7a2891ad18f7c2f2c21e2ef76375c6f4390d6 Cover.Decks.G003
+2026-12-26T09:40:45+00:00 build Cover.Decks.G004 source_SHA256=91a7ea9a30986f73e99434aaa7f1b8096e3e22cb80dca6fb324e39bda9430d54
+2026-12-26T09:40:45+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G004.olean Cover/Decks/G004.lean
+2026-12-26T09:41:38+00:00 exit 0 Cover.Decks.G004 wall 53.42 cpu 6.46 peak-rss-KiB 2598468
+2026-12-26T09:41:38+00:00 output_SHA256=b93c009306f7bca643c93d81bd8f59347bd115659efc9822f9603e1be9ad2205 Cover.Decks.G004
+2026-12-26T09:41:39+00:00 build Cover.Decks.G016 source_SHA256=18707aed29ca70cf91c05dba8368bd6aced8c630145923bd48a211cd9b5fecfb
+2026-12-26T09:41:39+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G016.olean Cover/Decks/G016.lean
+2026-12-26T09:43:01+00:00 exit 0 Cover.Decks.G016 wall 82.93 cpu 8.62 peak-rss-KiB 2598468
+2026-12-26T09:43:01+00:00 output_SHA256=b1e11cdbd3edf5901eff5a41f5db7e703cb63dda3ff36fa8d7f06f55b93d3e9c Cover.Decks.G016
+2026-12-26T09:43:01+00:00 build Cover.Decks.G005 source_SHA256=bb0e2e1441bcc73c2679668e815b3d366e01219042524115e3a8d3a3db4805e7
+2026-12-26T09:43:01+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G005.olean Cover/Decks/G005.lean
+2026-12-26T09:45:29+00:00 exit 0 Cover.Decks.G005 wall 147.37 cpu 9.89 peak-rss-KiB 2598468
+2026-12-26T09:45:29+00:00 output_SHA256=77bf6707b1817308038a40130d3346e454279031063c341c7bb2339c8a5a969e Cover.Decks.G005
+2026-12-26T09:45:29+00:00 build Cover.Decks.G018 source_SHA256=4da01a39e25d149de587e02784558d2749b55bbce5b6cec0f2060f87bc9ce349
+2026-12-26T09:45:29+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G018.olean Cover/Decks/G018.lean
+2026-12-26T09:47:47+00:00 exit 0 Cover.Decks.G018 wall 138.45 cpu 9.84 peak-rss-KiB 2598468
+2026-12-26T09:47:47+00:00 output_SHA256=36da3789c8433cfa87799c2b585b507a6e9caa407a3015478ad5b401e7325a05 Cover.Decks.G018
+2026-12-26T09:47:47+00:00 build Cover.Decks.G019 source_SHA256=21d1b57bcbf289f780f2e1d6b942aad8ad5952f0fb8263a253955a61e1e949c6
+2026-12-26T09:47:47+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G019.olean Cover/Decks/G019.lean
+2026-12-26T09:51:10+00:00 exit 0 Cover.Decks.G019 wall 202.27 cpu 11.87 peak-rss-KiB 2598468
+2026-12-26T09:51:10+00:00 output_SHA256=294af96c2ed4c1894d51514176e7d56879cf322c757827867133422a592df285 Cover.Decks.G019
+2026-12-26T09:51:10+00:00 stopped by request
+2026-12-26T09:51:10+00:00 total 9 failures [] remaining 57

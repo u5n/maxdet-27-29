@@ -1,0 +1,16 @@
+2026-12-26 05:11:18 UTC
+cc4e2fc00c94ec9952e47eb571a692cc74b5127305596d465df87b6d642dd026  Global29/Pair.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Pair.olean Global29/Pair.lean
+Global29.Data.odd_equal {X : Sq 29} {P S : Mat} {U V : FSet} (z : Data X U V P S) (left : -1 ≤ surplus X U)
+  (right : -1 ≤ surplus Xᵀ V) (o : Odd (Finset.card U)) (a : Anchor (defect X) U) (h : Anchor (defect Xᵀ) V)
+  (len : Finset.card V = Finset.card U) : ↑(Finset.card U) ∣ 27
+Global29.Data.even_equal {X : Sq 29} {P S : Mat} {U V : FSet} (z : Data X U V P S) (left : 0 ≤ surplus X U)
+  (right : 0 ≤ surplus Xᵀ V) (u : Finset.card U = 14) (v : Finset.card V = 14) (a : Anchor (defect Xᵀ) V) : False
+'Global29.Data.odd_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Data.even_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.217s
+user	0m2.375s
+sys	0m0.839s
+BUILD SUCCESS
+2026-12-26 05:11:21 UTC

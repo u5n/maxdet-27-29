@@ -1,0 +1,20 @@
+2026-12-26 05:02:10 UTC
+09ff47a31d35faafcd1f6b3e8faa1e9595abaacd25ca228b297a8327bd6a9497  Global29/Defect.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Defect.olean Global29/Defect.lean
+Global29.score_bound {n : ℕ} {U R : SetN n} {d : ℤ} {A : Q n} (sym : Aᵀ = A) (dp : 0 < d) (sub : U ⊆ R) :
+  score A d U R ≤ ceiling A d U
+Global29.score_mono {n : ℕ} {U R S : SetN n} {d : ℤ} {A : Q n} (sym : Aᵀ = A) (dp : 0 < d) (h : U ⊆ R) (sub : R ⊆ S) :
+  score A d U R ≤ score A d U S
+Global29.trimmed {n : ℕ} (A : Q n) (U : SetN n) :
+  ∃ P,
+    Projection P ∧
+      Projection (mask U - P) ∧ P * A = 0 ∧ trace P = ↑(Finset.card U) - ↑(mask U * A).rank ∧ mask U * P = P
+Global29.bound_joint {n : ℕ} {X : Sq n} {d : ℤ} (s : Signs X) (dp : 0 < d) (U V : SetN n) :
+  ceiling (delta (rat X) ↑d) d U + ceiling (delta (rat X)ᵀ ↑d) d V + (↑(Finset.card U) - ↑(Finset.card V)) ^ 2 ≤ 0
+'Global29.bound_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.574s
+user	0m3.301s
+sys	0m0.891s
+BUILD SUCCESS
+2026-12-26 05:02:15 UTC

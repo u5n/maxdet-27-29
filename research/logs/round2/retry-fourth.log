@@ -1,0 +1,10 @@
+2026-12-26T08:57:37+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:57:37+00:00 build Cover.Sheets.H6645 source_SHA256=fa41a3e3a7ed758e51fbd56f4261304d7513c9371d6178dfa5d76434c0993166
+2026-12-26T08:57:37+00:00 $ lean -j1 -M2700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H6645.olean Cover/Sheets/H6645.lean
+2026-12-26T08:58:22+00:00 exit 0 Cover.Sheets.H6645 wall 45.42 cpu 13.2 peak-rss-KiB 1191544
+2026-12-26T08:58:22+00:00 output_SHA256=f217df879953c158a4f5637fe9acb6985e33bf46062c4b4f42d3350dbf33c028 Cover.Sheets.H6645
+2026-12-26T08:58:22+00:00 build Cover.Sheets.H6613 source_SHA256=43d1dbcb42fa5e40a2b39d054f89cc01a84cfc9c168ab8873e453c6cf7ae0ae5
+2026-12-26T08:58:22+00:00 $ lean -j1 -M2700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H6613.olean Cover/Sheets/H6613.lean
+2026-12-26T08:59:18+00:00 exit 0 Cover.Sheets.H6613 wall 55.09 cpu 13.29 peak-rss-KiB 1191544
+2026-12-26T08:59:18+00:00 output_SHA256=5f419ab6053f5fb9704358d595d25441c9222a30ded151429ff063e51827e28a Cover.Sheets.H6613
+2026-12-26T08:59:18+00:00 total 2 failures []

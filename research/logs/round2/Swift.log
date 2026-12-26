@@ -1,0 +1,6 @@
+2026-12-26T08:12:00+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:12:00+00:00 build Cover.Swift source_SHA256=e287ca458ba459cdfef487923d4716d9726ff50a2c4804c01d9a131fdb53bac7
+2026-12-26T08:12:00+00:00 $ lean -j1 -M1850 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Swift.olean Cover/Swift.lean
+2026-12-26T08:12:03+00:00 exit 0 Cover.Swift wall 2.76 cpu 0.48 peak-rss-KiB 478412
+2026-12-26T08:12:03+00:00 output_SHA256=7bbc38f382268b26705c50f6172620c82e54a055744b57860b8d77d59c3828f8 Cover.Swift
+2026-12-26T08:12:03+00:00 total 1 failures []

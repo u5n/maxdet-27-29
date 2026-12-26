@@ -1,0 +1,11 @@
+2026-12-26 06:06:18 UTC
+7dad95bae1761c2d4e6f1495ecf06aea305a2714ab03721579f20fc9306d77ec  Global29/LocalLift.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/LocalLift.olean Global29/LocalLift.lean
+'Global29.Local.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Local.entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m12.236s
+user	0m2.886s
+sys	0m1.362s
+BUILD SUCCESS
+2026-12-26 06:06:30 UTC

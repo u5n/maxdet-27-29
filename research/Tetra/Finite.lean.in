@@ -1,0 +1,87 @@
+/-!
+# The finite column test on the 67 proposed reduced Grams
+
+This is a check of explicit signatures and complete box searches on
+the explicitly listed types. The derivation from arbitrary sign matrices
+and the generation of this list are separate mathematical steps.
+Each matrix is padded with zero classes to the common size six.
+-/
+namespace Tetra
+
+structure Vec where
+  a : Int
+  b : Int
+  c : Int
+  d : Int
+  e : Int
+  f : Int
+
+abbrev Key := Int × Int
+
+structure Input where
+  label : Nat
+  w : Vec
+  a : Vec
+  b : Vec
+  c : Vec
+  d : Vec
+  e : Vec
+  f : Vec
+  absent : List Key
+
+structure Summary where
+  label : Nat
+  trace2 : Int
+  need : List Key
+  absent : List Key
+  deriving DecidableEq
+
+def dot (x y : Vec) : Int :=
+  x.a*y.a + x.b*y.b + x.c*y.c + x.d*y.d + x.e*y.e + x.f*y.f
+
+def weight (g : Input) (x : Vec) : Vec :=
+  ⟨g.w.a*x.a,g.w.b*x.b,g.w.c*x.c,g.w.d*x.d,g.w.e*x.e,g.w.f*x.f⟩
+
+def mul (g : Input) (x : Vec) : Vec :=
+  ⟨dot g.a x,dot g.b x,dot g.c x,dot g.d x,dot g.e x,dot g.f x⟩
+
+def norm (g : Input) (x : Vec) : Int := dot (weight g x) x
+
+def need (g : Input) (x : Vec) : Key :=
+  let a := weight g x
+  (28+norm g x,28*norm g x + dot (mul g a) a)
+
+def required (g : Input) (k : Int) (x : Vec) : List Key :=
+  if k = 0 then [] else [need g x]
+
+def summarize (g : Input) : Summary :=
+  ⟨g.label,
+   dot g.w ⟨norm g g.a,norm g g.b,norm g g.c,norm g g.d,norm g g.e,norm g g.f⟩,
+   required g g.w.a g.a ++ required g g.w.b g.b ++ required g g.w.c g.c ++
+   required g g.w.d g.d ++ required g g.w.e g.e ++ required g g.w.f g.f,
+   g.absent⟩
+
+def values (n : Int) : List Int := (List.range (n.toNat+1)).map fun (t : Nat) => 2*(t:Int)-n
+
+def inspect (g : Input) (x : Vec) : Bool :=
+  decide ((x.a+x.b+x.c+x.d+x.e+x.f)%4 ≠ 1) ||
+    !(g.absent.contains (dot (mul g x) x,norm g (mul g x)))
+
+def checked (g : Input) : Bool :=
+  (values g.w.a).all fun a => (values g.w.b).all fun b =>
+  (values g.w.c).all fun c => (values g.w.d).all fun d =>
+  (values g.w.e).all fun e => (values g.w.f).all fun f =>
+  inspect g ⟨a,b,c,d,e,f⟩
+
+def possible (g h : Summary) : Bool :=
+  g.trace2 == h.trace2 &&
+  !(g.absent.any fun t => h.need.contains t) &&
+  !(h.absent.any fun t => g.need.contains t)
+
+def expected (i j : Nat) : Bool :=
+  ((i == 10 || i == 21) && j == 24) || ((j == 10 || j == 21) && i == 24)
+
+set_option maxHeartbeats 30000000
+set_option maxRecDepth 12000
+
+-- GENERATED

@@ -1,0 +1,9 @@
+2026-12-26 08:39:53 UTC
+7cd00dc278b1ac5a87edc46da169dfe9d6dd50cfe9cf161f2380dbfb3f04e2dc  Global29/ColumnFrame.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ColumnFrame.olean Global29/ColumnFrame.lean
+
+real	0m36.214s
+user	0m5.285s
+sys	0m5.137s
+BUILD SUCCESS
+2026-12-26 08:40:29 UTC

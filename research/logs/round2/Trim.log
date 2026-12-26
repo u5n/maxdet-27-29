@@ -1,0 +1,6 @@
+2026-12-26T07:26:46+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:26:46+00:00 build Cover.Trim source_SHA256=2ba0ad50ff296f644565b0b7c30e29626808585430096709e2fd5233e9a8e96f
+2026-12-26T07:26:46+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Trim.olean Cover/Trim.lean
+2026-12-26T07:26:57+00:00 exit 0 Cover.Trim wall 10.97 cpu 3.29 peak-rss-KiB 2553100
+2026-12-26T07:26:57+00:00 output_SHA256=8a2a7fc69bd9c586cdc1c418e91f2e715be8553bbcb1a1f861addcef8a0de694 Cover.Trim
+2026-12-26T07:26:57+00:00 total 1 failures []

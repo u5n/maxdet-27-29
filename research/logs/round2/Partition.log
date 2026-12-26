@@ -1,0 +1,6 @@
+2026-12-26T06:47:44+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:47:44+00:00 build Cover.Partition source_SHA256=ba5860523c202adc6139e5f8153c2ea11ef03a3e6b4d251351b6a9afeeeff384
+2026-12-26T06:47:44+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Partition.olean Cover/Partition.lean
+2026-12-26T06:47:45+00:00 exit 0 Cover.Partition wall 1.01 cpu 0.71 peak-rss-KiB 497504
+2026-12-26T06:47:45+00:00 output_SHA256=b510bd02ba115d39db52d2fe94de90b29026f043077afdf061d9a5dbaf98b124 Cover.Partition
+2026-12-26T06:47:45+00:00 total 1 failures []

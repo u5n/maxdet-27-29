@@ -1,0 +1,12 @@
+2026-12-26T10:03:41+00:00
+order 8 total 109 kept 8 groups 1 {'diagonal': 95, 'scan': 6} hints 101
+sum 9 4 11 entire
+sum 10 11 31 entire
+sum 11 31 104 entire
+sum 12 104 346 entire
+sum 13 346 1585 entire
+
+real	0m23.113s
+user	0m1.786s
+sys	0m0.083s
+2026-12-26T10:04:05+00:00

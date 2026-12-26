@@ -1,0 +1,19 @@
+2026-12-26T10:22:00+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:22:00+00:00 command research/Cover/stream.py --mem 2450 --pause ../work/round2/pauseEvenB --stop ../work/round2/stopEvenB Preflight/V*[268]
+2026-12-26T10:22:40+00:00 build Cover.Preflight.V112 source_SHA256=7a1e932e427b7de848bcac1771e4d4ac849566a0835f7b9787e1181b1142316a
+2026-12-26T10:22:40+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V112.olean Cover/Preflight/V112.lean
+2026-12-26T10:23:20+00:00 exit 0 Cover.Preflight.V112 wall 39.63 cpu 15.43 peak-rss-KiB 524928
+2026-12-26T10:23:20+00:00 output_SHA256=51f7c78a8cef53ee5ec60fafb9e5e788de69d125331889f3ff321968af533548 Cover.Preflight.V112
+2026-12-26T10:23:20+00:00 build Cover.Preflight.V116 source_SHA256=2e6b05c6ebea8bf79c5949191505ced43a9184ac1e959299daadfdd702709361
+2026-12-26T10:23:20+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V116.olean Cover/Preflight/V116.lean
+2026-12-26T10:24:08+00:00 exit 0 Cover.Preflight.V116 wall 48.06 cpu 31.4 peak-rss-KiB 568676
+2026-12-26T10:24:08+00:00 output_SHA256=4bea76b6f385a0e3b5094b11ace8df82bd132626b33a309064c570769709e4fb Cover.Preflight.V116
+2026-12-26T10:24:08+00:00 build Cover.Preflight.V118 source_SHA256=f43eeab8d630562294e004576035b3e1d829a8f703e3435ba923db09dfc482a4
+2026-12-26T10:24:08+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V118.olean Cover/Preflight/V118.lean
+2026-12-26T10:25:24+00:00 exit 0 Cover.Preflight.V118 wall 75.35 cpu 47.37 peak-rss-KiB 606180
+2026-12-26T10:25:24+00:00 output_SHA256=bc0fc5130948c3242d2a159879d11200aa116cb6726ef12b8ae5fdb42ae036b9 Cover.Preflight.V118
+2026-12-26T10:25:24+00:00 build Cover.Preflight.V142 source_SHA256=8dc7193f54dd7336b8c70ef3d26674653fe143e7d28a1dec1c79c7740293170b
+2026-12-26T10:25:24+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V142.olean Cover/Preflight/V142.lean
+2026-12-26T10:26:19+00:00 exit 0 Cover.Preflight.V142 wall 55.2 cpu 32.82 peak-rss-KiB 655472
+2026-12-26T10:26:19+00:00 output_SHA256=61ecc9f01f0bd591a03608770eeb409fe2950aa873fdc9ac3ff06efd90536296 Cover.Preflight.V142
+2026-12-26T10:26:19+00:00 total 4 failures [] remaining 0

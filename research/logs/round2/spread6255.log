@@ -1,0 +1,9 @@
+2026-12-26T08:57:46+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:57:46+00:00 build Cover.Spread.Long6255_00 source_SHA256=1deeaf7e46564361bc384ef4234c2d1b0c9488379388affd831f0a0be51354b6
+2026-12-26T08:57:46+00:00 $ lean -j1 -M2370 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Long6255_00.olean Cover/Spread/Long6255_00.lean
+2026-12-26T08:58:12+00:00 exit 0 Cover.Spread.Long6255_00 wall 26.25 cpu 9.23 peak-rss-KiB 1265800
+2026-12-26T08:58:12+00:00 output_SHA256=16f3dd50937b6ac5a03346fad71e107f9891a208335f43b298fd9b4ba236d50f Cover.Spread.Long6255_00
+2026-12-26T08:58:12+00:00 build Cover.Spread.Long6255_01 source_SHA256=b9a68735c0e83b9c55a8fa19b3063d9b2032297e04057c8c1d4d12d241f82bc8
+2026-12-26T08:58:12+00:00 $ lean -j1 -M2370 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Long6255_01.olean Cover/Spread/Long6255_01.lean
+2026-12-26T08:59:17+00:00 exit -9 Cover.Spread.Long6255_01 wall 64.91 cpu 20.81 peak-rss-KiB 1496392
+2026-12-26T08:59:17+00:00 total 19 failures ['Long6255_01.lean']

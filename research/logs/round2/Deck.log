@@ -1,0 +1,6 @@
+2026-12-26T06:51:16+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:51:16+00:00 build Cover.Deck source_SHA256=9573e985e65b318c4005940a6a90028f5cc051b7c0b8b1ee43e3120d5ad1effc
+2026-12-26T06:51:16+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Deck.olean Cover/Deck.lean
+2026-12-26T06:51:27+00:00 exit 0 Cover.Deck wall 10.52 cpu 2.73 peak-rss-KiB 2595816
+2026-12-26T06:51:27+00:00 output_SHA256=a3bd2791dfb44284b5641287dcc9211cc7eedb6dde3c54ed069fe565e8941de3 Cover.Deck
+2026-12-26T06:51:27+00:00 total 1 failures []

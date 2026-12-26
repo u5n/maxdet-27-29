@@ -1,0 +1,23 @@
+Fri Dec 25 23:23:59 UTC 2026
+Python 3.12.16
+g++ (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+order29.txt.gz SHA256 75729e7c87c2594e5459cdeec1a988f7703280b6bdf441ca69849b227fe2949f
+Rejected all 6 damaged descriptors (index, root, labels, B, shift, C).
+uncompressed SHA256 40a1122c8d5438117d6a44385dc0fe77f2d0437a87f75a383b30e1679e1d389e
+1988/1988 selected triangles and scaled determinants verified, no reordering.
+Methods {0: 5, 1: 1983} grid positions 99695870
+External byte comparison passed. This does not establish selection completeness.
+Generated 1988 certificates across 42 modules.
+index=856494 k=4437121211292 m=10 t=6732 kind=2 profiles=90 target=-748
+index=865387 k=4437121211292 m=9 t=6732 kind=2 profiles=68 target=-18
+index=864752 k=4484577053124 m=6 t=648 kind=2 profiles=47 target=-644
+index=866461 k=4484577053124 m=6 t=648 kind=2 profiles=29 target=-58
+index=808841 k=4443053191521 m=9 t=5049009 kind=1 profiles=9 target=13321
+index=858226 k=4454917151979 m=8 t=5076009 kind=1 profiles=3 target=8250
+All six extra Lean records match the independently computed data.
+Archive29 generator round trip passed.
+Fri Dec 25 23:24:16 UTC 2026

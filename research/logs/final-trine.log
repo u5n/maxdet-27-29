@@ -1,0 +1,24 @@
+2026-12-25T23:57:19+00:00 Trine/Arithmetic a8c288800786d44e21df6117f59b3d62177cc036cdc3f8477486bfed9a15e303  Trine/Arithmetic.lean
+peak=535704 time=8.2 user=4.9 sys=1.2 exit=0
+2026-12-25T23:57:27+00:00 Trine/Result c027bcfba2e9b2f222ddfbc209433911c3489ffb1cc0bca4fbeb920d3a98f0df  Trine/Result.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	  364412 kB VmRSS:	  296808 kB RssAnon:	   26672 kB Threads:	4 read_bytes: 7550681088
+elapsed=60.0 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	 1240424 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 15519559680
+elapsed=90.0 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  670708 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 23118610432
+elapsed=120.0 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  552864 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 28936630272
+elapsed=150.0 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  345804 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 34762248192
+elapsed=180.0 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  471228 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 41597169664
+elapsed=210.0 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  340112 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 49681059840
+elapsed=240.1 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  586492 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 57079324672
+elapsed=270.1 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  558400 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 64093020160
+elapsed=300.1 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  557516 kB RssAnon:	  127176 kB Threads:	4 read_bytes: 73555107840
+elapsed=330.1 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  914020 kB RssAnon:	  144264 kB Threads:	4 read_bytes: 80272224256
+elapsed=360.1 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  438088 kB RssAnon:	  172140 kB Threads:	4 read_bytes: 84323471360
+elapsed=390.1 State:	S (sleeping) VmHWM:	 1474784 kB VmRSS:	  450772 kB RssAnon:	  211632 kB Threads:	5 read_bytes: 88642588672
+Trine.panel {X : Sq 29} (s : Signs X) (n : Exact.Normal X) (high : 2 ^ 28 * 315 * 7 ^ 12 ≤ (det X).natAbs)
+  (r : Overlap.rank29 X ≤ 3) : ∃ T, 26 ≤ Finset.card T ∧ DoublePanel.Panel X T
+Trine.four {X : Sq 29} (s : Signs X) (n : Exact.Normal X) (high : 1188957517256767569920 ≤ (det X).natAbs) :
+  4 ≤ Overlap.rank29 X
+'Trine.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trine.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=1474784 time=420.1 user=26.6 sys=87.9 exit=0
+Sat Dec 26 00:04:27 UTC 2026

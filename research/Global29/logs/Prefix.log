@@ -1,0 +1,12 @@
+2026-12-26 04:26:29 UTC
+a91185588213ab9a73d766cd407bf7d4cb4d5082e2a668318b836848540f2eb1  Global29/Prefix.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Prefix.olean Global29/Prefix.lean
+Global29.prefix_cut {X : Sq 29} {U R : FSet} (s : Signs X) (sm : Catalogue29.Smaller (gram X) (gram Xᵀ)) (sub : U ⊆ R)
+  (pin : ∀ i ∈ U, Pinned (A X) R i) : ∃ J T, Cut X R U J T
+'Global29.prefix_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.395s
+user	0m2.656s
+sys	0m0.736s
+BUILD SUCCESS
+2026-12-26 04:26:32 UTC

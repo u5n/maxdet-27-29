@@ -1,0 +1,164 @@
+"""Small end-to-end job near the last, paired stage.
+
+This auxiliary program chooses an input from a high order-24 or
+order-23 parent. Lean verifies all the generated edges and terminal
+tests. No enumeration count or primality check from Python is trusted.
+"""
+from pathlib import Path
+from frame import frame,code,flat,decimal,show,CUT
+from pages import page_block
+from local_words import PRIMES,mark,parse
+from comparison import maximal,ROOT
+from dataclasses import dataclass
+import sys,gzip
+
+def components(g):
+    r,h,B,b,D,lo=frame(g)
+    def elem(i,j):return ((B>>((h+12)*(r*i+r-1-j)))%(1<<(h+12)))-(1<<h)
+    T=[[elem(i,j)for j in range(r)]for i in range(r)]
+    K=[[elem(i+r,j)for j in range(r)]for i in range(r)]
+    dets=[T[i][i]for i in range(r)]+[D]
+    return T,K,dets,lo
+
+def child(g,x):
+    return [row+[a]for row,a in zip(g,x)]+[x+[27]]
+
+def remove(g):
+    _,K,_,_=components(g)
+    k=max(range(len(g)),key=lambda j:K[j][j])
+    return [row[:k]+row[k+1:]for i,row in enumerate(g)if i!=k]
+
+def parents(i,r):
+    with gzip.open(ROOT/'order27.txt.gz','rt') as f:
+        for j,row in enumerate(f):
+            if j==i:break
+        assert i==j
+        g=maximal(parse(row)[0])
+        while len(g)>r:g=remove(g)
+        return g
+
+def expand(g):
+    T,K,D,lo=components(g)
+    r=len(g)
+    def twin(i,j):
+        return all(g[i][k]==g[j][k] for k in range(r)if k!=i and k!=j)
+    prev=[max((j for j in range(i)if twin(i,j)),default=-1)for i in range(r)]
+    order=sorted(range(r),key=lambda i:-K[i][i])
+    out=[];calls=0
+    x=[]
+    def walk(E,busy):
+        nonlocal calls
+        calls+=1;i=len(x)
+        a=prev[i]
+        u=sum(z*y for z,y in zip(T[i],x))
+        for t in ((-1,3)if busy else (-1,3,-5,7)):
+            if a>=0 and x[a]<t:continue
+            e=E*D[i+1]-(u+D[i]*t)**2
+            assert e%D[i]==0
+            e//=D[i]
+            if e*D[-1]<=lo*D[i+1]:continue
+            x.append(t)
+            if i+1==r:
+                if all(K[j][j]*e+sum(z*y for z,y in zip(K[j],x))**2<=D[-1]**2 for j in order):
+                    out.append((list(x),e))
+            else:walk(e,busy or abs(t)>3)
+            x.pop()
+    walk(27,any(abs(g[i][j])>3 for i in range(r)for j in range(i)))
+    return calls,out,D
+
+def obstructed(D,e):
+    for p in PRIMES:
+        if (sum(mark(p,a*b)for a,b in zip(D,D[1:]))+mark(p,D[-1]*e)+mark(p,e))%4:
+            return p
+    return 0
+
+@dataclass
+class Work:
+    block:list
+    calls:int
+    profiles:list
+    children:list
+    def volume(self):return self.calls+sum(w.volume()for w in self.children)
+    def terminals(self):return int(len(self.block)==25)+sum(w.terminals()for w in self.children)
+    def local(self):return (len(self.profiles) if len(self.block)==25 else 0)+sum(w.local()for w in self.children)
+
+def build(g,cap):
+    if cap<=0:return None
+    n,L,D=expand(g)
+    if n>cap:return None
+    if len(g)==25:
+        if all(obstructed(D,e) for x,e in L):return Work(g,n,L,[])
+        return None
+    cap-=n;res=[]
+    for x,e in L:
+        w=build(child(g,x),cap)
+        if w is None:return None
+        res.append(w);cap-=w.volume()
+    return Work(g,n,L,res)
+
+def search(start,step,limit,r,max_calls,nonempty=True):
+    best=None
+    for j in range(start,limit,step):
+        g=parents(j,r-1)
+        n,L,D=expand(g)
+        for i,(x,e) in enumerate(L):
+            w=build(child(g,x),max_calls)
+            if w is None or not w.terminals() or (nonempty and not w.local()):continue
+            print('job',j,i,'work',w.volume(),'terminals',w.terminals(),'profiles',w.local(),flush=True)
+            best=(j,i,w)
+            max_calls=w.volume()-1
+    return best
+
+def locate(index,rank,r,cap):
+    g=parents(index,r-1)
+    x,_=expand(g)[1][rank]
+    w=build(child(g,x),cap)
+    assert w is not None
+    return w
+
+def render(w,name):
+    r=len(w.block);b,lo=show(frame(w.block));label=decimal(flat(w.block))
+    if r==25:
+        return f'''def Label{name} : List ℕ := [{label}]
+
+theorem solve{name} : Solved 25 Label{name} :=
+  terminal (batch (jobs:=[⟨{b},{lo}⟩]) (by decide +kernel))
+
+'''
+    e=[];body=''
+    assert len(w.profiles)==len(w.children)
+    links=[]
+    for i,((x,_),ch) in enumerate(zip(w.profiles,w.children)):
+        tag=f'{name}_{i:02}'
+        links.append(tag)
+        body+=render(ch,tag)
+        e.append((x,list(range(r+1)),ch.block))
+    body+=page_block(r,name,[(w.block,e)]).replace('  stream (V:=','  fastPass (V:=')
+    rhs=f'noneSolved {r+1}'
+    for tag in reversed(links):
+        rhs=f'Solved.append solve{tag} ({rhs})'
+    return body+f'''def Label{name} := From{name}
+
+theorem solve{name} : Solved {r} Label{name} := by
+  apply upstream (by decide) Transfer{name}
+  exact Solved.take ({rhs}) (by decide +kernel)
+
+'''
+
+def write(w,output):
+    source='''import Global27.Branches
+import Global27.FastLink
+
+/-! Generated by Global27/repro/deep.py. No branch data is trusted. -/
+namespace Global27.Packed.Deep
+set_option maxHeartbeats 500000000
+set_option maxRecDepth 60000
+
+'''+render(w,'Root')+'end Global27.Packed.Deep\n'
+    with open(output,'x') as f:f.write(source)
+    print('order',len(w.block),'visits',w.volume(),'terminal jobs',w.terminals(),
+        'single profiles',w.local(),'bytes',len(source.encode()))
+
+if __name__=='__main__':
+    w=locate(*map(int,sys.argv[1:5]))
+    write(w,sys.argv[5])

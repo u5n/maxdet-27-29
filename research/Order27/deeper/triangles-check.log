@@ -1,0 +1,43 @@
+2026-12-26T00:31:56Z
+Python 3.12.16
+dc7596bb968c6f17b04506fd7eccfd6a5294e471d55a26b95ab9eda50838f0af  triangles.py
+archive SHA256 1c1762511039fb467576433b2abadf800ca6b5ed4f92e80f819ff7b2f772d7dc
+distance 2 cutoff 39238535862641309515776 cores 1958 active 1079
+profiles 1103667 raw multisets 1062759042
+level / profile choices / actual masks / accepted signed extensions
+1 51756 51756 51756
+2 11837068 18860046 19736557
+terminals sent to Python 1786
+ordinary2 exact counts {'large': 1786, 2: 1786, 'prime': 1276, 'archive': 510} archive indices hit 395
+distance 3 cutoff 40473741836494213632000 cores 1575 active 587
+profiles 114733 raw multisets 3400014462
+level / profile choices / actual masks / accepted signed extensions
+1 3951 3951 3951
+2 63419 80229 60678
+3 1821740 2772045 577733
+terminals sent to Python 577733
+ordinary3 exact counts {'large': 577363, 'small': 370, 3: 81, 'prime': 73, 2: 10, 'archive': 8} archive indices hit 1
+distance 4 cutoff 40473741836494213632000 cores 1255 active 636
+profiles 205806 raw multisets 3476933685042
+level / profile choices / actual masks / accepted signed extensions
+1 3859 3859 3859
+2 45360 57375 52122
+3 790658 1165691 437470
+4 8594325 14425158 364136
+terminals sent to Python 364136
+ordinary4 exact counts {'large': 363425, 'small': 711, 3: 18} archive indices hit 0
+distance 5 cutoff 40473741836494213632000 cores 1002 active 636
+profiles 359067 raw multisets 7715829299705322
+level / profile choices / actual masks / accepted signed extensions
+1 3998 3998 3998
+2 42726 54337 58065
+3 728159 1068663 689110
+4 8666983 14209367 1641945
+5 21051616 37753806 32170
+terminals sent to Python 32170
+ordinary5 exact counts {'large': 32072, 'small': 98} archive indices hit 0
+exceptional2 exact counts {'cores': 1123, 'corner_pairs': 11750942, 'tail_pairs': 498344, 'large': 381750, -5: 74, 'prime': 64, 7: 1, 'archive': 11, 'shallow': 2} archive indices hit 6
+coverage.tsv 1942 records SHA256 c3626a0be81e61e2baa522e547eae41cc6c90283d008696766a71c4990aff689
+triangles.tsv 1942 records SHA256 1ddc8a652af6061565c36fb6f3e007184547cad9b028587b19c3b6b7e5a46962
+The 1,942 supplied deletion triangles reproduce exactly.
+2026-12-26T00:35:51Z

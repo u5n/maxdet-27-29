@@ -1,0 +1,7 @@
+2026-12-25T23:39:17+00:00 Tetra/Reverse fcebda4b29fa45aa52b9888b51b098f56b760bea2ae9dcbf999d088c10702762  Tetra/Reverse.lean
+Tetra.equality_sums {g : Input} {X : Array2 Order} {p q : Order → Slot} (sign : ∀ (i j : Order), X i j = 1 ∨ X i j = -1)
+  (hg : g = g10 ∨ g = g21) (a : Matches indices g p X) (b : Matches indices g24 q (trans X)) (i : Order) :
+  collect indices q (X i) = fixed g (p i)
+'Tetra.equality_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=321432 time=26.7 user=4.0 sys=5.4 exit=0
+Fri Dec 25 23:39:44 UTC 2026

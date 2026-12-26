@@ -1,0 +1,15 @@
+dispatch {'old': 120, 'small': 3, 'ineq': 8, 'mask': 11, 'mod': 694}
+In file included from ../work/round2/modular.cpp:4:
+/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Archive29/../../columns.cpp: In function ‘int upstream_columns_main(int, char**)’:
+/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Archive29/../../columns.cpp:241:1: warning: control reaches end of non-void function [-Wreturn-type]
+  241 | }
+      | ^
+index=724860 k=4484577053124 m=10 t=15876 kind=2 profiles=58 target=-1336
+index=809033 k=4484577053124 m=10 t=15876 kind=2 profiles=107 target=-214
+index=813260 k=4484577053124 m=10 t=1764 kind=2 profiles=158 target=-212
+index=813261 k=4484577053124 m=10 t=1764 kind=2 profiles=158 target=-212
+index=829482 k=4484577053124 m=10 t=15876 kind=2 profiles=55 target=-86
+index=847915 k=4537964875185 m=9 t=13005 kind=2 profiles=52 target=-16
+index=864756 k=4484577053124 m=6 t=648 kind=2 profiles=37 target=-478
+index=865242 k=4484577053124 m=8 t=648 kind=2 profiles=74 target=-234
+modular 694 parts 37 grid 44487948 max 9437184 split 1

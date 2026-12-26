@@ -1,0 +1,15 @@
+2026-12-26 05:49:42 UTC
+1deafb529cc1f91ea653cb29181b8152c9b62a494d98677d2c3fdaa3ab112961  Global29/Matching.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Matching.olean Global29/Matching.lean
+Global29.Matching.no_rows {X : Sq 29} {w : Fin 27 → Fin 29} (sx : Signs X)
+  (g : ∀ (i k : Fin 27), gram X (w i) (w k) = matching.mat 27 i k) : False
+'Global29.Matching.no_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Matching.reject44 {X : Sq 29} {w : Fin 27 → Fin 29} {R : Set29} {d : ℕ} (sx : Signs X)
+  (c : Candidate (gram X) d) (place : Presented (gram X) R (fit27.get 44) w) : False
+'Global29.Matching.reject44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.301s
+user	0m3.609s
+sys	0m0.579s
+BUILD SUCCESS
+2026-12-26 05:49:46 UTC

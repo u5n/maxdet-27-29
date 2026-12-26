@@ -1,0 +1,9 @@
+2026-12-26 08:03:05 UTC
+3605101b02cdaa07a9fe0b9ea804288de68451e03bbacbbfeb36ebc856976a32  Global29/ShortSeven.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortSeven.olean Global29/ShortSeven.lean
+
+real	0m11.847s
+user	0m5.105s
+sys	0m0.889s
+BUILD SUCCESS
+2026-12-26 08:03:17 UTC

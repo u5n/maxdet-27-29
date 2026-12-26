@@ -1,0 +1,11 @@
+2026-12-26 06:57:37 UTC
+7691b29c1848af2566d7634415aac6e212047f50b26cecfdabf7dddbee9c1b7b  Global29/SchurSummary.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurSummary.olean Global29/SchurSummary.lean
+'Global29.Schur.Data.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Schur.Data.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.264s
+user	0m2.819s
+sys	0m0.789s
+BUILD SUCCESS
+2026-12-26 06:57:41 UTC

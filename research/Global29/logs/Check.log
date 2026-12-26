@@ -1,0 +1,9 @@
+2026-12-26 04:46:25 UTC
+acf08a031ce42088832ce84eb140c6596302ef88392d54ab311a072d0b3a3b0b  Global29/Check.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Check.olean Global29/Check.lean
+
+real	0m0.863s
+user	0m0.561s
+sys	0m0.278s
+BUILD SUCCESS
+2026-12-26 04:46:26 UTC

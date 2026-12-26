@@ -1,0 +1,10 @@
+2026-12-26T05:24:43+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:24:43+00:00 build Cover.OddLift source_SHA256=55d37348e95cab86a7cb734ddfc22770ab45a4dc2922237069856abd27fa1443
+2026-12-26T05:24:43+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/OddLift.olean Cover/OddLift.lean
+Upper29.Cover.OddLift.rejects {n : ℕ} {X : Sq (n + 2)} {a b : Z (n + 2)} {k : ℤ} {G : Sq (n + 2)} (s : Signs X)
+  (size : |det X| = 2 ^ (n + 1) * k) (zero : k ≠ 0) (h : Multiple G k a) (parity : Odd (∑ i, b i))
+  (short : Length G (a + k • b) < (↑n + 2) * k ^ 2) : gram X ≠ G
+'Upper29.Cover.OddLift.rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T05:24:48+00:00 exit 0 Cover.OddLift wall 4.46 cpu 3.19 peak-rss-KiB 2412468
+2026-12-26T05:24:48+00:00 output_SHA256=91ef6b950e9e8aa391d7685f75fa580cade37bb3097baa6fdfbada77da71b5e7 Cover.OddLift
+2026-12-26T05:24:48+00:00 total 1 failures []

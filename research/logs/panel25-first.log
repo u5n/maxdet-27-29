@@ -1,0 +1,4 @@
+Panel25.at_most {X : Sq 29} {T : SetN 29} {j : I} (s : Signs X) (high : 1188957517256767569920 ≤ (det X).natAbs)
+  (p : Punctured X T j ∨ Punctured Xᵀ T j) : Finset.card T ≤ 24
+'Panel25.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel25.at_most' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,98 @@
+2026-12-26T10:40:04+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:40:04+00:00 repeat 1 of 22 Global29.Orient source_SHA256=819bc6cc0054cdcebf2d6fad229df08400c8a408fa2aaab6e863aa3332704fa4
+2026-12-26T10:40:04+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Global29/Orient.olean Global29/Orient.lean
+Global29.orient {X : Sq 29} (s : Signs X) : Fits X ∨ Fits Xᵀ
+Global29.Fits.strict {X : Sq 29} {U R : FSet} (fit : Fits X) (sub : U ⊆ R) (a : Anchor (defect X) U)
+  (lo : 1 < Finset.card U) (hi : Finset.card U < 27) : score (defect X) 28 U R ≤ -2
+'Global29.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Fits.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T10:40:17+00:00 exit 0 Global29.Orient output_SHA256=5d42644213005c23597229d9efc6f8df7396b25dc32e06e0a7bfac813482d6ad elapsed 13.25
+2026-12-26T10:40:17+00:00 byte-identical Global29.Orient
+2026-12-26T10:40:17+00:00 repeat 2 of 22 Global29.Reduce26 source_SHA256=6fdb96d7a0da4dc92081922a5bdec224c2184026d97756eba803a9711356f70c
+2026-12-26T10:40:17+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Global29/Reduce26.olean Global29/Reduce26.lean
+Global29.reduce26 {X : Sq 29} {R : FSet} {d : ℕ} (_s : Signs X) (c : Candidate (gram X) d) (fit : Fits X)
+  (place : In bank26 26 (gram X) R) : In fit26 26 (gram X) R
+'Global29.reduce26' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T10:40:28+00:00 exit 0 Global29.Reduce26 output_SHA256=867ca12666defcf578d2020c492cc20716a695d143cd6c47644ebd5504cd5d80 elapsed 11.05
+2026-12-26T10:40:28+00:00 byte-identical Global29.Reduce26
+2026-12-26T10:40:28+00:00 repeat 3 of 22 Cover.Chain source_SHA256=16e13a0dd0c0452ceece7156e95421329622a41a016d1d0b4d2f8e0e7d4f9bfa
+2026-12-26T10:40:28+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Chain.olean Cover/Chain.lean
+2026-12-26T10:40:32+00:00 exit 0 Cover.Chain output_SHA256=85656687b9ea4e0ad21fc027f8da0db158076df583d9de5f3c1d5466dd1aa62f elapsed 3.43
+2026-12-26T10:40:32+00:00 byte-identical Cover.Chain
+2026-12-26T10:40:32+00:00 repeat 4 of 22 Cover.Lift26 source_SHA256=0f4c840883d06f66ff59defbd02ca63a598451e9cb6e865ec2d01d5f9cb20f60
+2026-12-26T10:40:32+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Lift26.olean Cover/Lift26.lean
+2026-12-26T10:40:35+00:00 exit 0 Cover.Lift26 output_SHA256=dff34cd52718eaf853f092af2a9dd8b887e1a44dbd26514c70f6ee705fa7427d elapsed 3.42
+2026-12-26T10:40:35+00:00 byte-identical Cover.Lift26
+2026-12-26T10:40:35+00:00 repeat 5 of 22 Cover.Axis source_SHA256=96db88089fd51505bdae9f000c5ca9f1050f131b246377be8e0dae3927297151
+2026-12-26T10:40:35+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Axis.olean Cover/Axis.lean
+2026-12-26T10:40:38+00:00 exit 0 Cover.Axis output_SHA256=a23c74d74b7f1f142f674a041ed473b7e535cef05ce6eb5b3f38bae09d046313 elapsed 3.21
+2026-12-26T10:40:38+00:00 byte-identical Cover.Axis
+2026-12-26T10:40:38+00:00 repeat 6 of 22 Cover.Retain27 source_SHA256=d03164fd52af81480795494c9c0fd034a2ce6f7bdc85fe6514cac686e6324971
+2026-12-26T10:40:38+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Retain27.olean Cover/Retain27.lean
+2026-12-26T10:40:41+00:00 exit 0 Cover.Retain27 output_SHA256=fe2c560e00464402602ac590718ce55450c3cd7b74192fd2564ea0233a5dbb45 elapsed 2.47
+2026-12-26T10:40:41+00:00 byte-identical Cover.Retain27
+2026-12-26T10:40:41+00:00 repeat 7 of 22 Cover.Ascent source_SHA256=9e729abcfa747f34b5e0d3a743a732dfe455bc21d13e7da6d9227c00609d8bae
+2026-12-26T10:40:41+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Ascent.olean Cover/Ascent.lean
+2026-12-26T10:40:45+00:00 exit 0 Cover.Ascent output_SHA256=7ba062030d0ca06267f0d26b3f5d466e00b7ee9abb1dbc54e816fc391b64e688 elapsed 3.98
+2026-12-26T10:40:45+00:00 byte-identical Cover.Ascent
+2026-12-26T10:40:45+00:00 repeat 8 of 22 Cover.Manifest source_SHA256=31487b10a4b0708d5f3ffe5bcb434b9574173e07b77df44d0351ec7ac77ba765
+2026-12-26T10:40:45+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Manifest.olean Cover/Manifest.lean
+2026-12-26T10:40:48+00:00 exit 0 Cover.Manifest output_SHA256=0cf12c6d133049a7d536329a0f7345aae3e7e1ddec393bdc948fa601cd0f6e5b elapsed 3.46
+2026-12-26T10:40:48+00:00 byte-identical Cover.Manifest
+2026-12-26T10:40:48+00:00 repeat 9 of 22 Cover.Bind source_SHA256=fb5f2c51c29d351b76f81bbae612a586c771c694a84d731820035b8241bbc968
+2026-12-26T10:40:48+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Bind.olean Cover/Bind.lean
+2026-12-26T10:40:51+00:00 exit 0 Cover.Bind output_SHA256=21dfe91ee8c988ca0fd2aa41da4f008f66305dce8589fcfbb293f4edfa81e556 elapsed 2.75
+2026-12-26T10:40:51+00:00 byte-identical Cover.Bind
+2026-12-26T10:40:51+00:00 repeat 10 of 22 Cover.Decks source_SHA256=fedc3ed99ac92061b74d3fb2f895d8796f29cbc43c1d4abf14b6e75dda09b8ac
+2026-12-26T10:40:51+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Decks.olean Cover/Decks.lean
+2026-12-26T10:40:57+00:00 exit 0 Cover.Decks output_SHA256=f2282280887b9944e1f85b8e98acbc33f1b20cc205439d17003a3660eeda2c13 elapsed 5.86
+2026-12-26T10:40:57+00:00 byte-identical Cover.Decks
+2026-12-26T10:40:57+00:00 repeat 11 of 22 Cover.Tails.T6158 source_SHA256=6696aca2943b8853b5a36734a33c26f305b5c3822f23eba2d1e3ee9d3254ffb3
+2026-12-26T10:40:57+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Tails/T6158.olean Cover/Tails/T6158.lean
+2026-12-26T10:41:25+00:00 exit 0 Cover.Tails.T6158 output_SHA256=00064cbe49eac7db8401ba302acd33e9392ea4dfa1cca4141e38991827b38661 elapsed 28.81
+2026-12-26T10:41:25+00:00 byte-identical Cover.Tails.T6158
+2026-12-26T10:41:25+00:00 repeat 12 of 22 Cover.Reports.B016 source_SHA256=ab1d1d61ef2988a082ac558c51b8403070198042a4695a338f5573df1d401896
+2026-12-26T10:41:25+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Reports/B016.olean Cover/Reports/B016.lean
+2026-12-26T10:41:32+00:00 exit 0 Cover.Reports.B016 output_SHA256=2db1f68ff7c710f576b26351adb3e9db6abc5382f918c66ec72cf22fbf306eb7 elapsed 6.32
+2026-12-26T10:41:32+00:00 byte-identical Cover.Reports.B016
+2026-12-26T10:41:32+00:00 repeat 13 of 22 Cover.Tails.T6654 source_SHA256=ae89dd2719a5e5f8be09afba18347514867d655d13cb30b1f704c9f9e74a17c2
+2026-12-26T10:41:32+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Tails/T6654.olean Cover/Tails/T6654.lean
+2026-12-26T10:42:10+00:00 exit 0 Cover.Tails.T6654 output_SHA256=b8b62b30554522bc89926b0517e54adcfc0c7595046152f2ffaf9b8596862ccf elapsed 38.55
+2026-12-26T10:42:10+00:00 byte-identical Cover.Tails.T6654
+2026-12-26T10:42:10+00:00 repeat 14 of 22 Cover.Tails.T6694 source_SHA256=3a9d01092fd45167d32a53c783eb8c9c3228ab89cd16d48c87922f70e82dcda1
+2026-12-26T10:42:10+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Tails/T6694.olean Cover/Tails/T6694.lean
+2026-12-26T10:42:42+00:00 exit 0 Cover.Tails.T6694 output_SHA256=12aded708bd41ebe1d390639718f16228d797e078eff8e6481846461915190f0 elapsed 31.71
+2026-12-26T10:42:42+00:00 byte-identical Cover.Tails.T6694
+2026-12-26T10:42:42+00:00 repeat 15 of 22 Cover.Reports.B017 source_SHA256=67b1e78e6157611982215c3e4891b14d2b7027b486a921370c1f97178318f28d
+2026-12-26T10:42:42+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Reports/B017.olean Cover/Reports/B017.lean
+2026-12-26T10:42:51+00:00 exit 0 Cover.Reports.B017 output_SHA256=8b0e3a8a0e118fd872f559f8eb0f8fd5cc64f9cf6f09754021ccc748e05778b2 elapsed 9.08
+2026-12-26T10:42:51+00:00 byte-identical Cover.Reports.B017
+2026-12-26T10:42:51+00:00 repeat 16 of 22 Cover.Reports source_SHA256=af35209ab7a5655b558a942a9a872fc010ef08edc27560a02543c7fa47a5014c
+2026-12-26T10:42:51+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Reports.olean Cover/Reports.lean
+2026-12-26T10:44:26+00:00 exit 0 Cover.Reports output_SHA256=d4cbe12a6c8428d98041de120164a3e26807c928c66dfb85acdd4be29c7dede1 elapsed 94.79
+2026-12-26T10:44:26+00:00 byte-identical Cover.Reports
+2026-12-26T10:44:26+00:00 repeat 17 of 22 Cover.Live source_SHA256=ba8c05ccae65baec75ea936a75d0d12762dea60a1bdd667e4c9447a975a214bd
+2026-12-26T10:44:26+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Live.olean Cover/Live.lean
+2026-12-26T10:44:29+00:00 exit 0 Cover.Live output_SHA256=6b9600763a967b99d01bfc3ee725bc6272a56f332d03ed65e94641b01d449fb5 elapsed 2.92
+2026-12-26T10:44:29+00:00 byte-identical Cover.Live
+2026-12-26T10:44:29+00:00 repeat 18 of 22 Cover.PoolCheck source_SHA256=9df7b8e7255e100662cc7f6b30a1104b1659396e67a3e158eae4a15bada31537
+2026-12-26T10:44:29+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/PoolCheck.olean Cover/PoolCheck.lean
+2026-12-26T10:44:32+00:00 exit 0 Cover.PoolCheck output_SHA256=7caab4526fe93e5af0de4715d426437f6fc01606c9d7cfe27bc92752a35e8e4c elapsed 3.3
+2026-12-26T10:44:32+00:00 byte-identical Cover.PoolCheck
+2026-12-26T10:44:32+00:00 repeat 19 of 22 Cover.Conclusion source_SHA256=b050fea68035dd28a9b0e84924c42d2a2d39e7c2ab218122d3413ff2c56b44eb
+2026-12-26T10:44:32+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Cover/Conclusion.olean Cover/Conclusion.lean
+2026-12-26T10:44:38+00:00 exit 0 Cover.Conclusion output_SHA256=ee17cb3481c08ce7f5cfd9f3b8813403278079ca5cc2c7d899a1b7565a80a778 elapsed 5.6
+2026-12-26T10:44:38+00:00 byte-identical Cover.Conclusion
+2026-12-26T10:44:38+00:00 repeat 20 of 22 Global27.Checkpoint source_SHA256=0e0e4c7811b8c3c665efb14384d4a6af27dc5b9789a41292771314caa085d4b5
+2026-12-26T10:44:38+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Global27/Checkpoint.olean Global27/Checkpoint.lean
+2026-12-26T10:44:42+00:00 exit 0 Global27.Checkpoint output_SHA256=17704212e03c9aaf4048185cb7b1668dfd7964b834e73799b3193e77e777ea6d elapsed 4.23
+2026-12-26T10:44:42+00:00 byte-identical Global27.Checkpoint
+2026-12-26T10:44:42+00:00 repeat 21 of 22 Global27.Ladder source_SHA256=929a7316d3d8af34ad056152fbea4124a0db4c82ef58ccad039f464874ec26b8
+2026-12-26T10:44:42+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Global27/Ladder.olean Global27/Ladder.lean
+2026-12-26T10:44:46+00:00 exit 0 Global27.Ladder output_SHA256=1193f78f128cbbb8a2e8119229645e1838fd6287f7f41b3bcb3f967499e0c420 elapsed 4.47
+2026-12-26T10:44:46+00:00 byte-identical Global27.Ladder
+2026-12-26T10:44:46+00:00 repeat 22 of 22 Global27.Span source_SHA256=8cb42d081516aca13c55673c439294f73b4ffa04db733486545ed2f6322ec743
+2026-12-26T10:44:46+00:00 $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/round2/repeat-maxdet-9jr5d6un/Global27/Span.olean Global27/Span.lean
+2026-12-26T10:44:53+00:00 exit 0 Global27.Span output_SHA256=9d779141dbfcc6940e4a9d028abda5e9a7930477e6227cf9d5df8d4cae01aa77 elapsed 6.08
+2026-12-26T10:44:53+00:00 byte-identical Global27.Span
+2026-12-26T10:44:53+00:00 matched 22 new outputs to the recorded SHA-256 digests

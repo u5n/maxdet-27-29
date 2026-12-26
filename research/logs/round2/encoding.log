@@ -1,0 +1,6 @@
+2026-12-26T04:24:11+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:24:11+00:00 build Cover.Encoding source_SHA256=2fd4e1ffcd8ec3434bc7028f0552ccb5b9932f4731190dd6b29300f44cd07de3
+2026-12-26T04:24:11+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Encoding.olean Cover/Encoding.lean
+2026-12-26T04:24:15+00:00 exit 0 Cover.Encoding wall 4.34 cpu 3.7 peak-rss-KiB 2608520
+2026-12-26T04:24:15+00:00 output_SHA256=3d0034d77e46191b6da3af544f7b8c4f4bd2fb1f6ad1e886a14ae667e1e9d92e Cover.Encoding
+2026-12-26T04:24:15+00:00 total 1 failures []

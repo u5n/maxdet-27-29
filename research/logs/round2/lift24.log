@@ -1,0 +1,14 @@
+2026-12-26T04:33:01+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:33:01+00:00 build Cover.Segment23_00 source_SHA256=9487fec4763b9ae69a5f4cb0b1e894a89d19561e803b18301785775970e02070
+2026-12-26T04:33:01+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Segment23_00.olean Cover/Segment23_00.lean
+2026-12-26T04:33:05+00:00 exit 0 Cover.Segment23_00 wall 3.69 cpu 2.83 peak-rss-KiB 2592424
+2026-12-26T04:33:05+00:00 output_SHA256=5d6f7767a5f841e2b8de0d6069c6beb72927937b1c27e4662f94817491f4417c Cover.Segment23_00
+2026-12-26T04:33:05+00:00 build Cover.Segment23_01 source_SHA256=a9c308e630398af6cc72b49f91e8d5c41450422d23ae6209cf59d1d6e456ae21
+2026-12-26T04:33:05+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Segment23_01.olean Cover/Segment23_01.lean
+2026-12-26T04:33:07+00:00 exit 0 Cover.Segment23_01 wall 2.24 cpu 1.8 peak-rss-KiB 2592424
+2026-12-26T04:33:07+00:00 output_SHA256=0393569d3ffa58def2cb3b7a8781a108dbac6402b6e2da3fd5d1baf5e19f9958 Cover.Segment23_01
+2026-12-26T04:33:07+00:00 build Cover.Lift24 source_SHA256=ad2b37fd8d04d36f7a0edaafeba26129cf30bea0a55dd50ff978809452886544
+2026-12-26T04:33:07+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Lift24.olean Cover/Lift24.lean
+2026-12-26T04:33:09+00:00 exit 0 Cover.Lift24 wall 2.24 cpu 1.63 peak-rss-KiB 2609668
+2026-12-26T04:33:09+00:00 output_SHA256=b4cede1766a7846843e8bd3155a00ec2ed9f0399d8b196000f488f500e77f715 Cover.Lift24
+2026-12-26T04:33:09+00:00 total 3 failures []

@@ -45,7 +45,7 @@ pdfkeywords={Hadamard maximal determinant problem, D-optimal designs, sign matri
 \vspace{9pt}
 {\large\href{https://orcid.org/0009-0001-3656-0400}{Haozun Huang}}\par
 \vspace{4pt}
-{\small\color{note}22 December 2026 \quad $\cdot$ \quad \doi{10.5281/zenodo.25535709}}
+{\small\color{note}26 December 2026 \quad $\cdot$ \quad \doi{10.5281/zenodo.25661548}}
 \end{center}
 \begin{abstract}
 For the Hadamard maximal determinant problem, let $g(n)$ denote the largest
@@ -60,7 +60,10 @@ and both normalized Gram matrices of every maximizer have block sizes
 $6,7,7,7$. At order 29 we retain all fourteen possible inner products
 and test the row and column Grams jointly. Two separately implemented
 enumerations agree up to simultaneous row and column permutation in both
-directions at each order.
+directions at each order. A separate Lean proof establishes attainment
+and the global upper bound at order 29. At order 27 we give a formal
+classification within the enumerated list and identify the remaining
+coverage condition.
 \end{abstract}
 {\small
 \subjclass[2020]{Primary 05B20, 15A15. Secondary 62K05}
@@ -128,8 +131,10 @@ inequalities here and use the Hilbert-symbol formulas of Serre
 \cite{archive} supplies witnesses, candidate lists, two generators and
 permutation certificates. The two extremal statements are unchanged
 from \href{https://doi.org/10.5281/zenodo.25514679}{the original deposit}.
-The present edition adds the second enumeration, its comparison in both
-directions, and a precise account of the formal results.
+The \href{https://doi.org/10.5281/zenodo.25535709}{second edition}
+compares the two enumerations. Section~\ref{sec:lean} gives a further
+proof of Theorem~\ref{B} in Lean and describes the formal results
+for Theorem~\ref{A}.
 
 \paragraph{Witnesses and normalization.}
 The left panel of Figure~\ref{fig:signs} uses generator 1 of Brent's
@@ -932,17 +937,76 @@ maps to index $2761$ of the first list. The two generators share the
 mathematical reductions. Their agreement checks the implementations,
 while the coverage argument is in Sections~\ref{sec:red}--\ref{sec:cols}.
 
-\paragraph{Verification and acknowledgments.}
-In the \href{https://github.com/u5n/maxdet-27-29/tree/v2.0.0}{repository}
-and deposit \cite{archive}, the first generator and its companion
-programs are accompanied by a second search and the two permutation
-tables. The standard-library Lean project checks the column
-identity, propagation, two-profile inequality and loss identity.
-The separate Mathlib development verifies attainment, unconditional
-bounds $g(27)\le252\,500\,463\,604$ and $g(29)\le5\,046\,634\,155\,845$,
-coverage for its own enumerations and selected exclusions. Its final
-reductions still require the full pair checks. Theorems~\ref{A}
-and~\ref{B} use the finite calculations above.
+\section{Formal verification}\label{sec:lean}
+The \href{https://github.com/u5n/maxdet-27-29/tree/v3.0.0}{repository}
+and deposit~\cite{archive} contain the two generators, the permutation
+tables and the Lean sources. The original standard-library project
+proves the column identity, threshold propagation, the two-profile
+inequality and the loss identity. The matrix proofs below use Lean
+4.36.0 with the pinned Mathlib revision.
+
+\paragraph{Order 29.}
+For a positive integer $d$, the predicate \code{Exact.Optimal} at
+$(n,d)$ asserts the existence of an integer sign matrix of order $n$
+with absolute determinant $d$, together with the upper bound $d$ for
+every such matrix. In
+\href{https://github.com/u5n/maxdet-27-29/blob/v3.0.0/research/Cover/Conclusion.lean}{\code{Cover/Conclusion.lean}}
+the declaration \code{Upper29.Cover.Ends.Fast.optimal} proves
+\[
+  \text{\ttfamily Exact.Optimal}\quad 29\quad 1188957517256767569920.
+\]
+Dividing the last integer by $2^{28}$ gives Theorem~\ref{B}.
+The witness is \code{Exact.attained29}. We describe the upper bound
+because its coverage argument differs from the list comparison in
+Section~\ref{sec:replay}.
+
+Suppose a sign matrix violates the upper bound. After normalization,
+choose the matrix or its transpose using the rank constraints on the
+shifted Gram matrix. This single choice controls all the principal
+blocks used in the argument. Take a principal block of order 27
+with largest determinant and, inside it, a largest principal block
+of order 26. The maximal-minor argument in \code{Cover/Maximum.lean}
+and the relabelling checks in \code{Cover/Ascent.lean} show that a
+representative of the required block survives the growth and rank
+tests. The filtered table at order 27 has $8\,084$ entries.
+
+The two remaining coordinates attach to this common block.
+An attachment specifies a border and an ordering of the old
+coordinates. For a pair of attachments the checks recover the
+relative ordering, test the inner product of the new rows and
+apply the determinant and realizability restrictions.
+The finite calculation in \code{Cover/Decks.lean} registers
+$5\,849$ tasks with $902\,366$ initial addresses. These count
+extension data. One address need not represent a realizable matrix.
+The coverage implication in \code{Cover/Manifest.lean} sends any
+strict counterexample to a surviving task. The checked exclusions
+in \code{Cover/Reports.lean} leave the list empty.
+
+The order-29 theorem has no coverage hypothesis. The audit
+\code{research/audit/Order29.lean} restates it directly with
+quantifiers over integer matrices. A separate traversal from the
+final declaration finds only propositional extensionality, classical
+choice and the quotient soundness axiom. The command
+\code{bash research/verify29.sh} rebuilds the import closure and runs
+both audits. This argument establishes the value of the maximum.
+The classification of all equality cases at order 29 remains open here.
+
+\paragraph{Order 27.}
+The formal bounds are
+\[
+ 198\,087\,192\,576\le g(27)\le203\,133\,168\,717.
+\]
+Within the original list of $3\,868$ labelled candidates,
+\code{Archive27.classify} singles out entry $2761$ (numbered from
+zero). For a strict improvement, the reduction in
+\code{Global27/Ladder.lean} leaves $184$ labelled prefixes of order
+ten. Each has seventeen coordinates still to be considered. Its
+conclusion requires the corresponding extension checks. A proof of
+the equality classification also has to retain equality at the cut.
+Accordingly Theorem~\ref{A} uses the computer-assisted coverage and
+exclusions of Sections~\ref{sec:red}--\ref{sec:replay}.
+
+\paragraph{Acknowledgments and responsibility.}
 Haozun Huang chose the research direction and takes responsibility
 for the submission. OpenAI Codex generated the manuscript and assisted
 with the arguments, programs and formalization. Huang understood part of the work, including the choice of strategy.
@@ -976,7 +1040,7 @@ $n\equiv3\bmod 4$, \emph{Math. Z.} \textbf{84} (1964), 438--447.
 \bibitem{archive}
 H. Huang, \emph{The Hadamard maximal determinant problem at orders 27 and 29},
 paper, computation and certificates, Zenodo, 2026.
-\doi{10.5281/zenodo.25535709}.
+\doi{10.5281/zenodo.25661548}.
 \bibitem{cat}
 mizopl, \emph{Hadamard Maximal Determinant Catalog \& New Constructive Records},
 \href{https://github.com/mizopl/hadamard-maxdet/blob/4f1c7b55b558a1091c2480616ab59ceb5ced465c/matrices/literature_witnesses/n029.txt}{order-29 literature witness},

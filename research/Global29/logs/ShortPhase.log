@@ -1,0 +1,9 @@
+2026-12-26 08:03:20 UTC
+c501fe50aaaebdef9e1465dca11d503c75642ec1979fdc9969dc40e6c01c5cc5  Global29/ShortPhase.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortPhase.olean Global29/ShortPhase.lean
+
+real	1m2.837s
+user	0m7.402s
+sys	0m7.333s
+BUILD SUCCESS
+2026-12-26 08:04:22 UTC

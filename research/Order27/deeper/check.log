@@ -1,0 +1,98 @@
+2026-12-26T00:17:47Z
+Python 3.12.16
+g++ (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+9f500fd2db642af90a90af5e99c648925dbba5ff0e4be34636fe3d2540aaaf9f  cover.py
+9ca823aaf3c552c05388b22a4c68df594c64943f85e1ac21fec7a2aa49bfd7fd  exceptional.py
+383ed5de11587472e2b847fea05d429fb301e1ccc21d4e3983b689c8a368d813  frontier.py
+b37c1ff8b073f2fc3245267e41d9b089603fb4442fb7ed439e38352bf87a1be3  square.py
+83c5b603cdf1cd22123961f9843fe0e72db24d9c7b6199f7de216d0b900bed98  verify.py
+427d024ed60855594beffedd0931e56608f41fff39e52249135e565d6aaf83cf  frontier.cpp
+archive SHA256 1c1762511039fb467576433b2abadf800ca6b5ed4f92e80f819ff7b2f772d7dc
+archive entries with an explicit earlier permutation 99
+repetitions.tsv 99 records SHA256 16d4b32f5ab0705fec72b4b0155c68dd18ec90de3920aa68b3b84d59a92077b4
+witness distance 4 deleted matching sizes (2, 1, 1, 0, 0, 0) D 41008724608407416340480 nonsquare
+witness distance 5 deleted matching sizes (2, 2, 1, 0, 0, 0) D 40745658448315621785600 nonsquare
+witness distance 6 deleted matching sizes (2, 2, 2, 0, 0, 0) D 40473741836494213632000 nonsquare
+witness distance 10 deleted matching sizes (2, 2, 2, 2, 1, 1) D 39256600278625399530000 nonsquare
+distance 4 cutoff 40993657367579217100800 cores 1255 active 463
+profiles 58157 raw multisets 71085966914
+level / profile choices / actual masks / accepted signed extensions
+1 1558 1558 1558
+2 9855 12472 8351
+3 56946 81556 10556
+4 61786 98807 15
+terminals sent to Python 15
+terminal counts by minimum deletion size {4: 6, 2: 7, 3: 2}
+presentations 2 D 41008724608407416340480 component degree sequences ((2, 2, 2, 2), (2, 2, 3, 3), (2, 2, 3, 3), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4))
+presentations 3 D 41000073362986829414400 component degree sequences ((2, 2, 2, 2), (2, 2, 2, 2), (3, 3, 3, 3), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4))
+presentations 1 D 40993657367579217100800 component degree sequences ((2, 2, 3, 3), (2, 2, 3, 3), (2, 2, 3, 3), (3, 3, 4, 4, 4), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4))
+relaxation layer 4 passed
+distance 5 cutoff 40745658448315621785600 cores 1002 active 583
+profiles 227454 raw multisets 1221411928504074
+level / profile choices / actual masks / accepted signed extensions
+1 2881 2881 2881
+2 24581 31200 30332
+3 287276 415069 209582
+4 1819987 2908046 158006
+5 1128964 1973302 63
+terminals sent to Python 63
+terminal counts by minimum deletion size {2: 29, 3: 28, 4: 3, 5: 3}
+presentations 3 D 40745658448315621785600 component degree sequences ((2, 2, 2, 2), (2, 2, 2, 2), (2, 2, 3, 3), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4))
+relaxation layer 5 passed
+distance 6 cutoff 40473741836494213632000 cores 792 active 583
+profiles 560514 raw multisets 29241426406146286385
+level / profile choices / actual masks / accepted signed extensions
+1 4011 4011 4011
+2 42758 54717 65993
+3 795164 1173702 1123778
+4 13100582 21464563 7161276
+5 72409686 128610898 2918014
+6 24391615 46687352 902
+terminals sent to Python 902
+terminal counts by minimum deletion size {3: 511, 2: 54, 4: 310, 5: 19, 6: 4, 'small': 4}
+presentations 4 D 40473741836494213632000 component degree sequences ((2, 2, 2, 2), (2, 2, 2, 2), (2, 2, 2, 2), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4), (4, 4, 4, 4, 4))
+relaxation layer 6 passed
+distance 2 cutoff 39238535862641309515776 cores 1958 active 1079
+profiles 1103667 raw multisets 1062759042
+level / profile choices / actual masks / accepted signed extensions
+1 51756 51756 51756
+2 11837068 18860046 19736557
+terminals sent to Python 1786
+ordinary2 exact counts {'large': 1786, 2: 1786, 'prime': 1276, 'archive': 510} archive indices hit 395
+distance 3 cutoff 40473741836494213632000 cores 1575 active 587
+profiles 114733 raw multisets 3400014462
+level / profile choices / actual masks / accepted signed extensions
+1 3951 3951 3951
+2 63419 80229 60678
+3 1821740 2772045 577733
+terminals sent to Python 577733
+ordinary3 exact counts {'large': 577363, 'small': 370, 3: 81, 'prime': 73, 2: 10, 'archive': 8} archive indices hit 1
+distance 4 cutoff 40473741836494213632000 cores 1255 active 636
+profiles 205806 raw multisets 3476933685042
+level / profile choices / actual masks / accepted signed extensions
+1 3859 3859 3859
+2 45360 57375 52122
+3 790658 1165691 437470
+4 8594325 14425158 364136
+terminals sent to Python 364136
+ordinary4 exact counts {'large': 363425, 'small': 711, 3: 18} archive indices hit 0
+distance 5 cutoff 40473741836494213632000 cores 1002 active 636
+profiles 359067 raw multisets 7715829299705322
+level / profile choices / actual masks / accepted signed extensions
+1 3998 3998 3998
+2 42726 54337 58065
+3 728159 1068663 689110
+4 8666983 14209367 1641945
+5 21051616 37753806 32170
+terminals sent to Python 32170
+ordinary5 exact counts {'large': 32072, 'small': 98} archive indices hit 0
+exceptional2 exact counts {'cores': 1123, 'corner_pairs': 11750942, 'tail_pairs': 498344, 'large': 381750, -5: 74, 'prime': 64, 7: 1, 'archive': 11, 'shallow': 2} archive indices hit 6
+archive indices reached at distance 2, including repeated rows 401
+archive indices reached at distance 3 in the higher scan [1576]
+coverage.tsv 1942 records SHA256 c3626a0be81e61e2baa522e547eae41cc6c90283d008696766a71c4990aff689
+All external checks passed. No Lean compilation is performed by this script.
+2026-12-26T00:23:48Z

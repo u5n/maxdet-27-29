@@ -1,0 +1,85 @@
+2026-12-25T20:30:21Z Research directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T20:30:21Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T20:30:21Z exit=0 elapsed=0.122s peak_child_RSS_so_far=89144KiB
+2026-12-25T20:30:21Z Panel26/Hull/Discrete.lean source_SHA256=140a91b38dd79b9fd1c23606366eb2069a5e52ab636e84f47caf0e979aaf1f56
+2026-12-25T20:30:21Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Discrete.olean Panel26/Hull/Discrete.lean
+'Panel26.Hull.Discrete.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:30:35Z exit=0 elapsed=13.797s peak_child_RSS_so_far=2460920KiB
+2026-12-25T20:30:35Z Panel26/Hull/Cap.lean source_SHA256=a5aacefd95dce8724f429c1d863d63ced12de245ff705bacd9e982447da144bc
+2026-12-25T20:30:35Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Cap.olean Panel26/Hull/Cap.lean
+'Panel26.Hull.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:30:45Z exit=0 elapsed=10.736s peak_child_RSS_so_far=2460920KiB
+2026-12-25T20:30:45Z Panel26/Hull/Attain.lean source_SHA256=54cbedff8087d7ad688ead2d8d7c2cf9416d5c02c89d2057e4c0bb754d4bd441
+2026-12-25T20:30:45Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Attain.olean Panel26/Hull/Attain.lean
+'Panel26.Hull.Attain.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Hull.Attain.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Hull.Attain.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:31:06Z exit=0 elapsed=21.015s peak_child_RSS_so_far=2967620KiB
+2026-12-25T20:31:06Z Panel26/Hull/Sharp.lean source_SHA256=5889e96b0889451235f18a1b138950861008aa51b1310347b6d5b8549d552aac
+2026-12-25T20:31:06Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel26/Hull/Sharp.olean Panel26/Hull/Sharp.lean
+'Panel26.Hull.strict_or_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Hull.panel_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Hull.dual_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Hull.exact_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:31:11Z exit=0 elapsed=4.840s peak_child_RSS_so_far=2967620KiB
+2026-12-25T20:31:11Z Panel25/Basic.lean source_SHA256=d2db01847507f6221c25dbfead4b7ec96c941619170cfa38e1f39e21ba7cad41
+2026-12-25T20:31:11Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel25/Basic.olean Panel25/Basic.lean
+2026-12-25T20:31:17Z exit=0 elapsed=5.404s peak_child_RSS_so_far=2967620KiB
+2026-12-25T20:31:17Z Panel25/Complement.lean source_SHA256=e074f7271543f8f35f79196f23bf7c40362b11c47ede5c9f166c7f75b4ffc8ec
+2026-12-25T20:31:17Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel25/Complement.olean Panel25/Complement.lean
+2026-12-25T20:31:24Z exit=0 elapsed=7.808s peak_child_RSS_so_far=2967620KiB
+2026-12-25T20:31:24Z Panel25/First.lean source_SHA256=5a1cee63018b4f694b3875884828b36b589919de1849270cda02facd58e59217
+2026-12-25T20:31:24Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel25/First.olean Panel25/First.lean
+'Panel25.Full.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:31:35Z exit=0 elapsed=10.960s peak_child_RSS_so_far=2967620KiB
+2026-12-25T20:31:35Z Panel25/Complete.lean source_SHA256=0752706e8a940eb22a6f92e78894390c4a1c70829c144816f09ac6aeed3b13d6
+2026-12-25T20:31:35Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Panel25/Complete.olean Panel25/Complete.lean
+'Panel25.Full.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T20:31:39Z exit=0 elapsed=3.723s peak_child_RSS_so_far=2967620KiB
+2026-12-25T20:31:39Z build passed 8 modules
+2026-12-25T20:31:39Z Research directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T20:31:39Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T20:31:39Z exit=0 elapsed=0.061s peak_child_RSS_so_far=89156KiB
+2026-12-25T20:31:39Z Panel26/Hull/Discrete.lean source_SHA256=140a91b38dd79b9fd1c23606366eb2069a5e52ab636e84f47caf0e979aaf1f56
+2026-12-25T20:31:39Z Closure/check.py replay(['Panel26.Hull.Discrete'], jobs=1)
+passed Panel26.Hull.Discrete
+Kernel replay passed 1
+2026-12-25T20:31:46Z replay exit=0 elapsed=6.914s peak_child_RSS_so_far=2823156KiB
+2026-12-25T20:31:46Z Panel26/Hull/Cap.lean source_SHA256=a5aacefd95dce8724f429c1d863d63ced12de245ff705bacd9e982447da144bc
+2026-12-25T20:31:46Z Closure/check.py replay(['Panel26.Hull.Cap'], jobs=1)
+passed Panel26.Hull.Cap
+Kernel replay passed 1
+2026-12-25T20:31:55Z replay exit=0 elapsed=9.038s peak_child_RSS_so_far=2823156KiB
+2026-12-25T20:31:55Z Panel26/Hull/Attain.lean source_SHA256=54cbedff8087d7ad688ead2d8d7c2cf9416d5c02c89d2057e4c0bb754d4bd441
+2026-12-25T20:31:55Z Closure/check.py replay(['Panel26.Hull.Attain'], jobs=1)
+passed Panel26.Hull.Attain
+Kernel replay passed 1
+2026-12-25T20:32:44Z replay exit=0 elapsed=48.697s peak_child_RSS_so_far=2871872KiB
+2026-12-25T20:32:44Z Panel26/Hull/Sharp.lean source_SHA256=5889e96b0889451235f18a1b138950861008aa51b1310347b6d5b8549d552aac
+2026-12-25T20:32:44Z Closure/check.py replay(['Panel26.Hull.Sharp'], jobs=1)
+passed Panel26.Hull.Sharp
+Kernel replay passed 1
+2026-12-25T20:32:59Z replay exit=0 elapsed=14.707s peak_child_RSS_so_far=2871872KiB
+2026-12-25T20:32:59Z Panel25/Basic.lean source_SHA256=d2db01847507f6221c25dbfead4b7ec96c941619170cfa38e1f39e21ba7cad41
+2026-12-25T20:32:59Z Closure/check.py replay(['Panel25.Basic'], jobs=1)
+passed Panel25.Basic
+Kernel replay passed 1
+2026-12-25T20:33:07Z replay exit=0 elapsed=8.399s peak_child_RSS_so_far=2871872KiB
+2026-12-25T20:33:07Z Panel25/Complement.lean source_SHA256=e074f7271543f8f35f79196f23bf7c40362b11c47ede5c9f166c7f75b4ffc8ec
+2026-12-25T20:33:07Z Closure/check.py replay(['Panel25.Complement'], jobs=1)
+passed Panel25.Complement
+Kernel replay passed 1
+2026-12-25T20:33:23Z replay exit=0 elapsed=16.113s peak_child_RSS_so_far=2871872KiB
+2026-12-25T20:33:23Z Panel25/First.lean source_SHA256=5a1cee63018b4f694b3875884828b36b589919de1849270cda02facd58e59217
+2026-12-25T20:33:23Z Closure/check.py replay(['Panel25.First'], jobs=1)
+passed Panel25.First
+Kernel replay passed 1
+2026-12-25T20:33:33Z replay exit=0 elapsed=9.962s peak_child_RSS_so_far=2871872KiB
+2026-12-25T20:33:33Z Panel25/Complete.lean source_SHA256=0752706e8a940eb22a6f92e78894390c4a1c70829c144816f09ac6aeed3b13d6
+2026-12-25T20:33:33Z Closure/check.py replay(['Panel25.Complete'], jobs=1)
+passed Panel25.Complete
+Kernel replay passed 1
+2026-12-25T20:33:54Z replay exit=0 elapsed=21.142s peak_child_RSS_so_far=2871872KiB
+2026-12-25T20:33:54Z replay passed 8 modules

@@ -1,0 +1,11 @@
+2026-12-26 06:21:45 UTC
+a050964d2e699ef6f64f491525cb19b42049d8e2e03eb65c68e7895baacaa109  Global29/SchurBorder.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurBorder.olean Global29/SchurBorder.lean
+'Global29.Schur.schur_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Schur.schur_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m13.661s
+user	0m3.709s
+sys	0m1.256s
+BUILD SUCCESS
+2026-12-26 06:21:59 UTC

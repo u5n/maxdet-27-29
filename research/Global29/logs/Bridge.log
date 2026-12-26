@@ -1,0 +1,17 @@
+2026-12-26 04:55:27 UTC
+a5010ca482af7b20c38c6aa485cac94a8c15e8f8300d8263560dc6b7cd53524c  Global29/Bridge.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Bridge.olean Global29/Bridge.lean
+Global29.Cert.rejected {r d i : ℕ} {src : Layer} {v : Cert} {X : Sq 29} {R : FSet} {w : Fin r → I}
+  (ok : v.check src r i = true) (s : Signs X) (c : Candidate (gram X) d) (sm : Catalogue29.Smaller (gram X) (gram Xᵀ))
+  (limit : Limit (gram X) R) (h : Presented (gram X) R (src.get i) w) : (gram X).det ≤ goal
+Global29.Reduce.on_path {r d : ℕ} {src dst : Layer} {X : Sq 29} {R : FSet} (all : Reduce src dst r 0 src.size)
+  (coverage : Cover.Covers r src) (s : Signs X) (c : Candidate (gram X) d) (sm : Catalogue29.Smaller (gram X) (gram Xᵀ))
+  (limit : Limit (gram X) R) (high : goal < (gram X).det) (path : Reach (gram X) goal R) (size : Finset.card R = r) :
+  In dst r (gram X) R
+'Global29.reduce_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.528s
+user	0m2.183s
+sys	0m0.996s
+BUILD SUCCESS
+2026-12-26 04:55:31 UTC

@@ -1,0 +1,6 @@
+2026-12-26T08:34:04+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:34:04+00:00 build Cover.DirectCorrect source_SHA256=c1e68fcfa8077a31e4166e3ca106b50479898e893507de707669d44ba00569ca
+2026-12-26T08:34:04+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/DirectCorrect.olean Cover/DirectCorrect.lean
+2026-12-26T08:34:11+00:00 exit 0 Cover.DirectCorrect wall 7.66 cpu 0.93 peak-rss-KiB 491144
+2026-12-26T08:34:11+00:00 output_SHA256=ca053f2cc4f95fb159c8575a558fcb866cb16c0cd9c13b1429a2853241f9b8b8 Cover.DirectCorrect
+2026-12-26T08:34:11+00:00 total 1 failures []

@@ -1,0 +1,79 @@
+2026-12-25T18:52:53+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T18:52:53+00:00 469b79e0b1a7f2aa19da7e3212ee024ac91790ae960517d13a9ac8d968a3312e lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D000.olean Direct/Data/D000.lean
+2026-12-25T18:53:15+00:00 exit 0 elapsed 21.977 peak_child_KiB 503308
+2026-12-25T18:53:15+00:00 239206b795469e0e4f4a51f413e2a7a189a105c373edb54988cb9c62e69cbda7 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D001.olean Direct/Data/D001.lean
+2026-12-25T18:53:32+00:00 exit 0 elapsed 17.237 peak_child_KiB 503308
+2026-12-25T18:53:33+00:00 b6a14d86a5d262632743bedc046a97542fefeb87bf87fc7be63cc352a7f748d0 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D002.olean Direct/Data/D002.lean
+2026-12-25T18:53:52+00:00 exit 0 elapsed 19.593 peak_child_KiB 503308
+2026-12-25T18:53:52+00:00 f29abc8a8c666fcf02dcd454b5d72c502985adf4524c9ef048e708838c692518 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D003.olean Direct/Data/D003.lean
+2026-12-25T18:54:15+00:00 exit 0 elapsed 23.003 peak_child_KiB 503308
+2026-12-25T18:54:15+00:00 c65842910310d1a1ec0c0fa475b7cb81957fd946a53fb728dddb76214158f18f lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D004.olean Direct/Data/D004.lean
+2026-12-25T18:54:37+00:00 exit 0 elapsed 21.411 peak_child_KiB 527324
+2026-12-25T18:54:37+00:00 3ff0c0159df444896423122a2f24ee94e82f5fd69577f1df5c4d32563382976b lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D005.olean Direct/Data/D005.lean
+2026-12-25T18:54:58+00:00 exit 0 elapsed 21.849 peak_child_KiB 527324
+2026-12-25T18:54:58+00:00 f024cbeeb4d663f61db056e43dd559dae6c36b03a9becf902b410a2279f2fd54 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D006.olean Direct/Data/D006.lean
+2026-12-25T18:55:22+00:00 exit 0 elapsed 24.126 peak_child_KiB 527324
+2026-12-25T18:55:23+00:00 f13f5bb480e2564c8153eb4c0e15b34a59b71a72acacb8774f85af06821b62b3 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D007.olean Direct/Data/D007.lean
+2026-12-25T18:55:43+00:00 exit 0 elapsed 20.253 peak_child_KiB 527324
+2026-12-25T18:55:43+00:00 3d0e8e4590124efc72116da751c0fc38bb90c04aadad0f670cf7427f1ffbc6ab lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D008.olean Direct/Data/D008.lean
+2026-12-25T18:56:06+00:00 exit 0 elapsed 23.659 peak_child_KiB 529380
+2026-12-25T18:56:06+00:00 9a6994e7cd564e8f18680856f515edb8be18f1f9d2d43ad52414a29b47ed78c3 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D009.olean Direct/Data/D009.lean
+2026-12-25T18:56:22+00:00 exit 0 elapsed 15.581 peak_child_KiB 529380
+2026-12-25T18:56:22+00:00 a3373a856c640f9c31b4ec6b514f1d29b3b354a8e5ee965aa6b468f194f9457b lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D010.olean Direct/Data/D010.lean
+2026-12-25T18:56:42+00:00 exit 0 elapsed 20.102 peak_child_KiB 529380
+2026-12-25T18:56:42+00:00 283d571988321d956f50f78ad4661e5e9400a3f1459a1d7b710aff1a194c3e59 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D011.olean Direct/Data/D011.lean
+2026-12-25T18:56:59+00:00 exit 0 elapsed 16.531 peak_child_KiB 531940
+2026-12-25T18:56:59+00:00 41b2e90a038afdc7ddecee979d2c87294bdc580486fa49e9b092f9c8b30b447e lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D012.olean Direct/Data/D012.lean
+2026-12-25T18:57:19+00:00 exit 0 elapsed 20.611 peak_child_KiB 531940
+2026-12-25T18:57:19+00:00 e9283cb413fc8621b393062246d690533ba476dc3150f58e726d0fa1cf6e5f0b lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D013.olean Direct/Data/D013.lean
+2026-12-25T18:57:44+00:00 exit 0 elapsed 24.331 peak_child_KiB 534736
+2026-12-25T18:57:44+00:00 a829e4d503b1f865d964c03d3e610f7747adfde32e3a36571bb6b312898b7904 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D014.olean Direct/Data/D014.lean
+2026-12-25T18:57:56+00:00 exit 0 elapsed 12.406 peak_child_KiB 534736
+2026-12-25T18:57:56+00:00 c218ef76c7caf674c7cdf1da7dbd45fce6351600374a5d64b451f11f5eb05a52 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D015.olean Direct/Data/D015.lean
+2026-12-25T18:58:13+00:00 exit 0 elapsed 17.316 peak_child_KiB 534736
+2026-12-25T18:58:13+00:00 d6d5d0f43e74a5910f1163a8997008ce8a118976f1a7f9171bf88a76aeeccb06 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D016.olean Direct/Data/D016.lean
+2026-12-25T18:58:34+00:00 exit 0 elapsed 20.8 peak_child_KiB 537852
+2026-12-25T18:58:34+00:00 edc8265eb68d32731d2e9b0ab6c192693333e4a894d219f5d4f1f64d9e7fdcd7 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D017.olean Direct/Data/D017.lean
+2026-12-25T18:58:58+00:00 exit 0 elapsed 24.072 peak_child_KiB 537852
+2026-12-25T18:58:58+00:00 120a7bd3b08ee5cb621c0c8f5dfa8ac9511994e2d84ebe728f5120bb2d024610 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D018.olean Direct/Data/D018.lean
+2026-12-25T18:59:18+00:00 exit 0 elapsed 20.045 peak_child_KiB 537852
+2026-12-25T18:59:18+00:00 809f8c035e747a86af69d58779f195ff8c39b6dfbf9a47e52db05ec7b5525120 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D019.olean Direct/Data/D019.lean
+2026-12-25T18:59:39+00:00 exit 0 elapsed 21.185 peak_child_KiB 537852
+2026-12-25T18:59:39+00:00 dc371701b9ff5d828acfb00ed1e8fb048f60c248968740e4c02ccac9bd44d911 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D020.olean Direct/Data/D020.lean
+2026-12-25T19:00:05+00:00 exit 0 elapsed 25.863 peak_child_KiB 537852
+2026-12-25T19:00:05+00:00 ca7f5dde57853d2b97ca684dc9eabedd6200145a15c66db54bb89ac74f0e446e lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D021.olean Direct/Data/D021.lean
+2026-12-25T19:00:33+00:00 exit 0 elapsed 28.066 peak_child_KiB 537852
+2026-12-25T19:00:33+00:00 472484a1eb1ea9ebcf492b78bd10d4dbc94969f9c21529d2f26d274584c9075c lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D022.olean Direct/Data/D022.lean
+2026-12-25T19:00:55+00:00 exit 0 elapsed 21.467 peak_child_KiB 537852
+2026-12-25T19:00:55+00:00 e91f791d59934654302561505fe019e2ddd93ba250fcc5676a4fbbb0fedde1ab lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D023.olean Direct/Data/D023.lean
+2026-12-25T19:01:21+00:00 exit 0 elapsed 25.913 peak_child_KiB 537852
+2026-12-25T19:01:21+00:00 ed0c68472472d1e6e066935dcf73d466ba09a95a8a38a88b843f29b26d8cddee lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D024.olean Direct/Data/D024.lean
+2026-12-25T19:01:41+00:00 exit 0 elapsed 20.43 peak_child_KiB 537852
+2026-12-25T19:01:41+00:00 3a64105df5773cb849b04e6ccd7155f7c02f3c778d3587ef7268d3267d1cc6ac lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D025.olean Direct/Data/D025.lean
+2026-12-25T19:02:06+00:00 exit 0 elapsed 24.384 peak_child_KiB 537852
+2026-12-25T19:02:06+00:00 5c1d218627907028636965dfb47dd6c0833f782be63e7f583f7560571accf8eb lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D026.olean Direct/Data/D026.lean
+2026-12-25T19:02:23+00:00 exit 0 elapsed 17.69 peak_child_KiB 537852
+2026-12-25T19:02:23+00:00 bc6d0782ad9cb1541b3ab4acf45accf9c4db6e6232750f885ea571e18ef367c7 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D027.olean Direct/Data/D027.lean
+2026-12-25T19:02:38+00:00 exit 0 elapsed 14.366 peak_child_KiB 537852
+2026-12-25T19:02:38+00:00 cc142715137a692bd57761c84b7b41d6774025f3dbafbd2454256b65d7d7c8a3 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D028.olean Direct/Data/D028.lean
+2026-12-25T19:03:01+00:00 exit 0 elapsed 23.644 peak_child_KiB 537852
+2026-12-25T19:03:01+00:00 fbc20632f3eb676b085c704c86aec24bc54544aece7b902b645304149a57499d lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D029.olean Direct/Data/D029.lean
+2026-12-25T19:03:41+00:00 exit 0 elapsed 39.365 peak_child_KiB 537852
+2026-12-25T19:03:41+00:00 411e3bbaac0233cd31309fe1c1ad9d3204072ccda3354872d4926ccc45f8b5b7 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D030.olean Direct/Data/D030.lean
+2026-12-25T19:04:02+00:00 exit 0 elapsed 21.878 peak_child_KiB 537852
+2026-12-25T19:04:02+00:00 5b365426158653b1d0431f51d9714ba6f24e3fbf649a40a8154f4af8c7078244 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D031.olean Direct/Data/D031.lean
+2026-12-25T19:04:29+00:00 exit 0 elapsed 26.351 peak_child_KiB 537852
+2026-12-25T19:04:29+00:00 ba4732d14e7495d4f93402872c32d2df1a4e697094aecf1b2c35d52d4082485c lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D032.olean Direct/Data/D032.lean
+2026-12-25T19:04:44+00:00 exit 0 elapsed 14.96 peak_child_KiB 537852
+2026-12-25T19:04:44+00:00 984109571d8644b535fd71537924a3c55f1f4c3090c70bdbc5d3e0d8fbbf3969 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D033.olean Direct/Data/D033.lean
+2026-12-25T19:05:03+00:00 exit 0 elapsed 18.971 peak_child_KiB 537852
+2026-12-25T19:05:03+00:00 c7ed3d0c181d4b58cadc9e85779fc62b0b82dde96a4dc0fe075041776f7ee9d8 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D034.olean Direct/Data/D034.lean
+2026-12-25T19:05:23+00:00 exit 0 elapsed 19.857 peak_child_KiB 537852
+2026-12-25T19:05:23+00:00 fb5b34ada252fb4b3434fb1abe895c0bf383059cb52abe10661ef34f5bae4a0c lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D035.olean Direct/Data/D035.lean
+2026-12-25T19:05:40+00:00 exit 0 elapsed 17.692 peak_child_KiB 537852
+2026-12-25T19:05:40+00:00 a3be62ca1987934ca1e373cc3e5a87eea0bf819482138564cd4e69a7fe2ee6af lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D036.olean Direct/Data/D036.lean
+2026-12-25T19:06:04+00:00 exit 0 elapsed 23.645 peak_child_KiB 537852
+2026-12-25T19:06:04+00:00 73839973c601287dd6123a832f64eeee9b55da980baa55df85e8cb6fec31cd39 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data/D037.olean Direct/Data/D037.lean
+2026-12-25T19:06:12+00:00 exit 0 elapsed 8.237 peak_child_KiB 537852
+2026-12-25T19:06:12+00:00 74d421cff7d0c73a88e798ac2484c61bd4a189fd2ec5bdd7a5caaff0b384324d lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Direct/Data.olean Direct/Data.lean
+2026-12-25T19:06:18+00:00 exit 0 elapsed 6.2 peak_child_KiB 763612

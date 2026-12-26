@@ -1,0 +1,215 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 910 modules, selected 54
+2026-12-25T21:20:23+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T21:20:23+00:00 exit=0 elapsed=0.10
+2026-12-25T21:20:23+00:00 build 1/54 Six29.Kernel source_SHA256=a0f57a08362ae58794624749f9eb747141b0be6f60f5b3fce4c9af3ce9244703
+2026-12-25T21:20:23+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Kernel.olean Six29/Kernel.lean
+2026-12-25T21:20:27+00:00 exit=0 elapsed=4.55
+2026-12-25T21:20:27+00:00 build 2/54 Six29.Partitions source_SHA256=c6e22c34fe676e86d47f839a9fdcc6e1094b95fdc42c112cffcd0ac98f432f22
+2026-12-25T21:20:27+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Partitions.olean Six29/Partitions.lean
+2026-12-25T21:20:36+00:00 exit=0 elapsed=8.69
+2026-12-25T21:20:36+00:00 build 3/54 Six29.Tiles source_SHA256=e40962b8b25e00b366bb6d1b20d8adab674ad6fed66bc2808363b17369f9a102
+2026-12-25T21:20:36+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Tiles.olean Six29/Tiles.lean
+2026-12-25T21:20:40+00:00 exit=0 elapsed=3.61
+2026-12-25T21:20:40+00:00 build 4/54 Six29.Scan.B00 source_SHA256=20e05e1006a7490c318d3430aa513c93e59ab84982bfb3a8851babd1eb879743
+2026-12-25T21:20:40+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B00.olean Six29/Scan/B00.lean
+2026-12-25T21:23:11+00:00 exit=0 elapsed=150.96
+2026-12-25T21:23:11+00:00 build 5/54 Six29.Scan.B01 source_SHA256=2dad1668c7ab4ee451fa65bd2b13a3b0dd6e83d7ec42ed0467581d8b1e31c020
+2026-12-25T21:23:11+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B01.olean Six29/Scan/B01.lean
+2026-12-25T21:24:39+00:00 exit=0 elapsed=88.19
+2026-12-25T21:24:39+00:00 build 6/54 Six29.Scan.B02 source_SHA256=4c81127fede1c26cab2f82ad3c384c79a2f7dfaee7db1f0cf8a2df998d9eac60
+2026-12-25T21:24:39+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B02.olean Six29/Scan/B02.lean
+2026-12-25T21:25:08+00:00 exit=0 elapsed=28.71
+2026-12-25T21:25:08+00:00 build 7/54 Six29.Scan.B03 source_SHA256=18fb1c7d6dbc21e9f0bfae351b8b84e3cefb6de24630c7695e8a928d6d613dcb
+2026-12-25T21:25:08+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B03.olean Six29/Scan/B03.lean
+2026-12-25T21:25:24+00:00 exit=0 elapsed=16.31
+2026-12-25T21:25:24+00:00 build 8/54 Six29.Scan.B04 source_SHA256=39b3b53f66123f615b47d9062322b761d6d97147c87c1f63e009bfe4835f256e
+2026-12-25T21:25:24+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B04.olean Six29/Scan/B04.lean
+2026-12-25T21:25:35+00:00 exit=0 elapsed=11.06
+2026-12-25T21:25:35+00:00 build 9/54 Six29.Scan.B05 source_SHA256=934a8ff2cdf4110c1efae155b671efea33ed69b256acabec2cbd2c4f89aa2995
+2026-12-25T21:25:35+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B05.olean Six29/Scan/B05.lean
+2026-12-25T21:25:40+00:00 exit=0 elapsed=4.83
+2026-12-25T21:25:40+00:00 build 10/54 Six29.Scan.B06 source_SHA256=47ad34a5bde9d3f51f5e8bb3b96c654e2d98fb463cedae4213899138fa5563e1
+2026-12-25T21:25:40+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B06.olean Six29/Scan/B06.lean
+2026-12-25T21:27:09+00:00 exit=0 elapsed=89.44
+2026-12-25T21:27:09+00:00 build 11/54 Six29.Scan.B07 source_SHA256=6e2ea26f67122cf1ca706e34c55dcc888962364f1b16cf8b690099c13975e00b
+2026-12-25T21:27:09+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B07.olean Six29/Scan/B07.lean
+2026-12-25T21:27:34+00:00 exit=0 elapsed=25.26
+2026-12-25T21:27:34+00:00 build 12/54 Six29.Scan.B08 source_SHA256=62fa10db3fc5e601b52e9a187f258896bff91a2bfa494b8900fb0c558d3df9dc
+2026-12-25T21:27:34+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B08.olean Six29/Scan/B08.lean
+2026-12-25T21:27:51+00:00 exit=0 elapsed=16.25
+2026-12-25T21:27:51+00:00 build 13/54 Six29.Scan.B09 source_SHA256=2365a5309f20f8ee513eba4b56c2a142590c1e3479e0dd20c16d55b1b13d769f
+2026-12-25T21:27:51+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B09.olean Six29/Scan/B09.lean
+2026-12-25T21:28:12+00:00 exit=0 elapsed=21.06
+2026-12-25T21:28:12+00:00 build 14/54 Six29.Scan.B10 source_SHA256=d0aa7510e6eb2de8487c99c4047c23c06c933914d839b72327c5127f04f7a58e
+2026-12-25T21:28:12+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B10.olean Six29/Scan/B10.lean
+2026-12-25T21:28:36+00:00 exit=0 elapsed=23.79
+2026-12-25T21:28:36+00:00 build 15/54 Six29.Scan.B11 source_SHA256=57a6ef10df66a734c6eb1053dc122fc9335d1e70db1a5eb7a70674293891ee30
+2026-12-25T21:28:36+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B11.olean Six29/Scan/B11.lean
+2026-12-25T21:28:39+00:00 exit=0 elapsed=3.18
+2026-12-25T21:28:39+00:00 build 16/54 Six29.Scan.B12 source_SHA256=517ffec338a94f634b8a4f48bb6fb228997f05df6c51e861ce35577446bf5d28
+2026-12-25T21:28:39+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B12.olean Six29/Scan/B12.lean
+2026-12-25T21:29:53+00:00 exit=0 elapsed=74.18
+2026-12-25T21:29:53+00:00 build 17/54 Six29.Scan.B13 source_SHA256=fd19b4954486321c537553ac98066d3196da0aca75cf20566ab57ef3fa9c2cdd
+2026-12-25T21:29:53+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B13.olean Six29/Scan/B13.lean
+2026-12-25T21:30:22+00:00 exit=0 elapsed=28.73
+2026-12-25T21:30:22+00:00 build 18/54 Six29.Scan.B14 source_SHA256=42a3eaa620b0ad986817f86b406115fd78766ce40ef6d7403cc06b6cb1ff84cf
+2026-12-25T21:30:22+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B14.olean Six29/Scan/B14.lean
+2026-12-25T21:30:46+00:00 exit=0 elapsed=24.00
+2026-12-25T21:30:46+00:00 build 19/54 Six29.Scan.B15 source_SHA256=0347a3ff88c26d7f20d36015b5c6896a35b76e187e816bda573025efab52edea
+2026-12-25T21:30:46+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B15.olean Six29/Scan/B15.lean
+2026-12-25T21:30:59+00:00 exit=0 elapsed=13.60
+2026-12-25T21:30:59+00:00 build 20/54 Six29.Scan.B16 source_SHA256=0ea6f8827f8f58e338e3647662a2d838701de0f2f94a5eba644fc88a427b5869
+2026-12-25T21:30:59+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B16.olean Six29/Scan/B16.lean
+2026-12-25T21:31:08+00:00 exit=0 elapsed=9.05
+2026-12-25T21:31:08+00:00 build 21/54 Six29.Scan.B17 source_SHA256=5d8d871213a37662861627d7a8cd549f6bdef9fe9604fdf0af666f1877bdbcff
+2026-12-25T21:31:08+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B17.olean Six29/Scan/B17.lean
+2026-12-25T21:31:19+00:00 exit=0 elapsed=10.58
+2026-12-25T21:31:19+00:00 build 22/54 Six29.Scan.B18 source_SHA256=2163e4f5a1b2cde949c96522feecb0495012a947f38e5df133bdb29eea8c3ee1
+2026-12-25T21:31:19+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B18.olean Six29/Scan/B18.lean
+2026-12-25T21:31:27+00:00 exit=0 elapsed=8.57
+2026-12-25T21:31:27+00:00 build 23/54 Six29.Scan.B19 source_SHA256=5d3ea83e0f1f90da24aca279d706a05f4d8db13536769951dca11a41cd414ef3
+2026-12-25T21:31:27+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B19.olean Six29/Scan/B19.lean
+2026-12-25T21:31:34+00:00 exit=0 elapsed=6.99
+2026-12-25T21:31:34+00:00 build 24/54 Six29.Scan.B20 source_SHA256=6824b84d154fdc2ce4ab921db70900b3d4693c710c2aa8ed8ae7bd8e65536b2f
+2026-12-25T21:31:34+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B20.olean Six29/Scan/B20.lean
+2026-12-25T21:31:51+00:00 exit=0 elapsed=16.85
+2026-12-25T21:31:51+00:00 build 25/54 Six29.Scan.B21 source_SHA256=58630804a5297910b36287ec225c1e0284a520d70bdaf0054eb65291ace6c4e2
+2026-12-25T21:31:51+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B21.olean Six29/Scan/B21.lean
+2026-12-25T21:32:15+00:00 exit=0 elapsed=23.43
+2026-12-25T21:32:15+00:00 build 26/54 Six29.Scan.B22 source_SHA256=fbe13550b34785217abc2b708e935331189148c49d8693708b12af0d1973e1bc
+2026-12-25T21:32:15+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B22.olean Six29/Scan/B22.lean
+2026-12-25T21:32:25+00:00 exit=0 elapsed=10.36
+2026-12-25T21:32:25+00:00 build 27/54 Six29.Scan.B23 source_SHA256=bd27ab726843394892ac618d42aab829c31ca70a01b420721511dd3bf1e221f2
+2026-12-25T21:32:25+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B23.olean Six29/Scan/B23.lean
+2026-12-25T21:32:35+00:00 exit=0 elapsed=9.72
+2026-12-25T21:32:35+00:00 build 28/54 Six29.Scan.B24 source_SHA256=ba3d7b8a9ebab4fe180c513901c7553294c81e95d34b0cf9568dff37ad9b97ef
+2026-12-25T21:32:35+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B24.olean Six29/Scan/B24.lean
+2026-12-25T21:32:44+00:00 exit=0 elapsed=9.26
+2026-12-25T21:32:44+00:00 build 29/54 Six29.Scan.B25 source_SHA256=83298b8d44ebc315b748a974d7ebdab0a2b52db0e08ff8ea7a54edeb26e49a06
+2026-12-25T21:32:44+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B25.olean Six29/Scan/B25.lean
+2026-12-25T21:32:54+00:00 exit=0 elapsed=9.73
+2026-12-25T21:32:54+00:00 build 30/54 Six29.Scan.B26 source_SHA256=09c4c396d2c7e665be5deda2a75bb870cc6867b67a4f4563c26d07340150b579
+2026-12-25T21:32:54+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B26.olean Six29/Scan/B26.lean
+2026-12-25T21:33:04+00:00 exit=0 elapsed=10.51
+2026-12-25T21:33:04+00:00 build 31/54 Six29.Scan.B27 source_SHA256=a0335efb492b4d37ddce17cb1c7054d4238eadad9e2609e68d3a095d5af244e1
+2026-12-25T21:33:04+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B27.olean Six29/Scan/B27.lean
+2026-12-25T21:33:15+00:00 exit=0 elapsed=11.10
+2026-12-25T21:33:15+00:00 build 32/54 Six29.Scan.B28 source_SHA256=730b887b0bb052c40b94683e25c0f1600ba6a5268f3fb128a03e1f87a36de22b
+2026-12-25T21:33:15+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B28.olean Six29/Scan/B28.lean
+2026-12-25T21:33:27+00:00 exit=0 elapsed=11.80
+2026-12-25T21:33:27+00:00 build 33/54 Six29.Scan.B29 source_SHA256=f90d10cacb5651bb5d70761cad4e5128f378a49163b69e7c3bdbfe935d698228
+2026-12-25T21:33:27+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B29.olean Six29/Scan/B29.lean
+2026-12-25T21:33:43+00:00 exit=0 elapsed=15.54
+2026-12-25T21:33:43+00:00 build 34/54 Six29.Scan.B30 source_SHA256=40347ec81e239786236c6bf16bf91b9a280ad3a4042e86873b825f6ab3b0d968
+2026-12-25T21:33:43+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B30.olean Six29/Scan/B30.lean
+2026-12-25T21:33:57+00:00 exit=0 elapsed=13.94
+2026-12-25T21:33:57+00:00 build 35/54 Six29.Scan.B31 source_SHA256=747b5ea9e845c9dff0f3886e15c5dc9229da69e8f2f894e362b992009eaf53c0
+2026-12-25T21:33:57+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B31.olean Six29/Scan/B31.lean
+2026-12-25T21:34:01+00:00 exit=0 elapsed=4.71
+2026-12-25T21:34:01+00:00 build 36/54 Six29.Scan.B32 source_SHA256=e4cde5a2492beae44cd7dcfb6ca16322dfbcf5e7d86bfa1a5cfc0dc63ba2a3b0
+2026-12-25T21:34:01+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B32.olean Six29/Scan/B32.lean
+2026-12-25T21:34:12+00:00 exit=0 elapsed=10.83
+2026-12-25T21:34:12+00:00 build 37/54 Six29.Scan.B33 source_SHA256=6860058453bb171d487da471e5044f6f1e0f65ba9377a5a3cb78ada32e30161b
+2026-12-25T21:34:12+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B33.olean Six29/Scan/B33.lean
+2026-12-25T21:34:22+00:00 exit=0 elapsed=9.84
+2026-12-25T21:34:22+00:00 build 38/54 Six29.Scan.B34 source_SHA256=b71250b46137ff46d22b4d41fb16f95ec45de3733861c7034069ec6a48ea1999
+2026-12-25T21:34:22+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B34.olean Six29/Scan/B34.lean
+2026-12-25T21:34:36+00:00 exit=0 elapsed=13.96
+2026-12-25T21:34:36+00:00 build 39/54 Six29.Scan.B35 source_SHA256=de9a962645c627d794d3f2cfba187d26a958a4e4db41f4a14f136c3f7bfee8e0
+2026-12-25T21:34:36+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B35.olean Six29/Scan/B35.lean
+2026-12-25T21:34:48+00:00 exit=0 elapsed=11.98
+2026-12-25T21:34:48+00:00 build 40/54 Six29.Scan.B36 source_SHA256=8205a439c4d03d5a12ea22833b71eafd1b91b57f9f603d7f34a20f332dab3305
+2026-12-25T21:34:48+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B36.olean Six29/Scan/B36.lean
+2026-12-25T21:35:08+00:00 exit=0 elapsed=19.60
+2026-12-25T21:35:08+00:00 build 41/54 Six29.Scan.B37 source_SHA256=cd81c0c4a608171fddf41b2ca19a10a3f9748d32d7532fd71bb6b44249e51173
+2026-12-25T21:35:08+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B37.olean Six29/Scan/B37.lean
+2026-12-25T21:35:24+00:00 exit=0 elapsed=16.04
+2026-12-25T21:35:24+00:00 build 42/54 Six29.Scan.B38 source_SHA256=460f57bcb29780546ba1ebb278bc8bc541f046ae75ab98f4b6519c77d0eef87d
+2026-12-25T21:35:24+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B38.olean Six29/Scan/B38.lean
+2026-12-25T21:35:46+00:00 exit=0 elapsed=21.88
+2026-12-25T21:35:46+00:00 build 43/54 Six29.Scan.B39 source_SHA256=945e21d6e757b2495ae3985ad378b468ec54c0e2a446b583009afe7cdc0ad444
+2026-12-25T21:35:46+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B39.olean Six29/Scan/B39.lean
+2026-12-25T21:36:07+00:00 exit=0 elapsed=21.87
+2026-12-25T21:36:08+00:00 build 44/54 Six29.Scan.B40 source_SHA256=e9ab7fbf3864f2042b482a15830f6d7188a53ba64a9a731cb6d933b95c5e5274
+2026-12-25T21:36:08+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B40.olean Six29/Scan/B40.lean
+2026-12-25T21:36:22+00:00 exit=0 elapsed=14.36
+2026-12-25T21:36:22+00:00 build 45/54 Six29.Scan.B41 source_SHA256=ead327f0434f5083fc1dee5ef575768bf947f83f534eb4c9df27e48c62b36bd2
+2026-12-25T21:36:22+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B41.olean Six29/Scan/B41.lean
+2026-12-25T21:36:37+00:00 exit=0 elapsed=15.02
+2026-12-25T21:36:37+00:00 build 46/54 Six29.Scan.B42 source_SHA256=86dacf67505e3c5bd6d8fe9eca67522c9b1325c24e5c9ce952524199cc5b5098
+2026-12-25T21:36:37+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B42.olean Six29/Scan/B42.lean
+2026-12-25T21:36:51+00:00 exit=0 elapsed=14.54
+2026-12-25T21:36:51+00:00 build 47/54 Six29.Scan.B43 source_SHA256=32d7d54fd48390110b7f1c348f468df40e9ee89672105eba6f1df91b352415fa
+2026-12-25T21:36:51+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B43.olean Six29/Scan/B43.lean
+2026-12-25T21:37:04+00:00 exit=0 elapsed=13.00
+2026-12-25T21:37:04+00:00 build 48/54 Six29.Scan.B44 source_SHA256=ec0ae8c3879419da7b2b636eb6e8b7f3fb9ced607c2b241360424ab28dd4cad3
+2026-12-25T21:37:04+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B44.olean Six29/Scan/B44.lean
+2026-12-25T21:37:28+00:00 exit=0 elapsed=23.43
+2026-12-25T21:37:28+00:00 build 49/54 Six29.Scan.B45 source_SHA256=c080b90c69fbe0f367eba25bb8d5b69b59678f20f81d94f7eac596cfb2758954
+2026-12-25T21:37:28+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B45.olean Six29/Scan/B45.lean
+2026-12-25T21:37:45+00:00 exit=0 elapsed=17.02
+2026-12-25T21:37:45+00:00 build 50/54 Six29.Scan.B46 source_SHA256=c7b50827de27adfb07cfe214f2a20563efc2518df2875d7e20c8278ef889bc64
+2026-12-25T21:37:45+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B46.olean Six29/Scan/B46.lean
+2026-12-25T21:38:02+00:00 exit=0 elapsed=17.57
+2026-12-25T21:38:02+00:00 build 51/54 Six29.Scan.B47 source_SHA256=7e0d6d20e00c53e1cb557b608519767d326528a06c08c2f84ef6554d899bd518
+2026-12-25T21:38:02+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B47.olean Six29/Scan/B47.lean
+2026-12-25T21:38:19+00:00 exit=0 elapsed=16.46
+2026-12-25T21:38:19+00:00 build 52/54 Six29.Scan.B48 source_SHA256=55307a85568bc5730a1012c64788fa5b32f6d3d6b0d9ea1d56c12d7103df1807
+2026-12-25T21:38:19+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B48.olean Six29/Scan/B48.lean
+2026-12-25T21:38:35+00:00 exit=0 elapsed=16.47
+2026-12-25T21:38:35+00:00 build 53/54 Six29.Scan.B49 source_SHA256=66669451f5662656deab7a77565fea3f825d86e4f5e61933831bade2a380fe68
+2026-12-25T21:38:35+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Scan/B49.olean Six29/Scan/B49.lean
+2026-12-25T21:38:44+00:00 exit=0 elapsed=8.41
+2026-12-25T21:38:44+00:00 build 54/54 Six29.Checked source_SHA256=274ce34d4ce8e9dc5905f354a49babc356954c0bc7b1d5ca6e6f5f0f8a9ab56a
+2026-12-25T21:38:44+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Checked.olean Six29/Checked.lean
+2026-12-25T21:38:53+00:00 exit=0 elapsed=8.87
+2026-12-25T21:38:53+00:00 build passed 54
+2026-12-25T21:38:53+00:00 replay 1/54 Six29.Kernel source_SHA256=a0f57a08362ae58794624749f9eb747141b0be6f60f5b3fce4c9af3ce9244703
+passed Six29.Kernel
+Kernel replay passed 1
+2026-12-25T21:39:01+00:00 replay elapsed=7.88 Six29.Kernel
+2026-12-25T21:39:01+00:00 replay 2/54 Six29.Partitions source_SHA256=c6e22c34fe676e86d47f839a9fdcc6e1094b95fdc42c112cffcd0ac98f432f22
+passed Six29.Partitions
+Kernel replay passed 1
+2026-12-25T21:39:17+00:00 replay elapsed=16.57 Six29.Partitions
+2026-12-25T21:39:17+00:00 replay 3/54 Six29.Tiles source_SHA256=e40962b8b25e00b366bb6d1b20d8adab674ad6fed66bc2808363b17369f9a102
+passed Six29.Tiles
+Kernel replay passed 1
+2026-12-25T21:39:23+00:00 replay elapsed=6.29 Six29.Tiles
+2026-12-25T21:39:23+00:00 replay 4/54 Six29.Scan.B00 source_SHA256=20e05e1006a7490c318d3430aa513c93e59ab84982bfb3a8851babd1eb879743
+
+Traceback (most recent call last):
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/check.py", line 175, in <module>
+    main()
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/check.py", line 163, in main
+    baseline.replay([m],1)
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 87, in replay
+    list(pool.map(check,sorted(mods,key=lambda x:heavy.index(x) if x in heavy else 100)))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 82, in check
+    msg=run(["lean","-j1","--run",f,m])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 30, in run
+    raise RuntimeError(f"{args} returned {p.returncode}")
+RuntimeError: ['lean', '-j1', '--run', PosixPath('/workspace/scratch/e6d7a8ce649b/work/tmp/tmprai7y7nh/Verify.lean'), 'Six29.Scan.B00'] returned -9

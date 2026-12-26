@@ -1,0 +1,18 @@
+2026-12-26 04:40:24 UTC
+fc38d35915a221dd87da6cee373b5001a1e2f9dcc3137207ee65ba6b67bc6431  Global29/Mean.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Mean.olean Global29/Mean.lean
+Global29.mean_bound {ι : Type} [DecidableEq ι] (s : Finset ι) (f : ι → ℤ) {w : ℤ} (hw : 0 ≤ w) (pos : ∀ i ∈ s, 0 ≤ f i)
+  (budget : ∑ i ∈ s, f i ≤ ↑s.card * w) : ∏ i ∈ s, f i ≤ w ^ s.card
+Global29.schur_all {n d : ℕ} {G : Sq n} {s : SetN n} {F : Fin n → ℤ} {c : ℤ} (cand : Candidate G d) (cp : 0 < c)
+  (each : ∀ i ∈ sᶜ, c * vol G (insert i s) ≤ vol G s * F i) : c ^ Finset.card sᶜ * det G ≤ vol G s * ∏ i ∈ sᶜ, F i
+Global29.schur_floor {n d : ℕ} {G : Sq n} {s : SetN n} {c u l T : ℤ} (cand : Candidate G d) (high : T < det G)
+  (cp : 0 < c) (cap : ∀ i ∈ sᶜ, c * vol G (insert i s) ≤ vol G s * u)
+  (limit : vol G s * l * u ^ (Finset.card sᶜ - 1) ≤ c ^ Finset.card sᶜ * T) (i : Fin n) :
+  i ∈ sᶜ → vol G s * l < c * vol G (insert i s)
+'Global29.schur_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.695s
+user	0m2.966s
+sys	0m0.650s
+BUILD SUCCESS
+2026-12-26 04:40:27 UTC

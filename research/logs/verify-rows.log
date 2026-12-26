@@ -1,0 +1,5 @@
+2026-12-25T18:56:48+00:00 reading Lean literals and the frozen archive
+2026-12-25T18:57:08+00:00 185 checked slices 1059191 matrices
+2026-12-25T18:57:16+00:00 {'Slices': 1059191, 'Direct': 1801, 'Archive29': 1994, 'Panels': 3} distinct and exhaustive zero-based IDs
+2026-12-25T18:57:52+00:00 exact agreement 1062989 rows, 431573534 integer entries
+2026-12-25T18:57:52+00:00 separate k labels checked where present 1997

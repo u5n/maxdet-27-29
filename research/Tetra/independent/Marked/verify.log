@@ -1,0 +1,43 @@
+2026-12-25T23:43:53Z
+Running verify.sh --sanitize
+Python 3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]
+g++ (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+10751b355129003d3caa60f1589131d28073bf0e1b84e4d5163af5f6e3b7304f  catalogue.py
+d88bb54e08c2835c1460a13a9efee9b1eb8739cadd397c2034ec84e8c6bd6190  columns.txt
+61f30838d4dea41f77c39a1a8ca2ec06748439bd27c4e0cbc25f2f4fc5c8adc7  mark.cpp
+c6493d6716a360c7c9ff8157d5196032649a052150c4b2697beaafd59b5f4360  orbits.txt
+4456af5d6e9779850c09620454d9046dc2486574198e3883c507f930d721c69e  leaders.txt
+8c1f79813bb779778b27ed78838232bccd1945c6452262571086649c20d98a0c  separate.py
+733b1cdf9da3f0d5286ff319a7e2ee0d602fd603d1bc153c9584f8abe22a6aef  replay.py
+43e9b7f03c567697e0e37fbabec7e281acf55618ad715ab1deabc79671eb0f5c  representative.py
+8d894aaa5507139cb514156c672beded0e6b1eaec0022ec2b04cc1d313186003  verify.sh
+Orthogonality checked on 487 order-28 matrices
+Normalized column data SHA-256 d88bb54e08c2835c1460a13a9efee9b1eb8739cadd397c2034ec84e8c6bd6190
+Rows 487 distinct keys 487 largest projected order 29484 search nodes 1025481
+kind 0 marks 90096 orbits 48627
+kind 1 marks 1410729 orbits 771410
+kind 2 marks 94587 orbits 48100
+2026-12-25T23:44:21Z
+Exact pair graph labels 87198
+Exact distinct base profiles 487
+Exact distinct admissible marked profiles 819510
+2026-12-25T23:45:54Z
+Verified stabilizer chain depths [(0, 137), (1, 266), (2, 56), (3, 16), (4, 5), (5, 4), (6, 1), (7, 1), (9, 1)]
+Projected permutation group orders [(1, 137), (2, 198), (3, 20), (4, 61), (6, 18), (8, 11), (9, 1), (12, 16), (14, 5), (16, 1), (24, 4), (26, 1), (27, 1), (28, 2), (36, 1), (48, 2), (72, 3), (168, 2), (1092, 1), (4368, 1), (29484, 1)]
+Orbits of single columns 7570
+Orbits of row-column pairs (descendants) 208310
+Marked triple orbit totals [(0, 48627), (1, 771410), (2, 48100)]
+Admissible HT classes 819510
+Admissible H classes 1639020
+Stabilizers for type 10 [(1, 769900), (2, 1188), (3, 280), (4, 16), (6, 18), (9, 6), (18, 2)]
+Stabilizers for type 21 [(1, 47472), (2, 428), (3, 172), (4, 24), (9, 4)]
+Normalized labelled count 127951096020289588262062535857085804670101920595545423872000000000000
+Full labelled count 18439696267475927788804532032940380048133527357860354239502825379420176384000000000000
+Boundary representatives with full Bareiss check [(10, 900), (21, 73)]
+Absolute determinant 1170380056049630576640
+2026-12-25T23:46:35Z
+All marked-triple checks passed.

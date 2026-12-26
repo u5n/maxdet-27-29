@@ -1,0 +1,3 @@
+Fri Dec 25 18:19:11 UTC 2026
+rebuild Closure.Wide27 -j1
+work/baseline-retry.sh: line 6:    12 Killed                  lean -j1 -DElab.async=false -DwarningAsError=true -o "$BASEBUILD/Closure/$m.olean" "Closure/$m.lean"

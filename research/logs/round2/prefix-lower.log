@@ -1,0 +1,150 @@
+2026-12-26T04:18:26+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:18:26+00:00 build Cover.Steps.S01_000 source_SHA256=f0138f591ea2408f2a83e80cd65193649307d58ebbb92222f3d24f4595efce30
+2026-12-26T04:18:26+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S01_000.olean Cover/Steps/S01_000.lean
+2026-12-26T04:18:26+00:00 exit 0 Cover.Steps.S01_000 wall 0.35 cpu 0.25 peak-rss-KiB 490872
+2026-12-26T04:18:26+00:00 output_SHA256=5a219d02223a341247dbbf201ee2542cccc12a571424eb0bf23d7b4943524918 Cover.Steps.S01_000
+2026-12-26T04:18:26+00:00 build Cover.Steps.S02_000 source_SHA256=5c6823a65db0d765fd6fdf50b02379e63bc4cf328eb5d93d6a65a0666c4078d4
+2026-12-26T04:18:26+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S02_000.olean Cover/Steps/S02_000.lean
+2026-12-26T04:18:27+00:00 exit 0 Cover.Steps.S02_000 wall 0.36 cpu 0.27 peak-rss-KiB 495000
+2026-12-26T04:18:27+00:00 output_SHA256=7b4b15cde272c66c8bb6e9df3d559e00289784f0fe041c467f4aa8ae3b2fc026 Cover.Steps.S02_000
+2026-12-26T04:18:27+00:00 build Cover.Steps.S03_000 source_SHA256=8b15e681be2c757f3d5b7533659d08ae20b8a99aa225c7752bc4d1ebadbd22e0
+2026-12-26T04:18:27+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S03_000.olean Cover/Steps/S03_000.lean
+2026-12-26T04:18:27+00:00 exit 0 Cover.Steps.S03_000 wall 0.45 cpu 0.37 peak-rss-KiB 499276
+2026-12-26T04:18:27+00:00 output_SHA256=4899baf16e960bd898bbf0f5e3759087d1a217c934a49bacc17540d99957bfc4 Cover.Steps.S03_000
+2026-12-26T04:18:27+00:00 build Cover.Steps.S04_000 source_SHA256=72bf817be14bbdcb109f59ddb86bad960b30e797c5fd4ddea813297f74a72dbb
+2026-12-26T04:18:27+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S04_000.olean Cover/Steps/S04_000.lean
+2026-12-26T04:18:28+00:00 exit 0 Cover.Steps.S04_000 wall 0.68 cpu 0.54 peak-rss-KiB 501428
+2026-12-26T04:18:28+00:00 output_SHA256=8b82fc1815e776ef0bc7a137605d35919d0a2b0361718532592a04fddb5dc301 Cover.Steps.S04_000
+2026-12-26T04:18:28+00:00 build Cover.Steps.S05_000 source_SHA256=2927d16ac4732123235e0b4cfa9fe66079cfa0ad69c433bcf3e6fda150b7e562
+2026-12-26T04:18:28+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S05_000.olean Cover/Steps/S05_000.lean
+2026-12-26T04:18:29+00:00 exit 0 Cover.Steps.S05_000 wall 0.92 cpu 0.62 peak-rss-KiB 501428
+2026-12-26T04:18:29+00:00 output_SHA256=8be89b70dec29026b30d0c967f71982f62496a876b5430ca3c4390e182fcbbae Cover.Steps.S05_000
+2026-12-26T04:18:29+00:00 build Cover.Steps.S06_000 source_SHA256=d9d3c73cd42b6914e3b92f6002422198af7582cf37075f038a38f6218d64c4be
+2026-12-26T04:18:29+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S06_000.olean Cover/Steps/S06_000.lean
+2026-12-26T04:18:29+00:00 exit 0 Cover.Steps.S06_000 wall 0.59 cpu 0.49 peak-rss-KiB 501488
+2026-12-26T04:18:29+00:00 output_SHA256=3c9cdd544c94b63907f2adace540509dad3c7642e192c36f11379157560f7eaa Cover.Steps.S06_000
+2026-12-26T04:18:29+00:00 build Cover.Steps.S07_000 source_SHA256=953739eae8a630837044631296f41c92a9fe2818383fd1c78390df1a16b86d6c
+2026-12-26T04:18:29+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S07_000.olean Cover/Steps/S07_000.lean
+2026-12-26T04:18:30+00:00 exit 0 Cover.Steps.S07_000 wall 0.85 cpu 0.76 peak-rss-KiB 505600
+2026-12-26T04:18:30+00:00 output_SHA256=bf0d8c1bb2d6dbd50a4ff37a663a9bd0c01cb5bc51ea83796bb661725f3284e2 Cover.Steps.S07_000
+2026-12-26T04:18:30+00:00 build Cover.Steps.S08_000 source_SHA256=95eeece0dbdb24f7bc80f304bd7f88997fe3fd86b0be1917d6c06fa2d1555f51
+2026-12-26T04:18:30+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S08_000.olean Cover/Steps/S08_000.lean
+2026-12-26T04:18:31+00:00 exit 0 Cover.Steps.S08_000 wall 1.22 cpu 1.02 peak-rss-KiB 507500
+2026-12-26T04:18:31+00:00 output_SHA256=92640fd749c2b2e797fc1250f59e0c09765327699c6f33711cb7815763d2e3d2 Cover.Steps.S08_000
+2026-12-26T04:18:31+00:00 build Cover.Steps.S09_000 source_SHA256=ff8cb131fe934acad95157de8817498af3fd6d37063658ca397aefa92f4d60ce
+2026-12-26T04:18:31+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S09_000.olean Cover/Steps/S09_000.lean
+2026-12-26T04:18:32+00:00 exit 0 Cover.Steps.S09_000 wall 0.91 cpu 0.81 peak-rss-KiB 518080
+2026-12-26T04:18:32+00:00 output_SHA256=4ffd791fff77e568cfae5385c6811b0d4707f02b77e726625c9ea47affb468c8 Cover.Steps.S09_000
+2026-12-26T04:18:32+00:00 build Cover.Steps.S10_000 source_SHA256=021b611e73f00f8f381111e85850abdd9055184398ac05e95c72677493e30b0f
+2026-12-26T04:18:32+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S10_000.olean Cover/Steps/S10_000.lean
+2026-12-26T04:18:34+00:00 exit 0 Cover.Steps.S10_000 wall 1.29 cpu 1.2 peak-rss-KiB 525928
+2026-12-26T04:18:34+00:00 output_SHA256=7b9a2de8936ee2ddc25a9026bddd7fbec64656e4631e007402549e382f104b40 Cover.Steps.S10_000
+2026-12-26T04:18:34+00:00 build Cover.Steps.S11_000 source_SHA256=cf4d2a77b07d1fcfbb6b808e3bdf16a34619a0de774d438355ca2a4cca362c27
+2026-12-26T04:18:34+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S11_000.olean Cover/Steps/S11_000.lean
+2026-12-26T04:18:35+00:00 exit 0 Cover.Steps.S11_000 wall 1.58 cpu 1.46 peak-rss-KiB 544472
+2026-12-26T04:18:35+00:00 output_SHA256=6233723bb57c521c757bd5ee0f943c1fc07c9029343d6ff679e086a1998c1ff8 Cover.Steps.S11_000
+2026-12-26T04:18:35+00:00 build Cover.Steps.S12_000 source_SHA256=944f4ae193f1ea2def4700c8dec9b29bb4e299b4155ea33e87ad629e9bd4f466
+2026-12-26T04:18:35+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S12_000.olean Cover/Steps/S12_000.lean
+2026-12-26T04:18:37+00:00 exit 0 Cover.Steps.S12_000 wall 1.65 cpu 1.55 peak-rss-KiB 550584
+2026-12-26T04:18:37+00:00 output_SHA256=82b879531a83dee9931c79caf08cb57a6c63c7205375cc3fd97b06411a3d1d94 Cover.Steps.S12_000
+2026-12-26T04:18:37+00:00 build Cover.Steps.S13_000 source_SHA256=84b0defdeb3a18bc9a4428e4f06a636da748c3e44c25d8e6c8beca56b0047d6b
+2026-12-26T04:18:37+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S13_000.olean Cover/Steps/S13_000.lean
+2026-12-26T04:18:40+00:00 exit 0 Cover.Steps.S13_000 wall 2.74 cpu 2.46 peak-rss-KiB 550584
+2026-12-26T04:18:40+00:00 output_SHA256=e5c7bdf864f5a12ea8412505cd06acd6588d085c554ce15e449192067eaa9dad Cover.Steps.S13_000
+2026-12-26T04:18:40+00:00 build Cover.Steps.S14_000 source_SHA256=2a7c654dcb2523ec8b5583770af4ad1125c4656193a9c3f6d4950d613f17b128
+2026-12-26T04:18:40+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S14_000.olean Cover/Steps/S14_000.lean
+2026-12-26T04:18:42+00:00 exit 0 Cover.Steps.S14_000 wall 2.94 cpu 2.78 peak-rss-KiB 550648
+2026-12-26T04:18:42+00:00 output_SHA256=f772b12089475223aa92148a82a18ae1b6e458a00f54879e023514696dd0dedb Cover.Steps.S14_000
+2026-12-26T04:18:42+00:00 build Cover.Steps.S15_000 source_SHA256=29e2e12c2da98858712958a47b17e08646df5602806c75e4d5e299e580c0d076
+2026-12-26T04:18:42+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S15_000.olean Cover/Steps/S15_000.lean
+2026-12-26T04:18:47+00:00 exit 0 Cover.Steps.S15_000 wall 4.13 cpu 3.98 peak-rss-KiB 565036
+2026-12-26T04:18:47+00:00 output_SHA256=213f6858201a9814dacd30d620948bc452d9fcbabceb063a6288d0c882062f18 Cover.Steps.S15_000
+2026-12-26T04:18:47+00:00 build Cover.Steps.S16_000 source_SHA256=ee0d0eae172eccacfbae96b0097a07ff8294d93efc7f1e383a6f38dd21804b1a
+2026-12-26T04:18:47+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S16_000.olean Cover/Steps/S16_000.lean
+2026-12-26T04:18:52+00:00 exit 0 Cover.Steps.S16_000 wall 5.74 cpu 5.4 peak-rss-KiB 573196
+2026-12-26T04:18:52+00:00 output_SHA256=544d358c98726ba97539cb50bd2b629b57434f81872a75fe26d57db49e9da967 Cover.Steps.S16_000
+2026-12-26T04:18:52+00:00 build Cover.Steps.S17_000 source_SHA256=e8e91aa263c99db69402d7aaea0e0da3de018bd467986733dc3d0b63801762af
+2026-12-26T04:18:52+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S17_000.olean Cover/Steps/S17_000.lean
+2026-12-26T04:18:59+00:00 exit 0 Cover.Steps.S17_000 wall 6.79 cpu 6.51 peak-rss-KiB 585572
+2026-12-26T04:18:59+00:00 output_SHA256=6fb84fb38707b661b6ecb205ecbb8cfd4f496d331f29e899a05336f07cd12a98 Cover.Steps.S17_000
+2026-12-26T04:18:59+00:00 build Cover.Steps.S18_000 source_SHA256=df512a4f310ce5d0bb1235dc65e41e8308fddb914244181032ceb8287dbde05b
+2026-12-26T04:18:59+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S18_000.olean Cover/Steps/S18_000.lean
+2026-12-26T04:19:09+00:00 exit 0 Cover.Steps.S18_000 wall 9.39 cpu 9.12 peak-rss-KiB 620292
+2026-12-26T04:19:09+00:00 output_SHA256=267c7c167b05f3f0e0dc9ce4e1b82f0a25131282b088ffae21d4de6720c25ba9 Cover.Steps.S18_000
+2026-12-26T04:19:09+00:00 build Cover.Steps.S18_001 source_SHA256=93c537a317a9dd97f19b94030f007b47759574d6676234b5ebb791cf39d7e741
+2026-12-26T04:19:09+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S18_001.olean Cover/Steps/S18_001.lean
+2026-12-26T04:19:10+00:00 exit 0 Cover.Steps.S18_001 wall 1.66 cpu 1.54 peak-rss-KiB 620292
+2026-12-26T04:19:10+00:00 output_SHA256=621e987a6c55758500d4f582317cd06244eee29284b9eb42d4607ea3875533cd Cover.Steps.S18_001
+2026-12-26T04:19:10+00:00 build Cover.Steps.S19_000 source_SHA256=2ac074b513242fc8c19b1eaf19a1db746ba0921c1e406fe6874a289a16b4df71
+2026-12-26T04:19:10+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S19_000.olean Cover/Steps/S19_000.lean
+2026-12-26T04:19:22+00:00 exit 0 Cover.Steps.S19_000 wall 11.35 cpu 10.89 peak-rss-KiB 701508
+2026-12-26T04:19:22+00:00 output_SHA256=88e2d46aa5932512252943b0ce9e82c6612996e5a88b66cd009219ce4fef1661 Cover.Steps.S19_000
+2026-12-26T04:19:22+00:00 build Cover.Steps.S19_001 source_SHA256=eeb0db24f9f1fef5e3d6d63c6ea2242f0c5467494fc071c55157bd9ef04cc62b
+2026-12-26T04:19:22+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S19_001.olean Cover/Steps/S19_001.lean
+2026-12-26T04:19:29+00:00 exit 0 Cover.Steps.S19_001 wall 7.59 cpu 7.24 peak-rss-KiB 701508
+2026-12-26T04:19:29+00:00 output_SHA256=917cbbfc3f650a1dca6c55ba33009f5f60880d84aab421e21f50819e54e54d68 Cover.Steps.S19_001
+2026-12-26T04:19:29+00:00 build Cover.Steps.S19_002 source_SHA256=8d12d44592fac5e2b77d517bb17aa3f652a73de619850a589dddf4b3c858f9d6
+2026-12-26T04:19:29+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S19_002.olean Cover/Steps/S19_002.lean
+2026-12-26T04:19:32+00:00 exit 0 Cover.Steps.S19_002 wall 2.66 cpu 2.53 peak-rss-KiB 701508
+2026-12-26T04:19:32+00:00 output_SHA256=4b3cfbdbc32a7480567f2445b21276472af036238c298b27a60034d72253537f Cover.Steps.S19_002
+2026-12-26T04:19:32+00:00 build Cover.Steps.S20_000 source_SHA256=342a93e7c4efea1741eb7f2406716a9511dfe132db557753d0f40d3db192e8d9
+2026-12-26T04:19:32+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S20_000.olean Cover/Steps/S20_000.lean
+2026-12-26T04:19:43+00:00 exit 0 Cover.Steps.S20_000 wall 11.49 cpu 11.09 peak-rss-KiB 792860
+2026-12-26T04:19:43+00:00 output_SHA256=0e5ab3f7b545a8c8b153b2dadffcdc4e09ef4a53288cc7c0fcb4d3531bf99512 Cover.Steps.S20_000
+2026-12-26T04:19:43+00:00 build Cover.Steps.S20_001 source_SHA256=89c4705c5d57d61a52a63b1991b37cebeed2e9316e7ad072291b50831cbe280f
+2026-12-26T04:19:43+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S20_001.olean Cover/Steps/S20_001.lean
+2026-12-26T04:19:54+00:00 exit 0 Cover.Steps.S20_001 wall 11.0 cpu 10.76 peak-rss-KiB 792860
+2026-12-26T04:19:54+00:00 output_SHA256=473cec3efa61311a8839d7d4b932e92f73fb35b74ccc8dd710d805523e6546a5 Cover.Steps.S20_001
+2026-12-26T04:19:54+00:00 build Cover.Steps.S20_002 source_SHA256=285e2079acf9e142105e2861009ddba98f8b0b8f53a4f56f1c97025012e88ac0
+2026-12-26T04:19:54+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S20_002.olean Cover/Steps/S20_002.lean
+2026-12-26T04:20:04+00:00 exit 0 Cover.Steps.S20_002 wall 9.54 cpu 9.24 peak-rss-KiB 792860
+2026-12-26T04:20:04+00:00 output_SHA256=216d7908e171c44a7f52a6de13d0aeab60d6257e2383787e9001fac2d5ed55f3 Cover.Steps.S20_002
+2026-12-26T04:20:04+00:00 build Cover.Steps.S20_003 source_SHA256=e4efcc702dafb0bc6d85f3472e2610866ff8ca6f349876bca7ffd4dbc75c8036
+2026-12-26T04:20:04+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S20_003.olean Cover/Steps/S20_003.lean
+2026-12-26T04:20:12+00:00 exit 0 Cover.Steps.S20_003 wall 8.41 cpu 8.21 peak-rss-KiB 792860
+2026-12-26T04:20:12+00:00 output_SHA256=b1a4f37d4602b5c7b73c85aeca401e8e009c06eee08306866a3ef91f63b7fd74 Cover.Steps.S20_003
+2026-12-26T04:20:12+00:00 build Cover.Steps.S20_004 source_SHA256=f1fcf4827a9345bb7eef0b882a66cc5f2727db590274ea436b5060f17207cdb8
+2026-12-26T04:20:12+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S20_004.olean Cover/Steps/S20_004.lean
+2026-12-26T04:20:14+00:00 exit 0 Cover.Steps.S20_004 wall 2.18 cpu 2.07 peak-rss-KiB 792860
+2026-12-26T04:20:14+00:00 output_SHA256=bdfbc8ec2009545ad8c443399428e15883e0f2c3a7ec428bcebe5318ab50eee6 Cover.Steps.S20_004
+2026-12-26T04:20:14+00:00 build Cover.Steps.S21_000 source_SHA256=b3aba76a597e36c1a3f323e83882f046c2162b786e7a78da69bac00c48edce34
+2026-12-26T04:20:14+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_000.olean Cover/Steps/S21_000.lean
+2026-12-26T04:20:25+00:00 exit 0 Cover.Steps.S21_000 wall 10.79 cpu 10.44 peak-rss-KiB 792860
+2026-12-26T04:20:25+00:00 output_SHA256=77f6581ef39c9b9b69dbeb005cb290ab338f54b5ca84e16d4e650efe2ddec589 Cover.Steps.S21_000
+2026-12-26T04:20:25+00:00 build Cover.Steps.S21_001 source_SHA256=6a5480e9e3393ff770aa6d82e9df12d7860472306b1d48453be713f5e72d304b
+2026-12-26T04:20:25+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_001.olean Cover/Steps/S21_001.lean
+2026-12-26T04:20:39+00:00 exit 0 Cover.Steps.S21_001 wall 13.33 cpu 12.52 peak-rss-KiB 828972
+2026-12-26T04:20:39+00:00 output_SHA256=400d20c8c26b14817a5eb68a3360a3228a687137a500eb7a54fdf77e404f814d Cover.Steps.S21_001
+2026-12-26T04:20:39+00:00 build Cover.Steps.S21_002 source_SHA256=75babb82452d8671e6d2c39027419263b58081afce6ccd67c1c8cc333e4ff09a
+2026-12-26T04:20:39+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_002.olean Cover/Steps/S21_002.lean
+2026-12-26T04:20:49+00:00 exit 0 Cover.Steps.S21_002 wall 10.56 cpu 9.83 peak-rss-KiB 828972
+2026-12-26T04:20:49+00:00 output_SHA256=66c27aede7c0bb61efcea7785a94f8b77462fceabc82b8b1c6237063634da2b6 Cover.Steps.S21_002
+2026-12-26T04:20:49+00:00 build Cover.Steps.S21_003 source_SHA256=a826b38897944d38f66d043928ac1424e2005692ece40034e355f3ca8ab11f1e
+2026-12-26T04:20:49+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_003.olean Cover/Steps/S21_003.lean
+2026-12-26T04:20:59+00:00 exit 0 Cover.Steps.S21_003 wall 10.19 cpu 9.59 peak-rss-KiB 828972
+2026-12-26T04:20:59+00:00 output_SHA256=cd54d847665dbbfd05b7d6904c739ddce6c944027e18163113eef9b98038fc76 Cover.Steps.S21_003
+2026-12-26T04:20:59+00:00 build Cover.Steps.S21_004 source_SHA256=16835b236b7a438072cf5aa3ba67ac59fd2e1c4a0b8a00ec9b43ccef11e27847
+2026-12-26T04:20:59+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_004.olean Cover/Steps/S21_004.lean
+2026-12-26T04:21:11+00:00 exit 0 Cover.Steps.S21_004 wall 11.7 cpu 11.21 peak-rss-KiB 828972
+2026-12-26T04:21:11+00:00 output_SHA256=768d8f8aa262a36de4c09db915dee46136963ecc5b712e43c8bde57f296bd2b4 Cover.Steps.S21_004
+2026-12-26T04:21:11+00:00 build Cover.Steps.S21_005 source_SHA256=637d8812ca64d7f6f3819b625b19e8478adb58e7c1960c09c67d7c2a88be91d1
+2026-12-26T04:21:11+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_005.olean Cover/Steps/S21_005.lean
+2026-12-26T04:21:20+00:00 exit 0 Cover.Steps.S21_005 wall 8.85 cpu 8.58 peak-rss-KiB 828972
+2026-12-26T04:21:20+00:00 output_SHA256=dd20bc9f12a38331ecc07c09d296042fc8799919287575b3855aa4dc8b112e11 Cover.Steps.S21_005
+2026-12-26T04:21:20+00:00 build Cover.Steps.S21_006 source_SHA256=5cd9ab1597d4868a8f285f80393aaa06ee1bb46bff4156ab0a96d0ba81edec0a
+2026-12-26T04:21:20+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_006.olean Cover/Steps/S21_006.lean
+2026-12-26T04:21:29+00:00 exit 0 Cover.Steps.S21_006 wall 9.35 cpu 9.07 peak-rss-KiB 828972
+2026-12-26T04:21:29+00:00 output_SHA256=b1668d950d78276a5cf327d678261aca65587db54942a534a37ff0bb589135c9 Cover.Steps.S21_006
+2026-12-26T04:21:29+00:00 build Cover.Steps.S21_007 source_SHA256=234cf59541854c866628b788f9d13a2b3a2b73d283bb46c0a55faf51b5efd9a9
+2026-12-26T04:21:29+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_007.olean Cover/Steps/S21_007.lean
+2026-12-26T04:21:38+00:00 exit 0 Cover.Steps.S21_007 wall 8.88 cpu 8.63 peak-rss-KiB 828972
+2026-12-26T04:21:38+00:00 output_SHA256=7860f67adb8096c079da4ef928a904edcc63c9e1a3b0c3253eabb94441565cd7 Cover.Steps.S21_007
+2026-12-26T04:21:38+00:00 build Cover.Steps.S21_008 source_SHA256=9abb61cb4250daf9249b134bbdbff836ee92425139106f9a6f9f6e66f04a801d
+2026-12-26T04:21:38+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_008.olean Cover/Steps/S21_008.lean
+2026-12-26T04:21:46+00:00 exit 0 Cover.Steps.S21_008 wall 7.86 cpu 7.65 peak-rss-KiB 828972
+2026-12-26T04:21:46+00:00 output_SHA256=ca26289ad71fd4edb10adffcce84e26451d77eb50c7fa91b2dc699528803f3a4 Cover.Steps.S21_008
+2026-12-26T04:21:46+00:00 build Cover.Steps.S21_009 source_SHA256=bd586285fb15185a80457e28a0b21dd6406107ae877e07dd5564251112305382
+2026-12-26T04:21:46+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/S21_009.olean Cover/Steps/S21_009.lean
+2026-12-26T04:21:51+00:00 exit 0 Cover.Steps.S21_009 wall 5.42 cpu 5.21 peak-rss-KiB 828972
+2026-12-26T04:21:51+00:00 output_SHA256=5ff136dae2f049a4d7950e5c184f9412d2c189f48e9e41afd08f6e9137210ea3 Cover.Steps.S21_009
+2026-12-26T04:21:51+00:00 total 37 failures []

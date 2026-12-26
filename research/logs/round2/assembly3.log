@@ -1,0 +1,20 @@
+2026-12-26T10:10:14+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:10:14+00:00 command research/Cover/stream.py --mem 6100 --pause ../work/round2/pauseAxes --stop ../work/round2/stopAxes Segment25* Lift26 Ascent Decks/G* Decks Reports/U* Reports/B* Reports Conclusion
+2026-12-26T10:10:14+00:00 build Cover.Decks.G007 source_SHA256=c1e343c1e2a736696e74049ec974e90b64d3d79734280254dcad3220c7e21240
+2026-12-26T10:10:14+00:00 $ lean -j1 -M6100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G007.olean Cover/Decks/G007.lean
+2026-12-26T10:13:50+00:00 exit 0 Cover.Decks.G007 wall 216.11 cpu 13.68 peak-rss-KiB 2631416
+2026-12-26T10:13:50+00:00 output_SHA256=d31922d9d8d72fca74e446710f5d247a1f188bbabaaa8523b4779b55d05eb203 Cover.Decks.G007
+2026-12-26T10:13:51+00:00 build Cover.Decks.G010 source_SHA256=9a9849d013175d0b027fc7864c0e693677b3fd3601e8d6075d471e26d7532cfe
+2026-12-26T10:13:51+00:00 $ lean -j1 -M6100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G010.olean Cover/Decks/G010.lean
+2026-12-26T10:15:26+00:00 exit 0 Cover.Decks.G010 wall 95.62 cpu 12.88 peak-rss-KiB 2631416
+2026-12-26T10:15:26+00:00 output_SHA256=e7e8e9a69a2f390eb1214f33b7e08eb197ec579be6a61cc1498a1ac767745eac Cover.Decks.G010
+2026-12-26T10:15:26+00:00 build Cover.Decks.G013 source_SHA256=9e34eb0ae02bb4c15c5ee7bdfa708820929404d154a40d4c9a0a76a36a69a09d
+2026-12-26T10:15:26+00:00 $ lean -j1 -M6100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G013.olean Cover/Decks/G013.lean
+2026-12-26T10:18:52+00:00 exit 0 Cover.Decks.G013 wall 205.83 cpu 19.12 peak-rss-KiB 2631416
+2026-12-26T10:18:52+00:00 output_SHA256=cf94890d0db4f90dde29bf174330561db1819095dbbfb57ef6354d2e050d1ae5 Cover.Decks.G013
+2026-12-26T10:18:52+00:00 build Cover.Decks.G008 source_SHA256=d7518029434933d1571434f33250d31894bd11c3f88f99294dd503db741181b4
+2026-12-26T10:18:52+00:00 $ lean -j1 -M6100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/G008.olean Cover/Decks/G008.lean
+2026-12-26T10:20:28+00:00 exit 0 Cover.Decks.G008 wall 95.52 cpu 16.88 peak-rss-KiB 2631416
+2026-12-26T10:20:28+00:00 output_SHA256=4b1ad867274bc7b829ba57847142be3a91e629cde14c2273754bd9f2dfdde3cf Cover.Decks.G008
+2026-12-26T10:20:28+00:00 stopped by request
+2026-12-26T10:20:28+00:00 total 4 failures [] remaining 20

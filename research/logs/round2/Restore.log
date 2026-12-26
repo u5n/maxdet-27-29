@@ -1,0 +1,6 @@
+2026-12-26T06:56:20+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:56:20+00:00 build Cover.Restore source_SHA256=bd1d748ef5bb17e6fa29757e432c71adb5f52873b9ef6f7396bbcb48105e0d97
+2026-12-26T06:56:20+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Restore.olean Cover/Restore.lean
+2026-12-26T06:56:22+00:00 exit 0 Cover.Restore wall 1.24 cpu 0.41 peak-rss-KiB 487272
+2026-12-26T06:56:22+00:00 output_SHA256=44043779cb115e98470d1c06fdd4411a4ec7de49607655bc82e5faa6cd875285 Cover.Restore
+2026-12-26T06:56:22+00:00 total 1 failures []

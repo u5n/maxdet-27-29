@@ -1,0 +1,10 @@
+2026-12-26 05:43:23 UTC
+d698a431acf3bafa708fa0accaf2bce145b0b80a21baeb597df9b060a5b4f0cd  Global29/MatchTable.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/MatchTable.olean Global29/MatchTable.lean
+'Global29.Matching.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.029s
+user	0m24.514s
+sys	0m2.180s
+BUILD SUCCESS
+2026-12-26 05:43:54 UTC

@@ -1,0 +1,6 @@
+2026-12-26T06:01:37+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:01:37+00:00 build Cover.Cascade source_SHA256=d46251a1062a08bce16a0ca4dbbdc9c4b4bcdcd040d406dfd46bf1baf8192113
+2026-12-26T06:01:37+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Cascade.olean Cover/Cascade.lean
+2026-12-26T06:01:53+00:00 exit 0 Cover.Cascade wall 15.4 cpu 4.97 peak-rss-KiB 2626496
+2026-12-26T06:01:53+00:00 output_SHA256=1c3daa192b2d198bfbfa13aa2ad5bcb3b2c20a083be7a23010b10390c49675a5 Cover.Cascade
+2026-12-26T06:01:53+00:00 total 1 failures []

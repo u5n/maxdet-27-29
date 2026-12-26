@@ -1,0 +1,10 @@
+2026-12-25T21:24:42Z Research directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T21:24:42Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T21:24:42Z exit=0 elapsed=0.231s peak_child_RSS_so_far=89112KiB
+2026-12-25T21:24:42Z Six29/ShellAlgebra.lean source_SHA256=819191bba9ad66a76fe7ef8f2ebedeacc1c05666dd717ee93cd0274257050bdf
+2026-12-25T21:24:42Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/ShellAlgebra.olean Six29/ShellAlgebra.lean
+'Six29.Shell.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.Shell.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:25:25Z exit=0 elapsed=42.274s peak_child_RSS_so_far=2182868KiB
+2026-12-25T21:25:25Z build passed 1 modules

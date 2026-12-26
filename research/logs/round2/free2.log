@@ -1,0 +1,39 @@
+2026-12-26T09:15:36+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T09:15:36+00:00 command research/Cover/stream.py --mem 5300 --pause ../work/round2/pauseFree --stop ../work/round2/stopFree Free/P* PoolCheck
+2026-12-26T09:15:36+00:00 build Cover.Free.P026 source_SHA256=c6b8446820a2b9a7d60ce72aa141b9418668490023279a184e543906d752d037
+2026-12-26T09:15:36+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P026.olean Cover/Free/P026.lean
+2026-12-26T09:17:02+00:00 exit 0 Cover.Free.P026 wall 85.99 cpu 27.7 peak-rss-KiB 2481692
+2026-12-26T09:17:02+00:00 output_SHA256=da42cb966db772ffb3e282e74943e14dec47b9426612ab96ba92a6a81b5dcccb Cover.Free.P026
+2026-12-26T09:17:02+00:00 build Cover.Free.P028 source_SHA256=7a3c8409abfbbfdc0cd1efe42a39c9fa7fc5346bcc639c20355d82f1b9c9f294
+2026-12-26T09:17:02+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P028.olean Cover/Free/P028.lean
+2026-12-26T09:18:13+00:00 exit 0 Cover.Free.P028 wall 70.97 cpu 26.33 peak-rss-KiB 3338848
+2026-12-26T09:18:13+00:00 output_SHA256=e742c4e174f76010ecf393c394bb23177fb47b60bfe1bf5996b81755628d0a7b Cover.Free.P028
+2026-12-26T09:18:13+00:00 build Cover.Free.P029 source_SHA256=730b12821b8ef3df375ce00002ec5da229ff8559ec6eeeca1c0a027fbfdba938
+2026-12-26T09:18:13+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P029.olean Cover/Free/P029.lean
+2026-12-26T09:19:28+00:00 exit 0 Cover.Free.P029 wall 74.29 cpu 28.26 peak-rss-KiB 3338848
+2026-12-26T09:19:28+00:00 output_SHA256=670efd25fa787348d0e0bb1a94bf4e7dcc8ef5fb0fa30440e7f2b75531173309 Cover.Free.P029
+2026-12-26T09:19:28+00:00 build Cover.Free.P030 source_SHA256=c397374e223f59de07567648a0b54ee85dda3162cebebbd98fc09117d13d3649
+2026-12-26T09:19:28+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P030.olean Cover/Free/P030.lean
+2026-12-26T09:20:53+00:00 exit 0 Cover.Free.P030 wall 85.59 cpu 28.99 peak-rss-KiB 3338848
+2026-12-26T09:20:53+00:00 output_SHA256=b98510b775b8aba416ccd6805a9d9b9284a4aa43f000412af063ef8c7a0295a3 Cover.Free.P030
+2026-12-26T09:20:53+00:00 build Cover.Free.P031 source_SHA256=dace57b6be3b03bc5f02304e352343fb1f6e71c41a21c0eae6e184d07b0e3f24
+2026-12-26T09:20:53+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P031.olean Cover/Free/P031.lean
+2026-12-26T09:22:21+00:00 exit 0 Cover.Free.P031 wall 87.77 cpu 33.93 peak-rss-KiB 3338848
+2026-12-26T09:22:21+00:00 output_SHA256=07de9b4dda7e3959a65bb1b7910f511eaad90308c20fd4aa413c2a79c657a613 Cover.Free.P031
+2026-12-26T09:22:21+00:00 build Cover.Free.P032 source_SHA256=19e846484d32e0be109bfe3746bd3f52f71a6ae1aed4305377aa10649da06f4f
+2026-12-26T09:22:21+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P032.olean Cover/Free/P032.lean
+2026-12-26T09:24:38+00:00 exit 0 Cover.Free.P032 wall 136.73 cpu 32.56 peak-rss-KiB 3338848
+2026-12-26T09:24:38+00:00 output_SHA256=824dfdd716b5df6c7910eac06567eb01a46d58c93a32e09a0e1804a3d134bf74 Cover.Free.P032
+2026-12-26T09:24:38+00:00 build Cover.Free.P033 source_SHA256=f931cf37ccb63626efea207e696c2635a1ab0bfdead90a062aa744bdfbdb9822
+2026-12-26T09:24:38+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P033.olean Cover/Free/P033.lean
+2026-12-26T09:25:51+00:00 exit 0 Cover.Free.P033 wall 73.56 cpu 35.19 peak-rss-KiB 3338848
+2026-12-26T09:25:51+00:00 output_SHA256=a8d621dfe324b491f4327a34670126c684d9f543b907466213d973ff176f539a Cover.Free.P033
+2026-12-26T09:25:51+00:00 build Cover.Free.P034 source_SHA256=a8259ab3e5ab7d1f4ddada7aa200d59e854c69c87bbfc05a89d34c2e595dc820
+2026-12-26T09:25:51+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P034.olean Cover/Free/P034.lean
+2026-12-26T09:27:30+00:00 exit 0 Cover.Free.P034 wall 98.49 cpu 23.18 peak-rss-KiB 3338848
+2026-12-26T09:27:30+00:00 output_SHA256=f7392e0f23daa313cc21733f79ec75ab8d3eb9e2127bba8bf122943927c8a371 Cover.Free.P034
+2026-12-26T09:27:50+00:00 build Cover.PoolCheck source_SHA256=9df7b8e7255e100662cc7f6b30a1104b1659396e67a3e158eae4a15bada31537
+2026-12-26T09:27:50+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/PoolCheck.olean Cover/PoolCheck.lean
+2026-12-26T09:28:50+00:00 exit 0 Cover.PoolCheck wall 60.01 cpu 5.43 peak-rss-KiB 3338848
+2026-12-26T09:28:50+00:00 output_SHA256=7caab4526fe93e5af0de4715d426437f6fc01606c9d7cfe27bc92752a35e8e4c Cover.PoolCheck
+2026-12-26T09:28:50+00:00 total 9 failures [] remaining 0

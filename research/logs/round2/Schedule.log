@@ -1,0 +1,6 @@
+2026-12-26T06:06:16+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:06:16+00:00 build Cover.Schedule source_SHA256=658eecdea5f11b1d1f0240dc74d32a2716f2cbc1366ccc0c1fec6415ca984ccd
+2026-12-26T06:06:16+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Schedule.olean Cover/Schedule.lean
+2026-12-26T06:06:33+00:00 exit 0 Cover.Schedule wall 16.95 cpu 3.72 peak-rss-KiB 2621576
+2026-12-26T06:06:33+00:00 output_SHA256=3616f4457095fefcc33224882bdbb56fa659ef355c31563277e5ab969be665e8 Cover.Schedule
+2026-12-26T06:06:33+00:00 total 1 failures []

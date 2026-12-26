@@ -1,0 +1,12 @@
+2026-12-26 04:51:51 UTC
+1530222e82362acdff1fe77cd5eb248a8d82ff8a300bef2e010cec69266be92e  Global29/Pivots.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Pivots.olean Global29/Pivots.lean
+Global29.determinant {r f n : ℕ} {g : Raw} {rows : List ℕ} {D : ℤ} (h : blank g f = true) (size : f + n = r)
+  (test : triangle g rows f n D = true) : det (g.mat r) = D
+'Global29.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.607s
+user	0m2.704s
+sys	0m0.889s
+BUILD SUCCESS
+2026-12-26 04:51:55 UTC

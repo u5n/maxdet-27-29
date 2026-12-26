@@ -1,0 +1,7 @@
+initial terminal records 48872
+retained 45178 {'odd': 22999, 'rank': 21154, 'free': 1025} other 3694
+distinct registered indices 18874 cores by type {'odd': 675, 'rank': 641, 'free': 83}
+6b438c3f7cd509aab2478bda2bffa4558ec22e661cbda600a0aa28f5776920df trimmed-pairs lines 4827
+d70109401fbbcd10ff25959cd8959b7d21cab3ab14c12f381fcc7e95a3caab80 trimmed-end lines 45178
+b894b684341efe81633d439ddc6fe853e38d9e71a48719e884604d4615460e8a trimmed-mask lines 49128
+989c5d3d012d94a418215245a592598ab09c752db0ec176eb1027297fd1c3764 trimmed-resolutions lines 45178

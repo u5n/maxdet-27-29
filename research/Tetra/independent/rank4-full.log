@@ -1,0 +1,50 @@
+Fri Dec 25 23:09:36 UTC 2026
+Python 3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]
+adda6a1eba7822a60693bec74a05ca306fb2ec67ea028d94f51fa8cb8196c1d0  rank4.py
+$ python3 -B rank4.py --full
+Terminal SHA-256 bd243da5e50ddd793e1a6aa2fb0c6ce506c5d6a3d4bd5e3e49b2cee954546e0b
+c d ordinary_stage complete m_zero
+-1 0 9312 9312 339
+-1 1 3233 3808 92
+-1 2 674 451 57
+1 0 7319 7319 270
+1 1 2250 2104 36
+1 2 209 96 0
+Numbers of profiles 22997 23090
+Distinct reduced determinants 1141 range 155584 1036480
+Histogram SHA-256 890a1b6704da1c61ccf54c3a3c09932c147792694d50f9355d179433709b3313
+k distinct_rows max_class count when B=448*k^2
+45 4 21 4
+43 4 21 4
+41 4 20 4
+40 4 18 4
+40 4 17 2
+39 5 19 8
+39 5 13 12
+39 4 20 2
+39 4 19 4
+38 4 14 2
+37 5 21 4
+37 4 21 2
+37 4 18 4
+37 4 13 4
+36 5 20 2
+36 5 17 4
+36 4 21 12
+35 5 20 4
+35 5 18 8
+35 4 20 2
+35 4 17 4
+35 4 16 2
+35 3 14 2
+31 5 13 12
+31 4 18 8
+31 4 14 4
+30 7 20 8
+Full 29 by 29 determinant and price checks 23090
+q 322 reduced determinant 947968 matches 0
+q 329 reduced determinant 989632 matches 0
+q 336 reduced determinant 1032192 matches 0
+Elapsed seconds 95.572
+exit=0
+Fri Dec 25 23:11:12 UTC 2026

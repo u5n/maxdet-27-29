@@ -1,2 +1,2 @@
-# The supplement manifests hash the original bytes, including line endings.
-/supplements/** -text
+# Preserve the exact bytes of the source, certificates and archived logs.
+* -text

@@ -1,0 +1,63 @@
+{
+  "utc": "2026-12-26 04:11:01 UTC",
+  "queries": [
+    "https://api.datacite.org/dois?query=(titles.title%3A%22maximal%20determinant%22%20OR%20titles.title%3A%22maximum%20determinant%22%20OR%20titles.title%3Amaxdet%20OR%20titles.title%3A%22D-optimal%20designs%22%20OR%20descriptions.description%3A4429211904320)%20AND%20created%3A%5B2026-11-26%20TO%202026-12-26%5D&sort=-created&page%5Bsize%5D=50",
+    "https://hexagonmath.org/api/v1/works?q=maximal%20determinant&limit=60",
+    "https://api.openaire.eu/search/publications?title=maximal%20determinant&format=json&size=50&fromDateAccepted=2026-11-26&toDateAccepted=2026-12-26",
+    "https://export.arxiv.org/api/query?search_query=(all%3A%22maximal%20determinant%22%20OR%20all%3A%22maximum%20determinant%22%20OR%20all%3A%22D-optimal%20design%22%20OR%20all%3A%224429211904320%22%20OR%20all%3Amaxdet)%20AND%20submittedDate%3A%5B202611260000%20TO%20202612260410%5D&sortBy=submittedDate&sortOrder=descending&max_results=50",
+    "https://lemmata.iol.berlin/lemmata.json"
+  ],
+  "dc_web_search_only": [
+    "https://api.datacite.org/dois?query=Hadamard%20maximal%20determinant&sort=-created&page%5Bsize%5D=50",
+    "https://api.datacite.org/dois?query=D-optimal%20design%20Gram&sort=-created&page%5Bsize%5D=50",
+    "https://api.datacite.org/dois?query=4429211904320&sort=-created&page%5Bsize%5D=50"
+  ],
+  "gh": [
+    [
+      "maxdet 27 29",
+      [
+        "u5n/maxdet-27-29"
+      ]
+    ],
+    [
+      "hadamard maxdet Lean",
+      [
+        "ivan-fr/hadamard-maxdet-records-lean4",
+        "ivan-fr/hadamard-maxdet-51-lean4"
+      ]
+    ],
+    [
+      "maximal determinant 29",
+      [
+        "u5n/maxdet-27-29",
+        "Brsanch/hadamard-maxdet"
+      ]
+    ]
+  ],
+  "head_commits": [
+    [
+      "u5n/maxdet-27-29",
+      "a3f20f3894d70b7e2d891f12c4db428635447a51",
+      "2026-12-23T13:59:26Z",
+      "Expose the published Lean supplements and restore verified evidence on a fresh clone"
+    ],
+    [
+      "Brsanch/hadamard-maxdet",
+      "dfd4b8c2977d3cb16034eeb666c94e792b964a83",
+      "2026-12-04T14:36:40Z",
+      "Add AI usage log and research integrity rules"
+    ],
+    [
+      "ivan-fr/hadamard-maxdet-records-lean4",
+      "37360c4582eaf82947a2079c5b46da425e86c6fb",
+      "2026-12-14T14:19:29Z",
+      "Initial public release: 7 Hadamard MaxDet lower bounds (n=81..117) with Lean 4 + Mathlib formal proofs"
+    ],
+    [
+      "ivan-fr/hadamard-maxdet-51-lean4",
+      "247e0fdb726ac2b7066ad8b59a8076b59388ab9c",
+      "2026-12-24T07:24:33Z",
+      "v1.1.0: retract world-record claim, credit kgrey (Nov 2026), and reframe around Lean 4 verification & inequivalence"
+    ]
+  ]
+}

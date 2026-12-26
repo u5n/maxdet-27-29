@@ -1,0 +1,537 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 9647 modules, selected 131
+2026-12-26T10:34:10+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:34:10+00:00 exit=0 elapsed=0.17
+2026-12-26T10:34:10+00:00 replay 1/131 Cover.Kernel source_SHA256=041382ebaf513794711cfa414d06dde35cc3596f213407cf5a9128b62545c5d7
+passed Cover.Kernel
+Kernel replay passed 1
+2026-12-26T10:34:13+00:00 replay elapsed=2.24 Cover.Kernel
+2026-12-26T10:34:13+00:00 replay 2/131 Cover.Maximum source_SHA256=1cb7ce98e279478a9d85d9ce2e01c645d9ceda8d479d6d691220641451c3c2a0
+passed Cover.Maximum
+Kernel replay passed 1
+2026-12-26T10:34:17+00:00 replay elapsed=3.89 Cover.Maximum
+2026-12-26T10:34:17+00:00 replay 3/131 Cover.Book source_SHA256=f878dd667abea433bf76adebb8f1a2fd4faba346adf4e7df9cd92c09be9c255c
+passed Cover.Book
+Kernel replay passed 1
+2026-12-26T10:34:18+00:00 replay elapsed=1.82 Cover.Book
+2026-12-26T10:34:18+00:00 replay 4/131 Cover.Sprint source_SHA256=bb0642e0141de2a461add653cf4ab82b63f07ff2b401e164f108756d54bbc45b
+passed Cover.Sprint
+Kernel replay passed 1
+2026-12-26T10:34:20+00:00 replay elapsed=1.89 Cover.Sprint
+2026-12-26T10:34:20+00:00 replay 5/131 Cover.Packed source_SHA256=0485c91654c4012439f3344e72d2e8af1c60f4c3279d9d5a0e15b765f125f59b
+passed Cover.Packed
+Kernel replay passed 1
+2026-12-26T10:34:24+00:00 replay elapsed=3.51 Cover.Packed
+2026-12-26T10:34:24+00:00 replay 6/131 Cover.Scan source_SHA256=50661f72fdfa9bec3046e4cac27348941395d4bb34f0e6459d98a03dbcc9aeb5
+passed Cover.Scan
+Kernel replay passed 1
+2026-12-26T10:34:28+00:00 replay elapsed=4.40 Cover.Scan
+2026-12-26T10:34:28+00:00 replay 7/131 Cover.Prices source_SHA256=f1a9f46ebc5955a16c16a1cc278b94b017173f8549c3c23b7a67f64fec4ea6c4
+passed Cover.Prices
+Kernel replay passed 1
+2026-12-26T10:34:32+00:00 replay elapsed=3.97 Cover.Prices
+2026-12-26T10:34:32+00:00 replay 8/131 Cover.Encoding source_SHA256=2fd4e1ffcd8ec3434bc7028f0552ccb5b9932f4731190dd6b29300f44cd07de3
+passed Cover.Encoding
+Kernel replay passed 1
+2026-12-26T10:34:37+00:00 replay elapsed=5.25 Cover.Encoding
+2026-12-26T10:34:37+00:00 replay 9/131 Cover.Change source_SHA256=13141d9d079174f38315d146f79020cf6e151b0b0adea23f8b0a842acb7f1bec
+passed Cover.Change
+Kernel replay passed 1
+2026-12-26T10:34:41+00:00 replay elapsed=3.77 Cover.Change
+2026-12-26T10:34:41+00:00 replay 10/131 Cover.Walk source_SHA256=adaefdcfd3d1c2ade89e1982b0262ddf0ab9a91f316749023db2075fe32db98f
+passed Cover.Walk
+Kernel replay passed 1
+2026-12-26T10:34:45+00:00 replay elapsed=3.55 Cover.Walk
+2026-12-26T10:34:45+00:00 replay 11/131 Cover.Nest source_SHA256=519444e99b9de0fa9b6575c7c80c0581ca81e86997a3490bc65b0c6362abf65e
+passed Cover.Nest
+Kernel replay passed 1
+2026-12-26T10:34:48+00:00 replay elapsed=3.18 Cover.Nest
+2026-12-26T10:34:48+00:00 replay 12/131 Cover.Pass source_SHA256=79d8f31a0ab5a21cfb50cad033fa8dbf1641d92b1a21b2ac61469906e6794a79
+passed Cover.Pass
+Kernel replay passed 1
+2026-12-26T10:34:52+00:00 replay elapsed=3.72 Cover.Pass
+2026-12-26T10:34:52+00:00 replay 13/131 Cover.Divide source_SHA256=6e8b2a8c61ed45ea3679ce01776808b6785e421f99a168f1ac2ce78280f03aac
+passed Cover.Divide
+Kernel replay passed 1
+2026-12-26T10:34:55+00:00 replay elapsed=3.52 Cover.Divide
+2026-12-26T10:34:55+00:00 replay 14/131 Cover.Run source_SHA256=09b3a65a1e49205501add23914cf6b17063c0b5924c9b3ab8d24555a50049ffe
+passed Cover.Run
+Kernel replay passed 1
+2026-12-26T10:34:57+00:00 replay elapsed=1.88 Cover.Run
+2026-12-26T10:34:57+00:00 replay 15/131 Cover.Words source_SHA256=eb98cf260a12284927b1cb42c4f12b0ebc6c0e757bc807e3241bf87e1db12e50
+passed Cover.Words
+Kernel replay passed 1
+2026-12-26T10:35:00+00:00 replay elapsed=3.34 Cover.Words
+2026-12-26T10:35:00+00:00 replay 16/131 Cover.Forced source_SHA256=811207cfc464e39941e619e869d0ee56568d25c4e0006581db7361570db471e7
+passed Cover.Forced
+Kernel replay passed 1
+2026-12-26T10:35:04+00:00 replay elapsed=4.06 Cover.Forced
+2026-12-26T10:35:04+00:00 replay 17/131 Cover.Span source_SHA256=9b67adbc37b7ae201fc8c54a3351ef937c7b6ba2d3e6fdaf8c24449c79261ab5
+passed Cover.Span
+Kernel replay passed 1
+2026-12-26T10:35:06+00:00 replay elapsed=1.84 Cover.Span
+2026-12-26T10:35:06+00:00 replay 18/131 Cover.Rates source_SHA256=c8debc7306a7e1894b5de34eeac8331bf9d9c60c7cf6e04f121380b80cc44c06
+passed Cover.Rates
+Kernel replay passed 1
+2026-12-26T10:35:09+00:00 replay elapsed=3.05 Cover.Rates
+2026-12-26T10:35:09+00:00 replay 19/131 Cover.Cascade source_SHA256=d46251a1062a08bce16a0ca4dbbdc9c4b4bcdcd040d406dfd46bf1baf8192113
+passed Cover.Cascade
+Kernel replay passed 1
+2026-12-26T10:35:14+00:00 replay elapsed=4.92 Cover.Cascade
+2026-12-26T10:35:14+00:00 replay 20/131 Cover.Front source_SHA256=18e310ab9a0c4233320d374979e7132d0c9b28761a25b8731ee10f0d460fe118
+passed Cover.Front
+Kernel replay passed 1
+2026-12-26T10:35:16+00:00 replay elapsed=2.13 Cover.Front
+2026-12-26T10:35:16+00:00 replay 21/131 Cover.Schedule source_SHA256=658eecdea5f11b1d1f0240dc74d32a2716f2cbc1366ccc0c1fec6415ca984ccd
+passed Cover.Schedule
+Kernel replay passed 1
+2026-12-26T10:35:23+00:00 replay elapsed=6.37 Cover.Schedule
+2026-12-26T10:35:23+00:00 replay 22/131 Cover.Arrange source_SHA256=a792c74af15c321df1a8a1420af4d105b32ad52b9ef9d931dc038cf8c9ee4620
+passed Cover.Arrange
+Kernel replay passed 1
+2026-12-26T10:35:30+00:00 replay elapsed=7.72 Cover.Arrange
+2026-12-26T10:35:30+00:00 replay 23/131 Cover.Sieve source_SHA256=329e9fe961b4d99f98aaaed8a6b2071b31ac09424362715dd571a3bd3f05d05c
+passed Cover.Sieve
+Kernel replay passed 1
+2026-12-26T10:35:33+00:00 replay elapsed=2.28 Cover.Sieve
+2026-12-26T10:35:33+00:00 replay 24/131 Cover.Restore source_SHA256=bd1d748ef5bb17e6fa29757e432c71adb5f52873b9ef6f7396bbcb48105e0d97
+passed Cover.Restore
+Kernel replay passed 1
+2026-12-26T10:35:35+00:00 replay elapsed=2.12 Cover.Restore
+2026-12-26T10:35:35+00:00 replay 25/131 Cover.Chart source_SHA256=4d25ac9c0b8f6ccd5135638d0d5204e99e3c492265194ea9ef38fc4a685e0a85
+passed Cover.Chart
+Kernel replay passed 1
+2026-12-26T10:35:39+00:00 replay elapsed=3.97 Cover.Chart
+2026-12-26T10:35:39+00:00 replay 26/131 Cover.Relative source_SHA256=8593d23a8429c7c7d0ba9c6764bac4ed4c26928c2e4d2f904ddac2c5bf769a82
+passed Cover.Relative
+Kernel replay passed 1
+2026-12-26T10:35:42+00:00 replay elapsed=3.29 Cover.Relative
+2026-12-26T10:35:42+00:00 replay 27/131 Cover.Assemble source_SHA256=ef5a8f5c1b4376c2d5f579e9aa2f9e0d185ef69ea1399b46a2c0e2f1ea61aa03
+passed Cover.Assemble
+Kernel replay passed 1
+2026-12-26T10:35:46+00:00 replay elapsed=3.44 Cover.Assemble
+2026-12-26T10:35:46+00:00 replay 28/131 Cover.Bank22 source_SHA256=2d1873ee69e308bf0f4442d871a1f69092976d16a3742644fe59e9f4bc94f1cc
+passed Cover.Bank22
+Kernel replay passed 1
+2026-12-26T10:35:49+00:00 replay elapsed=3.04 Cover.Bank22
+2026-12-26T10:35:49+00:00 replay 29/131 Cover.Bank23 source_SHA256=26a6d92e9631b9bfc1961b8c021caf2768d1143f68df6f884f8fbd6045ff0963
+passed Cover.Bank23
+Kernel replay passed 1
+2026-12-26T10:35:51+00:00 replay elapsed=2.26 Cover.Bank23
+2026-12-26T10:35:51+00:00 replay 30/131 Cover.Bank24 source_SHA256=b87d340637317b939f5cb6b72cc78bb6e7d3c10c70b8e55d8aa1d2848fe19482
+passed Cover.Bank24
+Kernel replay passed 1
+2026-12-26T10:35:52+00:00 replay elapsed=1.60 Cover.Bank24
+2026-12-26T10:35:52+00:00 replay 31/131 Cover.Bank25 source_SHA256=bc834b94083f7073aced640a0accfda4e161e6bad0e374203f16cf9184f7c730
+passed Cover.Bank25
+Kernel replay passed 1
+2026-12-26T10:35:54+00:00 replay elapsed=1.88 Cover.Bank25
+2026-12-26T10:35:54+00:00 replay 32/131 Cover.Bank26 source_SHA256=82a2a3079073ebbc6915e0e6a89d76c837f652a2a7cdef2bba8ea91f6eb3e672
+passed Cover.Bank26
+Kernel replay passed 1
+2026-12-26T10:35:57+00:00 replay elapsed=2.41 Cover.Bank26
+2026-12-26T10:35:57+00:00 replay 33/131 Cover.Bank27 source_SHA256=860ddd6344c791a3a5b07019d4a55035795382f8442e54afbe12b19ef7c53d47
+passed Cover.Bank27
+Kernel replay passed 1
+2026-12-26T10:35:59+00:00 replay elapsed=1.93 Cover.Bank27
+2026-12-26T10:35:59+00:00 replay 34/131 Cover.FinishKernel source_SHA256=a6db6fa2842a406b27e3076d9ebdd2c324a1a44b46fc9f058529e1628515cad9
+passed Cover.FinishKernel
+Kernel replay passed 1
+2026-12-26T10:36:00+00:00 replay elapsed=1.58 Cover.FinishKernel
+2026-12-26T10:36:00+00:00 replay 35/131 Cover.OddKernel source_SHA256=f4df349f81fc8a0bc6bf52a4163a8761cba17aa95bf1346f6e3381f4f254a02e
+passed Cover.OddKernel
+Kernel replay passed 1
+2026-12-26T10:36:02+00:00 replay elapsed=2.10 Cover.OddKernel
+2026-12-26T10:36:02+00:00 replay 36/131 Cover.Ticket source_SHA256=c1e287448c403da6dd0961b60b3b538f28d634512b5df505df4010be37fe6148
+passed Cover.Ticket
+Kernel replay passed 1
+2026-12-26T10:36:05+00:00 replay elapsed=2.18 Cover.Ticket
+2026-12-26T10:36:05+00:00 replay 37/131 Cover.TrimKernel source_SHA256=778f26381043e1ee3f9531b4d8676a854b32940d0a1ac2a531e59840a7fcad8a
+passed Cover.TrimKernel
+Kernel replay passed 1
+2026-12-26T10:36:06+00:00 replay elapsed=1.84 Cover.TrimKernel
+2026-12-26T10:36:06+00:00 replay 38/131 Cover.CoarseKernel source_SHA256=13e5dec927b97abf177cc3c1299d0a86403d5ab8bc945d7caeaf4bc6eb584e57
+passed Cover.CoarseKernel
+Kernel replay passed 1
+2026-12-26T10:36:08+00:00 replay elapsed=1.33 Cover.CoarseKernel
+2026-12-26T10:36:08+00:00 replay 39/131 Cover.FilterKernel source_SHA256=665c29710f3bdae8221683df3ed4af9604b4c68339e63a6de466edf27d880c48
+passed Cover.FilterKernel
+Kernel replay passed 1
+2026-12-26T10:36:10+00:00 replay elapsed=2.61 Cover.FilterKernel
+2026-12-26T10:36:10+00:00 replay 40/131 Cover.Odds source_SHA256=135ef3aa001d242464cbfeb30c7fb835ec0da9085849c0d55cd8103df351e3bd
+passed Cover.Odds
+Kernel replay passed 1
+2026-12-26T10:36:14+00:00 replay elapsed=3.64 Cover.Odds
+2026-12-26T10:36:14+00:00 replay 41/131 Cover.Pool source_SHA256=9d195debc5dfcdd3c9ee1fdb6a9b61e242a8fe2fbdc9c7d425bf4a8eebcf74c4
+passed Cover.Pool
+Kernel replay passed 1
+2026-12-26T10:36:17+00:00 replay elapsed=3.22 Cover.Pool
+2026-12-26T10:36:17+00:00 replay 42/131 Cover.Packet source_SHA256=88be9fedbcf7b0b7ce512d6e39397f8aafd967170ca0ab1cdb779f70b67dc4e1
+passed Cover.Packet
+Kernel replay passed 1
+2026-12-26T10:36:20+00:00 replay elapsed=2.59 Cover.Packet
+2026-12-26T10:36:20+00:00 replay 43/131 Cover.Census source_SHA256=cad797ecbcfd4fd78004f71a3595ed93ebc7f967b69f8db75a78f4623047727e
+passed Cover.Census
+Kernel replay passed 1
+2026-12-26T10:36:22+00:00 replay elapsed=2.27 Cover.Census
+2026-12-26T10:36:22+00:00 replay 44/131 Cover.Fan source_SHA256=fbee4a79609324c593e0be389a6ca5163f79b95a023c194e0dd418674ed08708
+passed Cover.Fan
+Kernel replay passed 1
+2026-12-26T10:36:27+00:00 replay elapsed=4.59 Cover.Fan
+2026-12-26T10:36:27+00:00 replay 45/131 Cover.TablesOK source_SHA256=4ccf876e616f726c2482dbfa7b86567f90d15db47bfbfb61864c4a5eee5d7e07
+passed Cover.TablesOK
+Kernel replay passed 1
+2026-12-26T10:36:32+00:00 replay elapsed=5.00 Cover.TablesOK
+2026-12-26T10:36:32+00:00 replay 46/131 Cover.Mixing source_SHA256=66344238d93d726fb801c9a832f3bbb9cdb1314dfd724c02ff3af87f49865fe3
+passed Cover.Mixing
+Kernel replay passed 1
+2026-12-26T10:36:36+00:00 replay elapsed=4.07 Cover.Mixing
+2026-12-26T10:36:36+00:00 replay 47/131 Cover.Rays source_SHA256=94d512cee13c5f1e9fe393969823644a8c4ecc38dc29ee46da9232ad08e294e4
+passed Cover.Rays
+Kernel replay passed 1
+2026-12-26T10:36:40+00:00 replay elapsed=4.21 Cover.Rays
+2026-12-26T10:36:40+00:00 replay 48/131 Cover.Offset source_SHA256=5832a653190449b6663670e14891cb9e46a641694b5f28ed307dc196e3668904
+passed Cover.Offset
+Kernel replay passed 1
+2026-12-26T10:36:45+00:00 replay elapsed=5.23 Cover.Offset
+2026-12-26T10:36:45+00:00 replay 49/131 Cover.Impact source_SHA256=86b93bf3ca328e6b617571a4b7544c8eb80f4cd319143e3d0aff098582e94ad2
+passed Cover.Impact
+Kernel replay passed 1
+2026-12-26T10:36:49+00:00 replay elapsed=4.19 Cover.Impact
+2026-12-26T10:36:49+00:00 replay 50/131 Cover.Fit27 source_SHA256=a243325c9b5bfbe8ac3608577d448c8592b4902c8ca5273d7e2c768b48a0545b
+passed Cover.Fit27
+Kernel replay passed 1
+2026-12-26T10:36:51+00:00 replay elapsed=2.03 Cover.Fit27
+2026-12-26T10:36:51+00:00 replay 51/131 Cover.Deck source_SHA256=9573e985e65b318c4005940a6a90028f5cc051b7c0b8b1ee43e3120d5ad1effc
+passed Cover.Deck
+Kernel replay passed 1
+2026-12-26T10:36:55+00:00 replay elapsed=3.29 Cover.Deck
+2026-12-26T10:36:55+00:00 replay 52/131 Cover.DriveKernel source_SHA256=33fe8e703db086b62c19d7d0edac0885b144df48345f28c43d7a9eb1cd8a3487
+passed Cover.DriveKernel
+Kernel replay passed 1
+2026-12-26T10:36:58+00:00 replay elapsed=3.41 Cover.DriveKernel
+2026-12-26T10:36:58+00:00 replay 53/131 Cover.Ledger source_SHA256=15fc35b3c262d0f27862d098a4b128696217a9691186918e827d2695d45f3a9b
+passed Cover.Ledger
+Kernel replay passed 1
+2026-12-26T10:37:03+00:00 replay elapsed=4.71 Cover.Ledger
+2026-12-26T10:37:03+00:00 replay 54/131 Cover.Drive source_SHA256=943a00afbc5a7c9784f2e2bd575e6f6a4553f94ab4173efb86551b8184200f21
+passed Cover.Drive
+Kernel replay passed 1
+2026-12-26T10:37:06+00:00 replay elapsed=3.19 Cover.Drive
+2026-12-26T10:37:06+00:00 replay 55/131 Cover.Finish source_SHA256=74d0051ce4dbed7236fb6ce6a59777372a74f5d37d1cd3fe9410174232b5d3fe
+passed Cover.Finish
+Kernel replay passed 1
+2026-12-26T10:37:09+00:00 replay elapsed=3.13 Cover.Finish
+2026-12-26T10:37:09+00:00 replay 56/131 Cover.OddLift source_SHA256=55d37348e95cab86a7cb734ddfc22770ab45a4dc2922237069856abd27fa1443
+passed Cover.OddLift
+Kernel replay passed 1
+2026-12-26T10:37:13+00:00 replay elapsed=4.22 Cover.OddLift
+2026-12-26T10:37:13+00:00 replay 57/131 Cover.OddCheck source_SHA256=0f5a02718d321d342dcc8dd52add2c8e1738722352634e719097dcfcafcdf10d
+passed Cover.OddCheck
+Kernel replay passed 1
+2026-12-26T10:37:18+00:00 replay elapsed=5.02 Cover.OddCheck
+2026-12-26T10:37:18+00:00 replay 58/131 Cover.Receipt source_SHA256=63254a91479e74e81c5c788049ef6892a8a3e5f020de4849dc1b4bb28a8a1f40
+passed Cover.Receipt
+Kernel replay passed 1
+2026-12-26T10:37:24+00:00 replay elapsed=6.15 Cover.Receipt
+2026-12-26T10:37:24+00:00 replay 59/131 Cover.Transition source_SHA256=996d737f42fef539541d3c99f87ac8bedc02d83bee3b80a36e7680f3e6c46466
+passed Cover.Transition
+Kernel replay passed 1
+2026-12-26T10:37:28+00:00 replay elapsed=3.27 Cover.Transition
+2026-12-26T10:37:28+00:00 replay 60/131 Cover.Coarse source_SHA256=27877fd9d0ce6789bf31870d3f53a56a1c6d2ac6f26400791f22d020b89c9606
+passed Cover.Coarse
+Kernel replay passed 1
+2026-12-26T10:37:35+00:00 replay elapsed=7.21 Cover.Coarse
+2026-12-26T10:37:35+00:00 replay 61/131 Cover.PruneKernel source_SHA256=deca4948f0873973601c7a86055011549bb89ce6c5ef9911f7c5e650e5c30352
+passed Cover.PruneKernel
+Kernel replay passed 1
+2026-12-26T10:37:36+00:00 replay elapsed=1.52 Cover.PruneKernel
+2026-12-26T10:37:36+00:00 replay 62/131 Cover.Subtask source_SHA256=dcf70a5b99a2b8d2243bf6ef9cca87eee0be2d2923152effd098c0f2e7757a4d
+passed Cover.Subtask
+Kernel replay passed 1
+2026-12-26T10:37:40+00:00 replay elapsed=3.26 Cover.Subtask
+2026-12-26T10:37:40+00:00 replay 63/131 Cover.Subdivide source_SHA256=2f2b9f85ea7256e6378feba09e0204ebefaf1c2ed45fe8db961adde1707bdc1e
+passed Cover.Subdivide
+Kernel replay passed 1
+2026-12-26T10:37:43+00:00 replay elapsed=3.56 Cover.Subdivide
+2026-12-26T10:37:43+00:00 replay 64/131 Cover.Cruise source_SHA256=2e2c239c27c301cbbbc48dde79840c2c5d36d4e1f64ce48b523505fb7200dce2
+passed Cover.Cruise
+Kernel replay passed 1
+2026-12-26T10:37:47+00:00 replay elapsed=3.26 Cover.Cruise
+2026-12-26T10:37:47+00:00 replay 65/131 Cover.CruiseCorrect source_SHA256=3891f527658d9e7574188dba0be3bb34fa2669e86753dd4deaa00fd1b925b46d
+passed Cover.CruiseCorrect
+Kernel replay passed 1
+2026-12-26T10:37:48+00:00 replay elapsed=1.81 Cover.CruiseCorrect
+2026-12-26T10:37:48+00:00 replay 66/131 Cover.Direct source_SHA256=66d1e32e93fa7f01ae81e5309b51a4dd1578aca2f95ce93b3a5219c06055bc7c
+passed Cover.Direct
+Kernel replay passed 1
+2026-12-26T10:37:51+00:00 replay elapsed=2.26 Cover.Direct
+2026-12-26T10:37:51+00:00 replay 67/131 Cover.DirectCorrect source_SHA256=c1e68fcfa8077a31e4166e3ca106b50479898e893507de707669d44ba00569ca
+passed Cover.DirectCorrect
+Kernel replay passed 1
+2026-12-26T10:37:54+00:00 replay elapsed=2.94 Cover.DirectCorrect
+2026-12-26T10:37:54+00:00 replay 68/131 Cover.Rapid source_SHA256=4d5362a4f5b62edc3a3465b97bec6528c2789c19540f40cdd0ab5661b1ecc7b0
+passed Cover.Rapid
+Kernel replay passed 1
+2026-12-26T10:37:55+00:00 replay elapsed=1.79 Cover.Rapid
+2026-12-26T10:37:55+00:00 replay 69/131 Cover.RapidCorrect source_SHA256=ccb7cd2f6e7220eade5050066349313c92928221106b76fe40812cf54a130149
+passed Cover.RapidCorrect
+Kernel replay passed 1
+2026-12-26T10:37:59+00:00 replay elapsed=3.27 Cover.RapidCorrect
+2026-12-26T10:37:59+00:00 replay 70/131 Cover.Rush source_SHA256=e3cf77e5a52c303803cf470e57d8176fd61b8ca4a4527c6538f69a5618234e9e
+passed Cover.Rush
+Kernel replay passed 1
+2026-12-26T10:38:01+00:00 replay elapsed=2.40 Cover.Rush
+2026-12-26T10:38:01+00:00 replay 71/131 Cover.Swift source_SHA256=e287ca458ba459cdfef487923d4716d9726ff50a2c4804c01d9a131fdb53bac7
+passed Cover.Swift
+Kernel replay passed 1
+2026-12-26T10:38:04+00:00 replay elapsed=3.24 Cover.Swift
+2026-12-26T10:38:04+00:00 replay 72/131 Cover.SwiftCorrect source_SHA256=b4304d3f608cc3f8913de4d816d35762ff31d9ec3aa2b8cc54be38cdd336d0b5
+passed Cover.SwiftCorrect
+Kernel replay passed 1
+2026-12-26T10:38:06+00:00 replay elapsed=1.69 Cover.SwiftCorrect
+2026-12-26T10:38:06+00:00 replay 73/131 Cover.Express source_SHA256=a0e943e3a519b5cc22f2f6257239d652408a2dc499c886c1e938fffc1849ad5d
+passed Cover.Express
+Kernel replay passed 1
+2026-12-26T10:38:07+00:00 replay elapsed=1.51 Cover.Express
+2026-12-26T10:38:07+00:00 replay 74/131 Cover.Filter source_SHA256=b27af2c1a1b5bea1135cc378c0f3cd5ba5b412d51b6551193f94c6651f678cf7
+passed Cover.Filter
+Kernel replay passed 1
+2026-12-26T10:38:12+00:00 replay elapsed=4.40 Cover.Filter
+2026-12-26T10:38:12+00:00 replay 75/131 Cover.Frames01 source_SHA256=79806a300614c311fd19129e05bda7b84ab6f74c86266d9631c0303e1ebd9e31
+passed Cover.Frames01
+Kernel replay passed 1
+2026-12-26T10:38:14+00:00 replay elapsed=1.88 Cover.Frames01
+2026-12-26T10:38:14+00:00 replay 76/131 Cover.Frames02 source_SHA256=32db2d1da861a0e09090c7f70d7489928138834fc081a3bf8d0d8013a0f191b4
+passed Cover.Frames02
+Kernel replay passed 1
+2026-12-26T10:38:15+00:00 replay elapsed=1.73 Cover.Frames02
+2026-12-26T10:38:15+00:00 replay 77/131 Cover.Frames03 source_SHA256=1584b2879b72e022fe31a82fe1cdcf5e5f7148cb4f28dd6e8989e0a0dda7048a
+passed Cover.Frames03
+Kernel replay passed 1
+2026-12-26T10:38:17+00:00 replay elapsed=1.49 Cover.Frames03
+2026-12-26T10:38:17+00:00 replay 78/131 Cover.Frames04 source_SHA256=ae484fbbe6c0ad94f145a4e9afec3dfc61c0f962ccc1873044158e656a293f03
+passed Cover.Frames04
+Kernel replay passed 1
+2026-12-26T10:38:20+00:00 replay elapsed=3.45 Cover.Frames04
+2026-12-26T10:38:20+00:00 replay 79/131 Cover.Frames05 source_SHA256=86f9e917e82195d1569a26ff1c921fb9753fe9c64b22009fc7ddbcc2e62c508e
+passed Cover.Frames05
+Kernel replay passed 1
+2026-12-26T10:38:24+00:00 replay elapsed=3.45 Cover.Frames05
+2026-12-26T10:38:24+00:00 replay 80/131 Cover.Frames06 source_SHA256=474a2c338b7a41232203e571d7caeecbdcd96eaca5c7ccca01b527973ab4aa41
+passed Cover.Frames06
+Kernel replay passed 1
+2026-12-26T10:38:25+00:00 replay elapsed=1.61 Cover.Frames06
+2026-12-26T10:38:25+00:00 replay 81/131 Cover.Frames07 source_SHA256=4dfe994b47c79e07e386c1f1bcdfeae68adda96560e9a238fbaef5d484664e0e
+passed Cover.Frames07
+Kernel replay passed 1
+2026-12-26T10:38:27+00:00 replay elapsed=1.93 Cover.Frames07
+2026-12-26T10:38:27+00:00 replay 82/131 Cover.Frames08 source_SHA256=d0f3256e17213b5ac9c72f6aacdb93d311ec7a544af1d08f53e361724b557fe0
+passed Cover.Frames08
+Kernel replay passed 1
+2026-12-26T10:38:31+00:00 replay elapsed=3.17 Cover.Frames08
+2026-12-26T10:38:31+00:00 replay 83/131 Cover.Frames09 source_SHA256=a1f1a16c98f67e17aacecd6846344a4dbf314d2ebdd0b45bede077afd9a2ba26
+passed Cover.Frames09
+Kernel replay passed 1
+2026-12-26T10:38:33+00:00 replay elapsed=2.78 Cover.Frames09
+2026-12-26T10:38:33+00:00 replay 84/131 Cover.Frames10 source_SHA256=9f5a00faa5e60cf86b0547e84a0ea3d6ed9912de1cd0082f2ec1618f65190fb0
+passed Cover.Frames10
+Kernel replay passed 1
+2026-12-26T10:38:36+00:00 replay elapsed=2.28 Cover.Frames10
+2026-12-26T10:38:36+00:00 replay 85/131 Cover.Frames11 source_SHA256=d7bba35c724ea5841341b16b331a38f11c8dd29420cce3b3148499692e9de1e9
+passed Cover.Frames11
+Kernel replay passed 1
+2026-12-26T10:38:38+00:00 replay elapsed=2.12 Cover.Frames11
+2026-12-26T10:38:38+00:00 replay 86/131 Cover.Frames12 source_SHA256=0a9861db98d5a8994e48262158933d1352d304b82906cb4d3c12ff25d3803a44
+passed Cover.Frames12
+Kernel replay passed 1
+2026-12-26T10:38:41+00:00 replay elapsed=3.46 Cover.Frames12
+2026-12-26T10:38:41+00:00 replay 87/131 Cover.Frames13 source_SHA256=82fe462d406cdb3c32ae26f93e605dd6554c06c23a5590f85d1ef2d9e6a5355c
+passed Cover.Frames13
+Kernel replay passed 1
+2026-12-26T10:38:43+00:00 replay elapsed=2.00 Cover.Frames13
+2026-12-26T10:38:43+00:00 replay 88/131 Cover.Frames14 source_SHA256=e2235a9ebccda8528c15fa1bfd668dd278c1b755f0e5ef0cc003ae0809e1a3c3
+passed Cover.Frames14
+Kernel replay passed 1
+2026-12-26T10:38:46+00:00 replay elapsed=2.42 Cover.Frames14
+2026-12-26T10:38:46+00:00 replay 89/131 Cover.Frames15 source_SHA256=ecb03f3581552af42494477ca7d9eeddf3ec8fd10cbc18622058499917d7fd00
+passed Cover.Frames15
+Kernel replay passed 1
+2026-12-26T10:38:48+00:00 replay elapsed=2.34 Cover.Frames15
+2026-12-26T10:38:48+00:00 replay 90/131 Cover.Frames16 source_SHA256=e4899dfc93fcc229afc6bd3d2788eeaeaf5dbbe2aced8124e9aa02cf75c03fcc
+passed Cover.Frames16
+Kernel replay passed 1
+2026-12-26T10:38:50+00:00 replay elapsed=2.22 Cover.Frames16
+2026-12-26T10:38:50+00:00 replay 91/131 Cover.Frames17 source_SHA256=8080ba44f52d5a9a486bcb481c61b49b9351f042f6a2a81bb12e81eb10cff312
+passed Cover.Frames17
+Kernel replay passed 1
+2026-12-26T10:38:52+00:00 replay elapsed=1.79 Cover.Frames17
+2026-12-26T10:38:52+00:00 replay 92/131 Cover.Frames18 source_SHA256=9d8b8148dad7f5096226531f46239709274814de40aad1cf3e8d6c8b3996429e
+passed Cover.Frames18
+Kernel replay passed 1
+2026-12-26T10:38:54+00:00 replay elapsed=1.70 Cover.Frames18
+2026-12-26T10:38:54+00:00 replay 93/131 Cover.Frames19 source_SHA256=26d55909dbf14cf3db38e16061bcc53c97a359bf858ab5cace8fdf56b3ee002c
+passed Cover.Frames19
+Kernel replay passed 1
+2026-12-26T10:38:56+00:00 replay elapsed=2.45 Cover.Frames19
+2026-12-26T10:38:56+00:00 replay 94/131 Cover.Frames20 source_SHA256=e90a91ed52db6c4aef46bafda202d386ad2697565cdbe82007b4c104c329bf50
+passed Cover.Frames20
+Kernel replay passed 1
+2026-12-26T10:39:00+00:00 replay elapsed=3.78 Cover.Frames20
+2026-12-26T10:39:00+00:00 replay 95/131 Cover.Frames21 source_SHA256=4e5749ba33c61b6b59d31da7dfeb4e424771585210590e729763434a567ac33a
+passed Cover.Frames21
+Kernel replay passed 1
+2026-12-26T10:39:03+00:00 replay elapsed=3.46 Cover.Frames21
+2026-12-26T10:39:03+00:00 replay 96/131 Cover.Frames22 source_SHA256=994b670b8c46dcd82821cf23ace223a8b9f00485ec1966446f05f3cc8d7daef6
+passed Cover.Frames22
+Kernel replay passed 1
+2026-12-26T10:39:07+00:00 replay elapsed=3.09 Cover.Frames22
+2026-12-26T10:39:07+00:00 replay 97/131 Cover.Frames23 source_SHA256=23d65b073ff811cff7df5e2130a6a2be6b112c5f55728dcf3d96427462bf8424
+passed Cover.Frames23
+Kernel replay passed 1
+2026-12-26T10:39:10+00:00 replay elapsed=3.77 Cover.Frames23
+2026-12-26T10:39:10+00:00 replay 98/131 Cover.Frames24 source_SHA256=02230d2604de45c358313a7013baeba03aebaa5017f218a6821ec6fa0d98147c
+passed Cover.Frames24
+Kernel replay passed 1
+2026-12-26T10:39:12+00:00 replay elapsed=1.81 Cover.Frames24
+2026-12-26T10:39:12+00:00 replay 99/131 Cover.Puncture source_SHA256=923bca21f430dafc587876d3a226c9ef421a6dc8e5374dd8af49a04023807e3e
+passed Cover.Puncture
+Kernel replay passed 1
+2026-12-26T10:39:15+00:00 replay elapsed=2.86 Cover.Puncture
+2026-12-26T10:39:15+00:00 replay 100/131 Cover.SmallEnd source_SHA256=b9f0dd56119c0ff2378be89577024890cd6f82d88f83ce7a4280157ab3360124
+passed Cover.SmallEnd
+Kernel replay passed 1
+2026-12-26T10:39:18+00:00 replay elapsed=3.39 Cover.SmallEnd
+2026-12-26T10:39:18+00:00 replay 101/131 Cover.Gate source_SHA256=eec9895bce6c36a6807ad6db4c4f5a588dc9d2cc74100d7edd4c0b48a5c8838b
+passed Cover.Gate
+Kernel replay passed 1
+2026-12-26T10:39:24+00:00 replay elapsed=5.62 Cover.Gate
+2026-12-26T10:39:24+00:00 replay 102/131 Cover.FreeTheory source_SHA256=e9d87f6675018e474647f1f5b9cefe5c56099480600916f7c8d9eb6ce56c6c85
+passed Cover.FreeTheory
+Kernel replay passed 1
+2026-12-26T10:39:29+00:00 replay elapsed=5.10 Cover.FreeTheory
+2026-12-26T10:39:29+00:00 replay 103/131 Cover.Prefix source_SHA256=24ce1cb54ed9442a23ea66c779ebf2c70528a69f9f4c416fc8440bbc94a45242
+passed Cover.Prefix
+Kernel replay passed 1
+2026-12-26T10:39:33+00:00 replay elapsed=3.75 Cover.Prefix
+2026-12-26T10:39:33+00:00 replay 104/131 Cover.Lift22 source_SHA256=48ed4ca580c8855540a937d10bb6dd0c7cface970d0f6c65cc54184d57dd4c58
+passed Cover.Lift22
+Kernel replay passed 1
+2026-12-26T10:39:42+00:00 replay elapsed=8.87 Cover.Lift22
+2026-12-26T10:39:42+00:00 replay 105/131 Cover.Segment22_00 source_SHA256=e77b9c2f840f6126044cef96f4543cf865d2028e25444bc5bcd69949f4895518
+passed Cover.Segment22_00
+Kernel replay passed 1
+2026-12-26T10:39:46+00:00 replay elapsed=4.18 Cover.Segment22_00
+2026-12-26T10:39:46+00:00 replay 106/131 Cover.Lift23 source_SHA256=48e9d8000e198432198376cf3dc06024d87ae399d0a404c1bb0492da6b058e65
+passed Cover.Lift23
+Kernel replay passed 1
+2026-12-26T10:39:50+00:00 replay elapsed=4.20 Cover.Lift23
+2026-12-26T10:39:50+00:00 replay 107/131 Cover.Segment23_00 source_SHA256=9487fec4763b9ae69a5f4cb0b1e894a89d19561e803b18301785775970e02070
+passed Cover.Segment23_00
+Kernel replay passed 1
+2026-12-26T10:39:54+00:00 replay elapsed=3.87 Cover.Segment23_00
+2026-12-26T10:39:54+00:00 replay 108/131 Cover.Segment23_01 source_SHA256=a9c308e630398af6cc72b49f91e8d5c41450422d23ae6209cf59d1d6e456ae21
+passed Cover.Segment23_01
+Kernel replay passed 1
+2026-12-26T10:39:59+00:00 replay elapsed=4.64 Cover.Segment23_01
+2026-12-26T10:39:59+00:00 replay 109/131 Cover.Lift24 source_SHA256=ad2b37fd8d04d36f7a0edaafeba26129cf30bea0a55dd50ff978809452886544
+passed Cover.Lift24
+Kernel replay passed 1
+2026-12-26T10:40:03+00:00 replay elapsed=4.06 Cover.Lift24
+2026-12-26T10:40:03+00:00 replay 110/131 Cover.Segment24_00 source_SHA256=7b356aafa1ecfbd8144ea2e5ce730f3eb6f823e575c783f508cda89e80dc7043
+passed Cover.Segment24_00
+Kernel replay passed 1
+2026-12-26T10:40:07+00:00 replay elapsed=3.88 Cover.Segment24_00
+2026-12-26T10:40:07+00:00 replay 111/131 Cover.Segment24_01 source_SHA256=748bf149beb70a2c40edc226e012b6f2c65e34aed01f4678bb3268ab063f7ef5
+passed Cover.Segment24_01
+Kernel replay passed 1
+2026-12-26T10:40:11+00:00 replay elapsed=4.90 Cover.Segment24_01
+2026-12-26T10:40:11+00:00 replay 112/131 Cover.Segment24_02 source_SHA256=115c34ceaa47623f4ff28b99fbc09e08b0334302a5f59940dd7d579ab5340f29
+passed Cover.Segment24_02
+Kernel replay passed 1
+2026-12-26T10:40:16+00:00 replay elapsed=4.48 Cover.Segment24_02
+2026-12-26T10:40:16+00:00 replay 113/131 Cover.Lift25 source_SHA256=bc2a5659d76e0f31b940078f48a3f7576461aa7df86ad57a412b076adbe6ec95
+passed Cover.Lift25
+Kernel replay passed 1
+2026-12-26T10:40:21+00:00 replay elapsed=4.80 Cover.Lift25
+2026-12-26T10:40:21+00:00 replay 114/131 Cover.Partition source_SHA256=ba5860523c202adc6139e5f8153c2ea11ef03a3e6b4d251351b6a9afeeeff384
+passed Cover.Partition
+Kernel replay passed 1
+2026-12-26T10:40:23+00:00 replay elapsed=2.45 Cover.Partition
+2026-12-26T10:40:23+00:00 replay 115/131 Cover.Trim source_SHA256=2ba0ad50ff296f644565b0b7c30e29626808585430096709e2fd5233e9a8e96f
+passed Cover.Trim
+Kernel replay passed 1
+2026-12-26T10:40:29+00:00 replay elapsed=5.69 Cover.Trim
+2026-12-26T10:40:29+00:00 replay 116/131 Cover.Warrant source_SHA256=4046e5de09701ea10717b4b48e2c4489b455a23a259a7f6beff92125029f0c0e
+passed Cover.Warrant
+Kernel replay passed 1
+2026-12-26T10:40:33+00:00 replay elapsed=4.42 Cover.Warrant
+2026-12-26T10:40:33+00:00 replay 117/131 Cover.Protocol source_SHA256=ed901d21bf3b8dd53f030ec544186f165259066e5a091c99884e8b5a9cd75da4
+passed Cover.Protocol
+Kernel replay passed 1
+2026-12-26T10:40:37+00:00 replay elapsed=3.82 Cover.Protocol
+2026-12-26T10:40:37+00:00 replay 118/131 Cover.Prune source_SHA256=4a51d2caed2f4ba39a4bc48e7089cee54aec500baf044475b4d102a773b57c30
+passed Cover.Prune
+Kernel replay passed 1
+2026-12-26T10:40:41+00:00 replay elapsed=3.53 Cover.Prune
+2026-12-26T10:40:41+00:00 replay 119/131 Cover.Segment25_00 source_SHA256=d88a539060b4b1c2ce6535012e4e99dc830dc654cac0caac1cdd0ae90bf7c74a
+passed Cover.Segment25_00
+Kernel replay passed 1
+2026-12-26T10:40:45+00:00 replay elapsed=4.52 Cover.Segment25_00
+2026-12-26T10:40:45+00:00 replay 120/131 Cover.Segment25_01 source_SHA256=f06a179393efec26dcc85958c24dddce323f431fb07e2a3b8106b0ddad4e389e
+passed Cover.Segment25_01
+Kernel replay passed 1
+2026-12-26T10:40:49+00:00 replay elapsed=4.32 Cover.Segment25_01
+2026-12-26T10:40:49+00:00 replay 121/131 Cover.Segment25_02 source_SHA256=952dee9a90f65228a1905b3a0da266947a6ce2aeb283ffef8f686aa99823d334
+passed Cover.Segment25_02
+Kernel replay passed 1
+2026-12-26T10:40:54+00:00 replay elapsed=4.31 Cover.Segment25_02
+2026-12-26T10:40:54+00:00 replay 122/131 Cover.Segment25_03 source_SHA256=13ed99d0c21b9a9c16d5c2ec845c067c4e7d5609b8c179b2080a91ab2a673280
+passed Cover.Segment25_03
+Kernel replay passed 1
+2026-12-26T10:40:59+00:00 replay elapsed=5.16 Cover.Segment25_03
+2026-12-26T10:40:59+00:00 replay 123/131 Cover.Segment25_04 source_SHA256=047772aac5bab6e158c6b66d133fb4a044f72dfafc3439bdaeb943422476e6f8
+passed Cover.Segment25_04
+Kernel replay passed 1
+2026-12-26T10:41:03+00:00 replay elapsed=3.69 Cover.Segment25_04
+2026-12-26T10:41:03+00:00 replay 124/131 Cover.Segment25_05 source_SHA256=9d68ab8d3d6bc552b80fafcd47eedd5956257fa719510f17cac89d9a2b2cf4ee
+passed Cover.Segment25_05
+Kernel replay passed 1
+2026-12-26T10:41:08+00:00 replay elapsed=5.15 Cover.Segment25_05
+2026-12-26T10:41:08+00:00 replay 125/131 Cover.Segment25_06 source_SHA256=4796250702e379041f2f3c7aa74c1df826c08ef0e82f6c3b229770e100ad1fa2
+passed Cover.Segment25_06
+Kernel replay passed 1
+2026-12-26T10:41:13+00:00 replay elapsed=5.15 Cover.Segment25_06
+2026-12-26T10:41:13+00:00 replay 126/131 Cover.Segment25_07 source_SHA256=7ab5f6dbc972a0d415416fd389fb9304212581896ea34a97edf12b67b999294e
+passed Cover.Segment25_07
+Kernel replay passed 1
+2026-12-26T10:41:17+00:00 replay elapsed=3.95 Cover.Segment25_07
+2026-12-26T10:41:17+00:00 replay 127/131 Cover.Segment25_08 source_SHA256=cadd60868e9d3463ea7e087456fbe6871626cb757b9b001481395442274633e7
+passed Cover.Segment25_08
+Kernel replay passed 1
+2026-12-26T10:41:22+00:00 replay elapsed=5.59 Cover.Segment25_08
+2026-12-26T10:41:22+00:00 replay 128/131 Cover.Segment25_09 source_SHA256=a4f3fa8150517bc8e4ecdd423c0607e9e5afcbf71f9a75c8e71fbe40454fe430
+passed Cover.Segment25_09
+Kernel replay passed 1
+2026-12-26T10:41:26+00:00 replay elapsed=3.75 Cover.Segment25_09
+2026-12-26T10:41:26+00:00 replay 129/131 Cover.Segment25_10 source_SHA256=5bfd807702cd435d7f170b49f0790f383f26a1661f1f34afd13ad0a2b9f1458e
+passed Cover.Segment25_10
+Kernel replay passed 1
+2026-12-26T10:41:32+00:00 replay elapsed=5.35 Cover.Segment25_10
+2026-12-26T10:41:32+00:00 replay 130/131 Cover.Star source_SHA256=6377c9911a81248a8afcf420ab6b6fa7c99e457ad78042a58d86d65acacca8f4
+passed Cover.Star
+Kernel replay passed 1
+2026-12-26T10:41:37+00:00 replay elapsed=5.47 Cover.Star
+2026-12-26T10:41:37+00:00 replay 131/131 Cover.SwiftPart source_SHA256=3407f9dc7bc759f0d081cbd5d9b6ffb65f3a01a9c7a9172f1e253bb0f4f83b5b
+passed Cover.SwiftPart
+Kernel replay passed 1
+2026-12-26T10:41:42+00:00 replay elapsed=4.92 Cover.SwiftPart
+2026-12-26T10:41:42+00:00 replay passed 131
+2026-12-26T10:41:42+00:00 completed wall=451.50

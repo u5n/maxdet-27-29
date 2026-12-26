@@ -1,0 +1,10 @@
+2026-12-26T07:09:44+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:09:44+00:00 build Cover.Decks.D009 source_SHA256=9c680cfbb7d7e98e84289e5f19ea439a79abacbfd3e302326c3dba72b1ee111d
+2026-12-26T07:09:44+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/D009.olean Cover/Decks/D009.lean
+2026-12-26T07:09:55+00:00 exit 0 Cover.Decks.D009 wall 10.72 cpu 3.53 peak-rss-KiB 2627796
+2026-12-26T07:09:55+00:00 output_SHA256=65cae89762a2fb6fe7b30793be32a8ce87110dda4fd316c429a4df52aa3a5a45 Cover.Decks.D009
+2026-12-26T07:09:55+00:00 build Cover.Decks.D084 source_SHA256=c164072a3943bd35a30b400ff9d9f7aaa53679fbbabfe5cc1e59dbf351c78ec4
+2026-12-26T07:09:55+00:00 $ lean -j1 -M5300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Decks/D084.olean Cover/Decks/D084.lean
+2026-12-26T07:09:59+00:00 exit 0 Cover.Decks.D084 wall 4.04 cpu 2.24 peak-rss-KiB 2627796
+2026-12-26T07:09:59+00:00 output_SHA256=eb51267cb17f4988ed8dd0baa0f73d3f1b7e3cc0e382dff6b44987c7c04e167c Cover.Decks.D084
+2026-12-26T07:09:59+00:00 total 2 failures []

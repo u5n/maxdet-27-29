@@ -1,0 +1,17 @@
+Working directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T19:30:25Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T19:30:25Z exit=0 elapsed=0.063s peak_child_RSS_so_far=89168KiB
+build Archive29.ExtraData source_SHA256=90b06028b55c831c1bdabf9330d47d474c158736d72545619689f76566bd2357
+2026-12-25T19:30:25Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/ExtraData.olean Archive29/ExtraData.lean
+2026-12-25T19:30:26Z exit=0 elapsed=1.017s peak_child_RSS_so_far=476984KiB
+build Archive29.Extra source_SHA256=6754043d53af6611a199ef21fcd30b382cb61daca5b5d9c867f4b4fc59c6eaae
+2026-12-25T19:30:26Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Extra.olean Archive29/Extra.lean
+'Archive29.four_targets' depends on axioms: [propext]
+'Archive29.extra_labels' does not depend on any axioms
+'Archive29.combined_length' depends on axioms: [propext, Quot.sound]
+'Archive29.combined_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive29.combined_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive29.combined_refuted_permuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T19:30:35Z exit=0 elapsed=8.269s peak_child_RSS_so_far=2665744KiB
+2026-12-25T19:30:35Z build passed 2 modules in 9.297s

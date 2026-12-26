@@ -1,0 +1,9 @@
+2026-12-26 05:59:10 UTC
+442f01793a917140f11d76c476f40b214b86797da79a924b17d369a6649139a9  Global29/LocalKernel.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/LocalKernel.olean Global29/LocalKernel.lean
+
+real	0m1.101s
+user	0m0.714s
+sys	0m0.217s
+BUILD SUCCESS
+2026-12-26 05:59:12 UTC

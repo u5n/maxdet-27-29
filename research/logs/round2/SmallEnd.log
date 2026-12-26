@@ -1,0 +1,6 @@
+2026-12-26T05:43:07+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:43:07+00:00 build Cover.SmallEnd source_SHA256=b9f0dd56119c0ff2378be89577024890cd6f82d88f83ce7a4280157ab3360124
+2026-12-26T05:43:07+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/SmallEnd.olean Cover/SmallEnd.lean
+2026-12-26T05:43:19+00:00 exit 0 Cover.SmallEnd wall 11.79 cpu 2.89 peak-rss-KiB 2538864
+2026-12-26T05:43:19+00:00 output_SHA256=5b7d95c0a544d8fef7f19281cbe9c4508a583b51f44572faf973780d21e0aea8 Cover.SmallEnd
+2026-12-26T05:43:19+00:00 total 1 failures []

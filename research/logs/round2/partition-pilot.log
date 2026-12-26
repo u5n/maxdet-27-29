@@ -1,0 +1,13 @@
+2026-12-26T06:48:28+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:48:28+00:00 build Cover.Sheets.H0006 source_SHA256=9d4f6f933effd9b480b04d94789e705c8d7bf46afd54b33a131ea63a0ebe93af
+2026-12-26T06:48:28+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0006.olean Cover/Sheets/H0006.lean
+Cover/Sheets/H0006.lean:19:48: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.31 = ?m.31
+but is expected to have type
+  True
+in the application
+  ⟨s0006_p3, rfl⟩
+2026-12-26T06:49:19+00:00 exit 1 Cover.Sheets.H0006 wall 50.88 cpu 28.26 peak-rss-KiB 1270228
+2026-12-26T06:49:19+00:00 total 2 failures ['H0006.lean']

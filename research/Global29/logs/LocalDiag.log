@@ -1,0 +1,10 @@
+2026-12-26 06:04:48 UTC
+2f91edc7b548a79231f29d420f7687238eed17036622efe0c4e2a13424ba36e9  Global29/LocalDiag.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/LocalDiag.olean Global29/LocalDiag.lean
+'Global29.diagonal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.770s
+user	0m2.511s
+sys	0m0.981s
+BUILD SUCCESS
+2026-12-26 06:04:53 UTC

@@ -1,0 +1,35 @@
+2026-12-25T23:36:40Z
+68 labels matched, including all entries and Bareiss determinants
+label counts {'extra': 25, 'archive': 41, 'tamura': 2} distinct destination indices {'tamura': 1, 'archive': 40, 'extra': 22}
+archive deletion diagnostic outside Lean
+deletions rows maximum_normalized_root
+0 1 198087192576
+1 40 200808170496
+2 401 201715163136
+3 1248 201674852352
+4 1369 200344596480
+5 636 199981799424
+6 125 199271741760
+7 44 198940250880
+8 4 198526204800
+archive inverse-sum diagnostic outside Lean
+minimum 55/49 first index 2761
+maximum 19/7 first index 3449
+running generate_tables.py
+running generate_walk.py
+31 modules 152 leaf jobs 151 joins
+running generate_duo.py
+19 labels 56 branches 10 modules
+running generate_tri.py
+5115010 144 [372, 69949, 5944, 232809, 99049, 112836, 307386, 68495, 1, 525]
+163 leaves 176 joins 9 modules
+running generate_pair.py
+In file included from <tmp>/research/Order27/<temp>/sep.cpp:4:
+<tmp>/research/Archive27/../../columns.cpp: In function ‘int upstream_columns_main(int, char**)’:
+<tmp>/research/Archive27/../../columns.cpp:241:1: warning: control reaches end of non-void function [-Wreturn-type]
+  241 | }
+      | ^
+397272 12 Counter({'visit': 31990, 'pairs': 30349, 'overlap': 8236, 'large': 7029, 'columns': 1375, 'high': 1278, 'core': 217, 'square': 12})
+60 leaves 62 joins 11 modules
+95 generated Lean files byte-identical
+2026-12-25T23:37:11Z

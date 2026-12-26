@@ -1,0 +1,6 @@
+2026-12-26T07:42:29+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:42:29+00:00 build Cover.Manifest source_SHA256=31487b10a4b0708d5f3ffe5bcb434b9574173e07b77df44d0351ec7ac77ba765
+2026-12-26T07:42:29+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Manifest.olean Cover/Manifest.lean
+2026-12-26T07:43:37+00:00 exit 0 Cover.Manifest wall 68.37 cpu 7.86 peak-rss-KiB 2691560
+2026-12-26T07:43:37+00:00 output_SHA256=0cf12c6d133049a7d536329a0f7345aae3e7e1ddec393bdc948fa601cd0f6e5b Cover.Manifest
+2026-12-26T07:43:37+00:00 total 1 failures []

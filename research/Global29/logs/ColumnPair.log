@@ -1,0 +1,9 @@
+2026-12-26 08:44:06 UTC
+840b6bc5f777cdd43d3d069ee7e89572a8a67f7d24a64f198af23f69accb0f95  Global29/ColumnPair.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ColumnPair.olean Global29/ColumnPair.lean
+
+real	0m34.767s
+user	0m6.346s
+sys	0m3.370s
+BUILD SUCCESS
+2026-12-26 08:44:41 UTC

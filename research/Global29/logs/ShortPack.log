@@ -1,0 +1,9 @@
+2026-12-26 07:48:29 UTC
+f4f7fef7590a37c81d52dca19a75eb03dd9b22f5dbdd325cc48a038339f7c9da  Global29/ShortPack.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortPack.olean Global29/ShortPack.lean
+
+real	0m46.235s
+user	0m7.556s
+sys	0m4.414s
+BUILD SUCCESS
+2026-12-26 07:49:15 UTC

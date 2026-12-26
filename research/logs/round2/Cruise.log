@@ -1,0 +1,6 @@
+2026-12-26T08:17:14+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:17:14+00:00 build Cover.Cruise source_SHA256=2e2c239c27c301cbbbc48dde79840c2c5d36d4e1f64ce48b523505fb7200dce2
+2026-12-26T08:17:14+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Cruise.olean Cover/Cruise.lean
+2026-12-26T08:17:14+00:00 exit 0 Cover.Cruise wall 0.87 cpu 0.4 peak-rss-KiB 523664
+2026-12-26T08:17:14+00:00 output_SHA256=122c752aeffebee9d05018622d283ea337e2b372f796efdc2d6573622ed2e75c Cover.Cruise
+2026-12-26T08:17:14+00:00 total 1 failures []

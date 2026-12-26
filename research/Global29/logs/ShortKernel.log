@@ -1,0 +1,9 @@
+2026-12-26 07:43:55 UTC
+506b621fb853611c43f42d848111616f7dee62e0101bc58030fc086b14e14275  Global29/ShortKernel.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortKernel.olean Global29/ShortKernel.lean
+
+real	0m1.418s
+user	0m0.579s
+sys	0m0.211s
+BUILD SUCCESS
+2026-12-26 07:43:56 UTC

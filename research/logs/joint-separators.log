@@ -1,0 +1,5 @@
+2026-12-26T00:30:29+00:00
+Joint {'box': 4874560, 'F31': 920, 'feasible': 8258}
+Majority {'box': 7708688, 'F31': 1195, 'feasible': 14123, 'Z': 1}
+Every stored exclusion polynomial passed a full-box check.
+2026-12-26T00:31:12+00:00

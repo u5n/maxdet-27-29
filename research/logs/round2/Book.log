@@ -1,0 +1,6 @@
+2026-12-26T04:52:27+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:52:27+00:00 build Cover.Book source_SHA256=4b87b94c621b09d3aa8299c8207213b6d27e531667b2870453a4701f543f3344
+2026-12-26T04:52:27+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Book.olean Cover/Book.lean
+2026-12-26T04:52:28+00:00 exit 0 Cover.Book wall 0.42 cpu 0.22 peak-rss-KiB 489756
+2026-12-26T04:52:28+00:00 output_SHA256=49d4d69614db0a20e5e68bb7d9eef598439da1f3ce16ac0e08ba80eb1ad6289a Cover.Book
+2026-12-26T04:52:28+00:00 total 1 failures []

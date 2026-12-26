@@ -1,0 +1,6 @@
+2026-12-26T07:18:36+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:18:36+00:00 build Cover.Receipt source_SHA256=63254a91479e74e81c5c788049ef6892a8a3e5f020de4849dc1b4bb28a8a1f40
+2026-12-26T07:18:36+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Receipt.olean Cover/Receipt.lean
+2026-12-26T07:19:04+00:00 exit 0 Cover.Receipt wall 27.5 cpu 4.07 peak-rss-KiB 2562216
+2026-12-26T07:19:04+00:00 output_SHA256=5cd5cb048574e5930899c0ac5e6b62304348f26850b5d5bc0b7c6873d8ed3af6 Cover.Receipt
+2026-12-26T07:19:04+00:00 total 1 failures []

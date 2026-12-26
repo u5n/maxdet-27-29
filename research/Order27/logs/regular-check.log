@@ -1,0 +1,37 @@
+2026-12-25T23:46:52Z
+exact rational comparisons passed
+c = 3, minimum cost of one marked center 929/637875
+c = 5, both integrated losses above 621/10000
+six-vertex independent test, 32768 labeled graphs, 156 orbits, queries 793
+marked -1 K5 3 pinned 0 share 0 terminal 3
+marked -1 K5 3 pinned 1 share 0 terminal 0
+marked -1 K5 3 pinned 2 share 0 terminal 0
+marked -1 K5 3 pinned 2 share 1 terminal 0
+marked -1 K5 4 pinned 0 share 0 terminal 1
+marked -1 K5 4 pinned 1 share 0 terminal 4
+marked -1 K5 4 pinned 2 share 0 terminal 0
+marked -1 K5 4 pinned 2 share 1 terminal 0
+marked 2 K5 3 pinned 0 share 0 terminal 4
+marked 2 K5 4 pinned 0 share 0 terminal 3
+special edge, relaxed diagnostic from 48 15 and at least 50 0
+special edge, checked weighted counts {(-1, 3, 0, 48): 3, (-1, 4, 1, 48): 2}
+ordinary K5 0 {}
+ordinary K5 1 {'configs': 1, 'R': 1, 'terminal': 1}
+ordinary K5 2 {'configs': 28, 'R': 25, 'terminal': 89}
+ordinary K5 3 {'configs': 19, 'R': 290, 'terminal': 330, 'large': 19}
+ordinary K5 4 {'configs': 1, 'R': 3, 'terminal': 3, 'large': 3}
+direct K5 3 terminal 938
+direct K5 4 terminal 3
+All high ordinary determinant values, with no square
+K5 det(B_remaining) D(G) floor_sqrt
+3 8765150625 39247200133772843520000 198109061210
+3 8774583125 39289435485006389760000 198215628760
+3 8787127536 39345604857347016425472 198357265703
+3 8793130500 39372483976666638336000 198425008445
+3 8797288500 39391102009047140352000 198471917431
+3 8814826944 39469632869628097855488 198669657647
+3 8897205625 39838495051042490880000 199595829242
+4 620928 39635854662721219854336 199087555268
+4 628331 40108412241165299023872 200270847207
+All auxiliary checks passed.
+2026-12-25T23:46:55Z

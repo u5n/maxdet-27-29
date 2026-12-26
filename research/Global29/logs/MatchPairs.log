@@ -1,0 +1,10 @@
+2026-12-26 05:47:55 UTC
+8f2fff0c9f3718e1c86809a2b64bb23cd28bec5919c06f21c0a1093c1eb738fc  Global29/MatchPairs.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/MatchPairs.olean Global29/MatchPairs.lean
+'Global29.Matching.Frame.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.382s
+user	0m3.452s
+sys	0m0.813s
+BUILD SUCCESS
+2026-12-26 05:47:59 UTC

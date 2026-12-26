@@ -1,0 +1,50 @@
+Working directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T21:02:26Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T21:02:26Z exit=0 elapsed=0.185s peak_child_RSS_so_far=88980KiB
+build Archive27.Extra source_SHA256=23059fca7ed408c2905931af52add8cf48e174fbb4ab232683589a95c9e37626
+2026-12-25T21:02:26Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Extra.olean Archive27/Extra.lean
+'Archive27.Extra.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:03:05Z exit=0 elapsed=39.453s peak_child_RSS_so_far=2376512KiB
+build Archive27.Contrast source_SHA256=748440d33c268284d6c2325723ca997304975d8604b15f38c80368054a4e80a4
+2026-12-25T21:03:05Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Contrast.olean Archive27/Contrast.lean
+2026-12-25T21:03:31Z exit=0 elapsed=25.458s peak_child_RSS_so_far=2385984KiB
+build Archive27.Signatures source_SHA256=b896c332aab493610409e75a38440391a5f3eda751acfa21159bd9a4c6d0b6d5
+2026-12-25T21:03:31Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Signatures.olean Archive27/Signatures.lean
+2026-12-25T21:03:56Z exit=0 elapsed=24.977s peak_child_RSS_so_far=2571348KiB
+build Archive27.Opposite source_SHA256=bf2fbe4f333796c29110e323ea6b3b18d506ade4330c2a7f8627c7cacaab9968
+2026-12-25T21:03:56Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Opposite.olean Archive27/Opposite.lean
+'Archive27.Contrast.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.opposite_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:04:07Z exit=0 elapsed=11.393s peak_child_RSS_so_far=2571348KiB
+build Archive27.Compression source_SHA256=ee52ba32ffaceff2a933a5565e34e62d5311dd624e7d66ec3cafb2676633b6b4
+2026-12-25T21:04:07Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Compression.olean Archive27/Compression.lean
+'Archive27.Contrast.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:05:16Z exit=0 elapsed=69.096s peak_child_RSS_so_far=2571348KiB
+build Archive27.Corner source_SHA256=89b7d2ba40439969f9a7b6c09e8aa822a6f99f68880a43598f3471a029b78229
+2026-12-25T21:05:16Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Corner.olean Archive27/Corner.lean
+'Archive27.Contrast.Model.small_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Model.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:06:40Z exit=0 elapsed=83.977s peak_child_RSS_so_far=2571348KiB
+build Archive27.Incidence source_SHA256=0f97260b204d87a612badf8cdda51debde3d91d3c18b503a70bfc04f8330a8e2
+2026-12-25T21:06:40Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Incidence.olean Archive27/Incidence.lean
+'Archive27.Contrast.Model.intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Model.shared_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Model.three_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:07:41Z exit=0 elapsed=60.936s peak_child_RSS_so_far=2571348KiB
+build Archive27.Matching source_SHA256=2771017903ff748b819897d80cef2c409fcbab4b30771e3d0d695ca2f61932fc
+2026-12-25T21:39:13Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Matching.olean Archive27/Matching.lean
+2026-12-25T21:40:12Z exit=0 elapsed=59.176s peak_child_RSS_so_far=2571348KiB
+build Archive27.Graph source_SHA256=ae1a8439c75b929059e9f3af71788337e6e159ef4ad62a408a68372c3e46dbf4
+2026-12-25T21:40:12Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Graph.olean Archive27/Graph.lean
+'Archive27.Contrast.Corner.same_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:41:58Z exit=0 elapsed=105.919s peak_child_RSS_so_far=2571348KiB
+build Archive27.Shapes source_SHA256=39c99bbafac1562757b16aaa7828e93716d5c0b172cb66517c838eab7e5fa712
+2026-12-25T21:41:58Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Shapes.olean Archive27/Shapes.lean
+'Archive27.Contrast.Corner.nineteen' does not depend on any axioms
+'Archive27.Contrast.Corner.code_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.same_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:43:20Z exit=0 elapsed=82.111s peak_child_RSS_so_far=2571348KiB
+build Archive27.Blocks source_SHA256=4702c15823ffbc591c853de9b771a176bc91a96d244edeb519dade63a01b5a52
+2026-12-25T21:43:35Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Blocks.olean Archive27/Blocks.lean
+2026-12-25T21:46:49Z exit=0 elapsed=193.987s peak_child_RSS_so_far=2571348KiB

@@ -1,0 +1,11 @@
+2026-12-26 06:04:42 UTC
+0160ffcac4abbde0365a18f82b6844609df9315a5201bb024014c984ed862fe7  Global29/LocalBits.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/LocalBits.olean Global29/LocalBits.lean
+'Global29.Screen.approved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Screen.not_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.456s
+user	0m3.735s
+sys	0m1.035s
+BUILD SUCCESS
+2026-12-26 06:04:48 UTC

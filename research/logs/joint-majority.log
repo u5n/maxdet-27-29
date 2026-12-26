@@ -1,0 +1,30 @@
+2026-12-26T00:24:38+00:00
+python3 -B research/Joint/single.py
+Integer energy and mod-31 test {'six or fewer classes': 352, 'nonempty separated': 867, 'vectors': 8258, 'empty box': 53}
+Excluded 920 of 1272 by direct one-sided tests
+All recorded separators coincide.
+2026-12-26T00:24:48+00:00
+python3 -B research/Joint/Majority/check.py --sanitize --alternate
+Schur alphabets [-3, 1] [-11, -7, -3, 1, 5, 9, 13]
+source small a8d5b5bfaceb79f72f5046dba132b45e9790360a8ae9db93e7e66db2bfd57c01 g++ -O3 -std=c++20 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all
+f 15 rank 4 raw 2744 canonical 560 pivots 116 trials 79576 profiles 546 maxpool 19 leaves 1 permutations 1 unique 1
+node tests 546 2543 3913 5385 6231 6481 6038 5577 5213 4770 4235
+f 15 rank 5 raw 1882384 canonical 84525 pivots 1844 trials 8854888 profiles 18974 maxpool 86 leaves 9161 permutations 12277 unique 1500
+node tests 18974 251078 1231657 3767902 7956395 12472060 15821711 17528949 17838770 17120640
+finished small elapsed 41.49 SHA256 701da3da69bf72e8d7f26610bdd492b5b466aa0a4ff92bbec6d1ea20afd65959
+source reverse 803800a158a7fd97581e969cb70f915148a11b2bf9a932dbcccca75c4bb8da4a g++ -O3 -std=c++20 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all -DALTERNATE
+f 15 rank 6 raw 244397 canonical 37877 pivots 26094 trials 12560997 profiles 112630 maxpool 89 leaves 242 permutations 1985 unique 156
+node tests 112630 754798 1484725 2141945 2409070 2373583 2195535 1932271 1659133
+prefixes 0 2 17 306 7916 244397 0 0
+finished reverse elapsed 79.25 SHA256 e21abc1b039c9a2eab91aad2bacc515ce5d1051a3917eb95d281579719579187
+source forward 803800a158a7fd97581e969cb70f915148a11b2bf9a932dbcccca75c4bb8da4a g++ -O3 -std=c++20 -Wall -Wextra
+f 15 rank 6 raw 183122 canonical 37877 pivots 26094 trials 12560997 profiles 111511 maxpool 53 leaves 234 permutations 1934 unique 156
+node tests 111511 688684 2053434 3889275 5279877 5724960 5540436 5017727 4392747
+prefixes 0 2 17 273 5875 183122 0 0
+finished forward elapsed 167.48 SHA256 7307088f88e1a43160f51d744f4adceb1041a049025a53629c825f1ba3413445
+All rank-six keys agree in both pivot orders.
+Integer separator 74 vectors, minimum 0 forced total -234
+All full determinants and ranks checked [(4, 1), (5, 1500), (6, 156)]
+Exclusion Counter({'energy_vectors': 14123, 'modular': 1142, 'six or fewer': 461, 'empty': 53, 'integer': 1}) total unequal-row counts above six 1196
+All separator rows match.
+2026-12-26T00:29:45+00:00

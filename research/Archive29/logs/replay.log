@@ -1,0 +1,255 @@
+Working directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T19:30:42Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T19:30:42Z exit=0 elapsed=0.058s peak_child_RSS_so_far=89088KiB
+replay Archive29.Kernel source_SHA256=81d43890323dbaecb0e5d868c73924c55e10c15cee6f5c8f102f53ad4e2ab14c
+2026-12-25T19:30:42Z Closure/check.py replay(['Archive29.Kernel'], jobs=1)
+passed Archive29.Kernel
+Kernel replay passed 1
+2026-12-25T19:30:45Z replay exit=0 elapsed=2.524s peak_child_RSS_so_far=1073172KiB
+replay Archive29.Data.P000 source_SHA256=f19821462ee92ffe2d770ee4166b3daa5750c72590b3fcc5e92a9e376d048313
+2026-12-25T19:30:45Z Closure/check.py replay(['Archive29.Data.P000'], jobs=1)
+passed Archive29.Data.P000
+Kernel replay passed 1
+2026-12-25T19:32:06Z replay exit=0 elapsed=80.710s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P001 source_SHA256=8305e07373f8935e19848b0abbf1a51cac394c166ed900de2e556c44dc1338ef
+2026-12-25T19:32:06Z Closure/check.py replay(['Archive29.Data.P001'], jobs=1)
+passed Archive29.Data.P001
+Kernel replay passed 1
+2026-12-25T19:33:07Z replay exit=0 elapsed=61.681s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P002 source_SHA256=6b82f5a7164f1d3413ccec64ea27bdc7d0cc00b01b1f66e64db37755854aa90e
+2026-12-25T19:33:07Z Closure/check.py replay(['Archive29.Data.P002'], jobs=1)
+passed Archive29.Data.P002
+Kernel replay passed 1
+2026-12-25T19:34:12Z replay exit=0 elapsed=64.904s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P003 source_SHA256=f128e043629e43a82f609702279a58f1a40f1cff2ce471b3e7ba41e514250e55
+2026-12-25T19:34:22Z Closure/check.py replay(['Archive29.Data.P003'], jobs=1)
+passed Archive29.Data.P003
+Kernel replay passed 1
+2026-12-25T19:35:24Z replay exit=0 elapsed=62.115s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P004 source_SHA256=f1896fdf5e9c36818d06a51f1fec411236d80865aa2cac009f9394a11b99e909
+2026-12-25T19:35:45Z Closure/check.py replay(['Archive29.Data.P004'], jobs=1)
+passed Archive29.Data.P004
+Kernel replay passed 1
+2026-12-25T19:36:48Z replay exit=0 elapsed=63.690s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P005 source_SHA256=6ab7110f4f5c001a15bf3e06b11069ae1773eff9ad05b585dad47e62313059cc
+2026-12-25T19:37:03Z Closure/check.py replay(['Archive29.Data.P005'], jobs=1)
+passed Archive29.Data.P005
+Kernel replay passed 1
+2026-12-25T19:37:51Z replay exit=0 elapsed=47.327s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P006 source_SHA256=b5903d5cb5d90048fc6ef25b69abdd3e2fc37f98854b8edb5d8f8ae245d92bf9
+2026-12-25T19:38:01Z Closure/check.py replay(['Archive29.Data.P006'], jobs=1)
+passed Archive29.Data.P006
+Kernel replay passed 1
+2026-12-25T19:38:39Z replay exit=0 elapsed=38.398s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P007 source_SHA256=72636865414c842f06d103464e9f4c6a026c0ae654797e4d9b4b860c1a98248c
+2026-12-25T19:38:44Z Closure/check.py replay(['Archive29.Data.P007'], jobs=1)
+passed Archive29.Data.P007
+Kernel replay passed 1
+2026-12-25T19:39:26Z replay exit=0 elapsed=42.044s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P008 source_SHA256=ad62a28e44d74854549ba6de7adaae7c65aeb3d44dc5295a9fea11265e2db8b5
+2026-12-25T19:39:26Z Closure/check.py replay(['Archive29.Data.P008'], jobs=1)
+passed Archive29.Data.P008
+Kernel replay passed 1
+2026-12-25T19:40:02Z replay exit=0 elapsed=35.778s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P009 source_SHA256=490f25661c8deaac09de0fc2122d218db053aaf29f84bb1807fc75bade10bd6c
+2026-12-25T19:40:07Z Closure/check.py replay(['Archive29.Data.P009'], jobs=1)
+passed Archive29.Data.P009
+Kernel replay passed 1
+2026-12-25T19:40:52Z replay exit=0 elapsed=44.570s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P010 source_SHA256=f9af87796b4de8ef2b9c4c5697a259d5c4bc02b58241ef4c413ea7a212601162
+2026-12-25T19:41:07Z Closure/check.py replay(['Archive29.Data.P010'], jobs=1)
+passed Archive29.Data.P010
+Kernel replay passed 1
+2026-12-25T19:41:47Z replay exit=0 elapsed=40.110s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P011 source_SHA256=c6cd103f39537e6143784e47e0d67e694968da9b2b77da54db2b27ce39c780bb
+2026-12-25T19:41:57Z Closure/check.py replay(['Archive29.Data.P011'], jobs=1)
+passed Archive29.Data.P011
+Kernel replay passed 1
+2026-12-25T19:42:26Z replay exit=0 elapsed=29.570s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P012 source_SHA256=1570717c7e975f05d63cde5b9d16dc8e28bb90f957aa8f792a94c331333ba74b
+2026-12-25T19:42:42Z Closure/check.py replay(['Archive29.Data.P012'], jobs=1)
+passed Archive29.Data.P012
+Kernel replay passed 1
+2026-12-25T19:43:25Z replay exit=0 elapsed=42.938s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P013 source_SHA256=108cf603e5eedf474f0350658d236d18d56cd4efe85c94d66ef4dd379a9a5fd4
+2026-12-25T19:43:45Z Closure/check.py replay(['Archive29.Data.P013'], jobs=1)
+passed Archive29.Data.P013
+Kernel replay passed 1
+2026-12-25T19:44:35Z replay exit=0 elapsed=50.789s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P014 source_SHA256=d0a443f27067de9ed2fedd9a76179fb4eaca45b18a78c905222ae3bd2f89ec05
+2026-12-25T19:44:35Z Closure/check.py replay(['Archive29.Data.P014'], jobs=1)
+passed Archive29.Data.P014
+Kernel replay passed 1
+2026-12-25T19:45:25Z replay exit=0 elapsed=50.059s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P015 source_SHA256=af566a0f2bf495aa23ab2f1e69c98856ba3990abefa1837d97d53a84b428f343
+2026-12-25T19:45:35Z Closure/check.py replay(['Archive29.Data.P015'], jobs=1)
+passed Archive29.Data.P015
+Kernel replay passed 1
+2026-12-25T19:46:18Z replay exit=0 elapsed=43.064s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P016 source_SHA256=072d514bb01104d73f53e0d5afede74b226ab4c04ba3c7e02410195911833827
+2026-12-25T19:46:34Z Closure/check.py replay(['Archive29.Data.P016'], jobs=1)
+passed Archive29.Data.P016
+Kernel replay passed 1
+2026-12-25T19:47:18Z replay exit=0 elapsed=44.792s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P017 source_SHA256=9e79174404635f16bff68cc56ed96ff600d0fce72650edc570494d41dfbbf0e6
+2026-12-25T19:49:13Z Closure/check.py replay(['Archive29.Data.P017'], jobs=1)
+passed Archive29.Data.P017
+Kernel replay passed 1
+2026-12-25T19:50:01Z replay exit=0 elapsed=47.114s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P018 source_SHA256=8f9d3ae75df2cb7eadff91c364bd9aec66a65aae0a9708b0012ee21fdfee16df
+2026-12-25T19:50:16Z Closure/check.py replay(['Archive29.Data.P018'], jobs=1)
+passed Archive29.Data.P018
+Kernel replay passed 1
+2026-12-25T19:50:59Z replay exit=0 elapsed=43.049s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P019 source_SHA256=7abd5f0ec6eb45bb5342702955dcfec2341431fde0e6155b9513cc371300daef
+2026-12-25T19:51:19Z Closure/check.py replay(['Archive29.Data.P019'], jobs=1)
+passed Archive29.Data.P019
+Kernel replay passed 1
+2026-12-25T19:51:56Z replay exit=0 elapsed=37.513s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P020 source_SHA256=2d73d133c895195349e3cab6aed9ae4285358acd77a0e4546fb295b426b2fdbb
+2026-12-25T19:52:26Z Closure/check.py replay(['Archive29.Data.P020'], jobs=1)
+passed Archive29.Data.P020
+Kernel replay passed 1
+2026-12-25T19:53:03Z replay exit=0 elapsed=36.606s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P021 source_SHA256=7aeaf075006e024e8da2d66892c019b766c35323ec17027ed493d5a1974d3294
+2026-12-25T19:53:03Z Closure/check.py replay(['Archive29.Data.P021'], jobs=1)
+passed Archive29.Data.P021
+Kernel replay passed 1
+2026-12-25T19:53:44Z replay exit=0 elapsed=40.790s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P022 source_SHA256=a215ed79da2e1b9c24391f1250aea1fd6309cb3f10876e81daac12b46a7d342b
+2026-12-25T19:53:44Z Closure/check.py replay(['Archive29.Data.P022'], jobs=1)
+passed Archive29.Data.P022
+Kernel replay passed 1
+2026-12-25T19:54:10Z replay exit=0 elapsed=26.770s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P023 source_SHA256=79c83e6ea0c6a373de7b444e3daddd90a2e448a980b74fd3ce1e96dacd88e005
+2026-12-25T19:54:10Z Closure/check.py replay(['Archive29.Data.P023'], jobs=1)
+passed Archive29.Data.P023
+Kernel replay passed 1
+2026-12-25T19:54:39Z replay exit=0 elapsed=28.186s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P024 source_SHA256=decd5ea07e1786732095b40386c58c1395766e63f4f1070e75d88eb03b5bd57a
+2026-12-25T19:54:39Z Closure/check.py replay(['Archive29.Data.P024'], jobs=1)
+passed Archive29.Data.P024
+Kernel replay passed 1
+2026-12-25T19:55:12Z replay exit=0 elapsed=33.759s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P025 source_SHA256=3b919e22395f551025390b3a1034a22bdeed3b5215014695a7d4a0f540d9a175
+2026-12-25T19:55:12Z Closure/check.py replay(['Archive29.Data.P025'], jobs=1)
+passed Archive29.Data.P025
+Kernel replay passed 1
+2026-12-25T19:55:42Z replay exit=0 elapsed=29.252s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P026 source_SHA256=32fe6f3e682b95b83252385fcddfb1a3d7b635b1ab2f54323c73badbf0c5bfb7
+2026-12-25T19:55:57Z Closure/check.py replay(['Archive29.Data.P026'], jobs=1)
+passed Archive29.Data.P026
+Kernel replay passed 1
+2026-12-25T19:56:20Z replay exit=0 elapsed=23.660s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P027 source_SHA256=afb1b13efc57e98ef32e8aaebb5c44093b3f1995647a59b0677eb1819c848be7
+2026-12-25T19:56:20Z Closure/check.py replay(['Archive29.Data.P027'], jobs=1)
+passed Archive29.Data.P027
+Kernel replay passed 1
+2026-12-25T19:56:43Z replay exit=0 elapsed=22.914s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P028 source_SHA256=10258564e4eaaca1bb74f204f97a6db9e89dd188991e93f083885564182a8445
+2026-12-25T19:56:48Z Closure/check.py replay(['Archive29.Data.P028'], jobs=1)
+passed Archive29.Data.P028
+Kernel replay passed 1
+2026-12-25T19:57:15Z replay exit=0 elapsed=26.330s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P029 source_SHA256=f57264af214f1f12d986234891ae5418a4d7371549834cb2ea3fac2c9eb71900
+2026-12-25T19:57:45Z Closure/check.py replay(['Archive29.Data.P029'], jobs=1)
+passed Archive29.Data.P029
+Kernel replay passed 1
+2026-12-25T19:58:07Z replay exit=0 elapsed=22.554s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P030 source_SHA256=026d9bb0b7434d4f68a37bb4c376fc2ff9eaf736d11bcd6a835fe9d74297cffa
+2026-12-25T19:58:07Z Closure/check.py replay(['Archive29.Data.P030'], jobs=1)
+passed Archive29.Data.P030
+Kernel replay passed 1
+2026-12-25T19:58:26Z replay exit=0 elapsed=19.275s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P031 source_SHA256=7070deb9ed6294e2b377609a2443a211ce58df0432838c006ed20e49b4b2c6b3
+2026-12-25T19:58:26Z Closure/check.py replay(['Archive29.Data.P031'], jobs=1)
+passed Archive29.Data.P031
+Kernel replay passed 1
+2026-12-25T19:58:43Z replay exit=0 elapsed=16.229s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P032 source_SHA256=30e5909f511fbf497ea24736e7e757ab414cd4b1f14e50857e2be26ad0a4ccc8
+2026-12-25T19:58:48Z Closure/check.py replay(['Archive29.Data.P032'], jobs=1)
+passed Archive29.Data.P032
+Kernel replay passed 1
+2026-12-25T19:59:06Z replay exit=0 elapsed=18.173s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P033 source_SHA256=7676fde91c40a531ee123c8bd820f0484849cd97a3a44e52d276fbe9a72725b0
+2026-12-25T19:59:21Z Closure/check.py replay(['Archive29.Data.P033'], jobs=1)
+passed Archive29.Data.P033
+Kernel replay passed 1
+2026-12-25T19:59:44Z replay exit=0 elapsed=22.930s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P034 source_SHA256=941ed1e1a055322ba65cc8ae298e8e3e459928899421b548240d99188a4dbd7c
+2026-12-25T20:00:29Z Closure/check.py replay(['Archive29.Data.P034'], jobs=1)
+passed Archive29.Data.P034
+Kernel replay passed 1
+2026-12-25T20:00:52Z replay exit=0 elapsed=22.803s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P035 source_SHA256=b23e4100fdcc0c7b643f6aa34f3a3f50d28e170ece191898c1139f22082d20cd
+2026-12-25T20:00:52Z Closure/check.py replay(['Archive29.Data.P035'], jobs=1)
+passed Archive29.Data.P035
+Kernel replay passed 1
+2026-12-25T20:01:07Z replay exit=0 elapsed=14.924s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P036 source_SHA256=9dea369ff3049deb0e9c06efcd45654c8550d3b32fc9300f489f9596a173ab92
+2026-12-25T20:01:07Z Closure/check.py replay(['Archive29.Data.P036'], jobs=1)
+passed Archive29.Data.P036
+Kernel replay passed 1
+2026-12-25T20:01:25Z replay exit=0 elapsed=18.135s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P037 source_SHA256=c2e84512783be0973e48ce7300491c81e614ffec186eb18b05477e823a23c496
+2026-12-25T20:01:25Z Closure/check.py replay(['Archive29.Data.P037'], jobs=1)
+passed Archive29.Data.P037
+Kernel replay passed 1
+2026-12-25T20:01:43Z replay exit=0 elapsed=18.088s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P038 source_SHA256=ce9bb5b554a7ef0af747c8d0d5eb9a4f8eaa826b61a26caf09a405a951179e9a
+2026-12-25T20:02:08Z Closure/check.py replay(['Archive29.Data.P038'], jobs=1)
+passed Archive29.Data.P038
+Kernel replay passed 1
+2026-12-25T20:02:58Z replay exit=0 elapsed=49.982s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P039 source_SHA256=129f6547b603437310500dac170e9caf1d40f4fcfe84ea0e964a6b0f2a7db2fd
+2026-12-25T20:03:13Z Closure/check.py replay(['Archive29.Data.P039'], jobs=1)
+passed Archive29.Data.P039
+Kernel replay passed 1
+2026-12-25T20:03:54Z replay exit=0 elapsed=41.267s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P040 source_SHA256=d3d32f522012222c61da904b63ae68185339f621c2f46c754098b6a8361083f3
+2026-12-25T20:03:54Z Closure/check.py replay(['Archive29.Data.P040'], jobs=1)
+passed Archive29.Data.P040
+Kernel replay passed 1
+2026-12-25T20:04:47Z replay exit=0 elapsed=52.823s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Data.P041 source_SHA256=1e5956f95c2d72d01ff4ef484bb5da9008eab0fb0c039cf07da179aa9930e058
+2026-12-25T20:04:47Z Closure/check.py replay(['Archive29.Data.P041'], jobs=1)
+passed Archive29.Data.P041
+Kernel replay passed 1
+2026-12-25T20:05:28Z replay exit=0 elapsed=40.663s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Database source_SHA256=b54ffd00d56856c10e642deb448f5cd4bb7d06903fc901f7e714b0509cec1c96
+2026-12-25T20:05:28Z Closure/check.py replay(['Archive29.Database'], jobs=1)
+passed Archive29.Database
+Kernel replay passed 1
+2026-12-25T20:05:36Z replay exit=0 elapsed=7.867s peak_child_RSS_so_far=1727160KiB
+replay Archive29.Polynomial source_SHA256=f8ae06137603b54bccfeb389189e0a44f68ffb9044100284847bae92502b5ac5
+2026-12-25T20:05:36Z Closure/check.py replay(['Archive29.Polynomial'], jobs=1)
+passed Archive29.Polynomial
+Kernel replay passed 1
+2026-12-25T20:05:46Z replay exit=0 elapsed=10.429s peak_child_RSS_so_far=1961476KiB
+replay Archive29.Profiles source_SHA256=7f040b368aee792d4a99af59c83c83c345cb409533c59516e4e834249ff98699
+2026-12-25T20:05:46Z Closure/check.py replay(['Archive29.Profiles'], jobs=1)
+passed Archive29.Profiles
+Kernel replay passed 1
+2026-12-25T20:05:51Z replay exit=0 elapsed=5.317s peak_child_RSS_so_far=2199576KiB
+replay Archive29.Matrix source_SHA256=b02fcc41008a5afef0797467484099edeb794dd8140d2ebd22c2876a7e0f4485
+2026-12-25T20:05:51Z Closure/check.py replay(['Archive29.Matrix'], jobs=1)
+passed Archive29.Matrix
+Kernel replay passed 1
+2026-12-25T20:05:58Z replay exit=0 elapsed=6.605s peak_child_RSS_so_far=2705164KiB
+replay Archive29.Main source_SHA256=2ef49148f0f40fe2c30aad16c3e4e4b20ee343159dc8ce180253723842068904
+2026-12-25T20:05:58Z Closure/check.py replay(['Archive29.Main'], jobs=1)
+passed Archive29.Main
+Kernel replay passed 1
+2026-12-25T20:06:21Z replay exit=0 elapsed=23.186s peak_child_RSS_so_far=2712680KiB
+replay Archive29.ExtraData source_SHA256=90b06028b55c831c1bdabf9330d47d474c158736d72545619689f76566bd2357
+2026-12-25T20:06:21Z Closure/check.py replay(['Archive29.ExtraData'], jobs=1)
+passed Archive29.ExtraData
+Kernel replay passed 1
+2026-12-25T20:06:24Z replay exit=0 elapsed=3.004s peak_child_RSS_so_far=2712680KiB
+replay Archive29.Extra source_SHA256=6754043d53af6611a199ef21fcd30b382cb61daca5b5d9c867f4b4fc59c6eaae
+2026-12-25T20:06:24Z Closure/check.py replay(['Archive29.Extra'], jobs=1)
+passed Archive29.Extra
+Kernel replay passed 1
+2026-12-25T20:06:40Z replay exit=0 elapsed=15.265s peak_child_RSS_so_far=2837936KiB
+2026-12-25T20:06:40Z replay passed 50 modules in 2157.131s

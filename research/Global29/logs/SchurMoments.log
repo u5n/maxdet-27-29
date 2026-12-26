@@ -1,0 +1,11 @@
+2026-12-26 06:57:26 UTC
+193810f33fa47dd8ac01f772e73a10f2739457cc20eb8475c542461203f178b3  Global29/SchurMoments.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurMoments.olean Global29/SchurMoments.lean
+'Global29.Schur.Data.block_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Schur.Data.accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.469s
+user	0m4.311s
+sys	0m0.741s
+BUILD SUCCESS
+2026-12-26 06:57:37 UTC

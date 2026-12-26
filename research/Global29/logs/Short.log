@@ -1,0 +1,14 @@
+2026-12-26 08:12:57 UTC
+5f884ab33ca156c5768b235b2641ed497898b4019bd457106d8da256ed4b9afb  Global29/Short.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Short.olean Global29/Short.lean
+Global29.Short.alive {X : Sq 29} {g : Raw} {R : Set29} {j : I} {w : Fin 27 → I} {b : Input} {d : ℕ} (s : Signs X)
+  (c : Candidate (gram X) d) (new : j ∉ R) (place : Place (gram X) R (g.mat 27) w) (h : Page.Cap g b 27)
+  (x : Upper29.row (gram X) w j = values b 27) (hint : ℕ) :
+  drop g (vol (gram X) R).toNat (vol (gram X) (insert j R)).toNat (tag b 27) hint ≠ true
+'Global29.Short.alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m48.312s
+user	0m5.692s
+sys	0m6.387s
+BUILD SUCCESS
+2026-12-26 08:13:45 UTC

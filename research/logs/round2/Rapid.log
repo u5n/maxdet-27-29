@@ -1,0 +1,6 @@
+2026-12-26T07:53:45+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:53:45+00:00 build Cover.Rapid source_SHA256=4d5362a4f5b62edc3a3465b97bec6528c2789c19540f40cdd0ab5661b1ecc7b0
+2026-12-26T07:53:45+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Rapid.olean Cover/Rapid.lean
+2026-12-26T07:53:47+00:00 exit 0 Cover.Rapid wall 1.58 cpu 0.54 peak-rss-KiB 488268
+2026-12-26T07:53:47+00:00 output_SHA256=3bb1dce14baff1a1bf525608707655a2b08f1c0369bdb445fa08a60ca807abba Cover.Rapid
+2026-12-26T07:53:47+00:00 total 1 failures []

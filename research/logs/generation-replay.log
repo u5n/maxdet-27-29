@@ -1,0 +1,403 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 607 modules, selected 144
+2026-12-25T19:58:09+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T19:58:09+00:00 exit=0 elapsed=0.07
+2026-12-25T19:58:09+00:00 replay 1/144 Upper29.Border source_SHA256=0453bec4e8f7f901371cbaa94f8ef8e0db3950a4a6357d8f76e4b45f59e75351
+passed Upper29.Border
+Kernel replay passed 1
+2026-12-25T19:58:13+00:00 replay elapsed=4.24 Upper29.Border
+2026-12-25T19:58:13+00:00 replay 2/144 Upper29.Kernel source_SHA256=a734637f62aa05da920aa56442fda141098666288f36376c54489f6d7f5a8801
+passed Upper29.Kernel
+Kernel replay passed 1
+2026-12-25T19:58:15+00:00 replay elapsed=1.92 Upper29.Kernel
+2026-12-25T19:58:15+00:00 replay 3/144 Upper29.Core source_SHA256=612eccbe936436402c5f969841b2d6437efcf46f15411c64172ee92e29bea037
+passed Upper29.Core
+Kernel replay passed 1
+2026-12-25T19:58:19+00:00 replay elapsed=4.16 Upper29.Core
+2026-12-25T19:58:19+00:00 replay 4/144 Upper29.Algebra source_SHA256=23501635cc657fa35c590b4ff102b12ffc1596f1a277b0465b147947bac1d19c
+passed Upper29.Algebra
+Kernel replay passed 1
+2026-12-25T19:58:23+00:00 replay elapsed=4.03 Upper29.Algebra
+2026-12-25T19:58:23+00:00 replay 5/144 Upper29.Frames source_SHA256=8e22a310cf0eceeda217b3840611c1f9f434ff76e5d64bd4921e995bfae5f584
+passed Upper29.Frames
+Kernel replay passed 1
+2026-12-25T19:58:25+00:00 replay elapsed=2.00 Upper29.Frames
+2026-12-25T19:58:25+00:00 replay 6/144 Upper29.Traversal source_SHA256=3905b954c9b1987174c9e8a4ab1274ea3e70a41aab9496676238e017a62b3e89
+passed Upper29.Traversal
+Kernel replay passed 1
+2026-12-25T19:58:29+00:00 replay elapsed=3.65 Upper29.Traversal
+2026-12-25T19:58:29+00:00 replay 7/144 Upper29.Pass source_SHA256=bd033f4757e0403a7097b7209b143cd15ad5e1d8ffc4145391436e18d950db44
+passed Upper29.Pass
+Kernel replay passed 1
+2026-12-25T19:58:33+00:00 replay elapsed=4.65 Upper29.Pass
+2026-12-25T19:58:33+00:00 replay 8/144 Upper29.Place source_SHA256=211a637d7be45ba34a96d6fbb68c1076185fa7d86f762afd4b697edb191a4826
+passed Upper29.Place
+Kernel replay passed 1
+2026-12-25T19:58:38+00:00 replay elapsed=4.12 Upper29.Place
+2026-12-25T19:58:38+00:00 replay 9/144 Upper29.Sorted source_SHA256=c76b3938e1e207251e5560204d60a6d9df88db1586cce665d6dea7b987e131fd
+passed Upper29.Sorted
+Kernel replay passed 1
+2026-12-25T19:58:42+00:00 replay elapsed=4.12 Upper29.Sorted
+2026-12-25T19:58:42+00:00 replay 10/144 Upper29.Route source_SHA256=20746d11115b961cd49f6fb9c71c5b53222d61009d8b2188ef7b8ae3119c3cee
+passed Upper29.Route
+Kernel replay passed 1
+2026-12-25T19:58:45+00:00 replay elapsed=3.62 Upper29.Route
+2026-12-25T19:58:45+00:00 replay 11/144 Upper29.Nodes source_SHA256=af9f85fcacfbb257e7d5d726a465f32f4debbfdf566258a56be67dc38a778655
+passed Upper29.Nodes
+Kernel replay passed 1
+2026-12-25T19:58:50+00:00 replay elapsed=4.39 Upper29.Nodes
+2026-12-25T19:58:50+00:00 replay 12/144 Upper29.Terminal source_SHA256=6829e7407cbab9ada684990a7ba647ca18fc893e171733e1797817af265d22d1
+passed Upper29.Terminal
+Kernel replay passed 1
+2026-12-25T19:58:55+00:00 replay elapsed=4.86 Upper29.Terminal
+2026-12-25T19:58:55+00:00 replay 13/144 Upper29.Leaves source_SHA256=75eff7e3bd5a473b6cffd02b15c33686c3001a52c6d3c8ed38b2ef55b592adec
+passed Upper29.Leaves
+Kernel replay passed 1
+2026-12-25T19:59:00+00:00 replay elapsed=5.60 Upper29.Leaves
+2026-12-25T19:59:00+00:00 replay 14/144 Upper29.Steps.P000 source_SHA256=867efe6730085f3beb8f1eae1415967bf1974538ceb17122606d1606be932f69
+passed Upper29.Steps.P000
+Kernel replay passed 1
+2026-12-25T19:59:34+00:00 replay elapsed=33.70 Upper29.Steps.P000
+2026-12-25T19:59:34+00:00 replay 15/144 Upper29.Steps.P001 source_SHA256=a0d2c369ec3ca96c480c01708b2ec23036766fb3bb01e761e824b572311b0036
+passed Upper29.Steps.P001
+Kernel replay passed 1
+2026-12-25T20:00:01+00:00 replay elapsed=27.38 Upper29.Steps.P001
+2026-12-25T20:00:01+00:00 replay 16/144 Upper29.Steps.P002 source_SHA256=566b67b460ae34a43f9443747fa6cdaa9d2f0ca2cf2d0235d732194358d75fcb
+passed Upper29.Steps.P002
+Kernel replay passed 1
+2026-12-25T20:00:42+00:00 replay elapsed=40.91 Upper29.Steps.P002
+2026-12-25T20:00:42+00:00 replay 17/144 Upper29.Steps.P003 source_SHA256=6e2c0b434151e496a043d974460aeb11cbaab1b1007c033beb4a89ee26bbeb31
+passed Upper29.Steps.P003
+Kernel replay passed 1
+2026-12-25T20:01:18+00:00 replay elapsed=35.41 Upper29.Steps.P003
+2026-12-25T20:01:18+00:00 replay 18/144 Upper29.Steps.P004 source_SHA256=ab24b654f30191122888e8ee09044d747d9705904cf4daa43daf0c37aaad0ce2
+passed Upper29.Steps.P004
+Kernel replay passed 1
+2026-12-25T20:01:57+00:00 replay elapsed=39.60 Upper29.Steps.P004
+2026-12-25T20:01:57+00:00 replay 19/144 Upper29.Steps.P005 source_SHA256=7c5140367d8a80398f2d9840a8e19ddc6da6fa0e9a6e7e204bc64ce227e2f44f
+passed Upper29.Steps.P005
+Kernel replay passed 1
+2026-12-25T20:02:34+00:00 replay elapsed=36.71 Upper29.Steps.P005
+2026-12-25T20:02:34+00:00 replay 20/144 Upper29.Steps.P006 source_SHA256=87479c19792aa75a79db27ef95258c693413bde0e93b7ab15fd29f7cb19c002d
+passed Upper29.Steps.P006
+Kernel replay passed 1
+2026-12-25T20:03:12+00:00 replay elapsed=37.98 Upper29.Steps.P006
+2026-12-25T20:03:12+00:00 replay 21/144 Upper29.Steps.P007 source_SHA256=3b5684b01e4e604c20fa2d934a80762783f1b6dec974daa70d17f1ed9c6cc707
+passed Upper29.Steps.P007
+Kernel replay passed 1
+2026-12-25T20:03:47+00:00 replay elapsed=35.22 Upper29.Steps.P007
+2026-12-25T20:03:47+00:00 replay 22/144 Upper29.Steps.P008 source_SHA256=11a3cc2403bf61043d17dfdda5ac25977add9018e79ecb25e1a988c0c0f65173
+passed Upper29.Steps.P008
+Kernel replay passed 1
+2026-12-25T20:04:16+00:00 replay elapsed=28.79 Upper29.Steps.P008
+2026-12-25T20:04:16+00:00 replay 23/144 Upper29.Steps.P009 source_SHA256=a67291f3d8e880fdaf6d1aebc2c3aa5082266696b4888727aedd9ebcce984951
+passed Upper29.Steps.P009
+Kernel replay passed 1
+2026-12-25T20:05:08+00:00 replay elapsed=52.08 Upper29.Steps.P009
+2026-12-25T20:05:08+00:00 replay 24/144 Upper29.Steps.P010 source_SHA256=07db085c31b059d939526cd8b49878cc14f74747a866c4bd2862d9c2fa9441eb
+passed Upper29.Steps.P010
+Kernel replay passed 1
+2026-12-25T20:05:44+00:00 replay elapsed=36.29 Upper29.Steps.P010
+2026-12-25T20:05:44+00:00 replay 25/144 Upper29.Steps.P011 source_SHA256=aad3da0d3f60e12277c1dc78f5f30814e7e12ce0e89eb675d4a4c49d7a887068
+passed Upper29.Steps.P011
+Kernel replay passed 1
+2026-12-25T20:06:19+00:00 replay elapsed=34.44 Upper29.Steps.P011
+2026-12-25T20:06:19+00:00 replay 26/144 Upper29.Steps.P012 source_SHA256=2710fb9ecf8119ca6ba1c10259eae74936fd1912ed17024c22df4973195b3672
+passed Upper29.Steps.P012
+Kernel replay passed 1
+2026-12-25T20:06:49+00:00 replay elapsed=29.99 Upper29.Steps.P012
+2026-12-25T20:06:49+00:00 replay 27/144 Upper29.Steps.P013 source_SHA256=b880ccaa2c01fd99af78af2e7dc2734cc06cb76a8d277c10505eec8075cd099a
+passed Upper29.Steps.P013
+Kernel replay passed 1
+2026-12-25T20:07:20+00:00 replay elapsed=31.46 Upper29.Steps.P013
+2026-12-25T20:07:20+00:00 replay 28/144 Upper29.Steps.P014 source_SHA256=504cbe6cb07441dda01488b2b7d572b33c1d363c9de69c45e96d8d6988fa34ff
+passed Upper29.Steps.P014
+Kernel replay passed 1
+2026-12-25T20:07:39+00:00 replay elapsed=18.68 Upper29.Steps.P014
+2026-12-25T20:07:39+00:00 replay 29/144 Upper29.Steps.P015 source_SHA256=d84176010039224ae94963bf0d66dcb0ed1fe3f4aac5a48a9fdcd474c595ced6
+passed Upper29.Steps.P015
+Kernel replay passed 1
+2026-12-25T20:08:14+00:00 replay elapsed=35.36 Upper29.Steps.P015
+2026-12-25T20:08:14+00:00 replay 30/144 Upper29.Steps.P016 source_SHA256=93425c24fa9cbb4f99e3fab0e65a9ad7949628a5d044298dc8e65e943b27cb44
+passed Upper29.Steps.P016
+Kernel replay passed 1
+2026-12-25T20:08:49+00:00 replay elapsed=35.12 Upper29.Steps.P016
+2026-12-25T20:08:49+00:00 replay 31/144 Upper29.Steps.P017 source_SHA256=d1271fb233d94cd3f2fff9c14c14070092c9417519a6cfb15512e59963286bf5
+passed Upper29.Steps.P017
+Kernel replay passed 1
+2026-12-25T20:09:33+00:00 replay elapsed=43.64 Upper29.Steps.P017
+2026-12-25T20:09:33+00:00 replay 32/144 Upper29.Steps.P018 source_SHA256=f6c2df5dd4749c6f02402782925c6182552e59e0aff76f7b964eddcd3d949395
+passed Upper29.Steps.P018
+Kernel replay passed 1
+2026-12-25T20:10:09+00:00 replay elapsed=36.36 Upper29.Steps.P018
+2026-12-25T20:10:09+00:00 replay 33/144 Upper29.Steps.P019 source_SHA256=2f8d8c9c2d91f1025a8457dc4aab0380ab18767e4cca57e23a60fed4ae6c7efd
+passed Upper29.Steps.P019
+Kernel replay passed 1
+2026-12-25T20:10:54+00:00 replay elapsed=44.55 Upper29.Steps.P019
+2026-12-25T20:10:54+00:00 replay 34/144 Upper29.Steps.P020 source_SHA256=260728890be39fe6bf225a38eec347ad3a5e7635b539b929de5e7b36f510e1cf
+passed Upper29.Steps.P020
+Kernel replay passed 1
+2026-12-25T20:11:44+00:00 replay elapsed=49.83 Upper29.Steps.P020
+2026-12-25T20:11:44+00:00 replay 35/144 Upper29.Steps.P021 source_SHA256=c02ee21b2af8010298ca30b305aad04826952b772d6d2640e27833a617d89448
+passed Upper29.Steps.P021
+Kernel replay passed 1
+2026-12-25T20:12:28+00:00 replay elapsed=43.98 Upper29.Steps.P021
+2026-12-25T20:12:28+00:00 replay 36/144 Upper29.Steps.P022 source_SHA256=74bd6effcadc042634f7b45cd0cfc4cf9631e6ff55879d2ef074e62ae286176a
+passed Upper29.Steps.P022
+Kernel replay passed 1
+2026-12-25T20:13:16+00:00 replay elapsed=48.61 Upper29.Steps.P022
+2026-12-25T20:13:16+00:00 replay 37/144 Upper29.Steps.P023 source_SHA256=b48c21d543d6c70af78fcd3f2548b9ad17fd928fc5e108c8495dd1ba1eac164c
+passed Upper29.Steps.P023
+Kernel replay passed 1
+2026-12-25T20:14:21+00:00 replay elapsed=65.14 Upper29.Steps.P023
+2026-12-25T20:14:21+00:00 replay 38/144 Upper29.Steps.P024 source_SHA256=10ff950d56c268683aaa61f4c85fa3b7431bdaa9766a736b9216c0d23d9a003d
+passed Upper29.Steps.P024
+Kernel replay passed 1
+2026-12-25T20:15:33+00:00 replay elapsed=71.98 Upper29.Steps.P024
+2026-12-25T20:15:33+00:00 replay 39/144 Upper29.Tail0 source_SHA256=387e5faa59790dbbc9aafeb85f5d3b5033a357b2787aeceaaa3356974e78ce78
+passed Upper29.Tail0
+Kernel replay passed 1
+2026-12-25T20:16:33+00:00 replay elapsed=60.00 Upper29.Tail0
+2026-12-25T20:16:33+00:00 replay 40/144 Upper29.Steps.P025 source_SHA256=b30377ff350b4d73ab60b36b5957264cc8ed77685562bea05c32f433409c7ede
+passed Upper29.Steps.P025
+Kernel replay passed 1
+2026-12-25T20:17:14+00:00 replay elapsed=40.53 Upper29.Steps.P025
+2026-12-25T20:17:14+00:00 replay 41/144 Upper29.Steps.P026 source_SHA256=b46f34444656f728f869b845e9d703f74da09fc611ab75328fc9f5bfacbd1912
+passed Upper29.Steps.P026
+Kernel replay passed 1
+2026-12-25T20:17:53+00:00 replay elapsed=39.30 Upper29.Steps.P026
+2026-12-25T20:17:53+00:00 replay 42/144 Upper29.Steps.P027 source_SHA256=ffc7eb07876b69a7463803878b891affb05dbd753f651173ecbd5825d001f6e0
+passed Upper29.Steps.P027
+Kernel replay passed 1
+2026-12-25T20:18:26+00:00 replay elapsed=32.60 Upper29.Steps.P027
+2026-12-25T20:18:26+00:00 replay 43/144 Upper29.Steps.P028 source_SHA256=ea6c1690c8aaa2050ff86ba89dd5e750422069fd2ebfbdd44ac82b5f4a52e9a5
+passed Upper29.Steps.P028
+Kernel replay passed 1
+2026-12-25T20:19:10+00:00 replay elapsed=44.47 Upper29.Steps.P028
+2026-12-25T20:19:10+00:00 replay 44/144 Upper29.Steps.P029 source_SHA256=67496796eab7c7a9893a628a6df15b91583178c08d2394137eab6faa09517a7d
+passed Upper29.Steps.P029
+Kernel replay passed 1
+2026-12-25T20:20:01+00:00 replay elapsed=50.59 Upper29.Steps.P029
+2026-12-25T20:20:01+00:00 replay 45/144 Upper29.Steps.P030 source_SHA256=61b57dc22a0865390c1704a453029f4645f4b0084be2e842074daca6809879b2
+passed Upper29.Steps.P030
+Kernel replay passed 1
+2026-12-25T20:20:43+00:00 replay elapsed=42.20 Upper29.Steps.P030
+2026-12-25T20:20:43+00:00 replay 46/144 Upper29.Steps.P031 source_SHA256=875afccf79ada2a40d888d7b0406fa6a691aff8cb5eba93462649dc0751ca2e8
+passed Upper29.Steps.P031
+Kernel replay passed 1
+2026-12-25T20:21:17+00:00 replay elapsed=33.59 Upper29.Steps.P031
+2026-12-25T20:21:17+00:00 replay 47/144 Upper29.Steps.P032 source_SHA256=0d6a2fdc06ed7388d304501db1795fdaeee905bfdd004922c5fb079a76d5651f
+passed Upper29.Steps.P032
+Kernel replay passed 1
+2026-12-25T20:21:47+00:00 replay elapsed=30.75 Upper29.Steps.P032
+2026-12-25T20:21:47+00:00 replay 48/144 Upper29.Steps.P033 source_SHA256=779a63ec702be8782018a50b3892a99f38639c2a9107178a0ce3be05fe894413
+passed Upper29.Steps.P033
+Kernel replay passed 1
+2026-12-25T20:22:20+00:00 replay elapsed=32.94 Upper29.Steps.P033
+2026-12-25T20:22:20+00:00 replay 49/144 Upper29.Steps.P034 source_SHA256=e4cfb66beeb2494ed63c3d21ae8d7aed7013546de5c3483a9ef0d21cdfa4479d
+passed Upper29.Steps.P034
+Kernel replay passed 1
+2026-12-25T20:22:56+00:00 replay elapsed=35.38 Upper29.Steps.P034
+2026-12-25T20:22:56+00:00 replay 50/144 Upper29.Steps.P035 source_SHA256=668204b787bc24c508c5f8717ac1ad007c74c3048ec8039ea2bb46491424bf8d
+passed Upper29.Steps.P035
+Kernel replay passed 1
+2026-12-25T20:23:30+00:00 replay elapsed=34.69 Upper29.Steps.P035
+2026-12-25T20:23:30+00:00 replay 51/144 Upper29.Steps.P036 source_SHA256=c55d692c54f8d4c5cfb834448c63ab46f1b6e621dcf877224547f0d8c4929239
+passed Upper29.Steps.P036
+Kernel replay passed 1
+2026-12-25T20:24:07+00:00 replay elapsed=36.80 Upper29.Steps.P036
+2026-12-25T20:24:07+00:00 replay 52/144 Upper29.Steps.P037 source_SHA256=49c1855441c9eabf976d5c56c844fcecf1dcfabc9ff3871ce5f6879fc986d93a
+passed Upper29.Steps.P037
+Kernel replay passed 1
+2026-12-25T20:24:52+00:00 replay elapsed=44.93 Upper29.Steps.P037
+2026-12-25T20:24:52+00:00 replay 53/144 Upper29.Steps.P038 source_SHA256=360d049dfb409a699cca445b7b8ca39725cf002d67d25398a1172cfc5d5c1dd6
+passed Upper29.Steps.P038
+Kernel replay passed 1
+2026-12-25T20:25:37+00:00 replay elapsed=45.28 Upper29.Steps.P038
+2026-12-25T20:25:37+00:00 replay 54/144 Upper29.Steps.P039 source_SHA256=c1e9656803d04ca1626e15f69b2234692e6e7f809fddf1def642b0ea81450dce
+passed Upper29.Steps.P039
+Kernel replay passed 1
+2026-12-25T20:26:12+00:00 replay elapsed=34.27 Upper29.Steps.P039
+2026-12-25T20:26:12+00:00 replay 55/144 Upper29.Steps.P040 source_SHA256=e66bd01686f76ed6b625a5144575b46d8958afaff9b04d89ea8d47bda81b987e
+passed Upper29.Steps.P040
+Kernel replay passed 1
+2026-12-25T20:26:56+00:00 replay elapsed=44.66 Upper29.Steps.P040
+2026-12-25T20:26:56+00:00 replay 56/144 Upper29.Steps.P041 source_SHA256=d0afadd88626383313821867f1242913b943f167b95627a5c2a85b34a6d8587d
+passed Upper29.Steps.P041
+Kernel replay passed 1
+2026-12-25T20:27:40+00:00 replay elapsed=43.33 Upper29.Steps.P041
+2026-12-25T20:27:40+00:00 replay 57/144 Upper29.Steps.P042 source_SHA256=709b0c660bf0fb127ec9ebd022c70d21869de3ba5aaf8987acf1268b83d88e0e
+passed Upper29.Steps.P042
+Kernel replay passed 1
+2026-12-25T20:28:15+00:00 replay elapsed=35.00 Upper29.Steps.P042
+2026-12-25T20:28:15+00:00 replay 58/144 Upper29.Steps.P043 source_SHA256=5e6c6115d3a7131d410cdb17e9ec21d143d9795d30bd68394591a0cd21ac667b
+passed Upper29.Steps.P043
+Kernel replay passed 1
+2026-12-25T20:28:48+00:00 replay elapsed=33.73 Upper29.Steps.P043
+2026-12-25T20:28:48+00:00 replay 59/144 Upper29.Steps.P044 source_SHA256=c50177ec8e089f5c79d5e133b1da60d01a9f818e089a731ed5b507e17ec37bde
+passed Upper29.Steps.P044
+Kernel replay passed 1
+2026-12-25T20:29:30+00:00 replay elapsed=41.33 Upper29.Steps.P044
+2026-12-25T20:29:30+00:00 replay 60/144 Upper29.Steps.P045 source_SHA256=98dc2d8627f0e555e90214b49ff6ac72107148a4bb9fae4e9089d72d9a7bc69b
+passed Upper29.Steps.P045
+Kernel replay passed 1
+2026-12-25T20:30:04+00:00 replay elapsed=34.35 Upper29.Steps.P045
+2026-12-25T20:30:04+00:00 replay 61/144 Upper29.Steps.P046 source_SHA256=1a1790d6c04a366283331aa777351f69f92fac81fef3f770f11ce4567f50d95b
+passed Upper29.Steps.P046
+Kernel replay passed 1
+2026-12-25T20:30:41+00:00 replay elapsed=36.88 Upper29.Steps.P046
+2026-12-25T20:30:41+00:00 replay 62/144 Upper29.Tail1 source_SHA256=77f77eb3669a3e45ed52958cedf70e4bbc55bcba1d01cd077f1645553785f3f4
+passed Upper29.Tail1
+Kernel replay passed 1
+2026-12-25T20:30:50+00:00 replay elapsed=8.71 Upper29.Tail1
+2026-12-25T20:30:50+00:00 replay 63/144 Upper29.Steps.P047 source_SHA256=027b6a3b407ec7458666d03dd7f203e2d5a3e8ccd4225bff78a1ac2c4b7b7acc
+passed Upper29.Steps.P047
+Kernel replay passed 1
+2026-12-25T20:31:42+00:00 replay elapsed=52.80 Upper29.Steps.P047
+2026-12-25T20:31:42+00:00 replay 64/144 Upper29.Steps.P048 source_SHA256=f3ba14d94b3126a34e4d6e6bf88aa5f10efd79cbcad0bf2da8ff899467ef84a2
+passed Upper29.Steps.P048
+Kernel replay passed 1
+2026-12-25T20:32:29+00:00 replay elapsed=46.47 Upper29.Steps.P048
+2026-12-25T20:32:29+00:00 replay 65/144 Upper29.Steps.P049 source_SHA256=ba010e685b4f31f030d04d32f112f06124d960c8917662d103064284290941dc
+passed Upper29.Steps.P049
+Kernel replay passed 1
+2026-12-25T20:33:14+00:00 replay elapsed=44.83 Upper29.Steps.P049
+2026-12-25T20:33:14+00:00 replay 66/144 Upper29.Steps.P050 source_SHA256=e36cf6b2022afedcf7fb9322c079a5a84679aba8b88e03852b885db2e27fa51c
+passed Upper29.Steps.P050
+Kernel replay passed 1
+2026-12-25T20:33:50+00:00 replay elapsed=35.80 Upper29.Steps.P050
+2026-12-25T20:33:50+00:00 replay 67/144 Upper29.Steps.P051 source_SHA256=7097907eeb8b4e4ef3086a233633bd6032da43e7102e77aa078624e09aa70df2
+passed Upper29.Steps.P051
+Kernel replay passed 1
+2026-12-25T20:34:33+00:00 replay elapsed=43.79 Upper29.Steps.P051
+2026-12-25T20:34:33+00:00 replay 68/144 Upper29.Steps.P052 source_SHA256=55f02b12d19c9a37f8df00367cfb3d5245820d879e68a79a666236e50031f09e
+passed Upper29.Steps.P052
+Kernel replay passed 1
+2026-12-25T20:35:38+00:00 replay elapsed=64.80 Upper29.Steps.P052
+2026-12-25T20:35:38+00:00 replay 69/144 Upper29.Steps.P053 source_SHA256=b8c44a108d77d8e9ada90569db7a2df7dc10c234dcd9be416da51703acf0a82c
+passed Upper29.Steps.P053
+Kernel replay passed 1
+2026-12-25T20:36:22+00:00 replay elapsed=43.44 Upper29.Steps.P053
+2026-12-25T20:36:22+00:00 replay 70/144 Upper29.Steps.P054 source_SHA256=ad8d6ca17e6cbd3b6b718b9a754f212fb472a1093f31b4ed0e222794a751b1b3
+passed Upper29.Steps.P054
+Kernel replay passed 1
+2026-12-25T20:37:11+00:00 replay elapsed=49.59 Upper29.Steps.P054
+2026-12-25T20:37:11+00:00 replay 71/144 Upper29.Steps.P055 source_SHA256=1cdbd0f3ed700b2b92b5f6aa36ce557fd2b830b25760ff10f05551ced45fad87
+passed Upper29.Steps.P055
+Kernel replay passed 1
+2026-12-25T20:37:51+00:00 replay elapsed=40.19 Upper29.Steps.P055
+2026-12-25T20:37:51+00:00 replay 72/144 Upper29.Steps.P056 source_SHA256=f1a837e948e8fb562ee165e5b4212c9518fe2408e9ed26c6ee3dd4f82a2b0dec
+passed Upper29.Steps.P056
+Kernel replay passed 1
+2026-12-25T20:38:32+00:00 replay elapsed=40.10 Upper29.Steps.P056
+2026-12-25T20:38:32+00:00 replay 73/144 Upper29.Steps.P057 source_SHA256=1bfff969bf0d219d657700214ec8629cbe93280967ca475dc03014e0d8fafda7
+passed Upper29.Steps.P057
+Kernel replay passed 1
+2026-12-25T20:39:12+00:00 replay elapsed=40.38 Upper29.Steps.P057
+2026-12-25T20:39:12+00:00 replay 74/144 Upper29.Steps.P058 source_SHA256=7a4d0e40ba31a7493f98281c29f2cf1ccc3deb50dd9304f21d797af19f0405db
+passed Upper29.Steps.P058
+Kernel replay passed 1
+2026-12-25T20:39:47+00:00 replay elapsed=34.66 Upper29.Steps.P058
+2026-12-25T20:39:47+00:00 replay 75/144 Upper29.Steps.P059 source_SHA256=a7f0d276bb5b137771b60bbafefe7d480a619c4a49563dce7a5ca1057c72bbe7
+passed Upper29.Steps.P059
+Kernel replay passed 1
+2026-12-25T20:40:28+00:00 replay elapsed=41.80 Upper29.Steps.P059
+2026-12-25T20:40:28+00:00 replay 76/144 Upper29.Steps.P060 source_SHA256=88ec62f0a9e1c38de5dcfbe2e1c4c9d13addbf61d89cb11d341230022e4626ed
+passed Upper29.Steps.P060
+Kernel replay passed 1
+2026-12-25T20:41:11+00:00 replay elapsed=42.38 Upper29.Steps.P060
+2026-12-25T20:41:11+00:00 replay 77/144 Upper29.Steps.P061 source_SHA256=c16bec987014a78726bd1f605da168e8421ead3185d4e0413f392c4e12568801
+passed Upper29.Steps.P061
+Kernel replay passed 1
+2026-12-25T20:41:56+00:00 replay elapsed=44.77 Upper29.Steps.P061
+2026-12-25T20:41:56+00:00 replay 78/144 Upper29.Steps.P062 source_SHA256=3e0075c3d26798f4ff76b9ebfe38ec200ea5e27b29e63d0ece72a4be3fad800a
+passed Upper29.Steps.P062
+Kernel replay passed 1
+2026-12-25T20:42:59+00:00 replay elapsed=63.42 Upper29.Steps.P062
+2026-12-25T20:42:59+00:00 replay 79/144 Upper29.Steps.P063 source_SHA256=811d83e7c94d30d0c1deb3a5d8b672a5fed691ff82e15b1ce87f7c6c58a1a3b8
+passed Upper29.Steps.P063
+Kernel replay passed 1
+2026-12-25T20:43:53+00:00 replay elapsed=54.08 Upper29.Steps.P063
+2026-12-25T20:43:53+00:00 replay 80/144 Upper29.Steps.P064 source_SHA256=780131f920110959dcb61b83fa431f314ac781aa99fd98c9f695c706d2f36fbe
+passed Upper29.Steps.P064
+Kernel replay passed 1
+2026-12-25T20:45:01+00:00 replay elapsed=68.45 Upper29.Steps.P064
+2026-12-25T20:45:01+00:00 replay 81/144 Upper29.Steps.P065 source_SHA256=1efb0c8dd5cc603922587b61fb357d48f53ea852938cbef52d5490792003e31b
+passed Upper29.Steps.P065
+Kernel replay passed 1
+2026-12-25T20:46:00+00:00 replay elapsed=58.43 Upper29.Steps.P065
+2026-12-25T20:46:00+00:00 replay 82/144 Upper29.Steps.P066 source_SHA256=90e49de137d17e24abb778eb6019f6a9cf85696f707d8d9c3e5b9fdea3ce766f
+passed Upper29.Steps.P066
+Kernel replay passed 1
+2026-12-25T20:46:42+00:00 replay elapsed=41.61 Upper29.Steps.P066
+2026-12-25T20:46:42+00:00 replay 83/144 Upper29.Steps.P067 source_SHA256=fe86a34a6dd9ea3127876bda075466cdeb5168ab1e87176cf64cdfebdfcc694b
+passed Upper29.Steps.P067
+Kernel replay passed 1
+2026-12-25T20:47:30+00:00 replay elapsed=48.49 Upper29.Steps.P067
+2026-12-25T20:47:30+00:00 replay 84/144 Upper29.Steps.P068 source_SHA256=3d65fae1bfc0f4d939ac7b4ab476d661f78340dd15c9b301ed9d896bf99f5ba9
+passed Upper29.Steps.P068
+Kernel replay passed 1
+2026-12-25T20:48:17+00:00 replay elapsed=46.72 Upper29.Steps.P068
+2026-12-25T20:48:17+00:00 replay 85/144 Upper29.Tail2 source_SHA256=0665514ac8c022b064252eedd1687177e4e50075dd173c8809fbb75272174b2f
+passed Upper29.Tail2
+Kernel replay passed 1
+2026-12-25T20:48:31+00:00 replay elapsed=13.93 Upper29.Tail2
+2026-12-25T20:48:31+00:00 replay 86/144 Upper29.Steps.P069 source_SHA256=52021f7ccb01e1c0357c52b1aa28d9e98d9c20d219b70a3973ce34be1ddaa83e
+passed Upper29.Steps.P069
+Kernel replay passed 1
+2026-12-25T20:49:10+00:00 replay elapsed=39.51 Upper29.Steps.P069
+2026-12-25T20:49:10+00:00 replay 87/144 Upper29.Steps.P070 source_SHA256=4fd893a47372950412090f0277a619a74e78f1e8270fb86cbee252405bf86193
+passed Upper29.Steps.P070
+Kernel replay passed 1
+2026-12-25T20:49:55+00:00 replay elapsed=44.40 Upper29.Steps.P070
+2026-12-25T20:49:55+00:00 replay 88/144 Upper29.Steps.P071 source_SHA256=b76ef49a1c0603a672c7918d684b49b00fec809ad23abdfacc2e69c4db201238
+passed Upper29.Steps.P071
+Kernel replay passed 1
+2026-12-25T20:50:37+00:00 replay elapsed=42.80 Upper29.Steps.P071
+2026-12-25T20:50:37+00:00 replay 89/144 Upper29.Steps.P072 source_SHA256=c97ff8363755ff4316e263d39358f6724587452df8268b1d52e195debfa527c0
+passed Upper29.Steps.P072
+Kernel replay passed 1
+2026-12-25T20:51:18+00:00 replay elapsed=40.79 Upper29.Steps.P072
+2026-12-25T20:51:18+00:00 replay 90/144 Upper29.Steps.P073 source_SHA256=55dd92d828d9ca1fedee32d60f927bf5593d66d7724f596704f3981e47826937
+passed Upper29.Steps.P073
+Kernel replay passed 1
+2026-12-25T20:52:12+00:00 replay elapsed=54.13 Upper29.Steps.P073
+2026-12-25T20:52:12+00:00 replay 91/144 Upper29.Steps.P074 source_SHA256=2b0e6aa0250784dc9cfe19e1af00138eee65fc8456d8055b36d6ceec93e2db5d
+passed Upper29.Steps.P074
+Kernel replay passed 1
+2026-12-25T20:53:12+00:00 replay elapsed=59.68 Upper29.Steps.P074
+2026-12-25T21:11:43+00:00 replay 92/144 Upper29.Steps.P075 source_SHA256=37e3b258973be13a773e1c20b049a92bb7808c77e1357c06824e6d70a153a667
+passed Upper29.Steps.P075
+Kernel replay passed 1
+2026-12-25T21:12:36+00:00 replay elapsed=53.55 Upper29.Steps.P075
+2026-12-25T21:12:36+00:00 replay 93/144 Upper29.Steps.P076 source_SHA256=8324555073ea96bc1228af6d95bd041443c64d977be3cd2c7183a16dc84346b7
+passed Upper29.Steps.P076
+Kernel replay passed 1
+2026-12-25T21:13:55+00:00 replay elapsed=78.59 Upper29.Steps.P076
+2026-12-25T21:13:55+00:00 replay 94/144 Upper29.Steps.P077 source_SHA256=bdac23b9ffabc45a59058e66286adcea689a9c3253e2eaae95776d00bf0cc560
+passed Upper29.Steps.P077
+Kernel replay passed 1
+2026-12-25T21:14:35+00:00 replay elapsed=39.69 Upper29.Steps.P077
+2026-12-25T21:42:01+00:00 replay 95/144 Upper29.Steps.P078 source_SHA256=29d35fa05f23700c90affbc7bec5e2cde4e6c3b8fd7fac3a1e30a2d795cca36f
+passed Upper29.Steps.P078
+Kernel replay passed 1
+2026-12-25T21:42:50+00:00 replay elapsed=48.80 Upper29.Steps.P078
+2026-12-25T21:42:50+00:00 replay 96/144 Upper29.Steps.P079 source_SHA256=3519d435b4b485b4cb87d1d3502e7375b6261a768c7672b50044a7e7d914acd5
+passed Upper29.Steps.P079
+Kernel replay passed 1
+2026-12-25T21:44:36+00:00 replay elapsed=105.87 Upper29.Steps.P079
+2026-12-25T21:44:36+00:00 replay 97/144 Upper29.Steps.P080 source_SHA256=41f32e14f548b6cac77347b4ae0d8130753ee1a45c0dfbad71ab3a390016c08d
+passed Upper29.Steps.P080
+Kernel replay passed 1
+2026-12-25T21:46:00+00:00 replay elapsed=83.79 Upper29.Steps.P080
+2026-12-25T21:46:00+00:00 replay 98/144 Upper29.Steps.P081 source_SHA256=30d8cbe1d16cbababf87f0ca58ad50b07ff5cdcb9f69e24073283a89a977c41a
+passed Upper29.Steps.P081
+Kernel replay passed 1
+2026-12-25T21:46:56+00:00 replay elapsed=56.42 Upper29.Steps.P081

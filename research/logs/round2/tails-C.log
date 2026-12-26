@@ -1,0 +1,129 @@
+2026-12-26T08:05:47+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:05:47+00:00 command research/Cover/fleet.py --locks ../work/round2/fleet --mem 2550 --pause ../work/round2/pauseTailC --stop ../work/round2/stopTailC --order heavy --omit T0385 T0059 T3470
+2026-12-26T08:05:47+00:00 build Cover.Tails.T6669 source_SHA256=c1127edec561c9ef0faf5528db219d1b0311857cad051d0e8b657ac8d4fe5522
+2026-12-26T08:05:47+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6669.olean Cover/Tails/T6669.lean
+2026-12-26T08:27:46+00:00 exit 0 Cover.Tails.T6669 wall 1318.85 cpu 629.95 peak-rss-KiB 1594596
+2026-12-26T08:27:46+00:00 output_SHA256=131f83146950be8943c24ce11223cd38563f7218e9602f0cb861a80282cd7744 Cover.Tails.T6669
+2026-12-26T08:27:46+00:00 build Cover.Tails.T5575 source_SHA256=b7b56e577b9117ffb91b6a6ba1eb81c1053c28c39a4a36668d53c723a50545bc
+2026-12-26T08:27:46+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T5575.olean Cover/Tails/T5575.lean
+2026-12-26T08:38:01+00:00 exit 0 Cover.Tails.T5575 wall 615.18 cpu 372.87 peak-rss-KiB 1594596
+2026-12-26T08:38:01+00:00 output_SHA256=699b6f4a0ec23f99425edf00f8a476d0864cfa8630ac445d346df7b2039d8fe7 Cover.Tails.T5575
+2026-12-26T08:38:01+00:00 build Cover.Tails.T6698 source_SHA256=f188d105b41d58c9488421d26e12ed0462679dcf1dbec47a17b899d52156294c
+2026-12-26T08:38:01+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6698.olean Cover/Tails/T6698.lean
+2026-12-26T08:47:40+00:00 exit 0 Cover.Tails.T6698 wall 578.68 cpu 332.76 peak-rss-KiB 1609516
+2026-12-26T08:47:40+00:00 output_SHA256=943307eda6079a36c274026be338ed2f8d08ff1966f7af55e46023aafddd4d33 Cover.Tails.T6698
+2026-12-26T08:47:40+00:00 build Cover.Tails.T6645 source_SHA256=370bbc34780eee61ece2d255f97d965adfa8ca6dc401a9f3592cf09971861ec4
+2026-12-26T08:47:40+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6645.olean Cover/Tails/T6645.lean
+2026-12-26T08:58:12+00:00 exit 0 Cover.Tails.T6645 wall 631.77 cpu 307.55 peak-rss-KiB 1609516
+2026-12-26T08:58:12+00:00 output_SHA256=c879009c50aeae186d1c825f6b403d6c71cb31f6dbcc9239c9655d5d27307a2e Cover.Tails.T6645
+2026-12-26T08:58:12+00:00 build Cover.Tails.T6623 source_SHA256=64591ba521c49956324a28dcd652499058544b65c72705e10be5027f7508dcc5
+2026-12-26T08:58:12+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6623.olean Cover/Tails/T6623.lean
+2026-12-26T09:04:10+00:00 exit 0 Cover.Tails.T6623 wall 358.75 cpu 172.54 peak-rss-KiB 1609516
+2026-12-26T09:04:10+00:00 output_SHA256=cfa8a27bdf4e7b165a06b814d3f6433f461bff3eb6114b3fc8e96c0ad75d7f62 Cover.Tails.T6623
+2026-12-26T09:04:10+00:00 build Cover.Tails.T6267 source_SHA256=d67d61fb9801b17355e217144f4fc8d8cd6b7d7df50dd4523d54218b11053328
+2026-12-26T09:04:10+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6267.olean Cover/Tails/T6267.lean
+2026-12-26T09:12:24+00:00 exit 0 Cover.Tails.T6267 wall 493.51 cpu 231.36 peak-rss-KiB 1609516
+2026-12-26T09:12:24+00:00 output_SHA256=cde0bcd51ca200353f23b1e73c982853daf237aa323b8e66a75ff091c5674056 Cover.Tails.T6267
+2026-12-26T09:12:24+00:00 build Cover.Tails.T6664 source_SHA256=ca92352631efbf34df399ba40df256073c1ff8fa73900044c7e853e4a34373b1
+2026-12-26T09:12:24+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6664.olean Cover/Tails/T6664.lean
+2026-12-26T09:16:52+00:00 exit 0 Cover.Tails.T6664 wall 268.46 cpu 159.05 peak-rss-KiB 1609516
+2026-12-26T09:16:52+00:00 output_SHA256=2581a498c885f34161252d8245e95d2db18cbb187db8302252acb238147b8c8c Cover.Tails.T6664
+2026-12-26T09:16:52+00:00 build Cover.Tails.T4451 source_SHA256=e25e134c1559783002ea614f5a306d0e9b3934c69ec095b7a0c7bc96d0c85209
+2026-12-26T09:16:52+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T4451.olean Cover/Tails/T4451.lean
+2026-12-26T09:21:21+00:00 exit 0 Cover.Tails.T4451 wall 268.47 cpu 145.45 peak-rss-KiB 1609516
+2026-12-26T09:21:21+00:00 output_SHA256=b673dc7618521bc26c8d3c7e85da09e47196cfdde9be46236398378f1c0ec850 Cover.Tails.T4451
+2026-12-26T09:21:21+00:00 build Cover.Tails.T6246 source_SHA256=193ca0f111c451ae3f2cc822dbc769d05cb1df171cda805ba1a250158a3494cc
+2026-12-26T09:21:21+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6246.olean Cover/Tails/T6246.lean
+2026-12-26T09:26:01+00:00 exit 0 Cover.Tails.T6246 wall 280.63 cpu 149.27 peak-rss-KiB 1609516
+2026-12-26T09:26:01+00:00 output_SHA256=a1f2be3a565ecd2dd379b11a1cc806af5e627bd538b10ba5949c863ca74374dc Cover.Tails.T6246
+2026-12-26T09:26:01+00:00 build Cover.Tails.T6730 source_SHA256=65938cf00103c017a0753c5542a21751f8c779eb29a5d9b5f30a658ebf39401d
+2026-12-26T09:26:01+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6730.olean Cover/Tails/T6730.lean
+2026-12-26T09:31:48+00:00 exit 0 Cover.Tails.T6730 wall 346.31 cpu 171.77 peak-rss-KiB 1609516
+2026-12-26T09:31:48+00:00 output_SHA256=0bf2f4774d1b083005a20f8a8daaf9581d1e63c70f20dbbc5980afc929468c1e Cover.Tails.T6730
+2026-12-26T09:31:48+00:00 build Cover.Tails.T6819 source_SHA256=661ee2ef77a264e2a17960028b6f5ebdc201218af64a5b1eaba50ccc403e680b
+2026-12-26T09:31:48+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6819.olean Cover/Tails/T6819.lean
+2026-12-26T09:35:37+00:00 exit 0 Cover.Tails.T6819 wall 229.19 cpu 98.1 peak-rss-KiB 1609516
+2026-12-26T09:35:37+00:00 output_SHA256=1286e3253e73208ab6c8ea0b88a75992dc4a4ee2351240f0b51a2578f6476946 Cover.Tails.T6819
+2026-12-26T09:35:37+00:00 build Cover.Tails.T6703 source_SHA256=afd79b28a34a13d94eaeebd25b256d8dbc1c3d9f4ee0f76ada491ec5f274ccdd
+2026-12-26T09:35:37+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6703.olean Cover/Tails/T6703.lean
+2026-12-26T09:39:29+00:00 exit 0 Cover.Tails.T6703 wall 231.91 cpu 112.42 peak-rss-KiB 1609516
+2026-12-26T09:39:29+00:00 output_SHA256=fdf5947c49a39a5df27b99df3077b3d2fb6e28cf7fe4f21e3210affbef8eafbf Cover.Tails.T6703
+2026-12-26T09:39:29+00:00 build Cover.Tails.T6660 source_SHA256=a4ab0344059c626fe57ec2e9a02bfe72071e1f047c68d808b8560d60b7630586
+2026-12-26T09:39:29+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6660.olean Cover/Tails/T6660.lean
+2026-12-26T09:42:23+00:00 exit 0 Cover.Tails.T6660 wall 174.52 cpu 73.53 peak-rss-KiB 1609516
+2026-12-26T09:42:23+00:00 output_SHA256=7a615dd16ecc9d56fffe9a904543cf45c80461addce8223c2a81fc03127e5bdf Cover.Tails.T6660
+2026-12-26T09:42:23+00:00 build Cover.Tails.T5572 source_SHA256=bf53bd3baf0eaf4a389c54dcbe5d9e7026a4de97591eb1e8b5ec4804c36258db
+2026-12-26T09:42:23+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T5572.olean Cover/Tails/T5572.lean
+2026-12-26T09:44:48+00:00 exit 0 Cover.Tails.T5572 wall 144.85 cpu 61.95 peak-rss-KiB 1609516
+2026-12-26T09:44:48+00:00 output_SHA256=97d8773694e68cd763496e1df811b340ad5f55f4d4883684158928d228058f21 Cover.Tails.T5572
+2026-12-26T09:44:48+00:00 build Cover.Tails.T6731 source_SHA256=e5379fbd457cad25ea4814d5cd03d496c483b7faa9a3ecf131fcd8ca8a92ddaf
+2026-12-26T09:44:48+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6731.olean Cover/Tails/T6731.lean
+2026-12-26T09:49:47+00:00 exit 0 Cover.Tails.T6731 wall 298.51 cpu 123.67 peak-rss-KiB 1629720
+2026-12-26T09:49:47+00:00 output_SHA256=82cc4992bf9842c9930a061cad9f703458f55d3727e43889e79b1d55bacdff15 Cover.Tails.T6731
+2026-12-26T09:49:47+00:00 build Cover.Tails.T6073 source_SHA256=4107b86b742a9f7f433dbeab304273ebb8f31b6b8f5512e332a4e4d63757ac16
+2026-12-26T09:49:47+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6073.olean Cover/Tails/T6073.lean
+2026-12-26T09:53:19+00:00 exit 0 Cover.Tails.T6073 wall 212.67 cpu 82.21 peak-rss-KiB 1629720
+2026-12-26T09:53:20+00:00 output_SHA256=ffbb37e26df25989117cc62c4a0bed2f71c912cf478e439589b21e395b0f834b Cover.Tails.T6073
+2026-12-26T09:53:20+00:00 build Cover.Tails.T6637 source_SHA256=3553bcfe9dcb712f5a408f07638ee3aac5783967a89bd22021df879709aa101c
+2026-12-26T09:53:20+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6637.olean Cover/Tails/T6637.lean
+2026-12-26T09:57:49+00:00 exit 0 Cover.Tails.T6637 wall 269.19 cpu 91.46 peak-rss-KiB 1629720
+2026-12-26T09:57:49+00:00 output_SHA256=33eeba67baed7c43c7615d1b1560377567754b4619f38761d8b7ac94570f14f8 Cover.Tails.T6637
+2026-12-26T09:57:49+00:00 build Cover.Tails.T6752 source_SHA256=8354a968e595338f47f17080a7442b78b88531b7a0d55f10fca2bf9f5b7ae3c2
+2026-12-26T09:57:49+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6752.olean Cover/Tails/T6752.lean
+2026-12-26T10:01:31+00:00 exit 0 Cover.Tails.T6752 wall 222.21 cpu 69.9 peak-rss-KiB 1629720
+2026-12-26T10:01:31+00:00 output_SHA256=87fbf2389b7e8999fe12f2d89ec6f347eba5fa29c5a15a01f137e5ec600c01c8 Cover.Tails.T6752
+2026-12-26T10:01:31+00:00 build Cover.Tails.T6642 source_SHA256=f9c23d6d6f879976294b1690a6748117fe726b4afb9ea33f1f9da056de922733
+2026-12-26T10:01:31+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6642.olean Cover/Tails/T6642.lean
+2026-12-26T10:04:03+00:00 exit 0 Cover.Tails.T6642 wall 151.77 cpu 59.6 peak-rss-KiB 1629720
+2026-12-26T10:04:03+00:00 output_SHA256=47a354fc7685e6328e3dd7151e7707748ee9099fd3d9c58484ae40185f5d3c2b Cover.Tails.T6642
+2026-12-26T10:04:03+00:00 build Cover.Tails.T6399 source_SHA256=a5f4e8160399ab3f531fd1ae2f826951781bc40a6dd15c49bf025ead457baa5b
+2026-12-26T10:04:03+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6399.olean Cover/Tails/T6399.lean
+2026-12-26T10:07:41+00:00 exit 0 Cover.Tails.T6399 wall 218.1 cpu 94.05 peak-rss-KiB 1629720
+2026-12-26T10:07:41+00:00 output_SHA256=fe959e8e8374993fe265983128185f39405956f2f0fc87d0753825d71ba3aedc Cover.Tails.T6399
+2026-12-26T10:07:41+00:00 build Cover.Tails.T6713 source_SHA256=36e394f9c5c477b1c35e2d3f868a29110fc39f394adafe468de421edc8b7f2c6
+2026-12-26T10:07:41+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6713.olean Cover/Tails/T6713.lean
+2026-12-26T10:10:57+00:00 exit 0 Cover.Tails.T6713 wall 196.62 cpu 77.44 peak-rss-KiB 1629720
+2026-12-26T10:10:57+00:00 output_SHA256=6b306b8a1c3b11db519cf7d941b20e4b84220abdda34531efc39bf62ae8644a2 Cover.Tails.T6713
+2026-12-26T10:10:57+00:00 build Cover.Tails.T6693 source_SHA256=7cca1199832aaea258cb288e7fba4f69edd9ea80368ad741986d21a20f243fab
+2026-12-26T10:10:57+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6693.olean Cover/Tails/T6693.lean
+2026-12-26T10:14:48+00:00 exit 0 Cover.Tails.T6693 wall 231.02 cpu 75.37 peak-rss-KiB 1629720
+2026-12-26T10:14:48+00:00 output_SHA256=9eaf91963ab7afbc97c87e96104a6939c8333863cb9ab49682d48cc44490ebc9 Cover.Tails.T6693
+2026-12-26T10:14:48+00:00 build Cover.Tails.T7076 source_SHA256=85e4bfad23c596fc8014d6480264e1675a72e9103f50015e31fac5a127c41d49
+2026-12-26T10:14:48+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T7076.olean Cover/Tails/T7076.lean
+2026-12-26T10:18:34+00:00 exit 0 Cover.Tails.T7076 wall 225.15 cpu 100.83 peak-rss-KiB 1842156
+2026-12-26T10:18:34+00:00 output_SHA256=b2ac78fa9084e2e8fe7d49c3f4d7aec26a5d63e038a5f7ce7edabc3a61323c1a Cover.Tails.T7076
+2026-12-26T10:19:30+00:00 build Cover.Tails.T6643 source_SHA256=6ce00480f02ac7976a576da1091a27978669d95dcc7cd909546d0637e4358e31
+2026-12-26T10:19:30+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6643.olean Cover/Tails/T6643.lean
+2026-12-26T10:21:14+00:00 exit 0 Cover.Tails.T6643 wall 104.07 cpu 64.13 peak-rss-KiB 1842156
+2026-12-26T10:21:14+00:00 output_SHA256=0096cee09192d686c5530cedc22313bc98b7fb38a7e1ee2984ef4e314fac6241 Cover.Tails.T6643
+2026-12-26T10:21:14+00:00 build Cover.Tails.T5737 source_SHA256=a02e2523faec308f73f6d781ff7152cc507829f077081bb650e5ed75f09812a7
+2026-12-26T10:21:14+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T5737.olean Cover/Tails/T5737.lean
+2026-12-26T10:22:31+00:00 exit 0 Cover.Tails.T5737 wall 76.84 cpu 43.86 peak-rss-KiB 1842156
+2026-12-26T10:22:31+00:00 output_SHA256=fa4ca64391bbcff6e906f348b29a739cb04db95858367a8c760a45726a086784 Cover.Tails.T5737
+2026-12-26T10:22:31+00:00 build Cover.Tails.T6611 source_SHA256=f9798cc840e435ed55413a2c2d8bda4ede88ebe551e10ceb28f58b6c6149385e
+2026-12-26T10:22:31+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6611.olean Cover/Tails/T6611.lean
+2026-12-26T10:23:37+00:00 exit 0 Cover.Tails.T6611 wall 66.55 cpu 38.83 peak-rss-KiB 1842156
+2026-12-26T10:23:37+00:00 output_SHA256=31e2ccab6290b2664d0fd82af3d13888893f7dbaff90318cee527e1f7944eb37 Cover.Tails.T6611
+2026-12-26T10:23:37+00:00 build Cover.Tails.T6654 source_SHA256=ef440a5f9fac66a53b1cfe6d08da21b218643ef17dfb0b8a029afbbcc865fa9e
+2026-12-26T10:23:37+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6654.olean Cover/Tails/T6654.lean
+Cover/Tails/T6654.lean:16:126: error: Tactic `decide` proved that the proposition
+  Cruise.segment p6654 (atSample p6654 core6654 vol6654) omit6654 10 40 = true
+is false
+2026-12-26T10:24:53+00:00 exit 1 Cover.Tails.T6654 wall 75.52 cpu 51.86 peak-rss-KiB 1842156
+2026-12-26T10:24:53+00:00 build Cover.Tails.T6717 source_SHA256=9cf4876a6d6ecb614a1afca04cb133e26fc5d50b3e50ebef1a29be9ee840f24f
+2026-12-26T10:24:53+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6717.olean Cover/Tails/T6717.lean
+2026-12-26T10:25:43+00:00 exit 0 Cover.Tails.T6717 wall 50.06 cpu 37.59 peak-rss-KiB 1842156
+2026-12-26T10:25:43+00:00 output_SHA256=fd6fcfac3f490580eae82fe8e5a8a0b1ca8a5d8c58af1b396852d9d7b9b15101 Cover.Tails.T6717
+2026-12-26T10:25:43+00:00 build Cover.Tails.T6551 source_SHA256=26a494ef495fdef3d4d09fee90bb26f384a3ee338cd480b29ca101d35ff1eb87
+2026-12-26T10:25:43+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6551.olean Cover/Tails/T6551.lean
+2026-12-26T10:26:30+00:00 exit 0 Cover.Tails.T6551 wall 46.74 cpu 35.92 peak-rss-KiB 1842156
+2026-12-26T10:26:30+00:00 output_SHA256=1210bff3e493c0213be1e7d0a193b72bf3949e9cdc5db30a82b2164200620360 Cover.Tails.T6551
+2026-12-26T10:26:30+00:00 build Cover.Tails.T6716 source_SHA256=bf700acd7d56c54988b490e1d55b37ef2d9718eb278cd51db41f19d7c492f8a7
+2026-12-26T10:26:30+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6716.olean Cover/Tails/T6716.lean
+2026-12-26T10:27:08+00:00 exit 0 Cover.Tails.T6716 wall 38.59 cpu 32.06 peak-rss-KiB 1842156
+2026-12-26T10:27:08+00:00 output_SHA256=4bf31fac975a8ca2d64bf2ee239b3f4af81cbd00a21f5ddd21eaace0b43ad557 Cover.Tails.T6716
+2026-12-26T10:27:08+00:00 build Cover.Tails.T6718 source_SHA256=a8dbc500d5d1860bac800a4f1a8c0429fb42dbbb93636d56687a6b9711d6bf2f
+2026-12-26T10:27:08+00:00 $ lean -j1 -M2550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6718.olean Cover/Tails/T6718.lean
+2026-12-26T10:27:41+00:00 exit 0 Cover.Tails.T6718 wall 32.73 cpu 27.04 peak-rss-KiB 1842156
+2026-12-26T10:27:41+00:00 output_SHA256=ea2c84360c81865ead4f6447dc8b3468d7a52c4eb2c48753ec58f7986b5eb9e0 Cover.Tails.T6718
+2026-12-26T10:27:41+00:00 total 31 failures ['T6654.lean'] remaining 0

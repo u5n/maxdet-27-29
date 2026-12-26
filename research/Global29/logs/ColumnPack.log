@@ -1,0 +1,9 @@
+2026-12-26 08:38:27 UTC
+6e2bb908106d74028935e88de317970ad708da2a905e01c3849eb771d6a35447  Global29/ColumnPack.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ColumnPack.olean Global29/ColumnPack.lean
+
+real	0m59.665s
+user	0m7.766s
+sys	0m6.594s
+BUILD SUCCESS
+2026-12-26 08:39:26 UTC

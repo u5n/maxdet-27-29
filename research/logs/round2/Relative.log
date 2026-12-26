@@ -1,0 +1,6 @@
+2026-12-26T06:57:36+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:57:36+00:00 build Cover.Relative source_SHA256=8593d23a8429c7c7d0ba9c6764bac4ed4c26928c2e4d2f904ddac2c5bf769a82
+2026-12-26T06:57:36+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Relative.olean Cover/Relative.lean
+2026-12-26T06:57:45+00:00 exit 0 Cover.Relative wall 8.95 cpu 2.84 peak-rss-KiB 2551856
+2026-12-26T06:57:45+00:00 output_SHA256=05599d8747cf97b9afb47f2423972201ffef49c8bc91ad79ae23f71697e840af Cover.Relative
+2026-12-26T06:57:45+00:00 total 1 failures []

@@ -1,0 +1,12 @@
+2026-12-26 05:20:05 UTC
+6addc9e499a95b41e0e494a307323ef4b94342fad20dde52ac84ef86a01868d9  Global29/RankWalk.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/RankWalk.olean Global29/RankWalk.lean
+Global29.Retain.full {r d : ℕ} {src dst : Layer} {X : Sq 29} {R : FSet} (all : Retain src dst r 0 src.size)
+  (c : Candidate (gram X) d) (fit : Fits X) (place : In src r (gram X) R) : In dst r (gram X) R
+'Global29.rank_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.896s
+user	0m4.363s
+sys	0m2.445s
+BUILD SUCCESS
+2026-12-26 05:20:15 UTC

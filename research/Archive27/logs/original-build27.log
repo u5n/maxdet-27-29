@@ -1,0 +1,143 @@
+2026-12-25T22:21:45+00:00 cwd /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+Original per-module build output with observed file completion times.
+Digests were recorded retrospectively, independently of the kernel replay.
+build Archive27.Star source_SHA256=8eb71ddd9dc49ccecd16369ee87001c170e9acd25473e1589612cc318826afe8
+2026-12-25T19:36:55+00:00 object completed, object_SHA256=e184d98e6c8d09c0b99b33a76022c3b8c99e2397c092d3bd4547b8df7c7de6d5
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Star.olean Archive27/Star.lean
+elapsed 5.926 s, user 3.491 s, max RSS 2493024 KiB
+
+build Archive27.Leaders source_SHA256=b716a803ed86007641ab9b4886a3a02eaaa08180ec471461f9cb349ba2c026b5
+2026-12-25T19:37:55+00:00 object completed, object_SHA256=18a4e04b131503d796c003eac539c8972c0b89353b1f85e2a0ac89aeb04f14eb
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Leaders.olean Archive27/Leaders.lean
+elapsed 4.287 s, user 2.613 s, max RSS 2485824 KiB
+
+build Archive27.Probe source_SHA256=4189cf3488e076ec69e136dd63bdf2e1e1e11801be8b2ff50954b3b72bcbed01
+2026-12-25T19:42:39+00:00 object completed, object_SHA256=7a246b5c44ede8127117dfcd7ded4d98bd3eff905253f3ffdfc5de66b50a0022
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Probe.olean Archive27/Probe.lean
+elapsed 8.831 s, user 4.513 s, max RSS 2602604 KiB
+
+build Archive27.Residue source_SHA256=9f256e1e4c265d869b6425c8ed7042c80d6ce286833ead997d3dac46d86ab563
+2026-12-25T19:52:25+00:00 object completed, object_SHA256=489c5908c5b1e46f343cf4136fea2620db50c83a2ca70a9ea638d2997d87fe1b
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Residue.olean Archive27/Residue.lean
+'Archive27.Contrast.Blocks.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 18.082 s, user 11.261 s, max RSS 2544604 KiB
+
+build Archive27.NoStar source_SHA256=5709e3e19af97dba7fde456596981d2eb81a8559ea96dec47e967b50ac02f0b4
+2026-12-25T20:03:12+00:00 object completed, object_SHA256=1366ae6d20803c882d16a7f1e7988e812c3b180772e2a1a5ddaabb0fc542180b
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/NoStar.olean Archive27/NoStar.lean
+'Archive27.Contrast.Blocks.Star.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Blocks.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.seventeen' does not depend on any axioms
+'Archive27.Contrast.Corner.classified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 13.054 s, user 3.722 s, max RSS 2550080 KiB
+
+build Archive27.Distinct source_SHA256=3cdcc9fe5ebfed09406b43badb8be14f1009ad924f3a25634682adfac885b8c7
+2026-12-25T20:39:20+00:00 object completed, object_SHA256=b483bcfeafdb8fb321369efdc7e533b7d00ff366d32aa648d4294dc11268fb68
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Distinct.olean Archive27/Distinct.lean
+'Archive27.Contrast.Corner.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.equivalent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.signed_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 8.931 s, user 3.887 s, max RSS 2557836 KiB
+
+build Archive27.Switch source_SHA256=4122a33a5152d3a9795b7bced4cb8daaf545f9546c4b1cdcf4454d19fce6649e
+2026-12-25T20:07:27+00:00 object completed, object_SHA256=65da24393b138be3a5ce8cc88e97d6768b8840f5d09e884d879314f03f25dfc4
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Switch.olean Archive27/Switch.lean
+'Archive27.Contrast.Switch.Reach.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 9.687 s, user 6.350 s, max RSS 2549500 KiB
+
+build Archive27.ReflectionTest source_SHA256=57d3cf8076beab743dc1f9cc251ebaa02a1f8c607c013059472711f058c4e8d6
+2026-12-25T20:08:53+00:00 object completed, object_SHA256=65342d5d4783f21d9250f996ad37fbeb5b058db8423a9f9045876e16d762580e
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/ReflectionTest.olean Archive27/ReflectionTest.lean
+'Archive27.Contrast.Switch.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Switch.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 14.431 s, user 6.130 s, max RSS 2418380 KiB
+
+build Archive27.Marked source_SHA256=653d0d390780a6a229f4fb45bcac46bf8d17cdff40fbbe5c3bfafc5966924824
+2026-12-25T20:37:52+00:00 object completed, object_SHA256=856c692aa0598336efbd8c66909960853b869596f07acff615a1f1ea42c4b9fe
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Marked.olean Archive27/Marked.lean
+'Archive27.Contrast.Blocks.Heavy.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Blocks.Heavy.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 26.708 s, user 4.480 s, max RSS 2446184 KiB
+
+build Archive27.Deviation source_SHA256=e842b48c61745fcd6506968559e9a0eb15b2123a5d4548af5c2d6618b29c57bd
+2026-12-25T20:37:59+00:00 object completed, object_SHA256=14bec719c19073951a1f8839c7559dc3893dd2b3892e88ad87e630d659f8adc9
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Deviation.olean Archive27/Deviation.lean
+'Archive27.Contrast.Blocks.c_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Blocks.Heavy.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 6.591 s, user 3.813 s, max RSS 2561088 KiB
+
+build Archive27.Five source_SHA256=0c588ee397feb6709186ec8cb7adcac35bc231f8130dbf5fc14ac864139f9c04
+2026-12-25T20:38:25+00:00 object completed, object_SHA256=206f417af389e9ef1c158340ffd3b74c638d2b5840a24a10041ab0e5a69b00ef
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Five.olean Archive27/Five.lean
+'Archive27.Contrast.Blocks.Heavy.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Blocks.Five.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 13.222 s, user 3.952 s, max RSS 2506448 KiB
+
+build Archive27.Twin source_SHA256=3dd719d14e9e802e6e8b7aad36ebbd4a29c6e87cc5355ab8235678130eee4086
+2026-12-25T20:39:11+00:00 object completed, object_SHA256=289f2116bf4c354c010bee78b38b612252ca2ddd8203e92bb1bc937c8826b382
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Twin.olean Archive27/Twin.lean
+'Archive27.Contrast.Blocks.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 18.935 s, user 4.231 s, max RSS 2514292 KiB
+
+build Archive27.Refinement source_SHA256=9016e5e5bed62dabf82d05c14848495e632678c67a214321323c2d56b28de434
+2026-12-25T20:39:42+00:00 object completed, object_SHA256=d3540f5dc45560b4173a6d1e889a63fc74904558328578e05977d6bf10716f91
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Refinement.olean Archive27/Refinement.lean
+'Archive27.Contrast.Corner.thirty_one' does not depend on any axioms
+'Archive27.Contrast.Corner.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 4.938 s, user 3.105 s, max RSS 2547532 KiB
+
+build Archive27.Paths source_SHA256=42ddda99e5cdab39c64b60788ef3e7da2c8b53155b3ecfbef612b7bcc4193b84
+2026-12-25T20:42:14+00:00 object completed, object_SHA256=b80afa2ff3339bec935fc368ae862ffdebf0eb8a35da155c22b053950f0af015
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Paths.olean Archive27/Paths.lean
+'Archive27.Contrast.Switch.reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Switch.produced' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 152.126 s, user 72.789 s, max RSS 2711896 KiB
+
+build Archive27.Classification source_SHA256=ce90eb2aa485454a2f7712b03e3f37bcddb17127d3c590c5bd59849947e0e2e4
+2026-12-25T20:43:18+00:00 object completed, object_SHA256=c8a46a672fc305dc90ec856176369c04a5544ba77ebbb398e1e5357569961cfa
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Classification.olean Archive27/Classification.lean
+'Archive27.Contrast.Corner.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.distinct_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 63.325 s, user 4.801 s, max RSS 1753984 KiB
+
+build Archive27.Entries source_SHA256=7fd55d1c0821ba232d48abbbdec13773040f327eed13a8d99f3320de7729b1da
+2026-12-25T20:43:19+00:00 object completed, object_SHA256=d77dec28e8981a6b39b9783ebcb26238ac565095eb71d7abf6838ecfe2d63aa3
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Entries.olean Archive27/Entries.lean
+'Archive27.Contrast.Blocks.heavy_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Blocks.double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 52.284 s, user 4.927 s, max RSS 1809136 KiB
+
+build Archive27.Frequency source_SHA256=56cb69a066b64fdb788c4730bbdbfce968fdb2aac712d178be05a19824ede537
+2026-12-25T20:44:41+00:00 object completed, object_SHA256=575860966f205ac2b8d51ea925b1a27f578556aca8c14b670a90ebd35e9a9c42
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Frequency.olean Archive27/Frequency.lean
+'Archive27.Contrast.Blocks.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Blocks.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 81.896 s, user 8.344 s, max RSS 1887000 KiB
+
+build Archive27.LineClasses source_SHA256=c3ba378e63de0afb0a71ddf89f6e181bcc42f81876b1f644cb7abf03c2aa3a32
+2026-12-25T20:46:03+00:00 object completed, object_SHA256=1bc49eb2e64eccfbbfa48fffd5b2f356b9ecbf188dd073cf093c61498714fef3
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/LineClasses.olean Archive27/LineClasses.lean
+'Archive27.Contrast.Corner.corner_of_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.thirty_one_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.thirty_one_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 34.610 s, user 3.763 s, max RSS 2449196 KiB
+
+build Archive27.Transpose source_SHA256=681615b75e7c43c881d9cf642a0b4fb82c88b6f0a150e1b40f27d51c5dddc7df
+2026-12-25T20:46:45+00:00 object completed, object_SHA256=c5d2086fa3b349c05778a58f7e3135f45eb0921ae4800ae38b9e046e34f9b92a
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/Transpose.olean Archive27/Transpose.lean
+'Archive27.Contrast.Corner.twenty_one' does not depend on any axioms
+'Archive27.Contrast.Corner.unordered_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.unoriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive27.Contrast.Corner.twenty_one_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 12.870 s, user 3.725 s, max RSS 2509096 KiB
+
+build Archive27.ClusterBridge source_SHA256=2ab82bc282ed25b5e4ff5257fba39aa1ba1bd5d740c257027c188116656dbe6e
+2026-12-25T19:06:11+00:00 object completed, object_SHA256=cf164a1b584228721170b42f42463807506354aacbfcd685efffaf143ea10b63
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive27/ClusterBridge.olean Archive27/ClusterBridge.lean
+'Archive27.clustered_either_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 15.097 s, user 3.375 s, max RSS 2579140 KiB
+

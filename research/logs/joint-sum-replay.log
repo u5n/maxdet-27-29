@@ -1,0 +1,6 @@
+source_SHA256=56d1475112808c4037d0784b65f59002212a0c85139272c902174569dad1b020 Joint.Sum
+2026-12-26T00:27:30+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+external environment loaded, 2 direct imports, 1 targets
+passed Joint.Sum 40 entries 1075ms
+
+2026-12-26T00:34 UTC operator note: kernel replay printed passed for Joint.Sum. The process did not finish cleanup. Interrupted after the individual pass due to sustained memory pressure. Terminal exit 130.

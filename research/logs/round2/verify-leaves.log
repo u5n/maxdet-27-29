@@ -1,0 +1,4 @@
+{'odd': 21730, 'mod': 694, 'old': 120, 'ineq': 8, 'small': 3, 'mask': 11}
+SHA256 uncompressed 40a1122c8d5438117d6a44385dc0fe77f2d0437a87f75a383b30e1679e1d389e
+22566 all decoded entries and Bareiss determinants equal the archive labels.
+This external check does not imply completeness.

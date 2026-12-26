@@ -1,0 +1,47 @@
+2026-12-25T22:21:45+00:00 cwd /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+Original per-module build output with observed file completion times.
+Digests were recorded retrospectively, independently of the kernel replay.
+build Archive29.FiveAlgebra source_SHA256=a24b221caf942a3176d7904ae114fb4a64cf76439fa033e71ea917bcad796aa0
+2026-12-25T20:54:18+00:00 object completed, object_SHA256=c9d369b07ad97a24b775bad8ef36fdf9d14503856c3afbde93c9eee1a9d60c18
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/FiveAlgebra.olean Archive29/FiveAlgebra.lean
+'Types29.Five.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Five.tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 26.244 s, user 5.229 s, max RSS 2282560 KiB
+
+build Archive29.FiveReject source_SHA256=cadd471141166318dd9076ef30dd52b3c1076d572155b5d89f344ceb93511433
+2026-12-25T20:59:01+00:00 object completed, object_SHA256=6adc62df5f302aea4ed1e9ce2db057fa5799eb28dcbcf23a7244e6ebde24e9d8
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/FiveReject.olean Archive29/FiveReject.lean
+'Types29.reject323' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.reject335' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.reject328' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 130.785 s, user 25.550 s, max RSS 2018328 KiB
+
+build Archive29.SolomonValues source_SHA256=2a070ed817634fdcc5e689f3ee8e79b97fb199dbd950753ee403bdefe4237b3f
+2026-12-25T21:00:03+00:00 object completed, object_SHA256=0db3acf29e7f3a3a613ebefe2d61a488618c226195d9ed6c04f73f8fd7231080
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/SolomonValues.olean Archive29/SolomonValues.lean
+'Types29.Five.one_of_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Five.Signature.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 61.848 s, user 12.215 s, max RSS 2021788 KiB
+
+build Archive29.Solomon source_SHA256=d49c0daf896a9a8908bcc3ffa6f15bc0ca7d898fae4901e9838b93e015db5983
+2026-12-25T21:01:23+00:00 object completed, object_SHA256=594d45326704631f94138d022e6c167b20713a4b5da0fc254c1eb22554a8b8da
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Solomon.olean Archive29/Solomon.lean
+'Types29.frame320' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.opposite320' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.dual320' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 21.508 s, user 4.815 s, max RSS 2434324 KiB
+
+build Archive29.Census.Support source_SHA256=73977b50bae815a191485173f2ba951f8d476f3281e3bb7a49ffb054aea61c50
+2026-12-25T21:02:25+00:00 object completed, object_SHA256=81e028c07671b57866230a959263d0f6ac80de8fecd9f02c845b563317b4de8b
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Census/Support.olean Archive29/Census/Support.lean
+'Types29.Census.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 10.461 s, user 3.180 s, max RSS 2356288 KiB
+
+build Archive29.Census.Mates source_SHA256=80467b05c97653312ff6e4985ee69a9204197fbca6cb0fcc985300b4aebfbd2b
+2026-12-25T21:09:24+00:00 object completed, object_SHA256=dc271677832c42a6337cedff962c96033446a60079a5b6ae53475a7d1fa41b1f
+Command from earlier per-file run lean -j1 -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Census/Mates.olean Archive29/Census/Mates.lean
+'Types29.Census.mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.Mate.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 56.434 s, user 4.986 s, max RSS 2185680 KiB
+

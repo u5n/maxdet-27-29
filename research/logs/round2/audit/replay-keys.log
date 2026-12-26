@@ -1,0 +1,73 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 9647 modules, selected 15
+2026-12-26T10:32:43+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:32:43+00:00 exit=0 elapsed=0.05
+2026-12-26T10:32:43+00:00 replay 1/15 Global29.Orient source_SHA256=819bc6cc0054cdcebf2d6fad229df08400c8a408fa2aaab6e863aa3332704fa4
+passed Global29.Orient
+Kernel replay passed 1
+2026-12-26T10:32:49+00:00 replay elapsed=5.87 Global29.Orient
+2026-12-26T10:32:49+00:00 replay 2/15 Cover.Chain source_SHA256=16e13a0dd0c0452ceece7156e95421329622a41a016d1d0b4d2f8e0e7d4f9bfa
+passed Cover.Chain
+Kernel replay passed 1
+2026-12-26T10:32:53+00:00 replay elapsed=4.30 Cover.Chain
+2026-12-26T10:32:53+00:00 replay 3/15 Cover.Lift26 source_SHA256=0f4c840883d06f66ff59defbd02ca63a598451e9cb6e865ec2d01d5f9cb20f60
+passed Cover.Lift26
+Kernel replay passed 1
+2026-12-26T10:32:57+00:00 replay elapsed=3.81 Cover.Lift26
+2026-12-26T10:32:57+00:00 replay 4/15 Cover.Axis source_SHA256=96db88089fd51505bdae9f000c5ca9f1050f131b246377be8e0dae3927297151
+passed Cover.Axis
+Kernel replay passed 1
+2026-12-26T10:33:00+00:00 replay elapsed=3.06 Cover.Axis
+2026-12-26T10:33:00+00:00 replay 5/15 Cover.Retain27 source_SHA256=d03164fd52af81480795494c9c0fd034a2ce6f7bdc85fe6514cac686e6324971
+passed Cover.Retain27
+Kernel replay passed 1
+2026-12-26T10:33:04+00:00 replay elapsed=3.71 Cover.Retain27
+2026-12-26T10:33:04+00:00 replay 6/15 Cover.Ascent source_SHA256=9e729abcfa747f34b5e0d3a743a732dfe455bc21d13e7da6d9227c00609d8bae
+passed Cover.Ascent
+Kernel replay passed 1
+2026-12-26T10:33:08+00:00 replay elapsed=3.67 Cover.Ascent
+2026-12-26T10:33:08+00:00 replay 7/15 Cover.Manifest source_SHA256=31487b10a4b0708d5f3ffe5bcb434b9574173e07b77df44d0351ec7ac77ba765
+passed Cover.Manifest
+Kernel replay passed 1
+2026-12-26T10:33:12+00:00 replay elapsed=4.61 Cover.Manifest
+2026-12-26T10:33:12+00:00 replay 8/15 Cover.Bind source_SHA256=fb5f2c51c29d351b76f81bbae612a586c771c694a84d731820035b8241bbc968
+passed Cover.Bind
+Kernel replay passed 1
+2026-12-26T10:33:17+00:00 replay elapsed=4.73 Cover.Bind
+2026-12-26T10:33:17+00:00 replay 9/15 Cover.Live source_SHA256=ba8c05ccae65baec75ea936a75d0d12762dea60a1bdd667e4c9447a975a214bd
+passed Cover.Live
+Kernel replay passed 1
+2026-12-26T10:33:22+00:00 replay elapsed=5.02 Cover.Live
+2026-12-26T10:33:22+00:00 replay 10/15 Cover.Odd.All source_SHA256=1c56bafd550afd29fe3dfbc1763655b718c23454f335bc08e5048cbd9d258f42
+passed Cover.Odd.All
+Kernel replay passed 1
+2026-12-26T10:33:26+00:00 replay elapsed=4.29 Cover.Odd.All
+2026-12-26T10:33:26+00:00 replay 11/15 Cover.PoolCheck source_SHA256=9df7b8e7255e100662cc7f6b30a1104b1659396e67a3e158eae4a15bada31537
+passed Cover.PoolCheck
+Kernel replay passed 1
+2026-12-26T10:33:31+00:00 replay elapsed=4.76 Cover.PoolCheck
+2026-12-26T10:33:31+00:00 replay 12/15 Cover.Conclusion source_SHA256=b050fea68035dd28a9b0e84924c42d2a2d39e7c2ab218122d3413ff2c56b44eb
+passed Cover.Conclusion
+Kernel replay passed 1
+2026-12-26T10:33:37+00:00 replay elapsed=6.12 Cover.Conclusion
+2026-12-26T10:33:37+00:00 replay 13/15 Global27.Checkpoint source_SHA256=0e0e4c7811b8c3c665efb14384d4a6af27dc5b9789a41292771314caa085d4b5
+passed Global27.Checkpoint
+Kernel replay passed 1
+2026-12-26T10:33:42+00:00 replay elapsed=4.33 Global27.Checkpoint
+2026-12-26T10:33:42+00:00 replay 14/15 Global27.Ladder source_SHA256=929a7316d3d8af34ad056152fbea4124a0db4c82ef58ccad039f464874ec26b8
+passed Global27.Ladder
+Kernel replay passed 1
+2026-12-26T10:33:47+00:00 replay elapsed=5.38 Global27.Ladder
+2026-12-26T10:33:47+00:00 replay 15/15 Global27.Span source_SHA256=8cb42d081516aca13c55673c439294f73b4ffa04db733486545ed2f6322ec743
+passed Global27.Span
+Kernel replay passed 1
+2026-12-26T10:33:59+00:00 replay elapsed=12.43 Global27.Span
+2026-12-26T10:33:59+00:00 replay passed 15
+2026-12-26T10:33:59+00:00 completed wall=76.09

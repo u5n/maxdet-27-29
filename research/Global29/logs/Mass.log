@@ -1,0 +1,15 @@
+2026-12-26 04:54:34 UTC
+272fa078f67b377cda39169efdd1a053c5b145f1e200bf259e87be3cdd56e3ee  Global29/Mass.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Mass.olean Global29/Mass.lean
+Global29.panel {r f n : ℕ} {g : Raw} {X : Sq 29} {R : FSet} {w : Fin r → I} (place : Place (gram X) R (g.mat r) w)
+  {d : ℕ} (c : Candidate (gram X) d) (empty : blank g f = true) (size : f + n = r) :
+  ∃ F M,
+    F ⊆ R ∧
+      M = R \ F ∧ Finset.card F = f ∧ Finset.card M = n ∧ Isolated (gram X) R F ∧ blockCost (gram X) M ↑f ≤ mass g f n
+'Global29.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.199s
+user	0m2.490s
+sys	0m0.712s
+BUILD SUCCESS
+2026-12-26 04:54:37 UTC

@@ -1,0 +1,4 @@
+2026-12-25T19:24:09+00:00 9529abb5a9d23a8385f09e2849be43f4702721b7b89cf68e5e4cf665e97c9289 lean -j1 -M2600 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Steps/P092.olean Upper29/Steps/P092.lean
+2026-12-25T19:25:46+00:00 exit 0 wall 97.63 cpu 54.17 rss 758804 Upper29/Steps/P092
+2026-12-25T19:25:46+00:00 3a8e1285952547e944e2cd92007013b31878ee4cd66a5f7379f4d29c431e54c0 lean -j1 -M2600 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Steps/P099.olean Upper29/Steps/P099.lean
+2026-12-25T19:27:11+00:00 exit 0 wall 85.11 cpu 57.11 rss 844640 Upper29/Steps/P099

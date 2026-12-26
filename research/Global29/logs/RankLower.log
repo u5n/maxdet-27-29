@@ -1,0 +1,12 @@
+2026-12-26 05:17:35 UTC
+ccf311dae9a8fa7bd84ce36f6483bd7dd9ec387868e57fb640163574fc49fed2  Global29/RankLower.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/RankLower.olean Global29/RankLower.lean
+Global29.TrialRows.lower {r : ℕ} {g : Raw} {X : Sq 29} {R : FSet} {w : Fin r → I} {m : Mark} (v : TrialRows m g r)
+  (place : Place (gram X) R (g.mat r) w) : m.k + 1 ≤ height (defect X) R R
+'Global29.TrialRows.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.416s
+user	0m3.004s
+sys	0m1.510s
+BUILD SUCCESS
+2026-12-26 05:17:41 UTC

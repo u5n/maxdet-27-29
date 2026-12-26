@@ -1,0 +1,13 @@
+2026-12-26 04:29:06 UTC
+ee00bfc1c0dd3b9da87d62d64e5395219e63ef3fa61e78d32588c5e8a6792c73  Global29/Trial.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Trial.olean Global29/Trial.lean
+Global29.trial {X : Sq 29} {R : FSet} {j : I} {d : ℕ} (c : Candidate (gram X) d) (miss : j ∉ R) (z : ZVec) (a : ℤ) :
+  (2 * a * lin (gram X) R j z - form (gram X) R z) * vol (gram X) R ≤
+    a ^ 2 * (29 * vol (gram X) R - vol (gram X) (insert j R))
+'Global29.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.055s
+user	0m2.536s
+sys	0m0.521s
+BUILD SUCCESS
+2026-12-26 04:29:09 UTC

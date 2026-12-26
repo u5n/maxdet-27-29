@@ -1,0 +1,66 @@
+2026-12-25T23:24:16Z
+Python 3.12.16
+c++ (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Legal label sets 7896
+Graph 0 vertices 1104 nodes 24910 cliques 740
+Graph 1 vertices 1064 nodes 20474 cliques 592
+Graph 2 vertices 1216 nodes 59713 cliques 2280
+Graph 3 vertices 1090 nodes 34397 cliques 1256
+Graph 4 vertices 1104 nodes 41804 cliques 1618
+Graph 5 vertices 1092 nodes 24260 cliques 712
+Graph 6 vertices 1068 nodes 37706 cliques 1504
+Graph 7 vertices 1068 nodes 26105 cliques 840
+Graph 8 vertices 1064 nodes 23325 cliques 696
+Graph 9 vertices 1062 nodes 17300 cliques 396
+Graph 10 vertices 1440 nodes 261904 cliques 12720
+Graph 11 vertices 1216 nodes 59024 cliques 2280
+Graph 12 vertices 1160 nodes 22833 cliques 528
+Graph 13 vertices 1096 nodes 24790 cliques 784
+Graph 14 vertices 1076 nodes 27159 cliques 928
+Graph 15 vertices 1048 nodes 17297 cliques 496
+Graph 16 vertices 1104 nodes 48482 cliques 2024
+Graph 17 vertices 1020 nodes 13774 cliques 392
+Graph 18 vertices 1040 nodes 11071 cliques 200
+Graph 19 vertices 1080 nodes 27440 cliques 944
+Total 31930 H 4918 self-dual 336 HT 2627
+Fixed by R 54 fixed by RT 232 joint orbits 1385
+Label sets 7896 label orbits 20
+0 010545142323452301 2 1104 740 370
+1 010545231423452301 2 1064 592 296
+2 010545232323451401 4 1216 2280 582
+3 010545232413451302 1 1090 1256 1256
+4 010545241413352302 3 1104 1618 558
+5 010545242313351402 2 1092 712 356
+6 012345234501450123 24 1068 1504 79
+7 012345240513351402 6 1068 840 156
+8 012345241503350412 4 1064 696 178
+9 012435243501350124 18 1062 396 26
+10 050505141414232323 144 1440 12720 110
+11 050505141423142323 8 1216 2280 303
+12 050505141423232314 16 1160 528 45
+13 050514051423142323 16 1096 784 55
+14 050514051423231423 4 1076 928 256
+15 050514051423232314 4 1048 496 136
+16 050514052323142314 24 1104 2024 93
+17 050514141423232305 24 1020 392 21
+18 050514142305231423 8 1040 200 25
+19 051423142305230514 144 1080 944 17
+Fixed-label cliques 31930
+Stabilizer orders and H-class counts [(1, 4589), (2, 206), (3, 100), (4, 8), (6, 11), (9, 3), (18, 1)]
+H 4918 self-dual H 336 HT 2627
+Fixed by reflection 54 by transpose-reflection 232
+Reflection orbits 2486 both operations 1385
+Orbit size counts [(1, 34), (2, 260), (4, 1091)]
+reflection.txt SHA256 5194a73cdf76554bba69e8cf9f991e8ad590d414cd12861a25fe9158b7fd31c8
+labels.txt SHA256 90f2d0ca3d3ed07238b702d6f588eb13ee23effe9e037510b2e33a9169ef67da
+classes.txt SHA256 b028b7297cda5e97af94e5e42af3bacd8122ea817210a6fc0de12ed17462afa5
+External census completed in 14.008 seconds
+c25b595075d6c190ddd08a48a2de592519b166f33e4b52fc0c162c30fe25f356  ./solomon-check.l68Pdqu2/raw.cpp.txt
+c25b595075d6c190ddd08a48a2de592519b166f33e4b52fc0c162c30fe25f356  ./solomon-check.l68Pdqu2/raw.py.txt
+b028b7297cda5e97af94e5e42af3bacd8122ea817210a6fc0de12ed17462afa5  ./solomon-check.l68Pdqu2/classes.cpp.txt
+2026-12-25T23:24:39Z
+Both raw transcripts match, and both programs reproduce classes.txt and reflection.txt.

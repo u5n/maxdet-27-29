@@ -1,0 +1,14 @@
+2026-12-26T06:33:46+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:33:46+00:00 build Cover.Sieve source_SHA256=159a39dbe5e2e27ca539f5da66dc1ca6a584d7ee6d1c9e3c7c397d6a0a5ffb55
+2026-12-26T06:33:46+00:00 $ lean -j1 -M5100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sieve.olean Cover/Sieve.lean
+2026-12-26T06:33:48+00:00 exit 0 Cover.Sieve wall 1.56 cpu 0.51 peak-rss-KiB 494616
+2026-12-26T06:33:48+00:00 output_SHA256=1078f15e8ecece0f6e51ccae82c6d4f1b5c823a329d8eeef850119916d305814 Cover.Sieve
+2026-12-26T06:33:48+00:00 build Cover.TablesOK source_SHA256=4ccf876e616f726c2482dbfa7b86567f90d15db47bfbfb61864c4a5eee5d7e07
+2026-12-26T06:33:48+00:00 $ lean -j1 -M5100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/TablesOK.olean Cover/TablesOK.lean
+2026-12-26T06:33:55+00:00 exit 0 Cover.TablesOK wall 7.38 cpu 3.01 peak-rss-KiB 652760
+2026-12-26T06:33:55+00:00 output_SHA256=4fe7081ce8f07f3f84d8b1e1c0573161bb500d08189db04e97fe7e8b1d32b29b Cover.TablesOK
+2026-12-26T06:33:55+00:00 build Cover.Rays source_SHA256=94d512cee13c5f1e9fe393969823644a8c4ecc38dc29ee46da9232ad08e294e4
+2026-12-26T06:33:55+00:00 $ lean -j1 -M5100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Rays.olean Cover/Rays.lean
+2026-12-26T06:34:04+00:00 exit 0 Cover.Rays wall 9.03 cpu 3.06 peak-rss-KiB 2622920
+2026-12-26T06:34:04+00:00 output_SHA256=5e0f51d5bf777331e5539cb2ab0ca0655de163322030d677931f12bc639e6dad Cover.Rays
+2026-12-26T06:34:04+00:00 total 3 failures []

@@ -1,0 +1,6 @@
+2026-12-26T04:48:01+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:48:01+00:00 build Cover.Nest source_SHA256=519444e99b9de0fa9b6575c7c80c0581ca81e86997a3490bc65b0c6362abf65e
+2026-12-26T04:48:01+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Nest.olean Cover/Nest.lean
+2026-12-26T04:48:03+00:00 exit 0 Cover.Nest wall 2.06 cpu 1.59 peak-rss-KiB 2547424
+2026-12-26T04:48:03+00:00 output_SHA256=89c4c8fb4d86615f029a3c1815ab9732057bfc4b1e5b9777473259f62dde5d89 Cover.Nest
+2026-12-26T04:48:03+00:00 total 1 failures []

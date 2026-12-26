@@ -1,0 +1,6 @@
+2026-12-26T07:26:08+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:26:08+00:00 build Cover.Coarse source_SHA256=27877fd9d0ce6789bf31870d3f53a56a1c6d2ac6f26400791f22d020b89c9606
+2026-12-26T07:26:08+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Coarse.olean Cover/Coarse.lean
+2026-12-26T07:26:27+00:00 exit 0 Cover.Coarse wall 18.84 cpu 5.49 peak-rss-KiB 2480788
+2026-12-26T07:26:27+00:00 output_SHA256=fb1e6cd273e0194bc761eed6ee455b0b28bd350f1597a2f01ecca920127d4732 Cover.Coarse
+2026-12-26T07:26:27+00:00 total 1 failures []

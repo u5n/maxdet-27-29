@@ -1,0 +1,9 @@
+2026-12-26 08:06:29 UTC
+a6f6e3adaf78b128551863488b6afb36074583ef56068eae1ba3c97d4fa68335  Global29/ShortTree.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortTree.olean Global29/ShortTree.lean
+
+real	4m53.532s
+user	0m9.421s
+sys	0m37.306s
+BUILD SUCCESS
+2026-12-26 08:11:23 UTC

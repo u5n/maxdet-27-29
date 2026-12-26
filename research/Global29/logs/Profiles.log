@@ -1,0 +1,23 @@
+2026-12-26 04:43:07 UTC
+94a5b4e7e41861e6d20b5404fe3f99913c048d1da33755510cf3fa4b137f4f6f  Global29/Profiles.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Profiles.olean Global29/Profiles.lean
+Global29.profile {G : Sq 29} {d : ℕ} (c : Candidate G d) (F : FSet) (j : I) :
+  ∃ k q,
+    expense G F j = ↑k ∧
+      q ≤ k ∧
+        k ≤ 2 * q ∧
+          Flat.weight G F j = ↑(Finset.card F) + 8 * ↑k - 12 * ↑q ∧ energy G F j = ↑(Finset.card F) + 16 * ↑k - 8 * ↑q
+Global29.offer_bound {X : Sq 29} {R F M : FSet} {j : I} {d : ℕ} {a : Rates} {b T : ℤ} {p m : ℕ}
+  (c : Candidate (gram X) d) (sub : F ⊆ R) (rem : M = R \ F) (pl : Plain (gram X) F 1)
+  (flat : ∀ i ∈ F, ∀ k ∈ M, gram X i k = 1) (miss : j ∉ R) (bc : blockCost (gram X) M ↑(Finset.card F) ≤ b)
+  (rates : a.Valid p (Finset.card F) (Finset.card M) m b (vol (gram X) R) T)
+  (low : vol (gram X) R * a.lo < scale * vol (gram X) (insert j R))
+  (high : scale * vol (gram X) (insert j R) ≤ vol (gram X) R * a.hi) :
+  scale * vol (gram X) (insert j R) ≤ vol (gram X) R * a.offer (expense (gram X) F j)
+'Global29.offer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.410s
+user	0m3.789s
+sys	0m0.596s
+BUILD SUCCESS
+2026-12-26 04:43:11 UTC

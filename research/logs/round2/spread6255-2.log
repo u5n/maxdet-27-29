@@ -1,0 +1,75 @@
+2026-12-26T08:59:34+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:59:34+00:00 command research/Cover/stream.py --mem 2450 --pause ../work/round2/pauseWide --stop ../work/round2/stopWide Spread/Long6255_* Spread/X6255_* Tails/T6255
+2026-12-26T08:59:34+00:00 build Cover.Spread.Long6255_01 source_SHA256=b9a68735c0e83b9c55a8fa19b3063d9b2032297e04057c8c1d4d12d241f82bc8
+2026-12-26T08:59:34+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Long6255_01.olean Cover/Spread/Long6255_01.lean
+2026-12-26T09:00:26+00:00 exit 0 Cover.Spread.Long6255_01 wall 52.47 cpu 25.97 peak-rss-KiB 2139208
+2026-12-26T09:00:26+00:00 output_SHA256=9d142cdae273901424daeb5a00c6c78dd6958d3712c39223a35bff6a3fa3265a Cover.Spread.Long6255_01
+2026-12-26T09:00:26+00:00 build Cover.Spread.Long6255_02 source_SHA256=f61b9a9897105024bd53f75579393053d0f4f5cc197714b2b293a5ff97884928
+2026-12-26T09:00:26+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Long6255_02.olean Cover/Spread/Long6255_02.lean
+2026-12-26T09:01:02+00:00 exit 0 Cover.Spread.Long6255_02 wall 36.11 cpu 18.23 peak-rss-KiB 2139208
+2026-12-26T09:01:02+00:00 output_SHA256=5aa1f32f06e217f2f32a01c0618be9b4d08e44a3d6f3a85ed8cd35ab67aab1e0 Cover.Spread.Long6255_02
+2026-12-26T09:01:02+00:00 build Cover.Spread.Long6255_03 source_SHA256=00b0b5678485f7b10e8a11649210a993c58a5319c2082f445a88b08326b21cd0
+2026-12-26T09:01:02+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Long6255_03.olean Cover/Spread/Long6255_03.lean
+2026-12-26T09:01:51+00:00 exit 0 Cover.Spread.Long6255_03 wall 49.01 cpu 21.62 peak-rss-KiB 2139208
+2026-12-26T09:01:51+00:00 output_SHA256=11a83efaa1dd541e3558327731b717a657b41cf77851aec7d7eb5c2e5ccdbc57 Cover.Spread.Long6255_03
+2026-12-26T09:01:51+00:00 build Cover.Spread.Long6255_04 source_SHA256=216d9b5cf8eb277e973ceb48034a1b7bfb5381c85ac760f5a3ac7e26c366db01
+2026-12-26T09:01:51+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Long6255_04.olean Cover/Spread/Long6255_04.lean
+2026-12-26T09:02:32+00:00 exit 0 Cover.Spread.Long6255_04 wall 40.87 cpu 22.49 peak-rss-KiB 2139208
+2026-12-26T09:02:32+00:00 output_SHA256=654d526c930ce887ec92d7ec3f851ba1f864d7875ea5b93b71eb0551e1050161 Cover.Spread.Long6255_04
+2026-12-26T09:02:32+00:00 build Cover.Spread.Long6255_05 source_SHA256=f346a95387e63ac73918348997e92f86ccefa394a89e9226d7286dd4c58fc5b3
+2026-12-26T09:02:32+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Long6255_05.olean Cover/Spread/Long6255_05.lean
+2026-12-26T09:03:49+00:00 exit 0 Cover.Spread.Long6255_05 wall 77.0 cpu 29.28 peak-rss-KiB 2139208
+2026-12-26T09:03:49+00:00 output_SHA256=6c8a27f60c3006ec14289f21fe9cea1c053b4687273c16d101fb3265a30de6a1 Cover.Spread.Long6255_05
+2026-12-26T09:03:49+00:00 build Cover.Spread.Long6255_06 source_SHA256=7f0dd124a89305f1578707bf2b1502596e644e63b9d1507e4bd91e1b72c322a2
+2026-12-26T09:03:49+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Long6255_06.olean Cover/Spread/Long6255_06.lean
+2026-12-26T09:04:01+00:00 exit 0 Cover.Spread.Long6255_06 wall 11.77 cpu 4.88 peak-rss-KiB 2139208
+2026-12-26T09:04:01+00:00 output_SHA256=8fac54be777bdf210e91a30dca1707671342b608c69b14d1080eec807baf037e Cover.Spread.Long6255_06
+2026-12-26T09:04:01+00:00 build Cover.Spread.X6255_01 source_SHA256=20decf804ec1531dbf609d869c74d54a59174984399bf069466793ade68c6181
+2026-12-26T09:04:01+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_01.olean Cover/Spread/X6255_01.lean
+2026-12-26T09:04:03+00:00 exit 0 Cover.Spread.X6255_01 wall 1.82 cpu 0.63 peak-rss-KiB 2139208
+2026-12-26T09:04:03+00:00 output_SHA256=368875b67b68d64039da6bf697324e442cdfceee6fb1ebf88e35ca75cb31511e Cover.Spread.X6255_01
+2026-12-26T09:04:03+00:00 build Cover.Spread.X6255_02 source_SHA256=defba34250400cf67cbe81b78ed68abff2eed39d4afb37e6997f04f4fd24f12f
+2026-12-26T09:04:03+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_02.olean Cover/Spread/X6255_02.lean
+2026-12-26T09:06:11+00:00 exit 0 Cover.Spread.X6255_02 wall 128.47 cpu 59.9 peak-rss-KiB 2139208
+2026-12-26T09:06:11+00:00 output_SHA256=7b21ee8b1afcf51eb4f2848ba6992e108d60099fae6b52218ce966c15d6820fa Cover.Spread.X6255_02
+2026-12-26T09:06:11+00:00 build Cover.Spread.X6255_00 source_SHA256=b984e8f12cad8deb474615c75066083f8eb680539fb4e64cab3172ada6df6c4c
+2026-12-26T09:06:11+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_00.olean Cover/Spread/X6255_00.lean
+2026-12-26T09:06:12+00:00 exit 0 Cover.Spread.X6255_00 wall 1.06 cpu 0.3 peak-rss-KiB 2139208
+2026-12-26T09:06:12+00:00 output_SHA256=f77bfb23fd346c7e4ad55eb28e72b3b38931f18528851ab41387f6afe4a1035d Cover.Spread.X6255_00
+2026-12-26T09:06:12+00:00 build Cover.Spread.X6255_03 source_SHA256=bb78fc3de42aed0c07887d8a958b7d05a423f3f54a9ae8b569c6ff1e49e89608
+2026-12-26T09:06:12+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_03.olean Cover/Spread/X6255_03.lean
+2026-12-26T09:07:27+00:00 exit 0 Cover.Spread.X6255_03 wall 74.91 cpu 32.36 peak-rss-KiB 2139208
+2026-12-26T09:07:27+00:00 output_SHA256=28bb5487e6593d08bf36ec405aa2929710f0fc1d7db3a34cd78f845bf5f5f17b Cover.Spread.X6255_03
+2026-12-26T09:07:27+00:00 build Cover.Spread.X6255_04 source_SHA256=a1e146e7cf7ae89c319ceccc2beecaf8c1b43437b13aced1f2ee3f908c165609
+2026-12-26T09:07:27+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_04.olean Cover/Spread/X6255_04.lean
+2026-12-26T09:08:11+00:00 exit 0 Cover.Spread.X6255_04 wall 43.63 cpu 17.67 peak-rss-KiB 2139208
+2026-12-26T09:08:11+00:00 output_SHA256=b4765ea49827f6c20a146f2206f6e993f57e27cacc70091456465caa223e2fdf Cover.Spread.X6255_04
+2026-12-26T09:08:11+00:00 build Cover.Spread.X6255_05 source_SHA256=5182ae23c1c6a1be93b0f5ded8b5cba5df01db01c088a93734577a93a5a1cba0
+2026-12-26T09:08:11+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_05.olean Cover/Spread/X6255_05.lean
+2026-12-26T09:08:55+00:00 exit 0 Cover.Spread.X6255_05 wall 43.89 cpu 18.26 peak-rss-KiB 2139208
+2026-12-26T09:08:55+00:00 output_SHA256=6828b838ed1257813c046f3969b4dbbc177e2865e0dc40c938d87242884da688 Cover.Spread.X6255_05
+2026-12-26T09:08:55+00:00 build Cover.Spread.X6255_06 source_SHA256=5d04cf7f79468e845c50df7166f0074a916c975274c51dd340976e351a006226
+2026-12-26T09:08:55+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_06.olean Cover/Spread/X6255_06.lean
+2026-12-26T09:09:56+00:00 exit 0 Cover.Spread.X6255_06 wall 61.36 cpu 17.98 peak-rss-KiB 2139208
+2026-12-26T09:09:56+00:00 output_SHA256=95c7b3bcf3e3f3a4dd6ba8aafde864ab77c73653861b9f8fbc260f10a4883ba8 Cover.Spread.X6255_06
+2026-12-26T09:09:56+00:00 build Cover.Spread.X6255_07 source_SHA256=ac0081e1e5f9c08b86affe7f6fee9724fa447ff11d95a2f848835b4bd37b4825
+2026-12-26T09:09:56+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_07.olean Cover/Spread/X6255_07.lean
+2026-12-26T09:10:27+00:00 exit 0 Cover.Spread.X6255_07 wall 31.07 cpu 18.81 peak-rss-KiB 2139208
+2026-12-26T09:10:27+00:00 output_SHA256=d1f80bf1b482d2238f5d414edc32725aaa59d60c337c497431b283e6fba38fb0 Cover.Spread.X6255_07
+2026-12-26T09:10:27+00:00 build Cover.Spread.X6255_08 source_SHA256=30ff15b07165e5dffe92fcf666e8325c9256859218583ef727d3708fdcad05fb
+2026-12-26T09:10:27+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_08.olean Cover/Spread/X6255_08.lean
+2026-12-26T09:11:10+00:00 exit 0 Cover.Spread.X6255_08 wall 43.19 cpu 18.06 peak-rss-KiB 2139208
+2026-12-26T09:11:10+00:00 output_SHA256=9270f707effb3d5e5b42f287d20812dc3327d251f9e7693953f951b94c5f2788 Cover.Spread.X6255_08
+2026-12-26T09:11:10+00:00 build Cover.Spread.X6255_09 source_SHA256=b27077f4e142a753f02f3bbb8af9f223eede7fb6ce9d045b6cc21c091bdf2d47
+2026-12-26T09:11:10+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_09.olean Cover/Spread/X6255_09.lean
+2026-12-26T09:11:52+00:00 exit 0 Cover.Spread.X6255_09 wall 41.51 cpu 17.7 peak-rss-KiB 2139208
+2026-12-26T09:11:52+00:00 output_SHA256=029d05f445967d3683a7bb1780d45ed8614efc8677122f8dd568ed96afd3ad18 Cover.Spread.X6255_09
+2026-12-26T09:11:52+00:00 build Cover.Spread.X6255_10 source_SHA256=c2cb3c6e30e64f42d2020385500dddab9ef7675b834e1fb4ca14da499b9d3d62
+2026-12-26T09:11:52+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6255_10.olean Cover/Spread/X6255_10.lean
+2026-12-26T09:12:09+00:00 exit 0 Cover.Spread.X6255_10 wall 17.63 cpu 11.52 peak-rss-KiB 2139208
+2026-12-26T09:12:09+00:00 output_SHA256=6c70f57ec5dd1936b6aba3726bf11ca85dfa61e44f6eda51751802232d0f0c6a Cover.Spread.X6255_10
+2026-12-26T09:12:29+00:00 build Cover.Tails.T6255 source_SHA256=3a410eb8e7b95a8ecf8d4cfcb04a32301b77ff0c0a3adb17b8ad693aec758c47
+2026-12-26T09:12:29+00:00 $ lean -j1 -M2450 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6255.olean Cover/Tails/T6255.lean
+2026-12-26T09:12:38+00:00 exit 0 Cover.Tails.T6255 wall 8.19 cpu 5.09 peak-rss-KiB 2139208
+2026-12-26T09:12:38+00:00 output_SHA256=c802e8ce72ba0339a14200892518980e4331ff148e434314f4b45404ba3d66ed Cover.Tails.T6255
+2026-12-26T09:12:38+00:00 total 18 failures [] remaining 0

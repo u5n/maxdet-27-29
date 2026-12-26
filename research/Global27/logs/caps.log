@@ -1,0 +1,16 @@
+2026-12-26T08:50:45+00:00
+order 7 total 50 kept 4 groups 2 {'diagonal': 44, 'scan': 2} hints 46
+Panel07.lean 990e6a1ce6440ba993dd2e925d4ca8624306dd88a8f4433c4e6e3bf6985a12f8 57807
+order 8 total 109 kept 8 groups 1 {'diagonal': 95, 'scan': 6} hints 101
+Panel08.lean b9cf6e17d3f38ee72773da22f703d3d255eda9f266dc35f4e09e41a8025eb730 176536
+order 9 total 217 kept 14 groups 3 {'diagonal': 190, 'scan': 13} hints 203
+Panel09.lean 2a82e4994664887e6bd750f1a6957e7ad7ee66e11951a7527332e123a6d15e12 477295
+order 10 total 431 kept 22 groups 3 {'diagonal': 321, 'scan': 88} hints 409
+Panel10.lean 9537280d1f73fb3135d1d35fbf8f43e687eec1ec4267e8898acae4fbd2a97b23 1281138
+order 11 total 890 kept 40 groups 7 {'diagonal': 676, 'scan': 174} hints 850
+Panel11.lean 1edcb1df704f0352c174bec229a0ac7293ec7ae18a81002c808af685b530106c 3465717
+
+real	0m5.191s
+user	0m3.349s
+sys	0m0.189s
+2026-12-26T08:50:50+00:00

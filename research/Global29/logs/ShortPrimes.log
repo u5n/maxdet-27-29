@@ -1,0 +1,10 @@
+2026-12-26 07:46:21 UTC
+55edce1cecc3975eedd7820ced370f1378d463e7908814e37edb634fa10e90d9  Global29/ShortPrimes.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortPrimes.olean Global29/ShortPrimes.lean
+'Global29.Short.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m26.976s
+user	0m21.780s
+sys	0m8.392s
+BUILD SUCCESS
+2026-12-26 07:47:48 UTC

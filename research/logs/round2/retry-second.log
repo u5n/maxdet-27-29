@@ -1,0 +1,18 @@
+2026-12-26T05:57:51+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:57:51+00:00 build Cover.Tables.T0118 source_SHA256=46af3728c519a4535103ab3d12320d4c4754b5bed0bf1c21dfe0872f73e15a29
+2026-12-26T05:57:51+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0118.olean Cover/Tables/T0118.lean
+2026-12-26T05:58:21+00:00 exit 0 Cover.Tables.T0118 wall 29.72 cpu 27.44 peak-rss-KiB 2301268
+2026-12-26T05:58:21+00:00 output_SHA256=efbc67c2fc285bf374a3b5abf0ca8578f97bc0520e1bd580390ecb00a303ee0b Cover.Tables.T0118
+2026-12-26T05:58:21+00:00 build Cover.Tables.T0213 source_SHA256=372a75e184572f23ef4861d17f721ca7f745a4ac8fbefb82f262a6e49cf03636
+2026-12-26T05:58:21+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0213.olean Cover/Tables/T0213.lean
+2026-12-26T05:58:53+00:00 exit 0 Cover.Tables.T0213 wall 32.15 cpu 28.44 peak-rss-KiB 2496820
+2026-12-26T05:58:53+00:00 output_SHA256=f73a64a44148742f28f30e0d9dfd5d761ea2191a66bde35585576845dc8980a0 Cover.Tables.T0213
+2026-12-26T05:58:53+00:00 build Cover.Tables.T0215 source_SHA256=5c50372116c29bbb75ff67e742001f0272aa45cb879e4a8e4deae6afcdbfd975
+2026-12-26T05:58:53+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0215.olean Cover/Tables/T0215.lean
+2026-12-26T05:59:55+00:00 exit 0 Cover.Tables.T0215 wall 61.72 cpu 50.65 peak-rss-KiB 2751312
+2026-12-26T05:59:55+00:00 output_SHA256=3ed5f61da30dec0b32465ff2002e8b5f125caeeb72020c57ccf9ea67a97b5d74 Cover.Tables.T0215
+2026-12-26T05:59:55+00:00 build Cover.Tables.T0217 source_SHA256=d1f6cac94265a1d54896041969b34fa0d4275dd9f3cebac9f30fda6a4161c819
+2026-12-26T05:59:55+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0217.olean Cover/Tables/T0217.lean
+2026-12-26T06:00:42+00:00 exit 0 Cover.Tables.T0217 wall 46.76 cpu 39.67 peak-rss-KiB 2751312
+2026-12-26T06:00:42+00:00 output_SHA256=865b0439671cc1f6ef344dc3c6bfec69aed653fbdee67168961f654a3abec54a Cover.Tables.T0217
+2026-12-26T06:00:42+00:00 total 4 failures []

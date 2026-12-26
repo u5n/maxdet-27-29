@@ -1,0 +1,9 @@
+2026-12-26T08:49:23+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:49:23+00:00 build Cover.Spread.Root6680 source_SHA256=c202238e3de15f413150dfd15623476774d4e2e0cde7345b632d03b2c17f91da
+2026-12-26T08:49:23+00:00 $ lean -j1 -M2300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Root6680.olean Cover/Spread/Root6680.lean
+2026-12-26T08:49:29+00:00 exit 0 Cover.Spread.Root6680 wall 6.04 cpu 2.08 peak-rss-KiB 650716
+2026-12-26T08:49:29+00:00 output_SHA256=729b1de0f264df58a58b3f9d38b57b148628b59003e35b7b309f4c42c9959260 Cover.Spread.Root6680
+2026-12-26T08:49:29+00:00 build Cover.Spread.X6680_00 source_SHA256=fb30830c67d69210bdbbbc7f925b8e3ed31a22c9f587dfd462202e25ef45e1b6
+2026-12-26T08:49:29+00:00 $ lean -j1 -M2300 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/X6680_00.olean Cover/Spread/X6680_00.lean
+2026-12-26T08:56:55+00:00 exit -9 Cover.Spread.X6680_00 wall 445.48 cpu 204.58 peak-rss-KiB 1759100
+2026-12-26T08:56:55+00:00 total 14 failures ['X6680_00.lean']

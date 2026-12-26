@@ -1,0 +1,17 @@
+2026-12-26T09:05:26+00:00
+order 8 total 109 kept 8 groups 1 {'diagonal': 95, 'scan': 6} hints 101
+row 8 0 2 5
+row 8 1 2 6
+row 8 2 3 10
+row 8 3 1 2
+row 8 4 4 17
+row 8 5 2 4
+row 8 6 4 16
+row 8 7 1 1
+total 8 19 61
+Duo08.lean 0a4a2114a2a05111136453fae389c896494899ca1514e305aa3297fe18dc31d4 16682
+
+real	0m24.122s
+user	0m0.601s
+sys	0m0.030s
+2026-12-26T09:05:50+00:00

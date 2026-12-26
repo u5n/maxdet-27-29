@@ -1,0 +1,10 @@
+2026-12-26T05:42:15+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:42:15+00:00 build Cover.Puncture source_SHA256=923bca21f430dafc587876d3a226c9ef421a6dc8e5374dd8af49a04023807e3e
+2026-12-26T05:42:15+00:00 $ lean -j1 -M5900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Puncture.olean Cover/Puncture.lean
+2026-12-26T05:42:16+00:00 exit 0 Cover.Puncture wall 1.16 cpu 0.34 peak-rss-KiB 485824
+2026-12-26T05:42:16+00:00 output_SHA256=a37183a6c8067ffa5e2c7ea424ad7eb881b70f6aeae741e0aecb2673fb57124a Cover.Puncture
+2026-12-26T05:42:16+00:00 build Cover.Odd.Mixed source_SHA256=3cb7c566d4ed9ca508bdfb01b1717f7e6d112d70beff15b2a198eb7ff0e50860
+2026-12-26T05:42:16+00:00 $ lean -j1 -M5900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Mixed.olean Cover/Odd/Mixed.lean
+2026-12-26T05:42:50+00:00 exit 0 Cover.Odd.Mixed wall 33.88 cpu 10.98 peak-rss-KiB 2233620
+2026-12-26T05:42:50+00:00 output_SHA256=e189093dbd356e44d48723929d75a9f28b0f6d78fda81309fcd26037475c6f90 Cover.Odd.Mixed
+2026-12-26T05:42:50+00:00 total 2 failures []

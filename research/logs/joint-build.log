@@ -1,0 +1,18 @@
+2026-12-26T00:19:26+00:00 Joint/Result 06a1bcc66aacbbee9e0afaa8d19cf4a55738db32a186edc6a712684cf39e82dc  Joint/Result.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	 2008364 kB VmRSS:	 1875108 kB RssAnon:	  108760 kB Threads:	4 read_bytes: 4042555392
+elapsed=60.0 State:	S (sleeping) VmHWM:	 2008364 kB VmRSS:	  165212 kB RssAnon:	  110544 kB Threads:	4 read_bytes: 11553001472
+elapsed=90.0 State:	S (sleeping) VmHWM:	 2008364 kB VmRSS:	  348724 kB RssAnon:	  110744 kB Threads:	4 read_bytes: 18820251648
+elapsed=120.0 State:	S (sleeping) VmHWM:	 2267132 kB VmRSS:	 2267108 kB RssAnon:	  118596 kB Threads:	4 read_bytes: 27904684032
+elapsed=150.0 State:	S (sleeping) VmHWM:	 2277336 kB VmRSS:	 1208456 kB RssAnon:	  175804 kB Threads:	4 read_bytes: 32607277056
+Joint.discrete {X : Sq 29} (s : Signs X) (h : Both X) (high : 1188957517256767569920 ≤ (det X).natAbs) :
+  4 ≤ rank29 X ∧ rank29 X ≤ 6 ∧ Energy.defect X ≤ 64 ∧ ∃ q, 320 ≤ q ∧ q < 343 ∧ (det X).natAbs = 2 ^ 28 * q * 7 ^ 12
+Joint.witness : ∃ X, Signs X ∧ Exact.Normal X ∧ Both X ∧ (det X).natAbs = 1188957517256767569920
+Joint.dichotomy {X : Sq 29} (s : Signs X) (n : Exact.Normal X) (h : Both X)
+  (high : 1188957517256767569920 ≤ (det X).natAbs) :
+  ((det X).natAbs = 1188957517256767569920 ∧ ∃ f g, Types29.SolomonFrame X f g) ∨ ∃ q, Outstanding X q
+'Joint.rank_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=2277336 time=150.9 user=6.7 sys=27.2 exit=0
+Sat Dec 26 00:21:57 UTC 2026

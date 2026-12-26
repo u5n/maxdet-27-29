@@ -1,0 +1,9 @@
+2026-12-26 08:13:45 UTC
+2cbd7787902d16af152464685a9e0019fe5ae43175e2f43976c5ebad689fc6b8  Global29/SchurData47.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurData47.olean Global29/SchurData47.lean
+
+real	0m38.621s
+user	0m16.905s
+sys	0m0.957s
+BUILD SUCCESS
+2026-12-26 08:14:24 UTC

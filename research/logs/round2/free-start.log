@@ -1,0 +1,6 @@
+2026-12-26T07:25:28+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:25:28+00:00 build Cover.Free.P000 source_SHA256=fbb2cecac8a83ad8a7b472592b5262f69b27cd0cea62d06faff081d8bd8d27b9
+2026-12-26T07:25:28+00:00 $ lean -j1 -M5100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P000.olean Cover/Free/P000.lean
+2026-12-26T07:26:07+00:00 exit 0 Cover.Free.P000 wall 39.87 cpu 19.95 peak-rss-KiB 3603392
+2026-12-26T07:26:07+00:00 output_SHA256=8e2307aad32ea7c84e1cc6987818a007b408775696e756c9b1be31d8508480d8 Cover.Free.P000
+2026-12-26T07:26:07+00:00 total 1 failures []

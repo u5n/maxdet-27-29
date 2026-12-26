@@ -1,0 +1,22 @@
+2026-12-26T04:23:57+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:23:57+00:00 build Cover.Bank22 source_SHA256=2d1873ee69e308bf0f4442d871a1f69092976d16a3742644fe59e9f4bc94f1cc
+2026-12-26T04:23:57+00:00 $ lean -j1 -M3000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bank22.olean Cover/Bank22.lean
+2026-12-26T04:23:58+00:00 exit 0 Cover.Bank22 wall 0.42 cpu 0.34 peak-rss-KiB 493380
+2026-12-26T04:23:58+00:00 output_SHA256=4b0fe90478985b4d16a6586a3579e0def78945980c6e5254a59fff982dc29a18 Cover.Bank22
+2026-12-26T04:23:58+00:00 build Cover.Bank23 source_SHA256=26a6d92e9631b9bfc1961b8c021caf2768d1143f68df6f884f8fbd6045ff0963
+2026-12-26T04:23:58+00:00 $ lean -j1 -M3000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bank23.olean Cover/Bank23.lean
+2026-12-26T04:23:58+00:00 exit 0 Cover.Bank23 wall 0.55 cpu 0.45 peak-rss-KiB 495544
+2026-12-26T04:23:58+00:00 output_SHA256=411891b4cce20571609df95a6e73a7de570e7701cff61a4c9eb392df73785397 Cover.Bank23
+2026-12-26T04:23:58+00:00 build Cover.Bank24 source_SHA256=b87d340637317b939f5cb6b72cc78bb6e7d3c10c70b8e55d8aa1d2848fe19482
+2026-12-26T04:23:58+00:00 $ lean -j1 -M3000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bank24.olean Cover/Bank24.lean
+2026-12-26T04:23:59+00:00 exit 0 Cover.Bank24 wall 1.05 cpu 0.95 peak-rss-KiB 503728
+2026-12-26T04:23:59+00:00 output_SHA256=3feff5b1fc9f1d54d246e749097564a8e35c1354524670804ab22fca0d550159 Cover.Bank24
+2026-12-26T04:23:59+00:00 build Cover.Bank25 source_SHA256=bc834b94083f7073aced640a0accfda4e161e6bad0e374203f16cf9184f7c730
+2026-12-26T04:23:59+00:00 $ lean -j1 -M3000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bank25.olean Cover/Bank25.lean
+2026-12-26T04:24:03+00:00 exit 0 Cover.Bank25 wall 3.69 cpu 3.59 peak-rss-KiB 545712
+2026-12-26T04:24:03+00:00 output_SHA256=a02b64af7e5cda065274dc22cbadefc7799d275f4bb053b49f118c615b3c366f Cover.Bank25
+2026-12-26T04:24:03+00:00 build Cover.Bank26 source_SHA256=82a2a3079073ebbc6915e0e6a89d76c837f652a2a7cdef2bba8ea91f6eb3e672
+2026-12-26T04:24:03+00:00 $ lean -j1 -M3000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bank26.olean Cover/Bank26.lean
+2026-12-26T04:24:54+00:00 exit 0 Cover.Bank26 wall 51.12 cpu 50.57 peak-rss-KiB 1108088
+2026-12-26T04:24:54+00:00 output_SHA256=c333dd9ccd9e49351958bab71e4f5eb60d7f02d997eaa5fb0c935c639339762a Cover.Bank26
+2026-12-26T04:24:54+00:00 total 5 failures []

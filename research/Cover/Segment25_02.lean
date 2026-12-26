@@ -1,0 +1,68 @@
+import Cover.Walk
+import Cover.Steps.D25_0092
+import Cover.Steps.D25_0093
+import Cover.Steps.D25_0094
+import Cover.Steps.D25_0095
+import Cover.Steps.D25_0096
+import Cover.Steps.D25_0097
+import Cover.Steps.D25_0098
+import Cover.Steps.D25_0099
+import Cover.Steps.D25_0100
+import Cover.Steps.D25_0101
+import Cover.Steps.D25_0102
+import Cover.Steps.D25_0103
+import Cover.Steps.D25_0104
+import Cover.Steps.D25_0105
+import Cover.Steps.D25_0106
+import Cover.Steps.D25_0107
+import Cover.Steps.D25_0108
+import Cover.Steps.D25_0109
+import Cover.Steps.D25_0110
+import Cover.Steps.D25_0111
+import Cover.Steps.D25_0112
+import Cover.Steps.D25_0113
+import Cover.Steps.D25_0114
+import Cover.Steps.D25_0115
+import Cover.Steps.D25_0116
+import Cover.Steps.D25_0117
+import Cover.Steps.D25_0118
+import Cover.Steps.D25_0119
+import Cover.Steps.D25_0120
+import Cover.Steps.D25_0121
+import Cover.Steps.D25_0122
+import Cover.Steps.D25_0123
+import Cover.Steps.D25_0124
+import Cover.Steps.D25_0125
+import Cover.Steps.D25_0126
+import Cover.Steps.D25_0127
+import Cover.Steps.D25_0128
+import Cover.Steps.D25_0129
+import Cover.Steps.D25_0130
+import Cover.Steps.D25_0131
+import Cover.Steps.D25_0132
+import Cover.Steps.D25_0133
+import Cover.Steps.D25_0134
+import Cover.Steps.D25_0135
+import Cover.Steps.D25_0136
+import Cover.Steps.D25_0137
+import Cover.Steps.D25_0138
+import Cover.Steps.D25_0139
+import Cover.Steps.D25_0140
+import Cover.Steps.D25_0141
+import Cover.Steps.D25_0142
+import Cover.Steps.D25_0143
+import Cover.Steps.D25_0144
+import Cover.Steps.D25_0145
+import Cover.Steps.D25_0146
+import Cover.Steps.D25_0147
+import Cover.Steps.D25_0148
+import Cover.Steps.D25_0149
+
+namespace Upper29.Cover
+set_option maxHeartbeats 5000000
+set_option maxRecDepth 12000
+
+theorem part25_2 : Segment bank25 bank26 25 512 252 :=
+  (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_512)) (Segment.merge (Segment.one (step ok_25_513)) (Segment.one (step ok_25_514)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_515)) (Segment.one (step ok_25_516))) (Segment.merge (Segment.one (step ok_25_517)) (Segment.one (step ok_25_518))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_519)) (Segment.one (step ok_25_520))) (Segment.merge (Segment.one (step ok_25_521)) (Segment.one (step ok_25_522)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_523)) (Segment.one (step ok_25_524))) (Segment.merge (Segment.one (step ok_25_525)) (Segment.one (step ok_25_526)))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_527)) (Segment.one (step ok_25_528))) (Segment.merge (Segment.one (step ok_25_529)) (Segment.one (step ok_25_530)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_531)) (Segment.one (step ok_25_532))) (Segment.merge (Segment.one (step ok_25_533)) (Segment.one (step ok_25_534))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_535)) (Segment.one (step ok_25_536))) (Segment.merge (Segment.one (step ok_25_537)) (Segment.one (step ok_25_538)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_539)) (Segment.one (step ok_25_540))) (Segment.merge (Segment.one (step ok_25_541)) (Segment.one (step ok_25_542))))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_543)) (Segment.one (step ok_25_544))) (Segment.merge (Segment.one (step ok_25_545)) (Segment.one (step ok_25_546)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_547)) (Segment.one (step ok_25_548))) (Segment.merge (Segment.one (step ok_25_549)) (Segment.one (step ok_25_550))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_551)) (Segment.one (step ok_25_552))) (Segment.merge (Segment.one (step ok_25_553)) (Segment.one (step ok_25_554)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_555)) (Segment.one (step ok_25_556))) (Segment.merge (Segment.one (step ok_25_557)) (Segment.one (step ok_25_558)))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_559)) (Segment.one (step ok_25_560))) (Segment.merge (Segment.one (step ok_25_561)) (Segment.one (step ok_25_562)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_563)) (Segment.one (step ok_25_564))) (Segment.merge (Segment.one (step ok_25_565)) (Segment.one (step ok_25_566))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_567)) (Segment.one (step ok_25_568))) (Segment.merge (Segment.one (step ok_25_569)) (Segment.one (step ok_25_570)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_571)) (Segment.one (step ok_25_572))) (Segment.merge (Segment.one (step ok_25_573)) (Segment.one (step ok_25_574)))))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_575)) (Segment.merge (Segment.one (step ok_25_576)) (Segment.one (step ok_25_577)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_578)) (Segment.one (step ok_25_579))) (Segment.merge (Segment.one (step ok_25_580)) (Segment.one (step ok_25_581))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_582)) (Segment.one (step ok_25_583))) (Segment.merge (Segment.one (step ok_25_584)) (Segment.one (step ok_25_585)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_586)) (Segment.one (step ok_25_587))) (Segment.merge (Segment.one (step ok_25_588)) (Segment.one (step ok_25_589)))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_590)) (Segment.one (step ok_25_591))) (Segment.merge (Segment.one (step ok_25_592)) (Segment.one (step ok_25_593)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_594)) (Segment.one (step ok_25_595))) (Segment.merge (Segment.one (step ok_25_596)) (Segment.one (step ok_25_597))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_598)) (Segment.one (step ok_25_599))) (Segment.merge (Segment.one (step ok_25_600)) (Segment.one (step ok_25_601)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_602)) (Segment.one (step ok_25_603))) (Segment.merge (Segment.one (step ok_25_604)) (Segment.one (step ok_25_605))))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_606)) (Segment.one (step ok_25_607))) (Segment.merge (Segment.one (step ok_25_608)) (Segment.one (step ok_25_609)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_610)) (Segment.one (step ok_25_611))) (Segment.merge (Segment.one (step ok_25_612)) (Segment.one (step ok_25_613))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_614)) (Segment.one (step ok_25_615))) (Segment.merge (Segment.one (step ok_25_616)) (Segment.one (step ok_25_617)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_618)) (Segment.one (step ok_25_619))) (Segment.merge (Segment.one (step ok_25_620)) (Segment.one (step ok_25_621)))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_622)) (Segment.one (step ok_25_623))) (Segment.merge (Segment.one (step ok_25_624)) (Segment.one (step ok_25_625)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_626)) (Segment.one (step ok_25_627))) (Segment.merge (Segment.one (step ok_25_628)) (Segment.one (step ok_25_629))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_630)) (Segment.one (step ok_25_631))) (Segment.merge (Segment.one (step ok_25_632)) (Segment.one (step ok_25_633)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_634)) (Segment.one (step ok_25_635))) (Segment.merge (Segment.one (step ok_25_636)) (Segment.one (step ok_25_637))))))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_638)) (Segment.merge (Segment.one (step ok_25_639)) (Segment.one (step ok_25_640)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_641)) (Segment.one (step ok_25_642))) (Segment.merge (Segment.one (step ok_25_643)) (Segment.one (step ok_25_644))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_645)) (Segment.one (step ok_25_646))) (Segment.merge (Segment.one (step ok_25_647)) (Segment.one (step ok_25_648)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_649)) (Segment.one (step ok_25_650))) (Segment.merge (Segment.one (step ok_25_651)) (Segment.one (step ok_25_652)))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_653)) (Segment.one (step ok_25_654))) (Segment.merge (Segment.one (step ok_25_655)) (Segment.one (step ok_25_656)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_657)) (Segment.one (step ok_25_658))) (Segment.merge (Segment.one (step ok_25_659)) (Segment.one (step ok_25_660))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_661)) (Segment.one (step ok_25_662))) (Segment.merge (Segment.one (step ok_25_663)) (Segment.one (step ok_25_664)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_665)) (Segment.one (step ok_25_666))) (Segment.merge (Segment.one (step ok_25_667)) (Segment.one (step ok_25_668))))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_669)) (Segment.one (step ok_25_670))) (Segment.merge (Segment.one (step ok_25_671)) (Segment.one (step ok_25_672)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_673)) (Segment.one (step ok_25_674))) (Segment.merge (Segment.one (step ok_25_675)) (Segment.one (step ok_25_676))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_677)) (Segment.one (step ok_25_678))) (Segment.merge (Segment.one (step ok_25_679)) (Segment.one (step ok_25_680)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_681)) (Segment.one (step ok_25_682))) (Segment.merge (Segment.one (step ok_25_683)) (Segment.one (step ok_25_684)))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_685)) (Segment.one (step ok_25_686))) (Segment.merge (Segment.one (step ok_25_687)) (Segment.one (step ok_25_688)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_689)) (Segment.one (step ok_25_690))) (Segment.merge (Segment.one (step ok_25_691)) (Segment.one (step ok_25_692))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_693)) (Segment.one (step ok_25_694))) (Segment.merge (Segment.one (step ok_25_695)) (Segment.one (step ok_25_696)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_697)) (Segment.one (step ok_25_698))) (Segment.merge (Segment.one (step ok_25_699)) (Segment.one (step ok_25_700)))))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_701)) (Segment.merge (Segment.one (step ok_25_702)) (Segment.one (step ok_25_703)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_704)) (Segment.one (step ok_25_705))) (Segment.merge (Segment.one (step ok_25_706)) (Segment.one (step ok_25_707))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_708)) (Segment.one (step ok_25_709))) (Segment.merge (Segment.one (step ok_25_710)) (Segment.one (step ok_25_711)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_712)) (Segment.one (step ok_25_713))) (Segment.merge (Segment.one (step ok_25_714)) (Segment.one (step ok_25_715)))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_716)) (Segment.one (step ok_25_717))) (Segment.merge (Segment.one (step ok_25_718)) (Segment.one (step ok_25_719)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_720)) (Segment.one (step ok_25_721))) (Segment.merge (Segment.one (step ok_25_722)) (Segment.one (step ok_25_723))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_724)) (Segment.one (step ok_25_725))) (Segment.merge (Segment.one (step ok_25_726)) (Segment.one (step ok_25_727)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_728)) (Segment.one (step ok_25_729))) (Segment.merge (Segment.one (step ok_25_730)) (Segment.one (step ok_25_731))))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_732)) (Segment.one (step ok_25_733))) (Segment.merge (Segment.one (step ok_25_734)) (Segment.one (step ok_25_735)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_736)) (Segment.one (step ok_25_737))) (Segment.merge (Segment.one (step ok_25_738)) (Segment.one (step ok_25_739))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_740)) (Segment.one (step ok_25_741))) (Segment.merge (Segment.one (step ok_25_742)) (Segment.one (step ok_25_743)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_744)) (Segment.one (step ok_25_745))) (Segment.merge (Segment.one (step ok_25_746)) (Segment.one (step ok_25_747)))))) (Segment.merge (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_748)) (Segment.one (step ok_25_749))) (Segment.merge (Segment.one (step ok_25_750)) (Segment.one (step ok_25_751)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_752)) (Segment.one (step ok_25_753))) (Segment.merge (Segment.one (step ok_25_754)) (Segment.one (step ok_25_755))))) (Segment.merge (Segment.merge (Segment.merge (Segment.one (step ok_25_756)) (Segment.one (step ok_25_757))) (Segment.merge (Segment.one (step ok_25_758)) (Segment.one (step ok_25_759)))) (Segment.merge (Segment.merge (Segment.one (step ok_25_760)) (Segment.one (step ok_25_761))) (Segment.merge (Segment.one (step ok_25_762)) (Segment.one (step ok_25_763))))))))))
+
+end Upper29.Cover

@@ -1,0 +1,14 @@
+2026-12-26 05:04:41 UTC
+583bcfd3b461626d6035bb70f53f470b56ca44cb867231d64a470322fbf05991  Global29/Equality.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Equality.olean Global29/Equality.lean
+Global29.saturated {n : ℕ} {P S Z : Q n} {q : ℚ} (pos : 0 < q) (p : Projection P) (s : Projection S)
+  (h : P * delta Z q = 0) (k : S * delta Zᵀ q = 0)
+  (eq : Projection.energy P Z S = q * (trace P + trace S + ↑(delta Z q).rank - ↑n)) :
+  P * Z * S * (P * Z * S)ᵀ * (P * Z * S) = q • (P * Z * S)
+'Global29.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.000s
+user	0m2.782s
+sys	0m0.626s
+BUILD SUCCESS
+2026-12-26 05:04:45 UTC

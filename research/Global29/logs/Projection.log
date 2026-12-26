@@ -1,0 +1,12 @@
+2026-12-26 04:22:24 UTC
+50b7d334e66211f1cdfe9c9f518858dc1f8b29d2b6f6a2e335617124c2433683  Global29/Projection.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Projection.olean Global29/Projection.lean
+Global29.rectangle {X : Sq 29} (s : Signs X) {U T : FSet} (ht : Class (gram Xᵀ) 28 T) :
+  Finset.card U * Finset.card T ≤ Finset.card T + 28 * ((mask U * centeredRows X T).rank + 1)
+'Global29.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.698s
+user	0m2.925s
+sys	0m0.772s
+BUILD SUCCESS
+2026-12-26 04:22:27 UTC

@@ -1,0 +1,18 @@
+2026-12-26T06:45:25+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:45:25+00:00 build Cover.Pairs.A0246 source_SHA256=7eace79c84dffde0aeb0185ae628ba8261866dfa1075f82c9be3ebfa481478ff
+2026-12-26T06:45:25+00:00 $ lean -j1 -M1550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pairs/A0246.olean Cover/Pairs/A0246.lean
+2026-12-26T06:46:02+00:00 exit 0 Cover.Pairs.A0246 wall 36.7 cpu 19.08 peak-rss-KiB 750340
+2026-12-26T06:46:02+00:00 output_SHA256=eaa0b1bf681f243e6bf6b4bc2810501a891b27f611e25389250f8d3b1eefc773 Cover.Pairs.A0246
+2026-12-26T06:46:02+00:00 build Cover.Pairs.A0306 source_SHA256=aba48b5169ef995bc39cae0e9edcdba14e366a7c1140182bc95a8da2560cdc85
+2026-12-26T06:46:02+00:00 $ lean -j1 -M1550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pairs/A0306.olean Cover/Pairs/A0306.lean
+2026-12-26T06:46:26+00:00 exit 0 Cover.Pairs.A0306 wall 24.54 cpu 12.91 peak-rss-KiB 1006928
+2026-12-26T06:46:26+00:00 output_SHA256=4d251fc313b70e1f88b8adc3708319db7974266c79094ef61bf35aff672865c0 Cover.Pairs.A0306
+2026-12-26T06:46:26+00:00 build Cover.Pairs.A0307 source_SHA256=1466f6ab71634a496a84cec84a912ec0cd89ae4125e85df5b4f01f93a01d4ffa
+2026-12-26T06:46:26+00:00 $ lean -j1 -M1550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pairs/A0307.olean Cover/Pairs/A0307.lean
+2026-12-26T06:46:58+00:00 exit 0 Cover.Pairs.A0307 wall 31.24 cpu 13.72 peak-rss-KiB 1006928
+2026-12-26T06:46:58+00:00 output_SHA256=a21be6924a6a856b0326e53a539a1efb594da5f312516e7430bbf6da9e46df8c Cover.Pairs.A0307
+2026-12-26T06:46:58+00:00 build Cover.Pairs.A0331 source_SHA256=b3fa38089f9c56ad7627265bb0736518eec7e86878054e6523999f5428728063
+2026-12-26T06:46:58+00:00 $ lean -j1 -M1550 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Pairs/A0331.olean Cover/Pairs/A0331.lean
+2026-12-26T06:47:11+00:00 exit 0 Cover.Pairs.A0331 wall 13.35 cpu 11.27 peak-rss-KiB 1006928
+2026-12-26T06:47:11+00:00 output_SHA256=8c4fbfbd533e3ebf95b77596d61b1562d5b57d7b52c3c8b3fe669fb55addbf3f Cover.Pairs.A0331
+2026-12-26T06:47:11+00:00 total 4 failures []

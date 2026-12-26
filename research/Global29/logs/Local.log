@@ -1,0 +1,17 @@
+2026-12-26 06:06:31 UTC
+28c07921a9ccf2a6cc1c3fdfeec86b9b4d0e5f9f5110d6bd0e23e69262733e35  Global29/Local.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Local.olean Global29/Local.lean
+Global29.Screen.safe {s : Screen} {p : Page} {g : Raw} {X : Sq 29} {R : Set29} {w : Fin 27 → I} {j : I} {d : ℕ}
+  (ok : s.check p = true) (alg : p.Valid g 27 Cover.goal) (c : Candidate (gram X) d)
+  (place : Place (gram X) R (g.mat 27) w) (new : j ∉ R) : s.allow (vol (gram X) (insert j R)).toNat = true
+'Global29.Screen.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Screen.alive {s : Screen} {p : Page} {g : Raw} {X : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ}
+  (ok : s.check p = true) (alg : p.Valid g 27 Cover.goal) (c : Candidate (gram X) d)
+  (place : Place (gram X) R (g.mat 27) w) : s.dead = false
+'Global29.Screen.alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.213s
+user	0m2.784s
+sys	0m0.544s
+BUILD SUCCESS
+2026-12-26 06:06:39 UTC

@@ -1,0 +1,12 @@
+Panel26.sharp :
+  (∀ (Y : Sq 29),
+      Signs Y →
+        1188957517256767569920 ≤ (det Y).natAbs →
+          ∀ (S : SetN 29), DoublePanel.Panel Y S ∨ DoublePanel.Panel Yᵀ S → Finset.card S ≤ 25) ∧
+    ∃ Y,
+      Signs Y ∧
+        (det Y).natAbs = 1188957517256767569920 ∧
+          ∃ S, Finset.card S = 25 ∧ DoublePanel.Panel Y S ∧ DoublePanel.Panel Yᵀ S
+'Panel26.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

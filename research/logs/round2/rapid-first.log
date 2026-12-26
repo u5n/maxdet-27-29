@@ -1,0 +1,6 @@
+2026-12-26T07:55:33+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:55:33+00:00 build Cover.Sheets.H2801 source_SHA256=709e1d332b19eb47ba0f8580864d3f13066a752d01a6e6f84200ddd78d6c5046
+2026-12-26T07:55:33+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H2801.olean Cover/Sheets/H2801.lean
+2026-12-26T07:55:48+00:00 exit 0 Cover.Sheets.H2801 wall 15.78 cpu 6.35 peak-rss-KiB 568400
+2026-12-26T07:55:48+00:00 output_SHA256=24cac97179db9ba864ece7d924c58eb6d747fa08c50be7b44e4fc705da3ca38b Cover.Sheets.H2801
+2026-12-26T07:55:48+00:00 total 1 failures []

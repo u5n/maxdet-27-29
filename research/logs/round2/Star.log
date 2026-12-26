@@ -1,0 +1,6 @@
+2026-12-26T07:44:20+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:44:20+00:00 build Cover.Star source_SHA256=6377c9911a81248a8afcf420ab6b6fa7c99e457ad78042a58d86d65acacca8f4
+2026-12-26T07:44:20+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Star.olean Cover/Star.lean
+2026-12-26T07:44:56+00:00 exit 0 Cover.Star wall 35.43 cpu 5.7 peak-rss-KiB 2571988
+2026-12-26T07:44:56+00:00 output_SHA256=f7852633dd404adf2ff940498973405892a95648cf334ed0e3de23964c9cc205 Cover.Star
+2026-12-26T07:44:56+00:00 total 1 failures []

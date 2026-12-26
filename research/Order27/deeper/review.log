@@ -1,0 +1,9 @@
+2026-12-26T00:34:10Z
+Python 3.12.16
+a8b85d5a64c1ead25f5073eaaf78caaa808e12ce8a96648832dccedda06f1545  review.py
+verified 99 earlier archive permutations
+verified 1942 deletion certificates
+verified 564 cograph certificates
+verified 11 ordinary cograph representatives, their matching shapes and formulas
+All independent terminal checks passed. No coverage assertion is tested here.
+2026-12-26T00:34:34Z

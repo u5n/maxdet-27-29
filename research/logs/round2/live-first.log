@@ -1,0 +1,14 @@
+2026-12-26T08:22:34+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:22:34+00:00 build Cover.Live source_SHA256=ba8c05ccae65baec75ea936a75d0d12762dea60a1bdd667e4c9447a975a214bd
+2026-12-26T08:22:34+00:00 $ lean -j1 -M5600 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Live.olean Cover/Live.lean
+2026-12-26T08:22:52+00:00 exit 0 Cover.Live wall 17.92 cpu 3.56 peak-rss-KiB 2713340
+2026-12-26T08:22:52+00:00 output_SHA256=6b9600763a967b99d01bfc3ee725bc6272a56f332d03ed65e94641b01d449fb5 Cover.Live
+2026-12-26T08:22:52+00:00 build Cover.Reports.U000 source_SHA256=09c3c3893b4363065cad0b4c7627f773c4ff0f4bbb1cf752c6a165a67c5fb3a4
+2026-12-26T08:22:52+00:00 $ lean -j1 -M5600 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/U000.olean Cover/Reports/U000.lean
+2026-12-26T08:23:05+00:00 exit 0 Cover.Reports.U000 wall 13.32 cpu 4.32 peak-rss-KiB 2745364
+2026-12-26T08:23:05+00:00 output_SHA256=5b30e4571bbdbe41c9a33d6aa5bd52c70943cea39b29c775b80f9cc452d6b4b3 Cover.Reports.U000
+2026-12-26T08:23:05+00:00 build Cover.Free.P012 source_SHA256=e340de4a9bede5b719a065b4c8dc35f928f869ae1b08a1b7aa53a98608ab2aa3
+2026-12-26T08:23:05+00:00 $ lean -j1 -M5600 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Free/P012.olean Cover/Free/P012.lean
+2026-12-26T08:24:04+00:00 exit 0 Cover.Free.P012 wall 58.45 cpu 26.37 peak-rss-KiB 3358432
+2026-12-26T08:24:04+00:00 output_SHA256=141517e154a60e5eb5ea5401ede252c9cb3f245171db9a715bf6393030e48313 Cover.Free.P012
+2026-12-26T08:24:04+00:00 total 3 failures []

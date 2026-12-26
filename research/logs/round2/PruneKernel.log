@@ -1,0 +1,6 @@
+2026-12-26T07:46:19+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:46:19+00:00 build Cover.PruneKernel source_SHA256=deca4948f0873973601c7a86055011549bb89ce6c5ef9911f7c5e650e5c30352
+2026-12-26T07:46:19+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/PruneKernel.olean Cover/PruneKernel.lean
+2026-12-26T07:46:22+00:00 exit 0 Cover.PruneKernel wall 2.27 cpu 0.66 peak-rss-KiB 501232
+2026-12-26T07:46:22+00:00 output_SHA256=4cbc68463e87c940a87bb59ad7789446901a6e858206074bc107e7a3ebdc0e01 Cover.PruneKernel
+2026-12-26T07:46:22+00:00 total 1 failures []

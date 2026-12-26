@@ -1,0 +1,26 @@
+2026-12-25T23:41:03+00:00 Tetra/Witness 5dd62c1c5a3ec8435d860173ecaca392836af972c25d84df9432316187e68c65  Tetra/Witness.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	  688516 kB VmRSS:	  442988 kB RssAnon:	  428108 kB Threads:	5 read_bytes: 664981504
+structure Tetra.Matches {ι : Type} (I : List ι) [DecidableEq ι] (g : Input) (p : ι → Slot) (X : Array2 ι) : Prop
+number of parameters: 6
+fields:
+  Tetra.Matches.sizes : Counts I g p
+  Tetra.Matches.gram : Gram I X (expanded g p)
+  Tetra.Matches.sums : ∀ (i : ι), total I (X i) % 4 = 1
+constructor:
+  Tetra.Matches.mk {ι : Type} {I : List ι} [DecidableEq ι] {g : Input} {p : ι → Slot} {X : Array2 ι}
+    (sizes : Counts I g p) (gram : Gram I X (expanded g p)) (sums : ∀ (i : ι), total I (X i) % 4 = 1) : Matches I g p X
+structure Tetra.Gram {ι : Type} (I : List ι) [DecidableEq ι] (X A : Array2 ι) : Prop
+number of parameters: 5
+fields:
+  Tetra.Gram.entries : ∀ (i j : ι), product I (X i) (X j) = A i j + shift i j
+  Tetra.Gram.diagonal : ∀ (i : ι), A i i = 1
+constructor:
+  Tetra.Gram.mk {ι : Type} {I : List ι} [DecidableEq ι] {X A : Array2 ι}
+    (entries : ∀ (i j : ι), product I (X i) (X j) = A i j + shift i j) (diagonal : ∀ (i : ι), A i i = 1) : Gram I X A
+def Tetra.Realized : Input → Input → Prop :=
+fun g h => ∃ X p q, (∀ (i j : Order), X i j = 1 ∨ X i j = -1) ∧ Matches indices g p X ∧ Matches indices h q (trans X)
+Tetra.exact_pairs {g h : Input} (hg : g ∈ inputs) (hh : h ∈ inputs) :
+  Realized g h ↔ (g = g10 ∨ g = g21) ∧ h = g24 ∨ (h = g10 ∨ h = g21) ∧ g = g24
+'Tetra.exact_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=708084 time=47.3 user=26.5 sys=15.3 exit=0
+Fri Dec 25 23:41:51 UTC 2026

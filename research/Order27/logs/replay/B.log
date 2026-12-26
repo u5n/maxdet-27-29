@@ -1,0 +1,42 @@
+2026-12-25T21:11:23Z
+source_SHA256=e565edbc7e68b91ab09456518bcec70511f6045a90f0b10711e13f9759fbe344 Order27.Bind00
+source_SHA256=211b92bf0713ad189473d60352eb79219bda9963edce4dddeab182b7cdc4c9df Order27.Bind01
+source_SHA256=d8b4321b1987e377623b2ac0d97e28e57292a1eba9a260d4f9e5d8ae53a44ea3 Order27.Bind02
+source_SHA256=a65184566b1609559b6f03fc715829e4bb6210bf37f4d84988f38f75b0ea7fa0 Order27.Bind03
+source_SHA256=3ac605e66aa5a509b7148a7badf7aad1fd7819e7ace8ce986be3d669a832e5a8 Order27.Bind04
+source_SHA256=b306a35da0ca0bbf099e3c08ea78d3e4f346a0b4f8e18cb2c1afe9230e9cd9f3 Order27.Bind05
+source_SHA256=a5e21a7760e54e5a1311b08a4fbc9d506c6c3269e4667d079eefe05dfa74c5bd Order27.Bind06
+source_SHA256=a62be506d66d1ae4d6a257fc735125b852dc50f9817e939ab7f4e7b7c0bf9f54 Order27.Bind07
+source_SHA256=a356c1a6076c6176a11038d7f55a893a6e675aa34bc84dd515572c5ced16fa7c Order27.Bind08
+source_SHA256=36f4ab7597a21257da193cc2eed55ebc6134441bb46e02e2f083d74be6e52a7b Order27.Bind09
+source_SHA256=b60cb6d5f7504f609db8b9ff4835f82f493b730ad9609460ecd5e55560d7890e Order27.Bind10
+source_SHA256=03c4d58a3225904d986d4130cca415076c086a8781416d8cea4f6339fb231fbb Order27.Bind11
+source_SHA256=66d6db9059cd8abcdd55a9a37fd18313bca7f9d76cdc9bb0f129b1342a2f8b99 Order27.Bind12
+source_SHA256=151e03baa34794dbf912a0752cf8598756e04f1e4a9ca23082991fcbe56a0269 Order27.Bind13
+source_SHA256=cee10e804976ef763b32de4939628a9119e57eeb7d4ecd463178b7815ac4e73a Order27.Bind14
+source_SHA256=3f53ca63c69d4903f69aca6179b79a7342023e3e6d1da8f9c4397709665b93d8 Order27.Bind15
+source_SHA256=f9628c2170bc852f708213e77448c641a7322e50cf2e86cd46dddf1aff98ec02 Order27.Bind16
+source_SHA256=65f0bf064c8b88cb0900a48f16c89b46385e57ff1d8a0757873165861ff0a86b Order27.AllCertified
+2026-12-25T21:11:31+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+external environment loaded, 28 direct imports, 18 targets
+passed Order27.Bind00 17 entries 28738ms
+passed Order27.Bind01 19 entries 25616ms
+passed Order27.Bind02 20 entries 28170ms
+passed Order27.Bind03 18 entries 22984ms
+passed Order27.Bind04 19 entries 28057ms
+passed Order27.Bind05 19 entries 32417ms
+passed Order27.Bind06 18 entries 30784ms
+passed Order27.Bind07 19 entries 30515ms
+passed Order27.Bind08 20 entries 27360ms
+passed Order27.Bind09 20 entries 28950ms
+passed Order27.Bind10 18 entries 29426ms
+passed Order27.Bind11 20 entries 34428ms
+passed Order27.Bind12 20 entries 28776ms
+passed Order27.Bind13 20 entries 31421ms
+passed Order27.Bind14 20 entries 29367ms
+passed Order27.Bind15 20 entries 42093ms
+passed Order27.Bind16 20 entries 28303ms
+passed Order27.AllCertified 3 entries 102ms
+batch passed 18
+2026-12-25T21:23:11+00:00 batch replay completed 18 elapsed 699.64
+2026-12-25T21:23:11Z

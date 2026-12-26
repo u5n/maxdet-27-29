@@ -1,0 +1,7 @@
+Overlap.twins {n : ℕ} {X : Sq n} (s : Signs X) {d : ℤ} (dpos : 0 < d) {F T : SetN n} (f : Finset.Nonempty F)
+  (t : Finset.Nonempty T) (hf : Class (gram X) d F) (ht : Class (gram Xᵀ) d T) :
+  d * (↑(Finset.card F) + ↑(Finset.card T) + ↑(rat (shift (gram X) d)).rank) ≤
+    d * (↑n + 2) + ↑(Finset.card F) * ↑(Finset.card T)
+'Overlap.twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]

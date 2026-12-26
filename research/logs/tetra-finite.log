@@ -1,0 +1,21 @@
+Fri Dec 25 23:24:12 UTC 2026
+23ce2026de272c72e12326979d3ef50c4ce594dee77756475eb70f28b0ac0ac4  Tetra/Finite.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	  298580 kB VmRSS:	  238876 kB RssAnon:	  176768 kB Threads:	4 read_bytes: 4318093312
+elapsed=60.0 State:	S (sleeping) VmHWM:	  766840 kB VmRSS:	  229392 kB RssAnon:	  227080 kB Threads:	4 read_bytes: 5056503808
+elapsed=90.0 State:	S (sleeping) VmHWM:	  772000 kB VmRSS:	  513996 kB RssAnon:	  481864 kB Threads:	4 read_bytes: 5865758720
+elapsed=120.0 State:	S (sleeping) VmHWM:	  772000 kB VmRSS:	  394652 kB RssAnon:	  391536 kB Threads:	4 read_bytes: 6944739328
+elapsed=150.0 State:	S (sleeping) VmHWM:	  772000 kB VmRSS:	  216036 kB RssAnon:	  200196 kB Threads:	4 read_bytes: 8039649280
+elapsed=180.0 State:	S (sleeping) VmHWM:	  772000 kB VmRSS:	  259132 kB RssAnon:	  240268 kB Threads:	4 read_bytes: 8650203136
+elapsed=210.0 State:	S (sleeping) VmHWM:	  772000 kB VmRSS:	  297444 kB RssAnon:	  254532 kB Threads:	4 read_bytes: 9352769536
+elapsed=240.0 State:	S (sleeping) VmHWM:	  772000 kB VmRSS:	  277464 kB RssAnon:	  256124 kB Threads:	4 read_bytes: 9846120448
+elapsed=270.0 State:	S (sleeping) VmHWM:	  772000 kB VmRSS:	  205052 kB RssAnon:	  164280 kB Threads:	4 read_bytes: 10359484416
+elapsed=300.0 State:	S (sleeping) VmHWM:	  772000 kB VmRSS:	  345740 kB RssAnon:	  310044 kB Threads:	4 read_bytes: 11024777216
+Tetra.finite_shell :
+  inputs.length = 67 ∧
+    inputs.all checked = true ∧
+      ((List.map summarize inputs).all fun g =>
+          (List.map summarize inputs).all fun h => possible g h == expected g.label h.label) =
+        true
+'Tetra.finite_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=772000 time=316.5 user=227.9 sys=45.7 exit=0
+Fri Dec 25 23:29:28 UTC 2026

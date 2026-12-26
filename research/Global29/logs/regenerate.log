@@ -1,0 +1,62 @@
+2026-12-26T08:36:11+00:00 input 84e92df9839446903f9d9e054d0dac4da5c81b281d94a6a495b95d089512687a produce.py
+2026-12-26T08:36:11+00:00 input 7a24adea8d80b11ee394ca407399b463326fd552c72da31f75b278c8e838a11b rankbuild.py
+2026-12-26T08:36:11+00:00 input abb932555728f60b4ae46a2e44f7c8eb330d16f1c7c5a68532e54d819b4b5ac2 join.py
+2026-12-26T08:36:11+00:00 input c2fd451198d882bc9059f533b7ae6f3108e10ca00ae1aa00210072da41b3ab6b matchgen.py
+2026-12-26T08:36:11+00:00 input 3b64d3ce9887d587dff1d2a167f9067f666eddc5b646def452bb30ba322f4e2e schurgen.py
+2026-12-26T08:36:11+00:00 input 78e45acd9b01c6fc7716d4d6e0a4cacf332f39da7450c5841cae01d42abaf2a1 shorttables.py
+2026-12-26T08:36:11+00:00 input cf543ec093c96fad9ca2874f8964e40532decbaeaca64a0a3a2033bf50103dd8 extraschur.py
+2026-12-26T08:36:11+00:00 input d2c29e03c2835caf8fd014250cf48359123a2fb18ce485f40aee6b0cd8cf4f74 colgen.py
+2026-12-26T08:36:11+00:00 input de8337dd883fee0ae696bfe6842f8a5b949ae3170f231312b54a87d3732961f0 rankgen.py
+2026-12-26T08:36:11+00:00 input 0aba51348fea732aff11d02c929c41bd4f62e8f8ede3dd74b3d254a075593090 localgen.py
+2026-12-26T08:36:11+00:00 input 82a2a3079073ebbc6915e0e6a89d76c837f652a2a7cdef2bba8ea91f6eb3e672 Cover/Bank26.lean
+2026-12-26T08:36:11+00:00 input 50b6468c29f07875cf063d49ae4460179deb89786cdbbac37c227197ae08e8b8 generators/upper/gen.py
+2026-12-26T08:36:11+00:00 input bc8adbafd3b96929d2d997cd114fcc15be444fe0e6be4207f8a239e3a9030497 6680.json.gz
+2026-12-26T08:36:11+00:00 run produce.py
+2026-12-26T08:36:13+00:00 covered 64 kept 62
+2026-12-26T08:36:20+00:00 covered 4160 kept 1350
+2026-12-26T08:36:45+00:00 covered 8256 kept 2100
+2026-12-26T08:36:53+00:00 covered 12352 kept 3672
+2026-12-26T08:37:03+00:00 covered 16448 kept 4465
+2026-12-26T08:37:06+00:00 covered 20544 kept 6197
+2026-12-26T08:37:09+00:00 covered 24640 kept 8177
+2026-12-26T08:37:11+00:00 source 26112 kept 8704 rejected 17408
+2026-12-26T08:37:11+00:00 run rankbuild.py
+2026-12-26T08:37:21+00:00 source 26112 kept 1540 rejected 24572
+2026-12-26T08:37:21+00:00 run join.py
+2026-12-26T08:37:24+00:00 run matchgen.py
+(1, -4, 1, 3, 0) 137 24 86
+(4, 0, 1, -4, -1) 51 4 16
+(1, -2, 1, 0, 0) 35 4 11
+(2, -3, 2, -2, 1) 24 5 3
+(4, -3, 1, 2, -2) 21 4 2
+(0, -2, 1, 0, 0) 19 6 2
+(0, -3, 1, 1, -1) 17 5 2
+(-4, 1, 1, -4, 1) 15 5 2
+(0, -4, 2, 0, 1) 13 3 2
+(-2, -4, 3, -3, 2) 11 2 2
+(1, -3, 1, 4, -3) 9 1 1
+(2, 0, 0, -1, 1) 8 3 1
+(9, -3, 1, -1, 0) 7 1 3
+(9, 0, -1, 0, 0) 4 0 4
+137 types 14 steps 2244 negative score pairs
+2026-12-26T08:37:24+00:00 run schurgen.py
+8 first 5 282 lo 26786 fuel 14 extras 5 trials 138 views 12 tops 1 ordered pairs 4
+11 first 60 961 lo 27203 fuel 10 extras 29 trials 195 views 10 tops 1 ordered pairs 1
+41 first 567 6466 lo 26627 fuel 15 extras 302 trials 2181 views 121 tops 5 ordered pairs 102
+    tree 41 37 declarations
+43 first 3285 24415 lo 26941 fuel 11 extras 547 trials 1414 views 463 tops 14 ordered pairs 204
+    tree 43 20 declarations
+48 first 567 6466 lo 26677 fuel 14 extras 302 trials 2181 views 343 tops 14 ordered pairs 360
+    tree 48 37 declarations
+51 first 2242 13338 lo 27149 fuel 11 extras 547 trials 1414 views 129 tops 5 ordered pairs 24
+    tree 51 20 declarations
+92 first 18206 47284 lo 27026 fuel 11 extras 3521 trials 6309 views 865 tops 1 ordered pairs 76
+    tree 92 90 declarations
+93 first 18206 47284 lo 26988 fuel 11 extras 3521 trials 6309 views 359 tops 20 ordered pairs 420
+    tree 93 90 declarations
+2026-12-26T08:37:26+00:00 run shorttables.py
+2026-12-26T08:37:28+00:00 run extraschur.py
+47 first 2242 13338 lo 27249 fuel 10 extras 547 trials 1414 views 183 tops 4 ordered pairs 26
+    tree 47 20 declarations
+2026-12-26T08:37:28+00:00 run colgen.py
+2026-12-26T08:37:32+00:00 generated 633 failed []

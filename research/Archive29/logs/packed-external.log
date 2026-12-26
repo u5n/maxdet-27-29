@@ -1,0 +1,32 @@
+Fri Dec 25 23:16:09 UTC 2026
+order.txt 46960 fc320cd9d5e73d613d32b84ff1653d789118e1e5acaf41db707eb04f0133982b
+Data.lean 904143 87d5666491c83f82fe47765b1b19a24dbd0d4d84723b49c336229149a39f6e71
+Frozen.lean 520942 77d493ebdcb3fa19de5972232260c484f8fe063dd2a2aa34ba77bc6e85b8adeb
+Self-dual H classes 336
+Column permutations by trace [(-7, 14), (1, 534)]
+Simultaneous permutation orbits by trace [(-7, 10), (1, 398)]
+Per H class, count of +1 and -7 orbits [((0, 1), 2), ((1, 0), 262), ((1, 1), 8), ((2, 0), 64)]
+Table SHA256 b90dc061e1d1672b61c51dd88fd6314295f41b5eca7d08ced4c61f6adacfb4be
+Elapsed seconds 4.338
+SymmetryData.lean 83886 be07ec92000abe37acad09d08709a57e11f95dafa20b07c82eefee81d3c1f5f8
+symmetric.txt 4310 48995f54d98090c373913d02d2b3d6b4e8605037a42feb04dd9be56b68f3052d
+Both Grams, all weights and the matched boundary passed
+H and HT lower bound checks passed
+Symmetric representatives and chosen trace split 326 + 10 passed
+Elapsed seconds 4.893
+Independent column permutations [(-7, 14), (1, 534)]
+Independent simultaneous orbits [(-7, 10), (1, 398)]
+Orders of simultaneous stabilizers [(1, 260), (2, 142), (3, 4), (6, 2)]
+Mass by trace [(-7, Fraction(6, 1)), (1, Fraction(980, 3))]
+Normalized symmetric matrices for the fixed Gram [(-7, 66379810580987904000), (1, 3614011909409341440000)]
+Total normalized 3680391719990329344000
+Total both signs 7360783439980658688000
+representatives.txt 119376 6ff9d84c89fbbf0e4764ca57f650f56d6b7a5f528e6877ced28561e309fc66a6
+Elapsed seconds 1.623
+Trace 1 quotient coefficients (-5120, 1712, 180, -84, -1, 1)
+Trace -7 quotient coefficients (5120, 848, -396, -60, 7, 1)
+Square, symmetry, products, quotient action and traces passed [(-7, 10), (1, 398)]
+byte comparison passed order.txt
+byte comparison passed symmetric.txt
+byte comparison passed representatives.txt
+Fri Dec 25 23:16:29 UTC 2026

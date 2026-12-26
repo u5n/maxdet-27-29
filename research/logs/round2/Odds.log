@@ -1,0 +1,6 @@
+2026-12-26T07:31:10+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:31:10+00:00 build Cover.Odds source_SHA256=135ef3aa001d242464cbfeb30c7fb835ec0da9085849c0d55cd8103df351e3bd
+2026-12-26T07:31:10+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odds.olean Cover/Odds.lean
+2026-12-26T07:31:33+00:00 exit 0 Cover.Odds wall 22.94 cpu 8.53 peak-rss-KiB 705372
+2026-12-26T07:31:33+00:00 output_SHA256=d607ebeedf665cb831990b89a3fd58d62f18b904af908576dcd4ea8732ef5fce Cover.Odds
+2026-12-26T07:31:33+00:00 total 1 failures []

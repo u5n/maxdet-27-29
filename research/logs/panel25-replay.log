@@ -1,0 +1,101 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 780 modules, selected 22
+2026-12-25T20:44:53+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T20:44:53+00:00 exit=0 elapsed=0.17
+2026-12-25T20:44:53+00:00 replay 1/22 Panel25.Basic source_SHA256=d2db01847507f6221c25dbfead4b7ec96c941619170cfa38e1f39e21ba7cad41
+passed Panel25.Basic
+Kernel replay passed 1
+2026-12-25T20:45:13+00:00 replay elapsed=20.28 Panel25.Basic
+2026-12-25T20:45:13+00:00 replay 2/22 Panel25.Complement source_SHA256=e074f7271543f8f35f79196f23bf7c40362b11c47ede5c9f166c7f75b4ffc8ec
+passed Panel25.Complement
+Kernel replay passed 1
+2026-12-25T20:45:57+00:00 replay elapsed=44.32 Panel25.Complement
+2026-12-25T20:45:57+00:00 replay 3/22 Panel25.Kernel source_SHA256=8988c6da759c70ec03a601632700456d45048676e50c531a9f58fde1418c9a57
+passed Panel25.Kernel
+Kernel replay passed 1
+2026-12-25T20:46:05+00:00 replay elapsed=7.16 Panel25.Kernel
+2026-12-25T20:46:05+00:00 replay 4/22 Panel25.Coordinates source_SHA256=7e394e67ee449d6b59079bfa8989eb6b8e02a23c8b6e66416a6085ed4537ee61
+passed Panel25.Coordinates
+Kernel replay passed 1
+2026-12-25T20:46:21+00:00 replay elapsed=16.65 Panel25.Coordinates
+2026-12-25T20:46:21+00:00 replay 5/22 Panel25.Parseval source_SHA256=2b44e09690ea63a485696c6178b8750b2f7033c0c3d2a9d209e1730dd922d38b
+passed Panel25.Parseval
+Kernel replay passed 1
+2026-12-25T20:46:36+00:00 replay elapsed=15.19 Panel25.Parseval
+2026-12-25T20:46:36+00:00 replay 6/22 Panel25.Costs source_SHA256=cd93951fc91862ef61abccf546861ebdbb16f462d55da6c520b6a8decb1448c3
+passed Panel25.Costs
+Kernel replay passed 1
+2026-12-25T20:47:04+00:00 replay elapsed=27.13 Panel25.Costs
+2026-12-25T20:47:04+00:00 replay 7/22 Panel25.Metrics source_SHA256=3cbee04dbfa3ec43f1376aa32fb37f3e3dd8c5a2284022e0533d82b38c2a7827
+passed Panel25.Metrics
+Kernel replay passed 1
+2026-12-25T20:47:25+00:00 replay elapsed=21.08 Panel25.Metrics
+2026-12-25T20:47:25+00:00 replay 8/22 Panel25.Inequalities source_SHA256=eb89ce1894a8b9eb1aca6f5dc2fbbd3a08feb0a82f29391d31616d831021a427
+passed Panel25.Inequalities
+Kernel replay passed 1
+2026-12-25T20:47:33+00:00 replay elapsed=8.73 Panel25.Inequalities
+2026-12-25T20:47:33+00:00 replay 9/22 Panel25.Tests source_SHA256=2e126efcda24eae82dc5b69d75de37830f0392bd9c10fca7d77f92f07b433382
+passed Panel25.Tests
+Kernel replay passed 1
+2026-12-25T20:49:31+00:00 replay elapsed=118.10 Panel25.Tests
+2026-12-25T20:49:31+00:00 replay 10/22 Panel25.Cells source_SHA256=486f3c02962495380418526f3d66c37b6bd8f44f97b03df05bd07c31d4a64abb
+passed Panel25.Cells
+Kernel replay passed 1
+2026-12-25T20:49:53+00:00 replay elapsed=21.56 Panel25.Cells
+2026-12-25T20:49:53+00:00 replay 11/22 Panel25.Tail source_SHA256=914af124364b5a9206f62c20f8dcc90753d4d82dae430816376f21580526a835
+passed Panel25.Tail
+Kernel replay passed 1
+2026-12-25T20:50:21+00:00 replay elapsed=28.32 Panel25.Tail
+2026-12-25T20:50:21+00:00 replay 12/22 Panel25.Rotate source_SHA256=507a3eaa9f02e8f9a5d14073ecf4f519dd08335ecdedf73615cb9e9f3b5522eb
+passed Panel25.Rotate
+Kernel replay passed 1
+2026-12-25T20:50:36+00:00 replay elapsed=14.62 Panel25.Rotate
+2026-12-25T20:50:36+00:00 replay 13/22 Panel25.Endpoints source_SHA256=9b9a64dded7c85fd65fb6ead6309f84b2472f10ea3087fa569194f068dc170bc
+passed Panel25.Endpoints
+Kernel replay passed 1
+2026-12-25T20:50:50+00:00 replay elapsed=13.76 Panel25.Endpoints
+2026-12-25T20:50:50+00:00 replay 14/22 Panel25.Aligned source_SHA256=b9690dc1c4e12e6a30ec46c367126938e16e25eaf48d9637791d3d96e855696a
+passed Panel25.Aligned
+Kernel replay passed 1
+2026-12-25T20:51:51+00:00 replay elapsed=60.98 Panel25.Aligned
+2026-12-25T20:51:51+00:00 replay 15/22 Panel25.Basis source_SHA256=01668d7e81265778abe6744d2bada7eba04794ddfdf34a32ac00c5e8ddd016eb
+passed Panel25.Basis
+Kernel replay passed 1
+2026-12-25T20:53:14+00:00 replay elapsed=83.12 Panel25.Basis
+2026-12-25T20:53:14+00:00 replay 16/22 Panel25.First source_SHA256=5a1cee63018b4f694b3875884828b36b589919de1849270cda02facd58e59217
+passed Panel25.First
+Kernel replay passed 1
+2026-12-25T20:53:39+00:00 replay elapsed=24.72 Panel25.First
+2026-12-25T20:53:39+00:00 replay 17/22 Panel25.Complete source_SHA256=0752706e8a940eb22a6f92e78894390c4a1c70829c144816f09ac6aeed3b13d6
+passed Panel25.Complete
+Kernel replay passed 1
+2026-12-25T20:53:59+00:00 replay elapsed=20.46 Panel25.Complete
+2026-12-25T20:53:59+00:00 replay 18/22 Panel25.Flip source_SHA256=6bf08b1c0400b43ccd9ba998224808b44a88a836963d9a64939f0356a73835ea
+passed Panel25.Flip
+Kernel replay passed 1
+2026-12-25T20:54:20+00:00 replay elapsed=20.75 Panel25.Flip
+2026-12-25T20:54:20+00:00 replay 19/22 Panel25.FirstRow source_SHA256=7296902ad8090abdd858866fcd20b059339540f100ac8b66c4ba7ae368db0493
+passed Panel25.FirstRow
+Kernel replay passed 1
+2026-12-25T20:55:19+00:00 replay elapsed=59.18 Panel25.FirstRow
+2026-12-25T20:55:19+00:00 replay 20/22 Panel25.Contradiction source_SHA256=329d1d5288259f843aab6ba10efb97b57a8b417d6bdbede91f14a313fb4c0653
+passed Panel25.Contradiction
+Kernel replay passed 1
+2026-12-25T20:56:09+00:00 replay elapsed=50.27 Panel25.Contradiction
+2026-12-25T20:56:09+00:00 replay 21/22 Panel25.Volume source_SHA256=78bf42fd7dad43599fc3b359b5dd34b57d87a96e58e34773ab2c3f88ddabe2b4
+passed Panel25.Volume
+Kernel replay passed 1
+2026-12-25T20:57:25+00:00 replay elapsed=75.56 Panel25.Volume
+2026-12-25T20:57:25+00:00 replay 22/22 Panel25.Limit source_SHA256=c228fc3a05fda839206f397f835d0a5f95c75ce8249c648de4f8e8970bd56cd9
+passed Panel25.Limit
+Kernel replay passed 1
+2026-12-25T20:58:19+00:00 replay elapsed=54.35 Panel25.Limit
+2026-12-25T20:58:19+00:00 replay passed 22
+2026-12-25T20:58:19+00:00 completed wall=806.29

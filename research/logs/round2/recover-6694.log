@@ -1,0 +1,6 @@
+2026-12-26T10:28:38+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:28:38+00:00 build Cover.Tails.T6694 source_SHA256=3a9d01092fd45167d32a53c783eb8c9c3228ab89cd16d48c87922f70e82dcda1
+2026-12-26T10:28:38+00:00 $ lean -j1 -M3150 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6694.olean Cover/Tails/T6694.lean
+2026-12-26T10:29:07+00:00 exit 0 Cover.Tails.T6694 wall 28.8 cpu 27.87 peak-rss-KiB 1477524
+2026-12-26T10:29:07+00:00 output_SHA256=12aded708bd41ebe1d390639718f16228d797e078eff8e6481846461915190f0 Cover.Tails.T6694
+2026-12-26T10:29:07+00:00 total 1 failures []

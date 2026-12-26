@@ -1,0 +1,6 @@
+945 local sources match the full import plan and object inventory
+All 50 direct axiom reports agree in scope with the retained object comparison
+Order27.optimal_if_empty target=27 optimalType=false standardAxioms=true binders=1 bodyOptimal=true
+Order29.optimal_if_empty target=29 optimalType=false standardAxioms=true binders=1 bodyOptimal=true
+Total 654 / 945 indexed individual replays
+Consistency check passed. The unconditional optimum goals are open in the first release.

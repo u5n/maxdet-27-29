@@ -1,0 +1,12 @@
+2026-12-26 05:49:38 UTC
+085fcae2e3cefbd37b924e5cde57b2ccc543a2f6b9b736adfd19539816b88aa2  Global29/MatchFrame.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/MatchFrame.olean Global29/MatchFrame.lean
+Global29.Matching.excluded {X : Sq 29} {w : R → Index} {B : Sq 27} (sx : Signs X)
+  (g : ∀ (i k : R), gram X (w i) (w k) = B i k) (ok : Compatible B) : False
+'Global29.Matching.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.613s
+user	0m2.609s
+sys	0m0.831s
+BUILD SUCCESS
+2026-12-26 05:49:42 UTC

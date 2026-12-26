@@ -1,13 +1,15 @@
 # The Hadamard maximal determinant problem at orders 27 and 29
 
-**Haozun Huang** · [Paper](paper/main.pdf) · [Self-contained TeX](paper/main.tex) · [Version DOI](https://doi.org/10.5281/zenodo.25535709) · [Code and certificates](https://github.com/u5n/maxdet-27-29/releases/tag/v2.0.0)
+**Haozun Huang** · [Paper](paper/main.pdf) · [Self-contained TeX](paper/main.tex) · [Version DOI](https://doi.org/10.5281/zenodo.25661548) · [Code and certificates](https://github.com/u5n/maxdet-27-29/releases/tag/v3.0.0)
 
-For a square matrix of signs, let $g(n)=\max |\det X|/2^{n-1}$. The two main theorems use the mathematical reductions and finite integer computations in Sections 2–6.
+For a square matrix of signs, let $g(n)=\max |\det X|/2^{n-1}$. Sections 2–6 give the computer-assisted arguments for both orders. Section 7 describes a Lean proof of the order-29 maximum and the scope of the order-27 formalization.
+
+**Order 29 in Lean 4.36.0** · [Final theorem](research/Cover/Conclusion.lean) · [Direct matrix statement](research/audit/Order29.lean) · [Hypothesis audit](research/logs/round2/audit/order29.log) · [Build instructions](research/README.md) · [中文说明](00-READ-ME-ZH.md)
 
 | Cite | Input and scope | Conclusion | Where to check |
 |---|---|---|---|
 | Theorem A | All order-27 sign matrices, including equality | $g(27)=546\cdot6^{11}=198087192576$. Both normalized Grams of an extremizer have blocks of sizes 6, 7, 7, 7. | [Generator](tree.cpp), [column tests](columns.cpp), [witness](witness.txt) |
-| Theorem B | All order-29 sign matrices, strict search above the witness | $g(29)=320\cdot7^{12}=4429211904320$. The theorem determines the value only. | [Generator](order29.cpp), [two-sided check](replay.cpp), [witness](witness.txt) |
+| Theorem B | All order-29 sign matrices, strict search above the witness | $g(29)=320\cdot7^{12}=4429211904320$. The theorem determines the value only. | [Global Lean proof](research/Cover/Conclusion.lean), [generator](order29.cpp), [two-sided check](replay.cpp), [witness](witness.txt) |
 | Corollary 1.1 | Theorem B, with $m=7$ in $4m+1$ | $v_7(g(29))=12<13$, contradicting the divisibility pattern discussed by [Brent et al., §7.1](https://arxiv.org/abs/1112.4160). | [Exact arithmetic](verify.py) |
 | Proposition 2.2 | Positive definite integral symmetric order-27 Gram candidate, diagonal 27, off-diagonal entries congruent to 3 modulo 4 and determinant at least the witness Gram determinant | At most two exceptional pairs, each of value $-5$ or $7$. | [Arithmetic lemmas](Solution.lean), [numerical checks](verify.py) |
 | Lemma 3.2 and Proposition 4.1 | Within-class profile permutations at order 29, and a list covering both Grams at the cut | Integer loss identity and a necessary test of simultaneous column moments. | [Formal statements](Challenge.lean), [proofs](Solution.lean) |
@@ -19,14 +21,14 @@ For a square matrix of signs, let $g(n)=\max |\det X|/2^{n-1}$. The two main the
   author = {Huang, Haozun},
   title = {The {Hadamard} maximal determinant problem at orders 27 and 29},
   year = {2026},
-  version = {2.0.0},
+  version = {3.0.0},
   publisher = {Zenodo},
-  doi = {10.5281/zenodo.25535709},
-  url = {https://doi.org/10.5281/zenodo.25535709}
+  doi = {10.5281/zenodo.25661548},
+  url = {https://doi.org/10.5281/zenodo.25661548}
 }
 ```
 
-The [initial edition](https://doi.org/10.5281/zenodo.25514679) and its [source commit](https://github.com/u5n/maxdet-27-29/tree/210bc51a019d164642df2d69e860b082e0dae27e) remain available. The [concept DOI](https://doi.org/10.5281/zenodo.25514678) follows all editions. The theorem statements are unchanged. This edition adds an independently implemented enumeration, bidirectional permutation certificates, a second verification of its terminal decisions and a report on the extended Lean development.
+The [initial edition](https://doi.org/10.5281/zenodo.25514679) and its [source commit](https://github.com/u5n/maxdet-27-29/tree/210bc51a019d164642df2d69e860b082e0dae27e) remain available. The [concept DOI](https://doi.org/10.5281/zenodo.25514678) follows all editions. The [second edition](https://doi.org/10.5281/zenodo.25535709) added a second generator and permutation certificates in both directions. The current edition retains both extremal values and adds a formal proof of Theorem B.
 
 ## Two enumerations
 
@@ -55,18 +57,27 @@ python -B verify.py --jobs 8 --full
 - `--full` regenerates the first lists from a single point, checks the reference digests and runs the terminal tests.
 - The native programs use C++20, 128-bit integers, OpenMP and GMP. The driver uses `g++` or the executable in `CXX`.
 
-For the second generator, extract [MaxDetLean.zip](https://github.com/u5n/maxdet-27-29/releases/download/v2.0.0/MaxDetLean.zip) and [Closure.zip](https://github.com/u5n/maxdet-27-29/releases/download/v2.0.0/Closure.zip) side by side. Inside `MaxDetLean` run `python -B run.py --maps` to reconstruct the second lists from the certificates and compare the triangles. This step requires NumPy. Use `python -B run.py --full --jobs 8` for a fresh enumeration, which additionally requires the native dependencies and zlib. Use the embedded reference inputs so that the original checksums apply. The detailed reports preserved inside the supplements describe the state of the proof at their respective dates.
+For the second generator, extract [MaxDetLean.zip](https://github.com/u5n/maxdet-27-29/releases/download/v3.0.0/MaxDetLean.zip) and [Closure.zip](https://github.com/u5n/maxdet-27-29/releases/download/v3.0.0/Closure.zip) side by side. Inside `MaxDetLean` run `python -B run.py --maps` to reconstruct the second lists from the certificates and compare the triangles. This step requires NumPy. Use `python -B run.py --full --jobs 8` for a fresh enumeration, which additionally requires the native dependencies and zlib. Use the embedded reference inputs so that the original checksums apply. The detailed reports preserved inside the supplements describe the state of the proof at their respective dates.
 
 ## Formal verification
 
-[The original project](formalization.yaml) checks the column identity, threshold propagation, the two-profile bound and the rearrangement identity in Lean 4.37.1. Its source citation remains tied to the original paper. The two supplements use Lean 4.36.0 with Mathlib. The checked declarations `Exact.Flat.global27` and `Exact.Flat.global29` give the following unconditional intervals.
+[Exact.Optimal](supplements/MaxDetLean/Exact/Basics.lean) includes both an attaining matrix and an upper bound for every sign matrix of the given order. The matrix project uses Lean 4.36.0 and a [pinned Mathlib](supplements/MaxDetLean/lake-manifest.json).
 
-| Order | Attained normalized value | Formal upper bound |
-|---|---:|---:|
-| 27 | 198,087,192,576 | 252,500,463,604 |
-| 29 | 4,429,211,904,320 | 5,046,634,155,845 |
+| Order | Lean result | Scope |
+|---|---|---|
+| 29 | `Upper29.Cover.Ends.Fast.optimal` proves `Exact.Optimal 29 1188957517256767569920` | All sign matrices. The proof determines the maximum. Classification of all equality cases remains open here. |
+| 27 | 198,087,192,576 ≤ g(27) ≤ 203,133,168,717 | The [archive classification](research/Archive27/Main.lean) leaves entry 2761 among 3,868 indexed candidates. The [strict improvement reduction](research/Global27/Ladder.lean) still has a coverage premise. The exact value and the equality classification use the computer-assisted argument. |
 
-The formal enumerations have coverage proofs. The two final `Exact.Light.reduce` theorems require additional pair checks. The full computer-assisted theorems rely on the finite computations reported in the paper. The attached formal artifacts and earlier kernel records are preserved byte for byte. The edition check reran the bidirectional maps and arithmetic checks without rebuilding Lean.
+The [order-29 argument](research/Cover/README.md) chooses one orientation and covers two extensions of a principal block of order 27. The [registered tasks](research/Cover/Decks.lean) have 902,366 initial addresses across 5,849 tasks. The [final count](research/Cover/Reports.lean) is zero. The [declaration traversal](research/audit/Uncached29.lean) records only `propext`, `Classical.choice` and `Quot.sound` in the [audit output](research/logs/round2/audit/uncached-stats.log). The logs cover 9,647 local modules across both orders. The import closure of the order-29 result comprises 8,335 local modules.
+
+From the repository root, the first command checks the source hashes and witnesses with Python. The second command requires Bash, elan and access to the locked dependencies. It builds the order-29 proof and runs both standalone audits. Allow substantial time and space for the large certificates.
+
+```sh
+python3 -B research/audit/check_zip.py
+bash research/verify29.sh
+```
+
+See [CLOUD.md](CLOUD.md) for the offline restoration of the second generator's evidence and [the order-27 notes](research/Global27/README.md) for the remaining proof obligations. The [original arithmetic project](formalization.yaml) uses Lean 4.37.1. Its four historical targets and the original conditional pair reductions are separate from the new order-29 proof.
 
 ## Sources and responsibility
 

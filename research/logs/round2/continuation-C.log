@@ -1,0 +1,676 @@
+2026-12-26T06:15:00+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T06:15:00+00:00 command research/Cover/worker.py research/logs/round2/sheet-groups.log --high 13000 --pause ../work/round2/pauseHC --stop ../work/round2/stopHC --shard 2 3
+2026-12-26T06:15:00+00:00 build Cover.Sheets.H0002 source_SHA256=28319e1e922669104efc82959bca3d85c911409e22fbe0410b303429981623ef
+2026-12-26T06:15:00+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0002.olean Cover/Sheets/H0002.lean
+2026-12-26T06:15:19+00:00 exit 0 Cover.Sheets.H0002 wall 18.46 cpu 11.0 peak-rss-KiB 1211844
+2026-12-26T06:15:19+00:00 output_SHA256=26731d39368c99512e0c9f2ab221ae9b3722e1c2ad7e0b0ba97f87940d9a51a0 Cover.Sheets.H0002
+2026-12-26T06:15:19+00:00 build Cover.Sheets.H0017 source_SHA256=bdaf075f2045870d9fbd2f6a066253009b6ef1882971f4dd52f467ce4242969e
+2026-12-26T06:15:19+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0017.olean Cover/Sheets/H0017.lean
+2026-12-26T06:15:31+00:00 exit 0 Cover.Sheets.H0017 wall 12.05 cpu 7.33 peak-rss-KiB 1211844
+2026-12-26T06:15:31+00:00 output_SHA256=e76bf18f981101c060d22f849d1979c99c41181543425e5a6d9a28f1251f8cc7 Cover.Sheets.H0017
+2026-12-26T06:15:31+00:00 build Cover.Sheets.H0020 source_SHA256=0f40128af7cb30a5cd39714af4af3f5a9e2103d50e12df4417a9c41d964f3da5
+2026-12-26T06:15:31+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0020.olean Cover/Sheets/H0020.lean
+2026-12-26T06:15:51+00:00 exit 0 Cover.Sheets.H0020 wall 19.78 cpu 9.1 peak-rss-KiB 1211844
+2026-12-26T06:15:51+00:00 output_SHA256=a8accd89f6c6a3a70fcc7ac5d21e29600286ff5a4dbddcae562962beafb2acbf Cover.Sheets.H0020
+2026-12-26T06:15:51+00:00 build Cover.Sheets.H0023 source_SHA256=40071e7409cd84d3ce15acb9a4b8bb74af796561e100589d351d4a6100148765
+2026-12-26T06:15:51+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0023.olean Cover/Sheets/H0023.lean
+2026-12-26T06:16:00+00:00 exit 0 Cover.Sheets.H0023 wall 9.26 cpu 5.99 peak-rss-KiB 1211844
+2026-12-26T06:16:00+00:00 output_SHA256=9fe1b32d82a3488bd88d658cac81c23add97d81d1f3e44e3d29d234f9d6a109f Cover.Sheets.H0023
+2026-12-26T06:16:00+00:00 build Cover.Sheets.H0029 source_SHA256=6d93384cfb474e10b7fc328d17737b522ee0dd761068e63aedc8602e72b972cc
+2026-12-26T06:16:00+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0029.olean Cover/Sheets/H0029.lean
+2026-12-26T06:16:16+00:00 exit 0 Cover.Sheets.H0029 wall 15.68 cpu 11.23 peak-rss-KiB 1211844
+2026-12-26T06:16:16+00:00 output_SHA256=c5f9d9bd221b38c4bf37468aa0a37544050b3c9287301db60122143876c891f6 Cover.Sheets.H0029
+2026-12-26T06:16:16+00:00 build Cover.Sheets.H0032 source_SHA256=450119c337b83d7f6ba86c59296633d173c0f9f68c27b1bebb6866e72e966653
+2026-12-26T06:16:16+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0032.olean Cover/Sheets/H0032.lean
+2026-12-26T06:16:28+00:00 exit 0 Cover.Sheets.H0032 wall 12.32 cpu 9.26 peak-rss-KiB 1211844
+2026-12-26T06:16:28+00:00 output_SHA256=367a0b389c6a4cf6210c956c9f3609ee78268a071b62918da90794cc3f82ebb4 Cover.Sheets.H0032
+2026-12-26T06:16:28+00:00 build Cover.Sheets.H0035 source_SHA256=25f5c11b07ce6ba8b0656ebe0e4b7263083f927592a74533f96d56bdf9786937
+2026-12-26T06:16:28+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0035.olean Cover/Sheets/H0035.lean
+2026-12-26T06:16:39+00:00 exit 0 Cover.Sheets.H0035 wall 11.3 cpu 8.43 peak-rss-KiB 1211844
+2026-12-26T06:16:39+00:00 output_SHA256=d5dbe3f545ac359e541da054a10ab3c4585023eafd7523fc27e0adfc4b75e9e9 Cover.Sheets.H0035
+2026-12-26T06:16:39+00:00 build Cover.Sheets.H0056 source_SHA256=297b1646123d17c7052b486071e9247f0fc3fb935d03b3754160d1f4b98addaa
+2026-12-26T06:16:39+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0056.olean Cover/Sheets/H0056.lean
+2026-12-26T06:16:57+00:00 exit 0 Cover.Sheets.H0056 wall 18.11 cpu 12.31 peak-rss-KiB 1295932
+2026-12-26T06:16:57+00:00 output_SHA256=72a25267c4ca7748ba46d3869b79a190764754ff09f9aeaf6eb545db054c1e48 Cover.Sheets.H0056
+2026-12-26T06:16:57+00:00 build Cover.Sheets.H0062 source_SHA256=15b8501a8634e2ff37c85705de9ad0bd8978a905407ea92d88bb6e62fb2a41f9
+2026-12-26T06:16:57+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0062.olean Cover/Sheets/H0062.lean
+2026-12-26T06:17:08+00:00 exit 0 Cover.Sheets.H0062 wall 10.14 cpu 5.73 peak-rss-KiB 1295932
+2026-12-26T06:17:08+00:00 output_SHA256=e0b4828ada9ab96c10cac4127855d8081a83654b740169c4a5d8833af13dc919 Cover.Sheets.H0062
+2026-12-26T06:17:08+00:00 build Cover.Sheets.H0065 source_SHA256=362abf01eacc17aafae76c1647fd9ac600233374931efd5995571c1975c8a319
+2026-12-26T06:17:08+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0065.olean Cover/Sheets/H0065.lean
+2026-12-26T06:17:14+00:00 exit 0 Cover.Sheets.H0065 wall 6.32 cpu 5.38 peak-rss-KiB 1295932
+2026-12-26T06:17:14+00:00 output_SHA256=285d755982aed309087e1abd56104628f14134e58dbf8cd14b9bbb047922a3c0 Cover.Sheets.H0065
+2026-12-26T06:17:14+00:00 build Cover.Sheets.H0068 source_SHA256=5799e2eee86dd097f95bdc7be0bc697370e4c9480b549e7655fed18d1bb580c0
+2026-12-26T06:17:14+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0068.olean Cover/Sheets/H0068.lean
+2026-12-26T06:17:21+00:00 exit 0 Cover.Sheets.H0068 wall 7.1 cpu 5.75 peak-rss-KiB 1295932
+2026-12-26T06:17:21+00:00 output_SHA256=a5e492ef64e06f76f6c89a3797f154ad91db6e431d48aaa7a9da3502b1953432 Cover.Sheets.H0068
+2026-12-26T06:17:21+00:00 build Cover.Sheets.H0071 source_SHA256=84afe05e72d8a8294a9bdde0187c603022b8cd9977d4b96f6793c17086ed2296
+2026-12-26T06:17:21+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0071.olean Cover/Sheets/H0071.lean
+2026-12-26T06:17:36+00:00 exit 0 Cover.Sheets.H0071 wall 14.8 cpu 6.19 peak-rss-KiB 1295932
+2026-12-26T06:17:36+00:00 output_SHA256=1edf7a8650cbfaa5ac154b6219e2cb1191cdc23db7b106fc200374ba920c0b0e Cover.Sheets.H0071
+2026-12-26T06:17:36+00:00 build Cover.Sheets.H0074 source_SHA256=16f9e6815c00d68d8472851189181d76317906b784614182f8061bd8a5118799
+2026-12-26T06:17:36+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0074.olean Cover/Sheets/H0074.lean
+2026-12-26T06:17:45+00:00 exit 0 Cover.Sheets.H0074 wall 9.05 cpu 6.81 peak-rss-KiB 1295932
+2026-12-26T06:17:45+00:00 output_SHA256=055be7dcf997364d0c301ed1d9f3f7b049d4ced57e55998a1c01af8796acd9c9 Cover.Sheets.H0074
+2026-12-26T06:17:45+00:00 build Cover.Sheets.H0080 source_SHA256=721fb2764df65df90fd26abec4b5db098acdc22c60388b9aa732c828689f01d9
+2026-12-26T06:17:45+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0080.olean Cover/Sheets/H0080.lean
+2026-12-26T06:17:58+00:00 exit 0 Cover.Sheets.H0080 wall 12.76 cpu 5.43 peak-rss-KiB 1295932
+2026-12-26T06:17:58+00:00 output_SHA256=e104c86f3689e922505f67fb68530bd479e49dbcd6756df0b52346ed7f962106 Cover.Sheets.H0080
+2026-12-26T06:17:58+00:00 build Cover.Sheets.H0083 source_SHA256=3c9b03bfaa64da2fac774ac8fcc9b9c56b3d20218d8b2ab4c83d3181068acc16
+2026-12-26T06:17:58+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0083.olean Cover/Sheets/H0083.lean
+2026-12-26T06:18:07+00:00 exit 0 Cover.Sheets.H0083 wall 9.08 cpu 5.37 peak-rss-KiB 1295932
+2026-12-26T06:18:07+00:00 output_SHA256=9d0a1562f308ac053502e896eb0125c59fa11e608ea00e0adf7ca15906c2f21e Cover.Sheets.H0083
+2026-12-26T06:18:07+00:00 build Cover.Sheets.H0086 source_SHA256=ecfbe850525316b40aca0f26e783cb5e823aa5c6cdb519963b4cd0c114aa9ef1
+2026-12-26T06:18:07+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0086.olean Cover/Sheets/H0086.lean
+2026-12-26T06:18:15+00:00 exit 0 Cover.Sheets.H0086 wall 8.3 cpu 6.78 peak-rss-KiB 1295932
+2026-12-26T06:18:15+00:00 output_SHA256=42f44a5a7286009462e8cf7edbc09eac9c41249b1a0f6ea9fe1c555d5d1ccac2 Cover.Sheets.H0086
+2026-12-26T06:18:15+00:00 build Cover.Sheets.H0089 source_SHA256=e437fc834affcabab710778f685c6b8e26edd6979f7c8170ec67dbcf584b5374
+2026-12-26T06:18:15+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0089.olean Cover/Sheets/H0089.lean
+2026-12-26T06:18:24+00:00 exit 0 Cover.Sheets.H0089 wall 9.38 cpu 7.89 peak-rss-KiB 1295932
+2026-12-26T06:18:24+00:00 output_SHA256=25add02a226668de83207216a3cb92c24642e78c7fe3704b1caa53d413b54c91 Cover.Sheets.H0089
+2026-12-26T06:18:24+00:00 build Cover.Sheets.H0098 source_SHA256=507511c74397235390640225e1168ea3f817d8c26ee62114ac8bc6a14fd8e340
+2026-12-26T06:18:24+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0098.olean Cover/Sheets/H0098.lean
+2026-12-26T06:18:39+00:00 exit 0 Cover.Sheets.H0098 wall 14.81 cpu 9.97 peak-rss-KiB 1295932
+2026-12-26T06:18:39+00:00 output_SHA256=5a0c68f7ba4a6ba8b0dffe3b85cdecc01ac3f06f5f373b15063e07f67b373738 Cover.Sheets.H0098
+2026-12-26T06:18:39+00:00 build Cover.Sheets.H0104 source_SHA256=843f87d2b9a92eba8e6da870df94bb1321ef22ed215f9c05054e238fba6327c0
+2026-12-26T06:18:39+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0104.olean Cover/Sheets/H0104.lean
+2026-12-26T06:18:53+00:00 exit 0 Cover.Sheets.H0104 wall 13.42 cpu 10.68 peak-rss-KiB 1295932
+2026-12-26T06:18:53+00:00 output_SHA256=4a128739ca0fa66d15460f841d229cafc7e9b5312cd08321a7a43c4b2316474d Cover.Sheets.H0104
+2026-12-26T06:18:53+00:00 build Cover.Sheets.H0110 source_SHA256=3ba2ece0f683e5eb1e9e8b887025ef165f82ce104dcfdd0d268db6fd4848920f
+2026-12-26T06:18:53+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0110.olean Cover/Sheets/H0110.lean
+2026-12-26T06:19:12+00:00 exit 0 Cover.Sheets.H0110 wall 19.33 cpu 11.8 peak-rss-KiB 1295932
+2026-12-26T06:19:12+00:00 output_SHA256=a3c8adc28f40c07b078c8368864c16aae881657375f0267ed788ef3507cee295 Cover.Sheets.H0110
+2026-12-26T06:19:12+00:00 build Cover.Sheets.H0113 source_SHA256=15a43b84fd3a7e4612d88d8dcec451821cf02d0136cc34bd005a9ec960ff5611
+2026-12-26T06:19:12+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0113.olean Cover/Sheets/H0113.lean
+2026-12-26T06:19:20+00:00 exit 0 Cover.Sheets.H0113 wall 8.32 cpu 5.61 peak-rss-KiB 1295932
+2026-12-26T06:19:20+00:00 output_SHA256=bfe7451b7885662937ab6c381edd4e680f2fbcb802b44665c1c6730668ddef9b Cover.Sheets.H0113
+2026-12-26T06:19:20+00:00 build Cover.Sheets.H0116 source_SHA256=c7606e9d8fc784f0c2ae5dc9d0cd8805a89799535eb4c7ad7c460f72dca57fec
+2026-12-26T06:19:20+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0116.olean Cover/Sheets/H0116.lean
+2026-12-26T06:19:28+00:00 exit 0 Cover.Sheets.H0116 wall 7.4 cpu 5.21 peak-rss-KiB 1295932
+2026-12-26T06:19:28+00:00 output_SHA256=aa2b20aac893a1187291c1a0496eceb0289dd1d4e932c7a5119879b89721c96d Cover.Sheets.H0116
+2026-12-26T06:19:28+00:00 build Cover.Sheets.H0119 source_SHA256=8468095b598475ec02715f135e298ddaf86b090db875f03b1a5d76de21cc5945
+2026-12-26T06:19:28+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0119.olean Cover/Sheets/H0119.lean
+2026-12-26T06:19:43+00:00 exit 0 Cover.Sheets.H0119 wall 14.98 cpu 6.77 peak-rss-KiB 1295932
+2026-12-26T06:19:43+00:00 output_SHA256=447c11aa4747ee31b4c4317ebed3f3d61ebe25375c3fd8a37261e730977a6caa Cover.Sheets.H0119
+2026-12-26T06:19:43+00:00 build Cover.Sheets.H0122 source_SHA256=f21d13a922e30c681c1704f0b89104344b762d0b652fa891da965a9db93563c6
+2026-12-26T06:19:43+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0122.olean Cover/Sheets/H0122.lean
+2026-12-26T06:19:56+00:00 exit 0 Cover.Sheets.H0122 wall 12.85 cpu 10.84 peak-rss-KiB 1295932
+2026-12-26T06:19:56+00:00 output_SHA256=265b91fc3ee5757612821f1fdc1ec5ef71758b3343971314740ac0a75cedbddf Cover.Sheets.H0122
+2026-12-26T06:19:56+00:00 build Cover.Sheets.H0125 source_SHA256=0c114cf1e052277970fc5b52a7c7d81fa7fe3030a7b37aaac282200057b0dee4
+2026-12-26T06:19:56+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0125.olean Cover/Sheets/H0125.lean
+2026-12-26T06:20:10+00:00 exit 0 Cover.Sheets.H0125 wall 14.54 cpu 8.68 peak-rss-KiB 1295932
+2026-12-26T06:20:10+00:00 output_SHA256=af05af2d24c0fbb128ab7e84e9e9c9b387416843518824c157ac786d4faa0462 Cover.Sheets.H0125
+2026-12-26T06:20:10+00:00 build Cover.Sheets.H0131 source_SHA256=91d21b0766bcde0b0f0f7efa8653e67f2a9b5fd4c4a338401f6f87eedecce1ff
+2026-12-26T06:20:10+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0131.olean Cover/Sheets/H0131.lean
+2026-12-26T06:20:17+00:00 exit 0 Cover.Sheets.H0131 wall 7.34 cpu 6.22 peak-rss-KiB 1295932
+2026-12-26T06:20:17+00:00 output_SHA256=be5a11bb7a502444f959cfb5019e6bb02aa522d02a7f8815cc852f453362dcd5 Cover.Sheets.H0131
+2026-12-26T06:20:17+00:00 build Cover.Sheets.H0137 source_SHA256=32ff64f52d6585a2d46eceff8f438ec5553bb61fb045ea0ab0722dcd392440b1
+2026-12-26T06:20:17+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0137.olean Cover/Sheets/H0137.lean
+2026-12-26T06:20:33+00:00 exit 0 Cover.Sheets.H0137 wall 15.45 cpu 9.68 peak-rss-KiB 1295932
+2026-12-26T06:20:33+00:00 output_SHA256=7c1712c80ff2ea7b7244565468739dc72146710ed6a686f0bbfa7db906d9db5a Cover.Sheets.H0137
+2026-12-26T06:20:33+00:00 build Cover.Sheets.H0146 source_SHA256=bd6ed9c8d4bdf9d1fa30cc1b0b8b737d7df7f8eefe5dccee5358a930ba00297f
+2026-12-26T06:20:33+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0146.olean Cover/Sheets/H0146.lean
+2026-12-26T06:20:48+00:00 exit 0 Cover.Sheets.H0146 wall 15.13 cpu 10.42 peak-rss-KiB 1295932
+2026-12-26T06:20:48+00:00 output_SHA256=6190c473d4c3a94cc4a59f27d99ad6f6c9b8cdd08cc148728b6150132f972a59 Cover.Sheets.H0146
+2026-12-26T06:20:48+00:00 build Cover.Sheets.H0152 source_SHA256=10dbf7807d3b2d0396f011025a2e4a8adf248aceae9568becc5324ced1605248
+2026-12-26T06:20:48+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0152.olean Cover/Sheets/H0152.lean
+2026-12-26T06:20:53+00:00 exit 0 Cover.Sheets.H0152 wall 4.89 cpu 3.84 peak-rss-KiB 1295932
+2026-12-26T06:20:53+00:00 output_SHA256=9f4b0b347c06bc16969631ceb2fa256ea4bfa5da343c7c28f3f142bab01fe43d Cover.Sheets.H0152
+2026-12-26T06:20:53+00:00 build Cover.Sheets.H0155 source_SHA256=f5fa5520d7ee9f4654195f2a3cf9b1ee0d65b31abe3b154908401877d5afaa9d
+2026-12-26T06:20:53+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0155.olean Cover/Sheets/H0155.lean
+2026-12-26T06:21:07+00:00 exit 0 Cover.Sheets.H0155 wall 14.11 cpu 8.75 peak-rss-KiB 1295932
+2026-12-26T06:21:07+00:00 output_SHA256=9dad33fe57aca1b089806fdbca937db63deba6a7a8c4232bd52c083f17a2c363 Cover.Sheets.H0155
+2026-12-26T06:21:07+00:00 build Cover.Sheets.H0158 source_SHA256=64ec07c3f0a9c2989e001ba8216433b23d17f8cfb90a68b1e057d1d40b9a0ccb
+2026-12-26T06:21:07+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0158.olean Cover/Sheets/H0158.lean
+2026-12-26T06:21:35+00:00 exit 0 Cover.Sheets.H0158 wall 27.53 cpu 11.61 peak-rss-KiB 1422460
+2026-12-26T06:21:35+00:00 output_SHA256=9b98a33e7ef62c5c74e5641bc8ae76e01dc0884506aff757fe51d14b7605b90f Cover.Sheets.H0158
+2026-12-26T06:21:35+00:00 build Cover.Sheets.H0161 source_SHA256=9e29d4700a24725a4c2d90b29a4c4e0e3b07d6c48d70d93508fa71af4f1c29ce
+2026-12-26T06:21:35+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0161.olean Cover/Sheets/H0161.lean
+2026-12-26T06:21:45+00:00 exit 0 Cover.Sheets.H0161 wall 9.91 cpu 7.36 peak-rss-KiB 1422460
+2026-12-26T06:21:45+00:00 output_SHA256=33ee5aa740967d2898418e4ce15223bc0906f2113bc240bbb2bfb8cc058a87bc Cover.Sheets.H0161
+2026-12-26T06:21:45+00:00 build Cover.Sheets.H0173 source_SHA256=d8779f3e5f991604a821e0d8e893c12866096fedee5107dfd7e97746feb3f5e6
+2026-12-26T06:21:45+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0173.olean Cover/Sheets/H0173.lean
+2026-12-26T06:21:56+00:00 exit 0 Cover.Sheets.H0173 wall 11.88 cpu 7.76 peak-rss-KiB 1422460
+2026-12-26T06:21:56+00:00 output_SHA256=8f3d73e281bcbeb68de2daf70e500c3399f400fb68c8ac18b703f409078096b8 Cover.Sheets.H0173
+2026-12-26T06:21:56+00:00 build Cover.Sheets.H0176 source_SHA256=8bf7a0f72fc535fac6f59e7eca232c62162d6f84026b2c9a67838a78cddd0045
+2026-12-26T06:21:56+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0176.olean Cover/Sheets/H0176.lean
+2026-12-26T06:22:09+00:00 exit 0 Cover.Sheets.H0176 wall 12.24 cpu 9.54 peak-rss-KiB 1422460
+2026-12-26T06:22:09+00:00 output_SHA256=ad6f5201ae904073636b40c0feac17795ddb7aa89905c8f791d8d51fa5b70de8 Cover.Sheets.H0176
+2026-12-26T06:22:09+00:00 build Cover.Sheets.H0182 source_SHA256=0590b943036c552aae752a42ce3409864c77070f84264f3733820b32b8edc7ff
+2026-12-26T06:22:09+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0182.olean Cover/Sheets/H0182.lean
+2026-12-26T06:22:17+00:00 exit 0 Cover.Sheets.H0182 wall 8.46 cpu 7.19 peak-rss-KiB 1422460
+2026-12-26T06:22:17+00:00 output_SHA256=adcc94fe30b0dcbd5a42b0a97021e17c90427f30b4a42eceecbf44d6e65d7145 Cover.Sheets.H0182
+2026-12-26T06:22:17+00:00 build Cover.Sheets.H0188 source_SHA256=fed80f82a149302daa80b254e1caa65d15c20c877612e8b80864db6a14e9e6a0
+2026-12-26T06:22:17+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0188.olean Cover/Sheets/H0188.lean
+2026-12-26T06:22:36+00:00 exit 0 Cover.Sheets.H0188 wall 18.99 cpu 8.2 peak-rss-KiB 1422460
+2026-12-26T06:22:36+00:00 output_SHA256=e4e04fe0a25ad7e769643936adaf2ad75d51f4720f7bbec65f04d5c254cec714 Cover.Sheets.H0188
+2026-12-26T06:22:36+00:00 build Cover.Sheets.H0191 source_SHA256=745b17bd6e004b3dde805392e6421bea3ad91111a762af822702efb3801e03eb
+2026-12-26T06:22:36+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0191.olean Cover/Sheets/H0191.lean
+2026-12-26T06:22:54+00:00 exit 0 Cover.Sheets.H0191 wall 18.0 cpu 7.62 peak-rss-KiB 1422460
+2026-12-26T06:22:54+00:00 output_SHA256=f04d2a82eaa484dcc71b3dc24cdd64c3b79e45b279087f087407578e9582fdd9 Cover.Sheets.H0191
+2026-12-26T06:22:54+00:00 build Cover.Sheets.H0194 source_SHA256=8527e1c2cde0be5114741062f077df17b314172810d8e16efbf9a63b23fa7f58
+2026-12-26T06:22:54+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0194.olean Cover/Sheets/H0194.lean
+2026-12-26T06:23:09+00:00 exit 0 Cover.Sheets.H0194 wall 14.8 cpu 6.46 peak-rss-KiB 1422460
+2026-12-26T06:23:09+00:00 output_SHA256=97119010e6b46b73453ca66a32c33fb87e6d4d4a74dafd0dca6150409d3cfe87 Cover.Sheets.H0194
+2026-12-26T06:23:09+00:00 build Cover.Sheets.H0197 source_SHA256=1a44ab3acbe798c2f08d8a8ace3350720bd9aabf1682ee65fc29c6e5a2e6caa7
+2026-12-26T06:23:09+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0197.olean Cover/Sheets/H0197.lean
+2026-12-26T06:23:19+00:00 exit 0 Cover.Sheets.H0197 wall 9.99 cpu 5.51 peak-rss-KiB 1422460
+2026-12-26T06:23:19+00:00 output_SHA256=25b6e82235061e86c90bc2e872d931eb360bc57f3f11cabb751f2ba47849b7e2 Cover.Sheets.H0197
+2026-12-26T06:23:19+00:00 build Cover.Sheets.H0212 source_SHA256=f26d761a81bec439f93d742035df7f85068e93bf0a6b342a569cea2c6521ae35
+2026-12-26T06:23:19+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0212.olean Cover/Sheets/H0212.lean
+2026-12-26T06:23:30+00:00 exit 0 Cover.Sheets.H0212 wall 11.0 cpu 9.31 peak-rss-KiB 1422460
+2026-12-26T06:23:30+00:00 output_SHA256=9dd2ed37da06868e82552d68595970940bbc861cb5eaa49042ae407b9769eac2 Cover.Sheets.H0212
+2026-12-26T06:23:30+00:00 build Cover.Sheets.H0215 source_SHA256=7ce3a5b07073ebd443d3258894ac173596c53bed4aa6df548e726065c33445c3
+2026-12-26T06:23:30+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0215.olean Cover/Sheets/H0215.lean
+2026-12-26T06:23:34+00:00 exit 0 Cover.Sheets.H0215 wall 3.95 cpu 3.21 peak-rss-KiB 1422460
+2026-12-26T06:23:34+00:00 output_SHA256=fcd23b5ec32f5226566354ba70df8eed22914b3f4efe5ea9d5912c1e39183c4a Cover.Sheets.H0215
+2026-12-26T06:23:34+00:00 build Cover.Sheets.H0224 source_SHA256=bbe4d4afd145624764d998917a04dcd98d0ff17e102eb7ce687798c145cd7295
+2026-12-26T06:23:34+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0224.olean Cover/Sheets/H0224.lean
+2026-12-26T06:23:45+00:00 exit 0 Cover.Sheets.H0224 wall 11.28 cpu 5.58 peak-rss-KiB 1422460
+2026-12-26T06:23:45+00:00 output_SHA256=2d49d4c8a44206a7a765720c1214f7f56c394ac4dbe29088f69d4b5d4b6b834d Cover.Sheets.H0224
+2026-12-26T06:23:45+00:00 build Cover.Sheets.H0230 source_SHA256=74e469c5e600df89e282eb3979d252de38f5b1e48c1ba10df859eddc75770efb
+2026-12-26T06:23:45+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0230.olean Cover/Sheets/H0230.lean
+2026-12-26T06:23:54+00:00 exit 0 Cover.Sheets.H0230 wall 8.86 cpu 6.24 peak-rss-KiB 1422460
+2026-12-26T06:23:54+00:00 output_SHA256=095efa9c8a33144212fc49544e82350ec61e9c631ef1043116c11e65d7d1c1ad Cover.Sheets.H0230
+2026-12-26T06:23:54+00:00 build Cover.Sheets.H0239 source_SHA256=f52c8121d953f6d78f5fc167c8be21c08b2d19ad3bddd8cbeff4cd49c5be01b1
+2026-12-26T06:23:54+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0239.olean Cover/Sheets/H0239.lean
+2026-12-26T06:24:05+00:00 exit 0 Cover.Sheets.H0239 wall 11.01 cpu 8.32 peak-rss-KiB 1422460
+2026-12-26T06:24:05+00:00 output_SHA256=76615dec3effe877abdf45c4f467da055f49d8a43397df1e21b80c3de179a82a Cover.Sheets.H0239
+2026-12-26T06:24:05+00:00 build Cover.Sheets.H0245 source_SHA256=b5f0aec9963faff48451e5c592bc8b332b11665a66926e69e801dd28dd7b2c4f
+2026-12-26T06:24:05+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0245.olean Cover/Sheets/H0245.lean
+2026-12-26T06:24:22+00:00 exit 0 Cover.Sheets.H0245 wall 16.61 cpu 8.27 peak-rss-KiB 1422460
+2026-12-26T06:24:22+00:00 output_SHA256=784d2344fb4ace3e128b1a32c492538583bae293dfcc44dd23584fefddb8cded Cover.Sheets.H0245
+2026-12-26T06:24:22+00:00 build Cover.Sheets.H0248 source_SHA256=d39a4e35e971138bf9dd104bdb4607cb562c4e485727be78c96148174226f76d
+2026-12-26T06:24:22+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0248.olean Cover/Sheets/H0248.lean
+2026-12-26T06:24:35+00:00 exit 0 Cover.Sheets.H0248 wall 13.57 cpu 8.61 peak-rss-KiB 1422460
+2026-12-26T06:24:35+00:00 output_SHA256=2df85bdf776be224b6e0f152b90c531327ce61967bd52810b4272459de6227fd Cover.Sheets.H0248
+2026-12-26T06:24:35+00:00 build Cover.Sheets.H0254 source_SHA256=cbb102bec81fda2d286ea74a926bcc60d3e16ceeb2655d952f8efb9423fed057
+2026-12-26T06:24:35+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0254.olean Cover/Sheets/H0254.lean
+2026-12-26T06:24:43+00:00 exit 0 Cover.Sheets.H0254 wall 7.89 cpu 6.34 peak-rss-KiB 1422460
+2026-12-26T06:24:43+00:00 output_SHA256=729365f3d321f3db2047ec5b78209220a9355deabbaed3af3175eded64d18e2a Cover.Sheets.H0254
+2026-12-26T06:24:43+00:00 build Cover.Sheets.H0257 source_SHA256=56e5a4c154e9d4711d47f3452afc83d5e5f78861810980c9d44d93bcc28215f0
+2026-12-26T06:24:43+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0257.olean Cover/Sheets/H0257.lean
+2026-12-26T06:25:00+00:00 exit 0 Cover.Sheets.H0257 wall 16.9 cpu 10.04 peak-rss-KiB 1422460
+2026-12-26T06:25:00+00:00 output_SHA256=7699ee2eefbd5057c589a7d102d1e6046b61603e21c3c43a7d712875de421728 Cover.Sheets.H0257
+2026-12-26T06:25:00+00:00 build Cover.Sheets.H0260 source_SHA256=b42ca2a3cba0e41cc56ceaf82a78272ca241740d431e6d317025e760ef4d48a9
+2026-12-26T06:25:00+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0260.olean Cover/Sheets/H0260.lean
+2026-12-26T06:25:12+00:00 exit 0 Cover.Sheets.H0260 wall 12.1 cpu 9.97 peak-rss-KiB 1422460
+2026-12-26T06:25:12+00:00 output_SHA256=10385edf2ef7765a25aed70f65d3d317668ffb065690f439df78e2b90bd9049e Cover.Sheets.H0260
+2026-12-26T06:25:12+00:00 build Cover.Sheets.H0266 source_SHA256=767f6726bc7d5c38d394675310b6de216e1531e978d77d51b7950eb60a4b71cf
+2026-12-26T06:25:12+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0266.olean Cover/Sheets/H0266.lean
+2026-12-26T06:25:22+00:00 exit 0 Cover.Sheets.H0266 wall 9.78 cpu 7.79 peak-rss-KiB 1422460
+2026-12-26T06:25:22+00:00 output_SHA256=242320bf09ca5868187650c406b595f73107fe67fc4aba431051f85494628342 Cover.Sheets.H0266
+2026-12-26T06:25:22+00:00 build Cover.Sheets.H0269 source_SHA256=a7be4aacf6de9c1ab0ba95079b776f4aa043bb653a34db3c7089575450cb18f3
+2026-12-26T06:25:22+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0269.olean Cover/Sheets/H0269.lean
+2026-12-26T06:25:31+00:00 exit 0 Cover.Sheets.H0269 wall 8.96 cpu 6.01 peak-rss-KiB 1422460
+2026-12-26T06:25:31+00:00 output_SHA256=a07212c971fc21023515c3f3c3613abafc66c04dde6d1b09dbccc818b0ced8c1 Cover.Sheets.H0269
+2026-12-26T06:25:31+00:00 build Cover.Sheets.H0272 source_SHA256=7afc6f08db4ed9c50d0276f7f493565e9b009ed6b209afb11e4fac81ef64864e
+2026-12-26T06:25:31+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0272.olean Cover/Sheets/H0272.lean
+2026-12-26T06:25:46+00:00 exit 0 Cover.Sheets.H0272 wall 15.45 cpu 8.37 peak-rss-KiB 1422460
+2026-12-26T06:25:46+00:00 output_SHA256=a3b8d7a41c57ef248655577fd1ad9fbcdc69462251c3b598d19464001ce0619b Cover.Sheets.H0272
+2026-12-26T06:25:46+00:00 build Cover.Sheets.H0275 source_SHA256=8a3a1e615a7c59425518e4b0a45ed6cf2a125c8114d773ee24c60b6b3b33384c
+2026-12-26T06:25:46+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0275.olean Cover/Sheets/H0275.lean
+2026-12-26T06:26:01+00:00 exit 0 Cover.Sheets.H0275 wall 14.39 cpu 8.37 peak-rss-KiB 1422460
+2026-12-26T06:26:01+00:00 output_SHA256=7cf88dc9264271988cc894a9d7730e42587ac20d22c72b0668933ba51451fdf6 Cover.Sheets.H0275
+2026-12-26T06:26:01+00:00 build Cover.Sheets.H0278 source_SHA256=85bfb06378a933e62b329caf909fa9b07e6cba53b41bd5172ea6bc3b192335d5
+2026-12-26T06:26:01+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0278.olean Cover/Sheets/H0278.lean
+2026-12-26T06:26:11+00:00 exit 0 Cover.Sheets.H0278 wall 10.03 cpu 4.79 peak-rss-KiB 1422460
+2026-12-26T06:26:11+00:00 output_SHA256=d71694c1539a031a85a0fbb1a4866ebac0510d388db24e913b87db60dc6d6146 Cover.Sheets.H0278
+2026-12-26T06:26:11+00:00 build Cover.Sheets.H0281 source_SHA256=e00635ae86304a321ea0efb1d186aa435677a8078563a9112e9fcc085ee5cd79
+2026-12-26T06:26:11+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0281.olean Cover/Sheets/H0281.lean
+2026-12-26T06:26:31+00:00 exit 0 Cover.Sheets.H0281 wall 20.75 cpu 8.8 peak-rss-KiB 1422460
+2026-12-26T06:26:32+00:00 output_SHA256=a684a47af8911acaba6d2d19c0a12ba1fc269085ef874581b7b5d95fe32d88c1 Cover.Sheets.H0281
+2026-12-26T06:26:32+00:00 build Cover.Sheets.H0287 source_SHA256=022b4f145e41856bcf49a6254cbad1b07cad6c554a35e53de9decb54ab80eb52
+2026-12-26T06:26:32+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0287.olean Cover/Sheets/H0287.lean
+2026-12-26T06:26:54+00:00 exit 0 Cover.Sheets.H0287 wall 22.24 cpu 10.34 peak-rss-KiB 1422460
+2026-12-26T06:26:54+00:00 output_SHA256=003e17d5d545cce70bcb8f5e21ebc07fd500ccc607ed3e81a653a4c7789c6cc4 Cover.Sheets.H0287
+2026-12-26T06:26:54+00:00 build Cover.Sheets.H0314 source_SHA256=cf50772b8d661e535baa1ced78003deff35aba14da31733bd0a95e5ea69f3711
+2026-12-26T06:26:54+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0314.olean Cover/Sheets/H0314.lean
+2026-12-26T06:27:12+00:00 exit 0 Cover.Sheets.H0314 wall 17.83 cpu 11.02 peak-rss-KiB 1422460
+2026-12-26T06:27:12+00:00 output_SHA256=47ea04892bbb5048531158dfc58a2dcec687646faeb9aa87f405788894fd38d5 Cover.Sheets.H0314
+2026-12-26T06:27:12+00:00 build Cover.Sheets.H0317 source_SHA256=379c6cacb0b3246764379df93d05dc3ce77c8225d1d89eeb1bf7f668fbbbe2aa
+2026-12-26T06:27:12+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0317.olean Cover/Sheets/H0317.lean
+2026-12-26T06:27:25+00:00 exit 0 Cover.Sheets.H0317 wall 13.29 cpu 7.5 peak-rss-KiB 1422460
+2026-12-26T06:27:25+00:00 output_SHA256=64c2aad862e32e7f546b3093d149df7e83e3548fe8fb5d4b81c715d85bab7e95 Cover.Sheets.H0317
+2026-12-26T06:27:25+00:00 build Cover.Sheets.H0323 source_SHA256=ca3b11f9f7b44297877cdfb0ce9f0b3ca04ffa749c792a31bfa93daf2ca94c89
+2026-12-26T06:27:25+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0323.olean Cover/Sheets/H0323.lean
+2026-12-26T06:27:33+00:00 exit 0 Cover.Sheets.H0323 wall 8.07 cpu 7.0 peak-rss-KiB 1422460
+2026-12-26T06:27:33+00:00 output_SHA256=8dc3b0852ffb5e75394823142196748d21a971d36ef8848342cfc6bb4daeda4f Cover.Sheets.H0323
+2026-12-26T06:27:33+00:00 build Cover.Sheets.H0326 source_SHA256=af44b42680f54fa6673fba65839124548a8a82745d5641bdcc3b1ee456a0c09f
+2026-12-26T06:27:33+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0326.olean Cover/Sheets/H0326.lean
+2026-12-26T06:27:44+00:00 exit 0 Cover.Sheets.H0326 wall 10.74 cpu 7.69 peak-rss-KiB 1422460
+2026-12-26T06:27:44+00:00 output_SHA256=757b994e6940b138eac3b4802ca97285d4e36ac8cf35f925b6ad2fe9a27d871c Cover.Sheets.H0326
+2026-12-26T06:27:44+00:00 build Cover.Sheets.H0329 source_SHA256=9dd468d2ccd3fb519d7bd34215650fa925ba166c87c0bc215c83686b6386590b
+2026-12-26T06:27:44+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0329.olean Cover/Sheets/H0329.lean
+2026-12-26T06:27:53+00:00 exit 0 Cover.Sheets.H0329 wall 9.57 cpu 7.91 peak-rss-KiB 1422460
+2026-12-26T06:27:53+00:00 output_SHA256=b7e4be5f782a2af2a9f371cf9950e5c78e8e57ba18fc354462a22b09e1e94293 Cover.Sheets.H0329
+2026-12-26T06:27:53+00:00 build Cover.Sheets.H0332 source_SHA256=d6fc6c79245f82654a640b9609b7af90b42e61ec5c9d9066fa1fdf4fc4b0ef79
+2026-12-26T06:27:53+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0332.olean Cover/Sheets/H0332.lean
+2026-12-26T06:28:00+00:00 exit 0 Cover.Sheets.H0332 wall 6.63 cpu 5.55 peak-rss-KiB 1422460
+2026-12-26T06:28:00+00:00 output_SHA256=9b6d11344bb162d75f0d76ae240681066e20a609ba2a13995c2501dfb191f8e1 Cover.Sheets.H0332
+2026-12-26T06:28:00+00:00 build Cover.Sheets.H0335 source_SHA256=29c966daaa8093240e8b167c597e0b3aca2f4b490be31f25f5a81636da896231
+2026-12-26T06:28:00+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0335.olean Cover/Sheets/H0335.lean
+2026-12-26T06:28:08+00:00 exit 0 Cover.Sheets.H0335 wall 7.71 cpu 6.66 peak-rss-KiB 1422460
+2026-12-26T06:28:08+00:00 output_SHA256=f2e65868abea985d5bc949d67879fd252c6d21d786ed47235bf2857ec47d0e8f Cover.Sheets.H0335
+2026-12-26T06:28:08+00:00 build Cover.Sheets.H0338 source_SHA256=18b99c4ce7d0a9fa9fe45800f3b082b4208da14c14de82c2cf9b3e8e4ccae449
+2026-12-26T06:28:08+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0338.olean Cover/Sheets/H0338.lean
+2026-12-26T06:28:16+00:00 exit 0 Cover.Sheets.H0338 wall 8.21 cpu 6.9 peak-rss-KiB 1422460
+2026-12-26T06:28:16+00:00 output_SHA256=f467d8fe31a4c53b65b325c705d833e53e4c64fb9a9608697030e0824e7b88ef Cover.Sheets.H0338
+2026-12-26T06:28:16+00:00 build Cover.Sheets.H0341 source_SHA256=01c711da684b967aec0af3d7d23d58574d57939524527a89d230099aa31ee724
+2026-12-26T06:28:16+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0341.olean Cover/Sheets/H0341.lean
+2026-12-26T06:28:29+00:00 exit 0 Cover.Sheets.H0341 wall 12.8 cpu 10.46 peak-rss-KiB 1422460
+2026-12-26T06:28:29+00:00 output_SHA256=b3895b347f043dc0b9c0054918da3d42b2e007ad4a980f149a0a6d47551c4849 Cover.Sheets.H0341
+2026-12-26T06:28:29+00:00 build Cover.Sheets.H0344 source_SHA256=6cb2f14773d2a64214a82390b9c5b65db6e477f5f92c61a47090340fa6205273
+2026-12-26T06:28:29+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0344.olean Cover/Sheets/H0344.lean
+2026-12-26T06:28:39+00:00 exit 0 Cover.Sheets.H0344 wall 10.86 cpu 7.37 peak-rss-KiB 1422460
+2026-12-26T06:28:39+00:00 output_SHA256=0c165dca99c82e709d3b34ecf0b27e4685a4fe47d15972a6afe320ad0a6ba501 Cover.Sheets.H0344
+2026-12-26T06:28:39+00:00 build Cover.Sheets.H0347 source_SHA256=d364d78d3e86f7c73f8e38d162a01408977401a7eff9347ac16d092bc3785ad8
+2026-12-26T06:28:39+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0347.olean Cover/Sheets/H0347.lean
+2026-12-26T06:28:56+00:00 exit 0 Cover.Sheets.H0347 wall 16.85 cpu 5.52 peak-rss-KiB 1422460
+2026-12-26T06:28:56+00:00 output_SHA256=da611b77b4bef698dad0ef1c576f8e4a77f8e7ccf58ae06e4b07237ea1e4e2cc Cover.Sheets.H0347
+2026-12-26T06:28:56+00:00 build Cover.Sheets.H0356 source_SHA256=3aec4c86becdd73f136032f445cb7361a73c719935cb39ea70efc804f4b0e090
+2026-12-26T06:28:56+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0356.olean Cover/Sheets/H0356.lean
+2026-12-26T06:29:07+00:00 exit 0 Cover.Sheets.H0356 wall 10.26 cpu 5.93 peak-rss-KiB 1422460
+2026-12-26T06:29:07+00:00 output_SHA256=6359805fe601469f817834b01b4e712a15687f5a8f3de66c52e2b91568225008 Cover.Sheets.H0356
+2026-12-26T06:29:07+00:00 build Cover.Sheets.H0362 source_SHA256=997e2a64a28a3a687c3e447338b705651ac93e9e4252160d8e2f6985c0a4f689
+2026-12-26T06:29:07+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0362.olean Cover/Sheets/H0362.lean
+2026-12-26T06:29:17+00:00 exit 0 Cover.Sheets.H0362 wall 9.92 cpu 6.77 peak-rss-KiB 1422460
+2026-12-26T06:29:17+00:00 output_SHA256=15cea32a31b32aece2b6efb659c97d43148e6eccdc3f04c43b5732be732301ea Cover.Sheets.H0362
+2026-12-26T06:29:17+00:00 build Cover.Sheets.H0371 source_SHA256=6f2597d7d60b40370e433df6469e140e77b560333b00997ab33301cda08d7231
+2026-12-26T06:29:17+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0371.olean Cover/Sheets/H0371.lean
+2026-12-26T06:29:31+00:00 exit 0 Cover.Sheets.H0371 wall 14.77 cpu 6.61 peak-rss-KiB 1422460
+2026-12-26T06:29:31+00:00 output_SHA256=118c80219d559e971fc075b5028616b0294054ba22422c4dac28ea50b1c7a66d Cover.Sheets.H0371
+2026-12-26T06:29:31+00:00 build Cover.Sheets.H0374 source_SHA256=f9efd712ee822555809f9ec61c18a11dc51b03079ad730887f0f833b349190a5
+2026-12-26T06:29:31+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0374.olean Cover/Sheets/H0374.lean
+2026-12-26T06:30:03+00:00 exit 0 Cover.Sheets.H0374 wall 31.6 cpu 11.37 peak-rss-KiB 1422460
+2026-12-26T06:30:03+00:00 output_SHA256=78fa5e1c9f892f400a2da74905cde6fc584cdfa363de709a4a4d33afbf25f573 Cover.Sheets.H0374
+2026-12-26T06:30:03+00:00 build Cover.Sheets.H0377 source_SHA256=944b9bdd230f7f853d37e9f40f6b8fcb053de90b8dccaa26729a092c98e78c86
+2026-12-26T06:30:03+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0377.olean Cover/Sheets/H0377.lean
+2026-12-26T06:30:24+00:00 exit 0 Cover.Sheets.H0377 wall 20.89 cpu 9.04 peak-rss-KiB 1422460
+2026-12-26T06:30:24+00:00 output_SHA256=6fad0087eeb3739b444e8926be3c2397c45d67a481535f8ca217016f1c6611a2 Cover.Sheets.H0377
+2026-12-26T06:30:24+00:00 build Cover.Sheets.H0380 source_SHA256=760cb254f9a71ccc1a321c91fdee72c33d94f8e07b24b1e258eb4fc3d05a7133
+2026-12-26T06:30:24+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0380.olean Cover/Sheets/H0380.lean
+2026-12-26T06:30:36+00:00 exit 0 Cover.Sheets.H0380 wall 12.19 cpu 8.85 peak-rss-KiB 1422460
+2026-12-26T06:30:36+00:00 output_SHA256=c8d044341507dc10cdba99962f35336707ccaa4b45cb672f05b3cd70858392e3 Cover.Sheets.H0380
+2026-12-26T06:30:36+00:00 build Cover.Sheets.H0386 source_SHA256=5ee31db442a800f715922979cda4351769413c77f3ba7d29bf25423e4a72e25b
+2026-12-26T06:30:36+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0386.olean Cover/Sheets/H0386.lean
+2026-12-26T06:30:54+00:00 exit 0 Cover.Sheets.H0386 wall 17.75 cpu 8.6 peak-rss-KiB 1422460
+2026-12-26T06:30:54+00:00 output_SHA256=31e5b0d9aeeb5f3df06bc75dc2b06b543ee29ad3b633212c475f2666b86e4819 Cover.Sheets.H0386
+2026-12-26T06:30:54+00:00 build Cover.Sheets.H0389 source_SHA256=1ca3523f55a4413e4e864a72a42563cbc77a436ed4f2110a582cf012272adb6b
+2026-12-26T06:30:54+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0389.olean Cover/Sheets/H0389.lean
+2026-12-26T06:31:04+00:00 exit 0 Cover.Sheets.H0389 wall 10.33 cpu 6.26 peak-rss-KiB 1422460
+2026-12-26T06:31:04+00:00 output_SHA256=4be893de61b59d8153b8868a2c1900e271822d9df5b043e2e48848229e9199a6 Cover.Sheets.H0389
+2026-12-26T06:31:04+00:00 build Cover.Sheets.H0392 source_SHA256=cb0e6f2b0c599c59a43911616d82dbb4eeb3d536b34b5a89e057d90a503d9e33
+2026-12-26T06:31:04+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0392.olean Cover/Sheets/H0392.lean
+2026-12-26T06:31:19+00:00 exit 0 Cover.Sheets.H0392 wall 15.08 cpu 8.39 peak-rss-KiB 1422460
+2026-12-26T06:31:19+00:00 output_SHA256=f40bcab2c48376f8dc9cf16dc13d049ea5292f42c426a4b430ae039faf618f67 Cover.Sheets.H0392
+2026-12-26T06:31:19+00:00 build Cover.Sheets.H0404 source_SHA256=3b0d3be3399e6194636ce54f07a3186b3cc8e8501593fb6f6864acb722737c25
+2026-12-26T06:31:19+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0404.olean Cover/Sheets/H0404.lean
+2026-12-26T06:31:28+00:00 exit 0 Cover.Sheets.H0404 wall 9.01 cpu 6.72 peak-rss-KiB 1422460
+2026-12-26T06:31:28+00:00 output_SHA256=9538fec80d08e138db3e5e3072fa18916de3f8948b72b14652be812e3781fbed Cover.Sheets.H0404
+2026-12-26T06:31:28+00:00 build Cover.Sheets.H0410 source_SHA256=77a66d04c4e87dc71d30eca99df8ea06aaf929700abdfd1b0d03d7a3defa56a1
+2026-12-26T06:31:28+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0410.olean Cover/Sheets/H0410.lean
+2026-12-26T06:31:42+00:00 exit 0 Cover.Sheets.H0410 wall 13.89 cpu 5.9 peak-rss-KiB 1422460
+2026-12-26T06:31:42+00:00 output_SHA256=f1f10c43a2589f1bc3944523bf76ed3d2940962aae2abd9c29cb85dcb50da221 Cover.Sheets.H0410
+2026-12-26T06:31:42+00:00 build Cover.Sheets.H0413 source_SHA256=b859900d9fb9a6a3399a9351023f0e2781244374f41674633b6c3380ef8df3e4
+2026-12-26T06:31:42+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0413.olean Cover/Sheets/H0413.lean
+2026-12-26T06:31:56+00:00 exit 0 Cover.Sheets.H0413 wall 14.39 cpu 7.87 peak-rss-KiB 1422460
+2026-12-26T06:31:56+00:00 output_SHA256=10354bbce4527b074860414fd35d720e510a4f45220487074d4ba2ca25ecec83 Cover.Sheets.H0413
+2026-12-26T06:31:57+00:00 build Cover.Sheets.H0416 source_SHA256=242b306ffc3a2f71a9ccb32ebb4f19a4145051e59d7fe6fc1e60b596de7a19da
+2026-12-26T06:31:57+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0416.olean Cover/Sheets/H0416.lean
+2026-12-26T06:32:07+00:00 exit 0 Cover.Sheets.H0416 wall 10.69 cpu 6.8 peak-rss-KiB 1422460
+2026-12-26T06:32:07+00:00 output_SHA256=8319e2aca7530b1ac33636e793ffc1647e6478962eec2cf6575622acb781a1d8 Cover.Sheets.H0416
+2026-12-26T06:32:07+00:00 build Cover.Sheets.H0419 source_SHA256=6feeca72aee1155a097afbfc6ec0f1d61e466a9a5827f24e92957927022e6e67
+2026-12-26T06:32:07+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0419.olean Cover/Sheets/H0419.lean
+2026-12-26T06:32:15+00:00 exit 0 Cover.Sheets.H0419 wall 7.71 cpu 5.7 peak-rss-KiB 1422460
+2026-12-26T06:32:15+00:00 output_SHA256=4657fa9f409544d3d5b883137550668a6d6e68af447344a2a7a1b3bd95844514 Cover.Sheets.H0419
+2026-12-26T06:32:15+00:00 build Cover.Sheets.H0422 source_SHA256=b4f86e90cf6a1a8e87b1c738c403effbf35fe0a8d61be2cc94224a72a5dd7251
+2026-12-26T06:32:15+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0422.olean Cover/Sheets/H0422.lean
+2026-12-26T06:32:37+00:00 exit 0 Cover.Sheets.H0422 wall 22.09 cpu 11.68 peak-rss-KiB 1422460
+2026-12-26T06:32:37+00:00 output_SHA256=39cac2b609ac807efe8aaea12e9a4d48a1c98b8e568ca109a3d2428f24b67229 Cover.Sheets.H0422
+2026-12-26T06:32:37+00:00 build Cover.Sheets.H0425 source_SHA256=045e001d288a4c2b304dc87c5ecf488ecc8362cfffdf0850c78188a92bbd4412
+2026-12-26T06:32:37+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0425.olean Cover/Sheets/H0425.lean
+2026-12-26T06:32:48+00:00 exit 0 Cover.Sheets.H0425 wall 10.8 cpu 5.76 peak-rss-KiB 1422460
+2026-12-26T06:32:48+00:00 output_SHA256=1f726836aafaccc4e5d75b42037109adb23c6a39ddfe3b51a370f63f65561dda Cover.Sheets.H0425
+2026-12-26T06:32:48+00:00 build Cover.Sheets.H0428 source_SHA256=6db2714e7ffd8346bfb07db36203b0094ebfd95b8bfd0310c767595504742fcf
+2026-12-26T06:32:48+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0428.olean Cover/Sheets/H0428.lean
+2026-12-26T06:32:59+00:00 exit 0 Cover.Sheets.H0428 wall 10.76 cpu 8.89 peak-rss-KiB 1422460
+2026-12-26T06:32:59+00:00 output_SHA256=c206b00b9a116b872dbcf7eff482731303c16646583fc1ec07c0c859af4f587b Cover.Sheets.H0428
+2026-12-26T06:32:59+00:00 build Cover.Sheets.H0431 source_SHA256=1707571c751b2fa737fdb0d2b0032487b5e32b81425c342aca6ceece24e890c7
+2026-12-26T06:32:59+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0431.olean Cover/Sheets/H0431.lean
+2026-12-26T06:33:15+00:00 exit 0 Cover.Sheets.H0431 wall 15.87 cpu 10.05 peak-rss-KiB 1422460
+2026-12-26T06:33:15+00:00 output_SHA256=5878e32de84ea8351be8c6d4dcaab19971ed8ff72f8d12e250f7cc1b70987aeb Cover.Sheets.H0431
+2026-12-26T06:33:15+00:00 build Cover.Sheets.H0434 source_SHA256=f7ec579d7336f5ed2af53262119bbb197f9fdddcf79b0b53c3ea3d7d93a4fdb4
+2026-12-26T06:33:15+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0434.olean Cover/Sheets/H0434.lean
+2026-12-26T06:33:23+00:00 exit 0 Cover.Sheets.H0434 wall 8.87 cpu 7.05 peak-rss-KiB 1422460
+2026-12-26T06:33:23+00:00 output_SHA256=d16229ba2644092437fa551d4e297ea938cb4d423f4923c688291146d0e7895c Cover.Sheets.H0434
+2026-12-26T06:33:23+00:00 build Cover.Sheets.H0437 source_SHA256=cbef7cada2be26e83cfefb084035e36c786beca947df80649e0b3addceb084b1
+2026-12-26T06:33:23+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0437.olean Cover/Sheets/H0437.lean
+2026-12-26T06:33:31+00:00 exit 0 Cover.Sheets.H0437 wall 7.32 cpu 5.33 peak-rss-KiB 1422460
+2026-12-26T06:33:31+00:00 output_SHA256=302abbb59dc5cffb1cd4611b733f3cb371fe649b69a1b569450c04f1dec73f32 Cover.Sheets.H0437
+2026-12-26T06:33:31+00:00 build Cover.Sheets.H0440 source_SHA256=5572e46e66c3698c35a86b0c5afd9815540eb7b4af9ea63d09814cd22d66811f
+2026-12-26T06:33:31+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0440.olean Cover/Sheets/H0440.lean
+2026-12-26T06:33:46+00:00 exit 0 Cover.Sheets.H0440 wall 15.71 cpu 8.6 peak-rss-KiB 1422460
+2026-12-26T06:33:46+00:00 output_SHA256=dbd23912bf57c2280583059aa4795bef6ae2a1b829a8f77badbaa01a9323cb2e Cover.Sheets.H0440
+2026-12-26T06:33:46+00:00 build Cover.Sheets.H0443 source_SHA256=8c0e3300a6a448e9485a58bc5f7495ef1dfd687a0791ccc3582cf8fa9b4ac346
+2026-12-26T06:33:46+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0443.olean Cover/Sheets/H0443.lean
+2026-12-26T06:33:55+00:00 exit 0 Cover.Sheets.H0443 wall 8.77 cpu 7.16 peak-rss-KiB 1422460
+2026-12-26T06:33:55+00:00 output_SHA256=e91e94842b1e98a37181cebd16bf3b3e8c060eea8bf2635e4e517f08eaf7a391 Cover.Sheets.H0443
+2026-12-26T06:33:55+00:00 build Cover.Sheets.H0449 source_SHA256=7732410d1eabbe4272e865041db3789d045fde7e6e7941c2e493e02c232f8244
+2026-12-26T06:33:55+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0449.olean Cover/Sheets/H0449.lean
+2026-12-26T06:34:02+00:00 exit 0 Cover.Sheets.H0449 wall 6.53 cpu 3.78 peak-rss-KiB 1422460
+2026-12-26T06:34:02+00:00 output_SHA256=89b2de4712217c849d9c0ddc58504c8d1a1ec9ac8790e2c8b0506a0593a28b07 Cover.Sheets.H0449
+2026-12-26T06:34:02+00:00 build Cover.Sheets.H0455 source_SHA256=0c2f983f32518f3c1064e186495cfba45c8b60f4342e5129246022d98b3ac59a
+2026-12-26T06:34:02+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0455.olean Cover/Sheets/H0455.lean
+2026-12-26T06:34:15+00:00 exit 0 Cover.Sheets.H0455 wall 12.81 cpu 6.74 peak-rss-KiB 1422460
+2026-12-26T06:34:15+00:00 output_SHA256=f01fa520eedb24740a7a8aa6c4deb875b06a662eff3492f1475e2e1d7f44151d Cover.Sheets.H0455
+2026-12-26T06:34:15+00:00 build Cover.Sheets.H0461 source_SHA256=9cea86defaa385a4589083f681140523190c39c7dfa09a5632b128dfe647ef2a
+2026-12-26T06:34:15+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0461.olean Cover/Sheets/H0461.lean
+2026-12-26T06:34:21+00:00 exit 0 Cover.Sheets.H0461 wall 6.8 cpu 4.3 peak-rss-KiB 1422460
+2026-12-26T06:34:21+00:00 output_SHA256=5fbab64613350cd6963b147a2e654614e846630851833ec42f603cd6540d1c70 Cover.Sheets.H0461
+2026-12-26T06:34:21+00:00 build Cover.Sheets.H0464 source_SHA256=4a5453ca679be4ae7c2d96f32b57c0a25f587bc245e3c76e072127c4f131f1b2
+2026-12-26T06:34:21+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0464.olean Cover/Sheets/H0464.lean
+2026-12-26T06:34:33+00:00 exit 0 Cover.Sheets.H0464 wall 11.95 cpu 9.2 peak-rss-KiB 1422460
+2026-12-26T06:34:33+00:00 output_SHA256=6cd1710262c396668a0c3fd02e80154428a1b8d8fcf6f3dcae0a48f6beb3975c Cover.Sheets.H0464
+2026-12-26T06:34:33+00:00 build Cover.Sheets.H0467 source_SHA256=eae1295e609d7c0a8e581609ecdf92656e50b3c1ed8fa752424a2fa5aaedf97f
+2026-12-26T06:34:33+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0467.olean Cover/Sheets/H0467.lean
+2026-12-26T06:34:57+00:00 exit 0 Cover.Sheets.H0467 wall 23.81 cpu 14.16 peak-rss-KiB 1422460
+2026-12-26T06:34:57+00:00 output_SHA256=18b6c24cfca17c8618e5c85cd45f2d71030e933c49f3f17683b7ce3b486a5541 Cover.Sheets.H0467
+2026-12-26T06:34:57+00:00 build Cover.Sheets.H0470 source_SHA256=d91bec04fac1ad4b49ff867f5358ffe5046363e6c4b80efec2e487e7b67d01ab
+2026-12-26T06:34:57+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0470.olean Cover/Sheets/H0470.lean
+2026-12-26T06:35:10+00:00 exit 0 Cover.Sheets.H0470 wall 13.16 cpu 9.39 peak-rss-KiB 1422460
+2026-12-26T06:35:10+00:00 output_SHA256=d95b6d62c360fa3f69bcfdb032f338d118b98859d27d6018f247d0c5472c6c2a Cover.Sheets.H0470
+2026-12-26T06:35:10+00:00 build Cover.Sheets.H0476 source_SHA256=96261131f06e051dbba202752fdbf2b7202f2445ccc2ea27f9467320d6731b9e
+2026-12-26T06:35:10+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0476.olean Cover/Sheets/H0476.lean
+2026-12-26T06:35:22+00:00 exit 0 Cover.Sheets.H0476 wall 12.23 cpu 7.81 peak-rss-KiB 1422460
+2026-12-26T06:35:22+00:00 output_SHA256=ca362dee92eb362173cfc8de11e5cbc5a2e8e8c7f88164fc57e1ebb85743e230 Cover.Sheets.H0476
+2026-12-26T06:35:23+00:00 build Cover.Sheets.H0482 source_SHA256=c41908d06169530758c38c0027f1a0846f94b854eda0c71bcbbb3e68c95094e6
+2026-12-26T06:35:23+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0482.olean Cover/Sheets/H0482.lean
+2026-12-26T06:35:37+00:00 exit 0 Cover.Sheets.H0482 wall 14.81 cpu 8.03 peak-rss-KiB 1422460
+2026-12-26T06:35:37+00:00 output_SHA256=8ad42a74bd1ae3bdcd57ba6a04068421ba746fd83a0bcfd43807179fdc8bf001 Cover.Sheets.H0482
+2026-12-26T06:35:37+00:00 build Cover.Sheets.H0488 source_SHA256=9e9afa4349f61e5bf99e9cbba692ca87bc3a190af6ebdf3653737770ea699827
+2026-12-26T06:35:37+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0488.olean Cover/Sheets/H0488.lean
+2026-12-26T06:35:46+00:00 exit 0 Cover.Sheets.H0488 wall 8.69 cpu 5.53 peak-rss-KiB 1422460
+2026-12-26T06:35:46+00:00 output_SHA256=b658dd4675537c4b1cbf3980526c445ad2d2ec0fadfc302b27e5e438b85d165e Cover.Sheets.H0488
+2026-12-26T06:35:46+00:00 build Cover.Sheets.H0497 source_SHA256=9bf6313c6ce57b4babb6c60e1ff75581042686e371f0604f0ad239198d844ff1
+2026-12-26T06:35:46+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0497.olean Cover/Sheets/H0497.lean
+2026-12-26T06:36:02+00:00 exit 0 Cover.Sheets.H0497 wall 15.92 cpu 11.38 peak-rss-KiB 1422460
+2026-12-26T06:36:02+00:00 output_SHA256=f6275339e4f9768ba27f9ae2efb6abc970945c1ba768b73db885de9d6d181f8b Cover.Sheets.H0497
+2026-12-26T06:36:02+00:00 build Cover.Sheets.H0500 source_SHA256=ca6fbaf37bc0b4e1e009635cb133640ddb215cef8bc1cd5b417dbaf083d0097e
+2026-12-26T06:36:02+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0500.olean Cover/Sheets/H0500.lean
+2026-12-26T06:36:15+00:00 exit 0 Cover.Sheets.H0500 wall 12.64 cpu 9.27 peak-rss-KiB 1422460
+2026-12-26T06:36:15+00:00 output_SHA256=af736eebf3fad5c3755a02788522d8ea37968a55163e9a06d997a5b8b2bf701b Cover.Sheets.H0500
+2026-12-26T06:36:15+00:00 build Cover.Sheets.H0503 source_SHA256=0f3f8395254dd6b6874839f5abe6382bc2332bf3b1ced1fecab2e8d1d1d9e7bc
+2026-12-26T06:36:15+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0503.olean Cover/Sheets/H0503.lean
+2026-12-26T06:36:29+00:00 exit 0 Cover.Sheets.H0503 wall 14.91 cpu 12.49 peak-rss-KiB 1422460
+2026-12-26T06:36:29+00:00 output_SHA256=fb6df8092b41fa5a5d272befa42b36a58c4c48bfa66dfcd4d8c805ce8a068111 Cover.Sheets.H0503
+2026-12-26T06:36:29+00:00 build Cover.Sheets.H0506 source_SHA256=7cc282fd36dbed73831bb4ff10e4a5eb748e828f66174e2823225451cc04c46d
+2026-12-26T06:36:29+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0506.olean Cover/Sheets/H0506.lean
+2026-12-26T06:36:39+00:00 exit 0 Cover.Sheets.H0506 wall 9.45 cpu 7.97 peak-rss-KiB 1422460
+2026-12-26T06:36:39+00:00 output_SHA256=d6954d0d464f887bd90da956a7cc11614d61baaa66d8fc4ac5d8ee7842b57281 Cover.Sheets.H0506
+2026-12-26T06:36:39+00:00 build Cover.Sheets.H0509 source_SHA256=92757d66434315248765f30f061e47cbe24ee0291ff7f1607f157f18b42fa746
+2026-12-26T06:36:39+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0509.olean Cover/Sheets/H0509.lean
+2026-12-26T06:36:46+00:00 exit 0 Cover.Sheets.H0509 wall 6.86 cpu 5.57 peak-rss-KiB 1422460
+2026-12-26T06:36:46+00:00 output_SHA256=6bf9726f3d6f9afd644339068012e1d40867a587d64beafe77aeb3df521579ca Cover.Sheets.H0509
+2026-12-26T06:36:46+00:00 build Cover.Sheets.H0512 source_SHA256=c9e673f0bafff5a71e13f8afe559d7cdbb88a5a2f7181d6d4db72a0237f4aeae
+2026-12-26T06:36:46+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0512.olean Cover/Sheets/H0512.lean
+2026-12-26T06:36:57+00:00 exit 0 Cover.Sheets.H0512 wall 11.1 cpu 9.33 peak-rss-KiB 1422460
+2026-12-26T06:36:57+00:00 output_SHA256=2d1a8e81edb3bd101b9bac5fee5dd38aa6cff27f8e3e058cfb8424b7b72b3287 Cover.Sheets.H0512
+2026-12-26T06:36:57+00:00 build Cover.Sheets.H0515 source_SHA256=1445bf722d9e3c0cc4bc1833ff453e7415b6a5d84385fd9be9cf97aa0174443b
+2026-12-26T06:36:57+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0515.olean Cover/Sheets/H0515.lean
+2026-12-26T06:37:07+00:00 exit 0 Cover.Sheets.H0515 wall 10.0 cpu 8.32 peak-rss-KiB 1422460
+2026-12-26T06:37:07+00:00 output_SHA256=b225a2b22af5a892deaf132f18bcf903e7eaf6639763670514a342492204bd5f Cover.Sheets.H0515
+2026-12-26T06:37:07+00:00 build Cover.Sheets.H0521 source_SHA256=0a7da2966f9e84151836feab654ef385ecada947170d8e94050c956ad9c6e5a7
+2026-12-26T06:37:07+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0521.olean Cover/Sheets/H0521.lean
+2026-12-26T06:37:18+00:00 exit 0 Cover.Sheets.H0521 wall 11.04 cpu 6.55 peak-rss-KiB 1422460
+2026-12-26T06:37:18+00:00 output_SHA256=4196b94f9cf89ab142f62607e1e91e4ab09b83fe078abe346f4f5578f8bbca32 Cover.Sheets.H0521
+2026-12-26T06:37:18+00:00 build Cover.Sheets.H0524 source_SHA256=67d4b75b339f13823b3faeb8179f2069bede162454e79e35e524c59a6b5f36e2
+2026-12-26T06:37:18+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0524.olean Cover/Sheets/H0524.lean
+2026-12-26T06:37:29+00:00 exit 0 Cover.Sheets.H0524 wall 10.92 cpu 7.45 peak-rss-KiB 1422460
+2026-12-26T06:37:29+00:00 output_SHA256=afc1cc2bcb9dd18c2377f99faf77ffcfa83274c753fb5ff97b00bed3fe22d2a3 Cover.Sheets.H0524
+2026-12-26T06:37:29+00:00 build Cover.Sheets.H0527 source_SHA256=646cac0b5e18360c8973f5cd6da44cf61f0e1512656f205af30b03a73cefe5d5
+2026-12-26T06:37:29+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0527.olean Cover/Sheets/H0527.lean
+2026-12-26T06:37:43+00:00 exit 0 Cover.Sheets.H0527 wall 14.6 cpu 6.66 peak-rss-KiB 1422460
+2026-12-26T06:37:43+00:00 output_SHA256=4385344de7df23cde81c8b7478162a0bdca822e5105f1da3e4d84652a4617d7f Cover.Sheets.H0527
+2026-12-26T06:37:43+00:00 build Cover.Sheets.H0530 source_SHA256=a1d21e59c551714257295f0f923a1a680ae2c78af5c3ab7e1859aae8d02f5ff3
+2026-12-26T06:37:43+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0530.olean Cover/Sheets/H0530.lean
+2026-12-26T06:37:51+00:00 exit 0 Cover.Sheets.H0530 wall 7.71 cpu 6.59 peak-rss-KiB 1422460
+2026-12-26T06:37:51+00:00 output_SHA256=868543741eaa4b878b40a8d7b2b64ca4b39ea150b9b9bc86b1bca261438c23c9 Cover.Sheets.H0530
+2026-12-26T06:37:51+00:00 build Cover.Sheets.H0533 source_SHA256=e725d888f86a153898c42add750171e843fe7c3f6f8fba905c81154ce5983698
+2026-12-26T06:37:51+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0533.olean Cover/Sheets/H0533.lean
+2026-12-26T06:38:05+00:00 exit 0 Cover.Sheets.H0533 wall 13.52 cpu 6.93 peak-rss-KiB 1422460
+2026-12-26T06:38:05+00:00 output_SHA256=6f341a6d9c9407c763642401b35c627988860f2a6b8b7b1dcd85a5f22df52713 Cover.Sheets.H0533
+2026-12-26T06:38:05+00:00 build Cover.Sheets.H0539 source_SHA256=fb2ab74b5f95a776917ffafd3f9b9af946121e19046837e5cb9a91b7bfbd7a5e
+2026-12-26T06:38:05+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0539.olean Cover/Sheets/H0539.lean
+2026-12-26T06:38:12+00:00 exit 0 Cover.Sheets.H0539 wall 7.02 cpu 5.72 peak-rss-KiB 1422460
+2026-12-26T06:38:12+00:00 output_SHA256=3317ec98fcefc18eb1062adb50446a56918383c14266e6dfeb727f1b14dbc4ec Cover.Sheets.H0539
+2026-12-26T06:38:12+00:00 build Cover.Sheets.H0542 source_SHA256=c0c786092c09c46190ef2034b3f2a9a5fd717b1c113b70775a948b0427e4e538
+2026-12-26T06:38:12+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0542.olean Cover/Sheets/H0542.lean
+2026-12-26T06:38:30+00:00 exit 0 Cover.Sheets.H0542 wall 18.48 cpu 11.8 peak-rss-KiB 1422460
+2026-12-26T06:38:30+00:00 output_SHA256=2d6a403f7b6d7a592cc489666356f6daae814010c33f703ad431f83f7e4acb07 Cover.Sheets.H0542
+2026-12-26T06:38:30+00:00 build Cover.Sheets.H0557 source_SHA256=9f16de49f117eab44bbbd3d97eb361b64db08527e6a0d0a7d1035e97f3af6e4d
+2026-12-26T06:38:30+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0557.olean Cover/Sheets/H0557.lean
+2026-12-26T06:38:49+00:00 exit 0 Cover.Sheets.H0557 wall 18.67 cpu 7.95 peak-rss-KiB 1422460
+2026-12-26T06:38:49+00:00 output_SHA256=82e167381b2d585bc8564bc74f6cc8e579aa532a1cf91ed01fcbfc7d25c8fe67 Cover.Sheets.H0557
+2026-12-26T06:38:49+00:00 build Cover.Sheets.H0560 source_SHA256=2ce8d200ec60ae18e906853641229475dc8cd8bf9922766024aba5bfb5daa69c
+2026-12-26T06:38:49+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0560.olean Cover/Sheets/H0560.lean
+2026-12-26T06:38:57+00:00 exit 0 Cover.Sheets.H0560 wall 8.45 cpu 5.82 peak-rss-KiB 1422460
+2026-12-26T06:38:57+00:00 output_SHA256=d9f798b037771e1f34dc3871a18dc07fa83f7598209613b60e2c647eabfa90dd Cover.Sheets.H0560
+2026-12-26T06:38:57+00:00 build Cover.Sheets.H0563 source_SHA256=0c06bdaf36dd5c7e951dc0091de01f5a189e5ba4df6a2737da70c54c9c693b2b
+2026-12-26T06:38:57+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0563.olean Cover/Sheets/H0563.lean
+2026-12-26T06:39:03+00:00 exit 0 Cover.Sheets.H0563 wall 5.42 cpu 4.46 peak-rss-KiB 1422460
+2026-12-26T06:39:03+00:00 output_SHA256=587242b356e880f466dd69b4c82bbfdb4d01d822da332b5d319b27cc170340b1 Cover.Sheets.H0563
+2026-12-26T06:39:03+00:00 build Cover.Sheets.H0566 source_SHA256=7a3c874135750135b5d11f3a0e6dc1b2b48cc5fcb3a53a1af4977943230663f2
+2026-12-26T06:39:03+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0566.olean Cover/Sheets/H0566.lean
+2026-12-26T06:39:14+00:00 exit 0 Cover.Sheets.H0566 wall 11.22 cpu 7.43 peak-rss-KiB 1422460
+2026-12-26T06:39:14+00:00 output_SHA256=77594b8d52f68e65a7d6dcccd243543288095885a671e421be0635301183acf0 Cover.Sheets.H0566
+2026-12-26T06:39:14+00:00 build Cover.Sheets.H0569 source_SHA256=02372bba4ae88f789ac26fec96ae0a9df0d1e6fc4dfd11d653ae4f0c12307b96
+2026-12-26T06:39:14+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0569.olean Cover/Sheets/H0569.lean
+2026-12-26T06:39:23+00:00 exit 0 Cover.Sheets.H0569 wall 8.95 cpu 5.29 peak-rss-KiB 1422460
+2026-12-26T06:39:23+00:00 output_SHA256=9cbc0e7c34986b1eb9821eb80c33b734704b42bae961dd012c2b88ec8c3b8f80 Cover.Sheets.H0569
+2026-12-26T06:39:23+00:00 build Cover.Sheets.H0572 source_SHA256=5c47343b317a363fca6f6eee8d69916254ee76a4de93e8853b313a11c1f8dfb6
+2026-12-26T06:39:23+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0572.olean Cover/Sheets/H0572.lean
+2026-12-26T06:39:38+00:00 exit 0 Cover.Sheets.H0572 wall 14.69 cpu 6.23 peak-rss-KiB 1422460
+2026-12-26T06:39:38+00:00 output_SHA256=656d8d0892fa0cdb8a2e772ed90c3ed422ca64106e6f6f4b66ed0c69404b9318 Cover.Sheets.H0572
+2026-12-26T06:39:38+00:00 build Cover.Sheets.H0575 source_SHA256=6d85b1099b9fb9d624f89cbfa10bba3d4d1e2af0723c536322460acf7d825d98
+2026-12-26T06:39:38+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0575.olean Cover/Sheets/H0575.lean
+2026-12-26T06:39:53+00:00 exit 0 Cover.Sheets.H0575 wall 15.72 cpu 8.29 peak-rss-KiB 1422460
+2026-12-26T06:39:53+00:00 output_SHA256=62047ef9bf01352ee61e8939bc3ef3207807c65349fe0db6128a1c5499f7fb85 Cover.Sheets.H0575
+2026-12-26T06:39:53+00:00 build Cover.Sheets.H0581 source_SHA256=0616251d51ccca903b0ab8fbc7bba2df9a00d427a98285abbf534d828c51ac4a
+2026-12-26T06:39:53+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0581.olean Cover/Sheets/H0581.lean
+2026-12-26T06:39:59+00:00 exit 0 Cover.Sheets.H0581 wall 5.49 cpu 4.66 peak-rss-KiB 1422460
+2026-12-26T06:39:59+00:00 output_SHA256=825f69f20f0f3566da8f511107ffd9899200c713f2bbd9a0741d1afc90d06be0 Cover.Sheets.H0581
+2026-12-26T06:39:59+00:00 build Cover.Sheets.H0587 source_SHA256=b4d5c94342aa6a0ec91f3003346ac1fd5437bab725b6b744fb7162a09e231d16
+2026-12-26T06:39:59+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0587.olean Cover/Sheets/H0587.lean
+2026-12-26T06:40:02+00:00 exit 0 Cover.Sheets.H0587 wall 3.54 cpu 2.92 peak-rss-KiB 1422460
+2026-12-26T06:40:02+00:00 output_SHA256=4e29a4d0907b68193143ac7f867ecf12d90c421bb2a7ba54a438b0e2c09c7154 Cover.Sheets.H0587
+2026-12-26T06:40:02+00:00 build Cover.Sheets.H0590 source_SHA256=325934714ba1f18ff8bc76de58d36ba001b78df25cd4ae2aba3cd492237db9ba
+2026-12-26T06:40:02+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0590.olean Cover/Sheets/H0590.lean
+2026-12-26T06:40:19+00:00 exit 0 Cover.Sheets.H0590 wall 17.11 cpu 8.05 peak-rss-KiB 1422460
+2026-12-26T06:40:19+00:00 output_SHA256=6e381a73efbd1d1f37d0e8b66159cab52872777a2d8a73b256248794417d09c8 Cover.Sheets.H0590
+2026-12-26T06:40:20+00:00 build Cover.Sheets.H0596 source_SHA256=cee12f3bc69a63cd81b46e725b23a78398418f5cb7a7f24648716aa64254bc94
+2026-12-26T06:40:20+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0596.olean Cover/Sheets/H0596.lean
+2026-12-26T06:40:23+00:00 exit 0 Cover.Sheets.H0596 wall 3.37 cpu 2.2 peak-rss-KiB 1422460
+2026-12-26T06:40:23+00:00 output_SHA256=bf4cf118024fbcbbce52f0ac9d20cada32c30f51e0fdc4cccdd09a93ab4ec426 Cover.Sheets.H0596
+2026-12-26T06:40:23+00:00 build Cover.Sheets.H0602 source_SHA256=9b4ce87adcf471bb91a375b08f43d82c297063d1c6ebe927031aad99d7940109
+2026-12-26T06:40:23+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0602.olean Cover/Sheets/H0602.lean
+2026-12-26T06:40:30+00:00 exit 0 Cover.Sheets.H0602 wall 7.47 cpu 6.29 peak-rss-KiB 1422460
+2026-12-26T06:40:30+00:00 output_SHA256=1c1fdbca936ba9a946bbf9fad37338af47e73ff0256223190cee71ece4626bb5 Cover.Sheets.H0602
+2026-12-26T06:40:30+00:00 build Cover.Sheets.H0605 source_SHA256=8e0bb6a007526a1989f2743e9566446958ecf9e3f6b69748e3079c37654fedb5
+2026-12-26T06:40:30+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0605.olean Cover/Sheets/H0605.lean
+2026-12-26T06:40:46+00:00 exit 0 Cover.Sheets.H0605 wall 15.76 cpu 6.75 peak-rss-KiB 1422460
+2026-12-26T06:40:46+00:00 output_SHA256=03831479cc025f8ea6c4631620072be113343f8769cbb5ea3412181eff12666d Cover.Sheets.H0605
+2026-12-26T06:40:46+00:00 build Cover.Sheets.H0608 source_SHA256=db3653cda02e7651e9b97fc26d6b63bb293ab8f22ce3bd5747ccf4c92d99116d
+2026-12-26T06:40:46+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0608.olean Cover/Sheets/H0608.lean
+2026-12-26T06:41:07+00:00 exit 0 Cover.Sheets.H0608 wall 21.39 cpu 9.07 peak-rss-KiB 1422460
+2026-12-26T06:41:08+00:00 output_SHA256=33c59246ce7d62665bf5462254fa1edd44a3cd0f8b62f83d840c03d47bf34320 Cover.Sheets.H0608
+2026-12-26T06:41:08+00:00 build Cover.Sheets.H0614 source_SHA256=9d0c4dfca7b4f087d8332e4d8c742b4b8cdaa4a67da8ef1b469d90a5f2c8388e
+2026-12-26T06:41:08+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0614.olean Cover/Sheets/H0614.lean
+2026-12-26T06:41:21+00:00 exit 0 Cover.Sheets.H0614 wall 13.7 cpu 5.84 peak-rss-KiB 1422460
+2026-12-26T06:41:21+00:00 output_SHA256=abdb34b4c15c6b2b6b3ea6fe05117f83e36ae13df87e015bd0b00fdd5e597130 Cover.Sheets.H0614
+2026-12-26T06:41:21+00:00 build Cover.Sheets.H0617 source_SHA256=5c33c49514cdc57a3c61b825299db5640e99fdafc1c7bef96953542e92d6036a
+2026-12-26T06:41:21+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0617.olean Cover/Sheets/H0617.lean
+2026-12-26T06:41:32+00:00 exit 0 Cover.Sheets.H0617 wall 10.33 cpu 7.85 peak-rss-KiB 1422460
+2026-12-26T06:41:32+00:00 output_SHA256=32bcecd5a1685f170010a03a9bd97350499c376b1ca7ac83c9257c71479f7aac Cover.Sheets.H0617
+2026-12-26T06:41:32+00:00 build Cover.Sheets.H0620 source_SHA256=0005d310cb6af4ad2c6cc5bb4afdb97ae9837c48669d94e68cced4fd80f99ca1
+2026-12-26T06:41:32+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0620.olean Cover/Sheets/H0620.lean
+2026-12-26T06:41:41+00:00 exit 0 Cover.Sheets.H0620 wall 9.1 cpu 5.68 peak-rss-KiB 1422460
+2026-12-26T06:41:41+00:00 output_SHA256=253f2ad2f7d2e4d436727870470d38bed6d91a1a94bc6fc5d16aa2e9a98c139a Cover.Sheets.H0620
+2026-12-26T06:41:41+00:00 build Cover.Sheets.H0623 source_SHA256=8e864be5485cd1756cb48e33734ffe21d12a5eb34fb2487064029a1a67a901f0
+2026-12-26T06:41:41+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0623.olean Cover/Sheets/H0623.lean
+2026-12-26T06:41:47+00:00 exit 0 Cover.Sheets.H0623 wall 6.72 cpu 5.7 peak-rss-KiB 1422460
+2026-12-26T06:41:47+00:00 output_SHA256=6ce33324f94981c4bdfed76511bbe1cec84739a2db404f4d2a47c7c7ec0bd931 Cover.Sheets.H0623
+2026-12-26T06:41:47+00:00 build Cover.Sheets.H0629 source_SHA256=71994214c66cf989a60226ff8ad37f989b1ce58ac126b780ab55ed7ccc5b291c
+2026-12-26T06:41:47+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0629.olean Cover/Sheets/H0629.lean
+2026-12-26T06:42:05+00:00 exit 0 Cover.Sheets.H0629 wall 17.63 cpu 9.64 peak-rss-KiB 1422460
+2026-12-26T06:42:05+00:00 output_SHA256=1e614d2617daeb88af683e5f9abb77eb5954b19a37f5499a6beaf7f12312b330 Cover.Sheets.H0629
+2026-12-26T06:42:05+00:00 build Cover.Sheets.H0635 source_SHA256=8d12e9be959cedb346f35731562ba9b209f93c49b81814168ee76b8fcdac6e9c
+2026-12-26T06:42:05+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0635.olean Cover/Sheets/H0635.lean
+2026-12-26T06:42:18+00:00 exit 0 Cover.Sheets.H0635 wall 13.23 cpu 11.02 peak-rss-KiB 1422460
+2026-12-26T06:42:18+00:00 output_SHA256=97d933fd65432b2de728d187205f872952eef77ea5210b1f3dcaa297e77ab403 Cover.Sheets.H0635
+2026-12-26T06:42:18+00:00 build Cover.Sheets.H0638 source_SHA256=fe425500afa1f53f657bf237cf6e9da65aa90bfedde47c6cbbe64e301697c93a
+2026-12-26T06:42:18+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0638.olean Cover/Sheets/H0638.lean
+2026-12-26T06:42:39+00:00 exit 0 Cover.Sheets.H0638 wall 20.41 cpu 9.1 peak-rss-KiB 1422460
+2026-12-26T06:42:39+00:00 output_SHA256=e440f8586f82a4aa254a05eb55edb3601174382d842a11dbdddfeaf3711c0d0e Cover.Sheets.H0638
+2026-12-26T06:42:39+00:00 build Cover.Sheets.H0641 source_SHA256=b059011e01f5f034848fb54685658c2818df5b355542c373d2c0b32fcf14a2fe
+2026-12-26T06:42:39+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0641.olean Cover/Sheets/H0641.lean
+2026-12-26T06:42:51+00:00 exit 0 Cover.Sheets.H0641 wall 12.09 cpu 5.23 peak-rss-KiB 1422460
+2026-12-26T06:42:51+00:00 output_SHA256=08a7c5424c6b8f70b2f12720b631a643bab3646a10dbc8cf90ba8f8a7ed6f268 Cover.Sheets.H0641
+2026-12-26T06:42:51+00:00 build Cover.Sheets.H0650 source_SHA256=ed497f7396728b4cbd42889e657bb30f517bf6c35fc52b384edc7c974e51b010
+2026-12-26T06:42:51+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0650.olean Cover/Sheets/H0650.lean
+2026-12-26T06:43:09+00:00 exit 0 Cover.Sheets.H0650 wall 18.59 cpu 8.09 peak-rss-KiB 1422460
+2026-12-26T06:43:09+00:00 output_SHA256=cb452b8560391d0a4ad7ef052a52d649d24cf5689d39da760362baabbf011c0f Cover.Sheets.H0650
+2026-12-26T06:43:09+00:00 build Cover.Sheets.H0659 source_SHA256=8a44fe992e57ebee1c13510605d6e3fac94764bd6caa23d50011ed7263142e28
+2026-12-26T06:43:09+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0659.olean Cover/Sheets/H0659.lean
+2026-12-26T06:43:26+00:00 exit 0 Cover.Sheets.H0659 wall 16.81 cpu 6.99 peak-rss-KiB 1422460
+2026-12-26T06:43:26+00:00 output_SHA256=e1d40f7d443a3e77b4eb60aa37759e9d9c48b4dde8f299365cc3b373a50a88c5 Cover.Sheets.H0659
+2026-12-26T06:43:26+00:00 build Cover.Sheets.H0662 source_SHA256=852bdc07f97c1920b7a0b0a099c4a3a4da99035df33602a480ff6948b488287d
+2026-12-26T06:43:26+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0662.olean Cover/Sheets/H0662.lean
+2026-12-26T06:43:39+00:00 exit 0 Cover.Sheets.H0662 wall 12.31 cpu 6.19 peak-rss-KiB 1422460
+2026-12-26T06:43:39+00:00 output_SHA256=9177d20f9e07f42a1eb2c9f02cbfb3203f5b0e8c2fee12f2485b7a6e41edb306 Cover.Sheets.H0662
+2026-12-26T06:43:39+00:00 build Cover.Sheets.H0665 source_SHA256=86abc007838019f584f7efde874bef25314e4aea4f07df223308f65d52ce6135
+2026-12-26T06:43:39+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0665.olean Cover/Sheets/H0665.lean
+2026-12-26T06:44:00+00:00 exit 0 Cover.Sheets.H0665 wall 21.48 cpu 9.01 peak-rss-KiB 1422460
+2026-12-26T06:44:00+00:00 output_SHA256=a07e85220591fbb3b725588e5af38e269c06b09eb8bfc7426efc53e8403735cf Cover.Sheets.H0665
+2026-12-26T06:44:00+00:00 build Cover.Sheets.H0671 source_SHA256=bc803bcf2ee57af22e77eecf9d0e98aae200da059d6dafdc127e14c5e382d6d9
+2026-12-26T06:44:00+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0671.olean Cover/Sheets/H0671.lean
+2026-12-26T06:44:23+00:00 exit 0 Cover.Sheets.H0671 wall 22.49 cpu 9.44 peak-rss-KiB 1422460
+2026-12-26T06:44:23+00:00 output_SHA256=73fddf2fe35da222bfe99db940512a1816c33c42f440607d5a54f3268773c9c3 Cover.Sheets.H0671
+2026-12-26T06:44:23+00:00 build Cover.Sheets.H0677 source_SHA256=9ecf28d8da23613d44a4b5141f7a2d75c6b78ccaafadc90f572e48e40fd19650
+2026-12-26T06:44:23+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0677.olean Cover/Sheets/H0677.lean
+2026-12-26T06:44:31+00:00 exit 0 Cover.Sheets.H0677 wall 8.1 cpu 5.76 peak-rss-KiB 1422460
+2026-12-26T06:44:31+00:00 output_SHA256=d81fb000e2e5ab0dcacd67ac7e81b6f97ea9c9a836e007821228b9980377f166 Cover.Sheets.H0677
+2026-12-26T06:44:31+00:00 build Cover.Sheets.H0680 source_SHA256=8747c647f4e4baf0baaef035bcef8ce9d94c5ec04f1bf7459dfcd693afd3087a
+2026-12-26T06:44:31+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0680.olean Cover/Sheets/H0680.lean
+2026-12-26T06:44:57+00:00 exit 0 Cover.Sheets.H0680 wall 26.18 cpu 11.7 peak-rss-KiB 1422460
+2026-12-26T06:44:57+00:00 output_SHA256=9375715535ffeabf6dc03f4415073bbf50159a2439654b34b7be3a06b70e6078 Cover.Sheets.H0680
+2026-12-26T06:44:57+00:00 build Cover.Sheets.H0683 source_SHA256=389dbff201a46a9ca6865040256cb20f84e223f40d67d439d5509508b21e41bb
+2026-12-26T06:44:57+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0683.olean Cover/Sheets/H0683.lean
+2026-12-26T06:45:05+00:00 exit 0 Cover.Sheets.H0683 wall 8.17 cpu 4.74 peak-rss-KiB 1422460
+2026-12-26T06:45:05+00:00 output_SHA256=ba95d2be8df394e865b565a9733a77d8f66c0e2b13753e4b6601886cf4ac00cb Cover.Sheets.H0683
+2026-12-26T06:45:05+00:00 build Cover.Sheets.H0686 source_SHA256=8e8d28c222d920bd9ca5ab0a73345f2e3c6be92d5f48ac373b3a5700a830c7aa
+2026-12-26T06:45:05+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0686.olean Cover/Sheets/H0686.lean
+2026-12-26T06:45:14+00:00 exit 0 Cover.Sheets.H0686 wall 8.92 cpu 3.6 peak-rss-KiB 1422460
+2026-12-26T06:45:14+00:00 output_SHA256=39dcc33259ba2bd0c40ff10570c5d80480328bd328843feeaf213494c9549380 Cover.Sheets.H0686
+2026-12-26T06:45:14+00:00 build Cover.Sheets.H0689 source_SHA256=53c96846be0f77ce318234e81300eb0d0f89331c1e01554a1656f1807b11ee12
+2026-12-26T06:45:14+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0689.olean Cover/Sheets/H0689.lean
+2026-12-26T06:45:25+00:00 exit 0 Cover.Sheets.H0689 wall 11.16 cpu 4.94 peak-rss-KiB 1422460
+2026-12-26T06:45:25+00:00 output_SHA256=3cd2cc9902ab733eb5ee5a7cb29be45c4196a5626922a52fa948df593c65808f Cover.Sheets.H0689
+2026-12-26T06:45:25+00:00 build Cover.Sheets.H0692 source_SHA256=b33d45d9b7a94bc0483c159b239128133db9b5b4498245f5afcca8b36321dea0
+2026-12-26T06:45:25+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0692.olean Cover/Sheets/H0692.lean
+2026-12-26T06:45:33+00:00 exit 0 Cover.Sheets.H0692 wall 7.56 cpu 5.59 peak-rss-KiB 1422460
+2026-12-26T06:45:33+00:00 output_SHA256=746b6650ff1ac47d14fbf33d4371e17527b51f7d4702ae664f412605cf0afe0e Cover.Sheets.H0692
+2026-12-26T06:45:33+00:00 build Cover.Sheets.H0698 source_SHA256=20de8235d9e04d91d20a845cd5f3637893924d85326d750aaea0fb9e0338bb14
+2026-12-26T06:45:33+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0698.olean Cover/Sheets/H0698.lean
+2026-12-26T06:46:01+00:00 exit 0 Cover.Sheets.H0698 wall 27.84 cpu 11.43 peak-rss-KiB 1422460
+2026-12-26T06:46:01+00:00 output_SHA256=9c41a1d7451d3c285faefecc57b7b90f033e2b25fdd11a6b2ecb0618c025ad62 Cover.Sheets.H0698
+2026-12-26T06:46:01+00:00 build Cover.Sheets.H0704 source_SHA256=26189c7f7f03f4f05e11d3c4b7daa89e52304fd88bcc6cade76749e695d74c9c
+2026-12-26T06:46:01+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0704.olean Cover/Sheets/H0704.lean
+2026-12-26T06:46:19+00:00 exit 0 Cover.Sheets.H0704 wall 18.36 cpu 10.67 peak-rss-KiB 1422460
+2026-12-26T06:46:19+00:00 output_SHA256=25880ef0c9b4158fb35cbf0574c9ddf832bbb0d1f66ae5a72bb7c2b58be96e54 Cover.Sheets.H0704
+2026-12-26T06:46:19+00:00 build Cover.Sheets.H0710 source_SHA256=4568655c1fe8c8100317415107fc70890bcaf92f95d99688e778a2c60666792d
+2026-12-26T06:46:19+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0710.olean Cover/Sheets/H0710.lean
+2026-12-26T06:46:27+00:00 exit 0 Cover.Sheets.H0710 wall 7.71 cpu 6.3 peak-rss-KiB 1422460
+2026-12-26T06:46:27+00:00 output_SHA256=f68c2c7178171f5656c9a8166105f6c5a20f16389f95c9a86d45286efdcf5b4d Cover.Sheets.H0710
+2026-12-26T06:46:27+00:00 build Cover.Sheets.H0716 source_SHA256=c69ac544720b235ec3146979079961aee1b4020bddf8217ef9fc1d2918f3f9ae
+2026-12-26T06:46:27+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0716.olean Cover/Sheets/H0716.lean
+2026-12-26T06:46:42+00:00 exit 0 Cover.Sheets.H0716 wall 15.72 cpu 11.24 peak-rss-KiB 1422460
+2026-12-26T06:46:42+00:00 output_SHA256=9b5d01fd94a0ef4c33bc133b2a0f61280a6aaa05e29afa80fe8d47fbb50bc894 Cover.Sheets.H0716
+2026-12-26T06:46:42+00:00 build Cover.Sheets.H0719 source_SHA256=1b8661d29be08e504fa27ff9b724a2e96aef145f65d15276c40374837ecea1df
+2026-12-26T06:46:42+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0719.olean Cover/Sheets/H0719.lean
+2026-12-26T06:46:58+00:00 exit 0 Cover.Sheets.H0719 wall 15.9 cpu 6.99 peak-rss-KiB 1422460
+2026-12-26T06:46:58+00:00 output_SHA256=9b8b8502618fc4196d4f4a12aad190003f21040e0b57971d6d78d2ed43c15cff Cover.Sheets.H0719
+2026-12-26T06:46:58+00:00 build Cover.Sheets.H0722 source_SHA256=f7ca01c2741d3212a00ba6d6226402a4f7db92989b7aeacd31013160c1d60722
+2026-12-26T06:46:58+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0722.olean Cover/Sheets/H0722.lean
+2026-12-26T06:47:13+00:00 exit 0 Cover.Sheets.H0722 wall 15.07 cpu 7.44 peak-rss-KiB 1422460
+2026-12-26T06:47:13+00:00 output_SHA256=a475c2fd9ccae65aa592ddf9218b7acc18040bb547b7450d73a5bedbcb029022 Cover.Sheets.H0722
+2026-12-26T06:47:13+00:00 build Cover.Sheets.H0728 source_SHA256=21193c14ddff008634f8fe5476fedd900771cfc32afbf183beaad066f7a6bd13
+2026-12-26T06:47:13+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0728.olean Cover/Sheets/H0728.lean
+2026-12-26T06:47:21+00:00 exit 0 Cover.Sheets.H0728 wall 7.45 cpu 5.61 peak-rss-KiB 1422460
+2026-12-26T06:47:21+00:00 output_SHA256=11e9d6bae0e11642b10cbeef69296c3f3330aa6fac66fe9721c15980905b7e34 Cover.Sheets.H0728
+2026-12-26T06:47:21+00:00 build Cover.Sheets.H0731 source_SHA256=a0673ce2574bc2bab353698c253b8828a33d9c11398448b0e9a7532707ff4503
+2026-12-26T06:47:21+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0731.olean Cover/Sheets/H0731.lean
+2026-12-26T06:47:37+00:00 exit 0 Cover.Sheets.H0731 wall 15.87 cpu 8.14 peak-rss-KiB 1422460
+2026-12-26T06:47:37+00:00 output_SHA256=b600553895214c4053e3f267b7e3d905dfcf3319f20eefe5ee03ad4343ed8938 Cover.Sheets.H0731
+2026-12-26T06:47:37+00:00 build Cover.Sheets.H0743 source_SHA256=85fd039ac7392c7e488c1c0b5c724cd204ccbdeb755cee29db2404003e6a3970
+2026-12-26T06:47:37+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0743.olean Cover/Sheets/H0743.lean
+2026-12-26T06:47:56+00:00 exit 0 Cover.Sheets.H0743 wall 19.59 cpu 12.18 peak-rss-KiB 1422460
+2026-12-26T06:47:56+00:00 output_SHA256=07ed1132fd31093b478b9f172a7259015e7b65fd7c2ecf7d9a0d8ca37d4f3d83 Cover.Sheets.H0743
+2026-12-26T06:47:56+00:00 build Cover.Sheets.H0746 source_SHA256=86b68937e32b98b8ea386e1c3015bcd202739ed8238a4c34cd2236b083372588
+2026-12-26T06:47:56+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0746.olean Cover/Sheets/H0746.lean
+2026-12-26T06:48:14+00:00 exit 0 Cover.Sheets.H0746 wall 17.25 cpu 11.29 peak-rss-KiB 1422460
+2026-12-26T06:48:14+00:00 output_SHA256=164d6d8505eb892043228c11111e0c2e78460614d9fd8532128c7b665a9a674f Cover.Sheets.H0746
+2026-12-26T06:48:14+00:00 build Cover.Sheets.H0752 source_SHA256=c0d5d418df402d6363af7b4b4e97c06e14bfa5451f058755ce98b2d26fc33e31
+2026-12-26T06:48:14+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0752.olean Cover/Sheets/H0752.lean
+2026-12-26T06:48:27+00:00 exit 0 Cover.Sheets.H0752 wall 13.19 cpu 5.92 peak-rss-KiB 1422460
+2026-12-26T06:48:27+00:00 output_SHA256=e01e47c512abc7792634d5b8748f4372069aba319f190711ed62241b3598505f Cover.Sheets.H0752
+2026-12-26T06:48:27+00:00 build Cover.Sheets.H0761 source_SHA256=6f3f415d3ae1080993f05b941efa688a5861c2e76e00f4070fe5aef3895c60a4
+2026-12-26T06:48:27+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0761.olean Cover/Sheets/H0761.lean
+2026-12-26T06:48:35+00:00 exit 0 Cover.Sheets.H0761 wall 8.15 cpu 6.94 peak-rss-KiB 1422460
+2026-12-26T06:48:35+00:00 output_SHA256=ef55d45e704e74aa3eb04991e24b6487816f76d0ae8960890053b2715d656794 Cover.Sheets.H0761
+2026-12-26T06:48:35+00:00 build Cover.Sheets.H0767 source_SHA256=2f0c9727fae8299cdaa9c95608d2cae95dc1272f5547c32e2680181dd4db735e
+2026-12-26T06:48:35+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0767.olean Cover/Sheets/H0767.lean
+2026-12-26T06:48:50+00:00 exit 0 Cover.Sheets.H0767 wall 14.59 cpu 8.75 peak-rss-KiB 1422460
+2026-12-26T06:48:50+00:00 output_SHA256=c7111776f792497652765f80495b179640a5887d9d697e2bc926b998ed4d41f7 Cover.Sheets.H0767
+2026-12-26T06:48:50+00:00 build Cover.Sheets.H0773 source_SHA256=3d4e4ff018be5348e3155a56818b4fe94af4b2347829e043d7e7c92b7faa5ba1
+2026-12-26T06:48:50+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0773.olean Cover/Sheets/H0773.lean
+2026-12-26T06:49:12+00:00 exit 0 Cover.Sheets.H0773 wall 22.46 cpu 10.1 peak-rss-KiB 1422460
+2026-12-26T06:49:12+00:00 output_SHA256=d2eac6b3e9c9222c0990c1b76d5a9b0d4721327fdc36dd149e6ec924b7a32e06 Cover.Sheets.H0773
+2026-12-26T06:49:12+00:00 build Cover.Sheets.H0776 source_SHA256=e60133bb3edb94e1dccb8c02ddab75342fd8ac52b36b4e6e0deff28cfd8d4d5e
+2026-12-26T06:49:12+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0776.olean Cover/Sheets/H0776.lean
+2026-12-26T06:49:21+00:00 exit 0 Cover.Sheets.H0776 wall 9.43 cpu 6.95 peak-rss-KiB 1422460
+2026-12-26T06:49:21+00:00 output_SHA256=e9e40b696d171ffe0db33b33ff706e8d7a5cb6df6de5f977dfd6e4dfc58fb3f5 Cover.Sheets.H0776
+2026-12-26T06:49:21+00:00 build Cover.Sheets.H0779 source_SHA256=8818ed8edafa9cba39994d4556e7a8e1667a47af7f81a409a7bfbc96b4628d91
+2026-12-26T06:49:21+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0779.olean Cover/Sheets/H0779.lean
+2026-12-26T06:49:38+00:00 exit 0 Cover.Sheets.H0779 wall 16.21 cpu 10.29 peak-rss-KiB 1422460
+2026-12-26T06:49:38+00:00 output_SHA256=df6fffd2f4df2a4baed3f0282fdff388168dcf8eccd72fce87681bca073015a2 Cover.Sheets.H0779
+2026-12-26T06:49:38+00:00 build Cover.Sheets.H0788 source_SHA256=62e33808ac30dcd0639d89aa922eb8b4543f39cef3e2f9139f07eb9fa1b9db07
+2026-12-26T06:49:38+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0788.olean Cover/Sheets/H0788.lean
+2026-12-26T06:50:03+00:00 exit 0 Cover.Sheets.H0788 wall 25.8 cpu 9.71 peak-rss-KiB 1422460
+2026-12-26T06:50:03+00:00 output_SHA256=ab41d1bba79eef2cd3924b5149bf496fb2e9cd9083e234db8285a3c5b0eb4f10 Cover.Sheets.H0788
+2026-12-26T06:50:03+00:00 build Cover.Sheets.H0794 source_SHA256=67cd1910c7a4cd8111c16ebfa044ee4df4df2f3cdb0d5fef0258f18060429ddc
+2026-12-26T06:50:03+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0794.olean Cover/Sheets/H0794.lean
+2026-12-26T06:50:18+00:00 exit 0 Cover.Sheets.H0794 wall 14.41 cpu 6.04 peak-rss-KiB 1422460
+2026-12-26T06:50:18+00:00 output_SHA256=89705edc5b9160c20d4751c755e4ace165cfe0f1789d4116a95453a204c44912 Cover.Sheets.H0794
+2026-12-26T06:50:18+00:00 build Cover.Sheets.H0800 source_SHA256=b6dca4c5012ed208e8362cc7b6bc35985eb42a7cc125c2b21fcca581f91e195d
+2026-12-26T06:50:18+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0800.olean Cover/Sheets/H0800.lean
+2026-12-26T06:50:34+00:00 exit 0 Cover.Sheets.H0800 wall 16.54 cpu 9.07 peak-rss-KiB 1422460
+2026-12-26T06:50:34+00:00 output_SHA256=903b59e973127afda192fa6dbb3c051de9f99454edd09108fb7ae3183a376781 Cover.Sheets.H0800
+2026-12-26T06:50:34+00:00 build Cover.Sheets.H0803 source_SHA256=c92e1d6d43fd14ec29378390667dd2f0bdaa38d701df40c3c5cbb187311ae721
+2026-12-26T06:50:34+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0803.olean Cover/Sheets/H0803.lean
+2026-12-26T06:50:44+00:00 exit 0 Cover.Sheets.H0803 wall 9.59 cpu 5.6 peak-rss-KiB 1422460
+2026-12-26T06:50:44+00:00 output_SHA256=43d9c034a9477a9a1c8732f9095528dd10245cb89a4a3be356277d2f5b2d12b0 Cover.Sheets.H0803
+2026-12-26T06:50:44+00:00 build Cover.Sheets.H0806 source_SHA256=40f18e7217ffcee99aeac6df67949983a848a3a3c758929083c36b31f3af555c
+2026-12-26T06:50:44+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0806.olean Cover/Sheets/H0806.lean
+2026-12-26T06:50:59+00:00 exit 0 Cover.Sheets.H0806 wall 15.34 cpu 6.51 peak-rss-KiB 1422460
+2026-12-26T06:50:59+00:00 output_SHA256=be3aad713d763f7295ca0c0f86d4e918d811a133f25438a9f1eaa5a1947dcf05 Cover.Sheets.H0806
+2026-12-26T06:50:59+00:00 build Cover.Sheets.H0812 source_SHA256=c924be5b672cee8addc58fe8b7a344df5ede0c5312e32f8de04663f6df16defe
+2026-12-26T06:50:59+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0812.olean Cover/Sheets/H0812.lean
+2026-12-26T06:51:12+00:00 exit 0 Cover.Sheets.H0812 wall 13.14 cpu 6.3 peak-rss-KiB 1422460
+2026-12-26T06:51:12+00:00 output_SHA256=f9b85ae74e724f714806f50354108146cd218996ae9eba98bd96411778b01c71 Cover.Sheets.H0812
+2026-12-26T06:51:12+00:00 build Cover.Sheets.H0821 source_SHA256=a8a76427ac601a610bfc5e776ee30b7aa8f3d0c2eabf9dc6c8d2ca31c458aee1
+2026-12-26T06:51:12+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sheets/H0821.olean Cover/Sheets/H0821.lean
+2026-12-26T06:51:22+00:00 exit 0 Cover.Sheets.H0821 wall 9.29 cpu 5.51 peak-rss-KiB 1422460
+2026-12-26T06:51:22+00:00 output_SHA256=67ec511cf316d90f9760b72b49763ba0d4e5fbcf32ce6259831963e67a2d7773 Cover.Sheets.H0821
+2026-12-26T06:51:22+00:00 stopped by request
+2026-12-26T06:51:22+00:00 total 168 failures []

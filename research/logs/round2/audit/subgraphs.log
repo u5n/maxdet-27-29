@@ -1,0 +1,16 @@
+source plan SHA256 b290816ff214246b019baec002230f0187f484131da74d385bb46d1c1e64f01c
+local modules 9647
+Cover.Conclusion imports (including itself) 8335
+  Archive27=6 Archive29=54 Catalogue29=1 Closure=9 Cover=7735 Exact=9 Global27=7 Global29=287 Order27=24 Order29=14 Overlap=7 Panel26=55 Six29=78 Types29=40 Upper29=9
+Cover.Ascent imports (including itself) 2149
+  Catalogue29=1 Closure=9 Cover=1777 Exact=9 Global27=7 Global29=237 Order27=24 Order29=14 Overlap=7 Panel26=55 Upper29=9
+Cover.Reports imports (including itself) 6330
+  Catalogue29=1 Closure=9 Cover=5920 Exact=9 Global27=7 Global29=276 Order27=24 Order29=14 Overlap=7 Panel26=55 Upper29=8
+Cover.PoolCheck imports (including itself) 861
+  Archive27=6 Archive29=54 Catalogue29=1 Closure=9 Cover=312 Exact=9 Global27=7 Global29=237 Order27=24 Order29=14 Overlap=7 Panel26=55 Six29=78 Types29=40 Upper29=8
+Global27.Checkpoint imports (including itself) 212
+  Archive27=92 Cover=1 Exact=4 Global27=68 Order27=47
+Global27.Layout08 imports (including itself) 228
+  Archive27=92 Cover=1 Exact=4 Global27=84 Order27=47
+Global27.Span imports (including itself) 232
+  Archive27=92 Cover=1 Exact=4 Global27=88 Order27=47

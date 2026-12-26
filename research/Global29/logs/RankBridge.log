@@ -1,0 +1,12 @@
+2026-12-26 05:18:58 UTC
+6c8c17882fd636c8bf458501504ddb38347ffdceb688cfdcb68ab6bca55c9ce3  Global29/RankBridge.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/RankBridge.olean Global29/RankBridge.lean
+Global29.Mark.impossible {r : ℕ} {g : Raw} {X : Sq 29} {R : FSet} {w : Fin r → I} {m : Mark} (ok : m.check g r = true)
+  (fit : Fits X) (place : Place (gram X) R (g.mat r) w) : False
+'Global29.Mark.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.500s
+user	0m2.448s
+sys	0m1.040s
+BUILD SUCCESS
+2026-12-26 05:19:01 UTC

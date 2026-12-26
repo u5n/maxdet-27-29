@@ -1,0 +1,40 @@
+{
+  "read_at_utc": "2026-12-26 00:43:51",
+  "scope": "Final read-only public metadata recheck. Account-specific permissions excluded.",
+  "get_repo": {
+    "id": "1506639666",
+    "name": "maxdet-27-29",
+    "owner": {
+      "login": "u5n",
+      "id": 26353598,
+      "type": "User",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26353598?v=4",
+      "url": "https://api.github.com/users/u5n"
+    },
+    "repository_full_name": "u5n/maxdet-27-29",
+    "allow_auto_merge": false,
+    "allow_merge_commit": true,
+    "allow_rebase_merge": true,
+    "allow_squash_merge": true,
+    "allow_update_branch": false,
+    "clone_url": "https://github.com/u5n/maxdet-27-29.git",
+    "size": 55142,
+    "default_branch": "main",
+    "git_commits_url": "https://api.github.com/repos/u5n/maxdet-27-29/git/commits{/sha}",
+    "git_refs_url": "https://api.github.com/repos/u5n/maxdet-27-29/git/refs{/sha}",
+    "git_url": "git://github.com/u5n/maxdet-27-29.git",
+    "master_branch": null,
+    "visibility": "public",
+    "archived": false,
+    "is_code_search_indexed": null
+  },
+  "fetch": {
+    "title": "README.md",
+    "modified_date": "2026-12-22T16:57:24Z",
+    "url": "https://github.com/u5n/maxdet-27-29/blob/a3f20f3894d70b7e2d891f12c4db428635447a51/README.md",
+    "display_url": "https://github.com/u5n/maxdet-27-29/blob/a3f20f3894d70b7e2d891f12c4db428635447a51/README.md",
+    "display_title": "README.md",
+    "sha256": "6785e54a0208935b12a2d51e991ee8276520bda71c1adb19139534be5e8274f2",
+    "bytes": 15041
+  }
+}

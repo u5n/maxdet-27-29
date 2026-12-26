@@ -1,0 +1,6 @@
+2026-12-26T04:29:20+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:29:20+00:00 build Cover.Maximum source_SHA256=1cb7ce98e279478a9d85d9ce2e01c645d9ceda8d479d6d691220641451c3c2a0
+2026-12-26T04:29:20+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Maximum.olean Cover/Maximum.lean
+2026-12-26T04:29:22+00:00 exit 0 Cover.Maximum wall 2.47 cpu 1.97 peak-rss-KiB 2586340
+2026-12-26T04:29:22+00:00 output_SHA256=a33a22d786e5752b0302b748a9eab0fb30eb30f2e44ca8f76fd9b73b42b02ea6 Cover.Maximum
+2026-12-26T04:29:22+00:00 total 1 failures []

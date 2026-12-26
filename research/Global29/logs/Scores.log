@@ -1,0 +1,14 @@
+2026-12-26 04:27:48 UTC
+ec18d07b2c9a786b88995a7b8836bdf7d9cf5950113326e0ccf2c60b22efdd53  Global29/Scores.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Scores.olean Global29/Scores.lean
+Global29.Cut.payments {X : Sq 29} {R U F J T : FSet} {d : ℕ} (cut : Cut X R U J T) (c : Candidate (gram X) d)
+  (sub : F ⊆ R) (tw : TwinsOn (A X) R F) :
+  ↑(Finset.card F) ≤ ∑ j ∈ J, expense (gram X) F j + ↑(Finset.card T) ∧
+    2 * ↑(Finset.card F) ≤ ∑ j ∈ J, expense (gram X) F j + (↑(Finset.card J) + 2) * ↑(Finset.card T)
+'Global29.Cut.payments' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.511s
+user	0m2.989s
+sys	0m0.520s
+BUILD SUCCESS
+2026-12-26 04:27:51 UTC

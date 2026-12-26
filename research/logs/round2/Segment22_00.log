@@ -1,0 +1,6 @@
+2026-12-26T04:31:32+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:31:32+00:00 build Cover.Segment22_00 source_SHA256=e77b9c2f840f6126044cef96f4543cf865d2028e25444bc5bcd69949f4895518
+2026-12-26T04:31:32+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Segment22_00.olean Cover/Segment22_00.lean
+2026-12-26T04:31:35+00:00 exit 0 Cover.Segment22_00 wall 2.88 cpu 2.18 peak-rss-KiB 2581420
+2026-12-26T04:31:35+00:00 output_SHA256=8340f419ae1a1693e67297ce5bf41aa61881812a5a6c00f92c5889f7a1b800f8 Cover.Segment22_00
+2026-12-26T04:31:35+00:00 total 1 failures []

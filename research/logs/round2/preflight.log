@@ -1,0 +1,252 @@
+2026-12-26T07:38:34+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:38:34+00:00 command research/Cover/stream.py --mem 2400 --pause ../work/round2/pauseCheck --stop ../work/round2/stopCheck Preflight/V*
+2026-12-26T07:38:34+00:00 build Cover.Preflight.V000 source_SHA256=22bffc6a62849c5339830cfa72f161c13b93983d81a9a52cc18821455c09a375
+2026-12-26T07:38:34+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V000.olean Cover/Preflight/V000.lean
+2026-12-26T07:38:56+00:00 exit 0 Cover.Preflight.V000 wall 21.74 cpu 11.08 peak-rss-KiB 606404
+2026-12-26T07:38:56+00:00 output_SHA256=d760c61ddda2ee771f47487b610acfc6b5c59e700f12a3a8a6b96ad3f7ed8089 Cover.Preflight.V000
+2026-12-26T07:38:56+00:00 build Cover.Preflight.V004 source_SHA256=b5203d3a4f260c9effa57ee57f6b1572e54443f3216fcba1fe522431c5645d14
+2026-12-26T07:38:56+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V004.olean Cover/Preflight/V004.lean
+2026-12-26T07:39:01+00:00 exit 0 Cover.Preflight.V004 wall 5.28 cpu 1.27 peak-rss-KiB 606404
+2026-12-26T07:39:01+00:00 output_SHA256=b24015e0bb2c4f34c11505bb23dea59d260bf58a379d9158b885c579b2fd7fd3 Cover.Preflight.V004
+2026-12-26T07:39:01+00:00 build Cover.Preflight.V011 source_SHA256=49a2c0da94018a25dc9c78e4d0bfe7622715fef10749465d6041bfb70e6641dc
+2026-12-26T07:39:01+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V011.olean Cover/Preflight/V011.lean
+2026-12-26T07:39:21+00:00 exit 0 Cover.Preflight.V011 wall 19.89 cpu 6.27 peak-rss-KiB 606404
+2026-12-26T07:39:21+00:00 output_SHA256=e9e363a5495c00bc7d11241ab840bf9b0120193e2ddfc2085dac0e77190c9907 Cover.Preflight.V011
+2026-12-26T07:39:21+00:00 build Cover.Preflight.V013 source_SHA256=ffbdb598bd239a8e832f029d3a112c55259365e735cab8db3d7d314bace0ede6
+2026-12-26T07:39:21+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V013.olean Cover/Preflight/V013.lean
+2026-12-26T07:39:58+00:00 exit 0 Cover.Preflight.V013 wall 37.59 cpu 14.3 peak-rss-KiB 606404
+2026-12-26T07:39:58+00:00 output_SHA256=9059deb9ca5daf25a90ed297628f1ff97a059b4eb2a8e6758d99a973ee7f5da3 Cover.Preflight.V013
+2026-12-26T07:39:58+00:00 build Cover.Preflight.V016 source_SHA256=652b71b5bdc4369b6b6549eceef46a351e3bae0243904a77bcfb112a34e580dc
+2026-12-26T07:39:58+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V016.olean Cover/Preflight/V016.lean
+2026-12-26T07:40:24+00:00 exit 0 Cover.Preflight.V016 wall 26.0 cpu 14.18 peak-rss-KiB 606404
+2026-12-26T07:40:24+00:00 output_SHA256=bfecd06216d2857c05799f78e283f88d2cbe069db69bd208be3b474b97c89c32 Cover.Preflight.V016
+2026-12-26T07:40:24+00:00 build Cover.Preflight.V018 source_SHA256=d5f410a6abfdcf42ce9a1475c7184fb9a38e7829738acdb16936aa20852d066d
+2026-12-26T07:40:24+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V018.olean Cover/Preflight/V018.lean
+2026-12-26T07:40:45+00:00 exit 0 Cover.Preflight.V018 wall 20.2 cpu 9.4 peak-rss-KiB 606404
+2026-12-26T07:40:45+00:00 output_SHA256=8cd5bbde6dff3396a9c0ab2c1187929455d6f055949f1c5cde1e6643d9fcecf3 Cover.Preflight.V018
+2026-12-26T07:40:45+00:00 build Cover.Preflight.V019 source_SHA256=57467c1ca005cff505ca70e7afa3e9a11a3bf13eb3291c9486a59489939761d1
+2026-12-26T07:40:45+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V019.olean Cover/Preflight/V019.lean
+2026-12-26T07:41:04+00:00 exit 0 Cover.Preflight.V019 wall 19.6 cpu 9.88 peak-rss-KiB 606404
+2026-12-26T07:41:04+00:00 output_SHA256=f84a3597d2d4212f6ebf0d91af7969827163f21111e46155e95bb7dfa0088bdf Cover.Preflight.V019
+2026-12-26T07:41:04+00:00 build Cover.Preflight.V022 source_SHA256=053e3ca16886c97e1609f74e761d989a41d34d931c03dc662e42db5a840ca01a
+2026-12-26T07:41:04+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V022.olean Cover/Preflight/V022.lean
+2026-12-26T07:41:37+00:00 exit 0 Cover.Preflight.V022 wall 32.95 cpu 14.38 peak-rss-KiB 606404
+2026-12-26T07:41:37+00:00 output_SHA256=997170dc67b649948a43b7135abeb5f8d264917d512d214d6c50433fa9469098 Cover.Preflight.V022
+2026-12-26T07:41:37+00:00 build Cover.Preflight.V023 source_SHA256=f21c3b57039c4b426af83220035f09beb65e5ba5cd373ce79c35aa049e461961
+2026-12-26T07:41:37+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V023.olean Cover/Preflight/V023.lean
+2026-12-26T07:41:52+00:00 exit 0 Cover.Preflight.V023 wall 14.49 cpu 6.06 peak-rss-KiB 606404
+2026-12-26T07:41:52+00:00 output_SHA256=4f738059b4c9b2b42a982d56f464bbb1991ef9b35eceb98dd75d217c3f48c821 Cover.Preflight.V023
+2026-12-26T07:41:52+00:00 build Cover.Preflight.V024 source_SHA256=1e4bf7bb902cd9224678fc3324a7b63a8c4a8467735adb75c1d1f25c5dcdca06
+2026-12-26T07:41:52+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V024.olean Cover/Preflight/V024.lean
+2026-12-26T07:41:59+00:00 exit 0 Cover.Preflight.V024 wall 7.18 cpu 4.8 peak-rss-KiB 606404
+2026-12-26T07:41:59+00:00 output_SHA256=173b46fda2fd7b19180f70d8fae304ac50228df09f159b0f66780993b646762a Cover.Preflight.V024
+2026-12-26T07:41:59+00:00 build Cover.Preflight.V027 source_SHA256=abe59845d184d5060128609f27cb411f6c1270fca391314013540299a5c3e595
+2026-12-26T07:41:59+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V027.olean Cover/Preflight/V027.lean
+2026-12-26T07:42:06+00:00 exit 0 Cover.Preflight.V027 wall 7.05 cpu 4.76 peak-rss-KiB 606404
+2026-12-26T07:42:06+00:00 output_SHA256=eab10284ccc680f52c5b436f3a875b19fd174a88f28cc437190445eca5e2a2a5 Cover.Preflight.V027
+2026-12-26T07:42:06+00:00 build Cover.Preflight.V028 source_SHA256=96b03b5f5cada995206744ea6761bc8421e86855f949e9a4e02e475c1c194282
+2026-12-26T07:42:06+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V028.olean Cover/Preflight/V028.lean
+2026-12-26T07:42:09+00:00 exit 0 Cover.Preflight.V028 wall 3.41 cpu 2.73 peak-rss-KiB 606404
+2026-12-26T07:42:09+00:00 output_SHA256=04e2b52635f3acad89e4a004f3d2da9480616103ad131c4221cd9cf735a7a5d6 Cover.Preflight.V028
+2026-12-26T07:42:09+00:00 build Cover.Preflight.V030 source_SHA256=38345d58d37105013e60cc31da65f684fa64a2e8b9c4456a0cdda670392195f7
+2026-12-26T07:42:09+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V030.olean Cover/Preflight/V030.lean
+2026-12-26T07:42:25+00:00 exit 0 Cover.Preflight.V030 wall 15.83 cpu 5.97 peak-rss-KiB 606404
+2026-12-26T07:42:25+00:00 output_SHA256=37a37c269be16c45c0d553223957341e395fe0c19ee4483e628702964be25f98 Cover.Preflight.V030
+2026-12-26T07:42:25+00:00 build Cover.Preflight.V031 source_SHA256=b298de51dbb5a562da95d6016c628770b5c4f094c5dee9d67d6598f64f540e6d
+2026-12-26T07:42:25+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V031.olean Cover/Preflight/V031.lean
+2026-12-26T07:42:34+00:00 exit 0 Cover.Preflight.V031 wall 8.21 cpu 4.67 peak-rss-KiB 606404
+2026-12-26T07:42:34+00:00 output_SHA256=61b4f55c34f972477905d7661343a7729e69e581b977fb62acfcff8938947b4e Cover.Preflight.V031
+2026-12-26T07:42:34+00:00 build Cover.Preflight.V032 source_SHA256=be1c0ccd4220ca81e16c292347f1bc22741efb95063265fc5ffee84acda03dda
+2026-12-26T07:42:34+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V032.olean Cover/Preflight/V032.lean
+2026-12-26T07:42:49+00:00 exit 0 Cover.Preflight.V032 wall 15.37 cpu 6.96 peak-rss-KiB 606404
+2026-12-26T07:42:49+00:00 output_SHA256=bbd1a9802f03f3266f0eae4d15d7d28f53d46f6f6e6d23892806244d9283db80 Cover.Preflight.V032
+2026-12-26T07:42:49+00:00 build Cover.Preflight.V033 source_SHA256=83f583ec2aad524a1a4a6bed7ffd0f1f413a86e131d26ea48ce3ccc3ef4c2745
+2026-12-26T07:42:49+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V033.olean Cover/Preflight/V033.lean
+2026-12-26T07:42:55+00:00 exit 0 Cover.Preflight.V033 wall 6.34 cpu 4.37 peak-rss-KiB 606404
+2026-12-26T07:42:55+00:00 output_SHA256=96712c9a0942f3128e2aaff312e085912658c2d492fb3bbd1084ddcc7003bc6c Cover.Preflight.V033
+2026-12-26T07:42:55+00:00 build Cover.Preflight.V034 source_SHA256=dae927daf32c342c8a6328cac29597fad5a4293c4263a07e8b7504faa1277df5
+2026-12-26T07:42:55+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V034.olean Cover/Preflight/V034.lean
+2026-12-26T07:43:06+00:00 exit 0 Cover.Preflight.V034 wall 10.46 cpu 4.86 peak-rss-KiB 606404
+2026-12-26T07:43:06+00:00 output_SHA256=7d1e922c1e9a465ddefe4ebd2a46f0687dd527addf0f65299706ec3de942fbfb Cover.Preflight.V034
+2026-12-26T07:44:06+00:00 build Cover.Preflight.V035 source_SHA256=9bf0ad2890e5dde19e6f88ab5b3ac5d243780e1bd9e323792be45e44731aa021
+2026-12-26T07:44:06+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V035.olean Cover/Preflight/V035.lean
+2026-12-26T07:44:22+00:00 exit 0 Cover.Preflight.V035 wall 16.63 cpu 6.78 peak-rss-KiB 606404
+2026-12-26T07:44:22+00:00 output_SHA256=aaf74cdf1f698a88b6542763d84386ce6afac9646ac732beadb8180d341fc6f0 Cover.Preflight.V035
+2026-12-26T07:47:03+00:00 build Cover.Preflight.V036 source_SHA256=1477ee1bd0f8850a56458086cb5ed93c291d578ba5167acd6d344c3903142bdf
+2026-12-26T07:47:03+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V036.olean Cover/Preflight/V036.lean
+2026-12-26T07:47:14+00:00 exit 0 Cover.Preflight.V036 wall 10.62 cpu 4.49 peak-rss-KiB 606404
+2026-12-26T07:47:14+00:00 output_SHA256=c9aff78efb130e623e5af325fc182020604d3ea4dbac85bf4e81b1dd3f38fa0a Cover.Preflight.V036
+2026-12-26T07:48:14+00:00 build Cover.Preflight.V001 source_SHA256=fb8b7b0cd2721a1796713e977b023163adde34317a1b2179186aed175bd96e7b
+2026-12-26T07:48:14+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V001.olean Cover/Preflight/V001.lean
+2026-12-26T07:48:38+00:00 exit 0 Cover.Preflight.V001 wall 24.33 cpu 10.39 peak-rss-KiB 606404
+2026-12-26T07:48:38+00:00 output_SHA256=1fe802bbe159b6013c6c7aa2044559ed6878b1d7804f0cdcb9133cdfbe44fdfd Cover.Preflight.V001
+2026-12-26T07:51:59+00:00 build Cover.Preflight.V002 source_SHA256=62736667d88aa663af07c1addfeabce1e4a8cfa752ff47c8cca05f45c2d222bd
+2026-12-26T07:51:59+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V002.olean Cover/Preflight/V002.lean
+2026-12-26T07:52:18+00:00 exit 0 Cover.Preflight.V002 wall 19.39 cpu 5.87 peak-rss-KiB 606404
+2026-12-26T07:52:18+00:00 output_SHA256=a1d4887e4b90d885f0e05dc68023f30a2e7ee8898f3fedc15958f0223a5cd3fb Cover.Preflight.V002
+2026-12-26T07:55:58+00:00 build Cover.Preflight.V003 source_SHA256=8564837e95a193d11ea5163b847069c172a991e237295e032452f82b920d81ac
+2026-12-26T07:55:58+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V003.olean Cover/Preflight/V003.lean
+2026-12-26T07:56:15+00:00 exit 0 Cover.Preflight.V003 wall 16.72 cpu 7.11 peak-rss-KiB 606404
+2026-12-26T07:56:15+00:00 output_SHA256=3782ebf56460961ed298949185bce98e22178970f2f0496028323dc5eb9f063a Cover.Preflight.V003
+2026-12-26T08:01:36+00:00 build Cover.Preflight.V005 source_SHA256=715ef5ebd25b195b68b9d4847db87d638795a636d405d557ec3c5e587290b761
+2026-12-26T08:01:36+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V005.olean Cover/Preflight/V005.lean
+2026-12-26T08:02:18+00:00 exit 0 Cover.Preflight.V005 wall 41.39 cpu 13.52 peak-rss-KiB 606404
+2026-12-26T08:02:18+00:00 output_SHA256=4bf7bec47c4d2086b4294e4ad2de50b2d9b64834f120434bb18f38df568e97c9 Cover.Preflight.V005
+2026-12-26T08:06:58+00:00 build Cover.Preflight.V006 source_SHA256=58a7b838933904e557ad517b3644d8d55da007cc48ce30587cb8c7578a3f2a80
+2026-12-26T08:06:58+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V006.olean Cover/Preflight/V006.lean
+2026-12-26T08:07:55+00:00 exit 0 Cover.Preflight.V006 wall 56.89 cpu 25.29 peak-rss-KiB 909828
+2026-12-26T08:07:55+00:00 output_SHA256=9fc318b3e75a41ae72053b382c3fd66f4bbdc4eb20bd4a62e668b8cb2b59dec0 Cover.Preflight.V006
+2026-12-26T08:10:15+00:00 build Cover.Preflight.V140 source_SHA256=8978f905b1afb13352670c29ecf2bf5451abf95893fe2ebb20da7497266e84d2
+2026-12-26T08:10:15+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V140.olean Cover/Preflight/V140.lean
+2026-12-26T08:12:07+00:00 exit 0 Cover.Preflight.V140 wall 111.74 cpu 45.88 peak-rss-KiB 909828
+2026-12-26T08:12:07+00:00 output_SHA256=4e0a44bb965a8a5ac59df2c2d0b8f97e79122a4fdcd4d29ca9d229a072c9d13e Cover.Preflight.V140
+2026-12-26T08:14:27+00:00 build Cover.Preflight.V007 source_SHA256=cf93d7ddac80b39d62ebf2d700af18a5ad0f44a73e45d8164f362d69c37b857b
+2026-12-26T08:14:27+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V007.olean Cover/Preflight/V007.lean
+2026-12-26T08:15:11+00:00 exit 0 Cover.Preflight.V007 wall 44.01 cpu 17.34 peak-rss-KiB 909828
+2026-12-26T08:15:11+00:00 output_SHA256=65127bb8f65c425625387f397bf68fc31f0f7df56a79e3c67aa10135f7cf5eaf Cover.Preflight.V007
+2026-12-26T08:15:11+00:00 build Cover.Preflight.V139 source_SHA256=9ab5c5210449741a6a0e86d83d4326067882daf823d3ffd2fc6421afea6b478a
+2026-12-26T08:15:11+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V139.olean Cover/Preflight/V139.lean
+2026-12-26T08:16:49+00:00 exit 0 Cover.Preflight.V139 wall 97.53 cpu 46.75 peak-rss-KiB 1466004
+2026-12-26T08:16:49+00:00 output_SHA256=5f30b253e8655aed8a5902690cdd959cbc5a6ad61938004e8f88d3ee96288765 Cover.Preflight.V139
+2026-12-26T08:16:49+00:00 build Cover.Preflight.V008 source_SHA256=73453b23d1642d5b76aed3debc0c52431b74ae1ae288538a5a97eba8e1f1ddfd
+2026-12-26T08:16:49+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V008.olean Cover/Preflight/V008.lean
+2026-12-26T08:17:23+00:00 exit 0 Cover.Preflight.V008 wall 33.69 cpu 13.93 peak-rss-KiB 1466004
+2026-12-26T08:17:23+00:00 output_SHA256=60206da5b04692d4e7dbf039fccefff65bf35f0a655900f73c660f4b72ddde28 Cover.Preflight.V008
+2026-12-26T08:17:23+00:00 build Cover.Preflight.V009 source_SHA256=01824c788f42c757b814faa7cf4e6feff6ad4ba17174baf40ae24590357142cb
+2026-12-26T08:17:23+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V009.olean Cover/Preflight/V009.lean
+2026-12-26T08:17:51+00:00 exit 0 Cover.Preflight.V009 wall 28.54 cpu 8.03 peak-rss-KiB 1466004
+2026-12-26T08:17:51+00:00 output_SHA256=84a9c5edec3a24b52a40b3e6f315a2497039c412a81a642640fae33958d4ff46 Cover.Preflight.V009
+2026-12-26T08:17:51+00:00 build Cover.Preflight.V159 source_SHA256=417644f37e1525862df1653df7fa8fee44c2cb8aad45a751540c5ea18a5597e5
+2026-12-26T08:17:51+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V159.olean Cover/Preflight/V159.lean
+2026-12-26T08:18:33+00:00 exit 0 Cover.Preflight.V159 wall 41.64 cpu 15.78 peak-rss-KiB 1466004
+2026-12-26T08:18:33+00:00 output_SHA256=f02174da5227f7ce439516ec7b5ed0b887f748a6ab9f2302e5b5f686c8d6a3e4 Cover.Preflight.V159
+2026-12-26T08:18:33+00:00 build Cover.Preflight.V010 source_SHA256=74f8c8f9dd818569a758576ed2a3acef5e2333f4e23db12f050e24b020413dd7
+2026-12-26T08:18:33+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V010.olean Cover/Preflight/V010.lean
+2026-12-26T08:19:05+00:00 exit 0 Cover.Preflight.V010 wall 32.03 cpu 10.57 peak-rss-KiB 1466004
+2026-12-26T08:19:05+00:00 output_SHA256=bfeff0f0d0964ae0a9e81c983850184f5f7040a13e25645af549a45a296f9d7c Cover.Preflight.V010
+2026-12-26T08:19:05+00:00 build Cover.Preflight.V160 source_SHA256=372554b95e6e0d701c9a8825384048cc1ec473b62002fc3480b197bb6f4b2c73
+2026-12-26T08:19:05+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V160.olean Cover/Preflight/V160.lean
+2026-12-26T08:19:18+00:00 exit 0 Cover.Preflight.V160 wall 12.7 cpu 5.07 peak-rss-KiB 1466004
+2026-12-26T08:19:18+00:00 output_SHA256=2ec203e4e350bd97765456b8412b764e94fb63bdf94b00bf197ab1ac8e1a1551 Cover.Preflight.V160
+2026-12-26T08:19:18+00:00 build Cover.Preflight.V161 source_SHA256=a2e8be25747e17d3856c46586888823c193eff8fc1323a653fbdbc1d3d206746
+2026-12-26T08:19:18+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V161.olean Cover/Preflight/V161.lean
+2026-12-26T08:19:37+00:00 exit 0 Cover.Preflight.V161 wall 19.47 cpu 7.91 peak-rss-KiB 1466004
+2026-12-26T08:19:37+00:00 output_SHA256=4ba848d8b043537e8ad29cf7c55fbc7e9d0731c15a318e1ac2fd704f516e5029 Cover.Preflight.V161
+2026-12-26T08:19:37+00:00 build Cover.Preflight.V162 source_SHA256=1349544e1480b7db305cdfea5961ae23b6e83b3ccdabefc15bea5fc0589ec1ec
+2026-12-26T08:19:37+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V162.olean Cover/Preflight/V162.lean
+2026-12-26T08:20:16+00:00 exit 0 Cover.Preflight.V162 wall 38.89 cpu 16.35 peak-rss-KiB 1466004
+2026-12-26T08:20:16+00:00 output_SHA256=48716cb9fda8bc16a16c8df9d4952cf432ead246a76aa77f0532d0d5b28d16d2 Cover.Preflight.V162
+2026-12-26T08:20:16+00:00 build Cover.Preflight.V048 source_SHA256=0fe97df68d16b31528e93e2b5b022ac368ecaf426eadea2220f934d5b17e9160
+2026-12-26T08:20:16+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V048.olean Cover/Preflight/V048.lean
+2026-12-26T08:20:41+00:00 exit 0 Cover.Preflight.V048 wall 24.63 cpu 8.45 peak-rss-KiB 1466004
+2026-12-26T08:20:41+00:00 output_SHA256=9f2313fd020e529318cefcb5be798668e957340942aeb9987d9f74820a775348 Cover.Preflight.V048
+2026-12-26T08:20:41+00:00 build Cover.Preflight.V163 source_SHA256=09772e8c1a881cd580b3b53c2e2b5e2ef8538914cfbf59fb812b2431de99fa74
+2026-12-26T08:20:41+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V163.olean Cover/Preflight/V163.lean
+2026-12-26T08:21:37+00:00 exit 0 Cover.Preflight.V163 wall 55.78 cpu 20.58 peak-rss-KiB 1466004
+2026-12-26T08:21:37+00:00 output_SHA256=bb90a716666a66bba3d10090a46378b3893a63bfb9051ea28e3a450d8e96f8a3 Cover.Preflight.V163
+2026-12-26T08:24:33+00:00 build Cover.Preflight.V049 source_SHA256=ea16e926f45c967bd4d6c3f877c683bed6d8028dfd731fad35445783de030166
+2026-12-26T08:24:33+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V049.olean Cover/Preflight/V049.lean
+2026-12-26T08:25:06+00:00 exit 0 Cover.Preflight.V049 wall 33.12 cpu 8.88 peak-rss-KiB 1466004
+2026-12-26T08:25:06+00:00 output_SHA256=5d24d9f175fa93aa0543cb5099e234e5048f7804f8cf7a77638558385f6b58a5 Cover.Preflight.V049
+2026-12-26T08:25:06+00:00 build Cover.Preflight.V158 source_SHA256=e42a8f5ba381e36eee0a5f12aee29ef8a95694f2fa5171c2ad9fc02c58aead89
+2026-12-26T08:25:06+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V158.olean Cover/Preflight/V158.lean
+2026-12-26T08:26:42+00:00 exit 0 Cover.Preflight.V158 wall 95.34 cpu 40.18 peak-rss-KiB 1466004
+2026-12-26T08:26:42+00:00 output_SHA256=399a212ea99bc58dd4d0320724e962625ed70362977b6d2096bcee2f1a669d24 Cover.Preflight.V158
+2026-12-26T08:26:42+00:00 build Cover.Preflight.V164 source_SHA256=5aa4766d66017a5958223f24fff0ace2b9cf55456ce4f5778732ac21db5a130e
+2026-12-26T08:26:42+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V164.olean Cover/Preflight/V164.lean
+2026-12-26T08:27:12+00:00 exit 0 Cover.Preflight.V164 wall 30.19 cpu 11.97 peak-rss-KiB 1466004
+2026-12-26T08:27:12+00:00 output_SHA256=4d5be595718c4f78fdc2d3b7da7a7da4e595ed8fdba31c18861c5da89d7fefed Cover.Preflight.V164
+2026-12-26T08:47:41+00:00 build Cover.Preflight.V012 source_SHA256=4d7e212e7347c2613386cf6c9defe839347d05fee2a3f6620f1cd20948065cb9
+2026-12-26T08:47:41+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V012.olean Cover/Preflight/V012.lean
+2026-12-26T08:47:57+00:00 exit 0 Cover.Preflight.V012 wall 15.89 cpu 9.24 peak-rss-KiB 1466004
+2026-12-26T08:47:57+00:00 output_SHA256=d051df74f64cf276932951b80c11f9627511f8f89d7b963f4dda58543383e25f Cover.Preflight.V012
+2026-12-26T08:47:57+00:00 build Cover.Preflight.V014 source_SHA256=ded6cfc9d478fc97fddfc67b7a9c91dd84b399ff5ce9e53bfd764e742eeab959
+2026-12-26T08:47:57+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V014.olean Cover/Preflight/V014.lean
+2026-12-26T08:48:49+00:00 exit 0 Cover.Preflight.V014 wall 51.68 cpu 20.89 peak-rss-KiB 1466004
+2026-12-26T08:48:49+00:00 output_SHA256=aceed72e3a7fb78bf35465f096778f58ec1cd36efbcde7bbc9d6b3c4d3935469 Cover.Preflight.V014
+2026-12-26T08:48:49+00:00 build Cover.Preflight.V063 source_SHA256=61667d40f5bd9f96dbe19afcb31e8b7d52a6b72aa4caa4b14298ef22158893fe
+2026-12-26T08:48:49+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V063.olean Cover/Preflight/V063.lean
+2026-12-26T08:49:26+00:00 exit 0 Cover.Preflight.V063 wall 37.17 cpu 15.91 peak-rss-KiB 1466004
+2026-12-26T08:49:26+00:00 output_SHA256=4521e5bd785028779937283dc485c1159b17fed5ed9a14b606e13b27b61573cf Cover.Preflight.V063
+2026-12-26T09:00:35+00:00 build Cover.Preflight.V015 source_SHA256=895fe2bf2b815d21c0309ffe0b13de05b1f4430e92e7a90c24a66621c00279c0
+2026-12-26T09:00:35+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V015.olean Cover/Preflight/V015.lean
+2026-12-26T09:01:05+00:00 exit 0 Cover.Preflight.V015 wall 30.06 cpu 12.99 peak-rss-KiB 1466004
+2026-12-26T09:01:05+00:00 output_SHA256=487cee877d8f4099bd1c5f235c371232179ad9abf18e438939e3c53a3ee791df Cover.Preflight.V015
+2026-12-26T09:01:05+00:00 build Cover.Preflight.V017 source_SHA256=fee199180f969e160b096926cc426b38214163a6b32237ba521ba9a2d2fd9eb6
+2026-12-26T09:01:05+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V017.olean Cover/Preflight/V017.lean
+2026-12-26T09:01:41+00:00 exit 0 Cover.Preflight.V017 wall 35.51 cpu 15.13 peak-rss-KiB 1466004
+2026-12-26T09:01:41+00:00 output_SHA256=4d844aa2ba85cd7d7de2139f54fcf49fd985aef4529d856f663dbf27071b28aa Cover.Preflight.V017
+2026-12-26T09:01:41+00:00 build Cover.Preflight.V020 source_SHA256=90a16af060dccbc4aacac4d5eeaaf2bfa5ec8f6da135d5ed98df849a71cfe226
+2026-12-26T09:01:41+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V020.olean Cover/Preflight/V020.lean
+2026-12-26T09:02:02+00:00 exit 0 Cover.Preflight.V020 wall 20.68 cpu 9.77 peak-rss-KiB 1466004
+2026-12-26T09:02:02+00:00 output_SHA256=70ed93f8409c097f78aa6f8127234d9e69c73fec997d5c2d5df5a7eb26019934 Cover.Preflight.V020
+2026-12-26T09:02:02+00:00 build Cover.Preflight.V021 source_SHA256=03fe562a6f0923ebf6c9501aa7cc0e643bc7c6ecd4f7fb05f2fa52a151c77668
+2026-12-26T09:02:02+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V021.olean Cover/Preflight/V021.lean
+2026-12-26T09:02:28+00:00 exit 0 Cover.Preflight.V021 wall 26.18 cpu 12.19 peak-rss-KiB 1466004
+2026-12-26T09:02:28+00:00 output_SHA256=8365288d6921b5b6ba84185fe016438ec59c7db1e71b0b55c3dd891827027bb9 Cover.Preflight.V021
+2026-12-26T09:02:28+00:00 build Cover.Preflight.V025 source_SHA256=9b7932be0b51bc467f2a6876a00371fe70c479f90f79f309922b64d509d01ddc
+2026-12-26T09:02:28+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V025.olean Cover/Preflight/V025.lean
+2026-12-26T09:03:08+00:00 exit 0 Cover.Preflight.V025 wall 40.15 cpu 16.08 peak-rss-KiB 1466004
+2026-12-26T09:03:08+00:00 output_SHA256=ea3a4781db2e103cbf7c2a95b277c59ac0edf2878b2b50c8d62b610eaeccf47c Cover.Preflight.V025
+2026-12-26T09:03:08+00:00 build Cover.Preflight.V026 source_SHA256=9eff8c25e48f1cb7198dcfa6cea939800bd332a2dfda6a71227b3ac3d99e32db
+2026-12-26T09:03:08+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V026.olean Cover/Preflight/V026.lean
+2026-12-26T09:03:53+00:00 exit 0 Cover.Preflight.V026 wall 45.01 cpu 22.66 peak-rss-KiB 1466004
+2026-12-26T09:03:53+00:00 output_SHA256=3c6d98d5f316e3ad3dbc2745c1034250a11c36e1f0bab3a0ed23c4cb2ae37d55 Cover.Preflight.V026
+2026-12-26T09:03:53+00:00 build Cover.Preflight.V029 source_SHA256=6fc7663970c90b7cdf5a4e78a7bf4461c9335dcbdfcd42a879099dcea87c7a51
+2026-12-26T09:03:53+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V029.olean Cover/Preflight/V029.lean
+2026-12-26T09:04:07+00:00 exit 0 Cover.Preflight.V029 wall 14.41 cpu 7.57 peak-rss-KiB 1466004
+2026-12-26T09:04:07+00:00 output_SHA256=6c2d60305bd27288f9a666858c178fa4f30a39c41dcc8bfdfabeae10737eadb6 Cover.Preflight.V029
+2026-12-26T09:04:07+00:00 build Cover.Preflight.V064 source_SHA256=1bd7da2007a584e83b12765325b21b29cbebf9926bc9ebfb5dafa1c2f7324fd0
+2026-12-26T09:04:07+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V064.olean Cover/Preflight/V064.lean
+2026-12-26T09:04:28+00:00 exit 0 Cover.Preflight.V064 wall 20.91 cpu 14.7 peak-rss-KiB 1466004
+2026-12-26T09:04:28+00:00 output_SHA256=72cf3661045423cfc6b8968f613b7b316a1ed9d15a730fd36ed14792cfd0d18e Cover.Preflight.V064
+2026-12-26T09:04:29+00:00 build Cover.Preflight.V069 source_SHA256=cd81558f148a56b1729cd8e5123599e2d15f38b1740bf8b4204407a545d051a7
+2026-12-26T09:04:29+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V069.olean Cover/Preflight/V069.lean
+2026-12-26T09:05:13+00:00 exit 0 Cover.Preflight.V069 wall 44.92 cpu 19.08 peak-rss-KiB 1466004
+2026-12-26T09:05:13+00:00 output_SHA256=30e8ec27b1fc5ed895768f1829ed987baa619f3bff8c86189352d0139f6621e5 Cover.Preflight.V069
+2026-12-26T09:05:14+00:00 build Cover.Preflight.V073 source_SHA256=ccee6a72ae620d25ca651f8c60b8f910a0e40e545575e0a1896ac6678fde7bbf
+2026-12-26T09:05:14+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V073.olean Cover/Preflight/V073.lean
+2026-12-26T09:05:50+00:00 exit 0 Cover.Preflight.V073 wall 36.13 cpu 15.08 peak-rss-KiB 1466004
+2026-12-26T09:05:50+00:00 output_SHA256=db448bde1751bec6ac1a6741c0895b7fa614aedc426749efc41f879c0c1bf9d5 Cover.Preflight.V073
+2026-12-26T09:05:50+00:00 build Cover.Preflight.V074 source_SHA256=f4d8a87afd01fe884ada46dedd7c50563a8e5bb84c5f39880c7c20f77237c753
+2026-12-26T09:05:50+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V074.olean Cover/Preflight/V074.lean
+2026-12-26T09:06:16+00:00 exit 0 Cover.Preflight.V074 wall 25.84 cpu 10.86 peak-rss-KiB 1466004
+2026-12-26T09:06:16+00:00 output_SHA256=4196a77d73bb618401ec1a6ffed5e913bdf1676026155ea064ffaded73b66e49 Cover.Preflight.V074
+2026-12-26T09:06:16+00:00 build Cover.Preflight.V075 source_SHA256=d3795e6b21e3d70e9d81eeaf5987e6409b8e727abef0cfdc6198bbe40a1f1d85
+2026-12-26T09:06:16+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V075.olean Cover/Preflight/V075.lean
+2026-12-26T09:06:58+00:00 exit 0 Cover.Preflight.V075 wall 42.87 cpu 17.43 peak-rss-KiB 1466004
+2026-12-26T09:06:58+00:00 output_SHA256=13f93b96d2602f4afb9fa8f5a5fe95c2b9d117d12c82d7d33d8aa22f4952d8ca Cover.Preflight.V075
+2026-12-26T09:06:58+00:00 build Cover.Preflight.V130 source_SHA256=cd06901d48257851f985a31884f0ca435a3bc5dac3d1bffe4f11a80497275fd9
+2026-12-26T09:06:58+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V130.olean Cover/Preflight/V130.lean
+2026-12-26T09:08:32+00:00 exit 0 Cover.Preflight.V130 wall 93.53 cpu 38.53 peak-rss-KiB 1805788
+2026-12-26T09:08:32+00:00 output_SHA256=22edbf21c2b86fa1e2c9c4eda98634a319a37f2dabc65db791670e18ae7f8757 Cover.Preflight.V130
+2026-12-26T09:08:32+00:00 build Cover.Preflight.V037 source_SHA256=55bfb15f5011fb14f87ea422988f9209e0347d7a31ee45627102dd2c176215bf
+2026-12-26T09:08:32+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V037.olean Cover/Preflight/V037.lean
+2026-12-26T09:10:00+00:00 exit 0 Cover.Preflight.V037 wall 88.39 cpu 30.47 peak-rss-KiB 1805788
+2026-12-26T09:10:00+00:00 output_SHA256=35f26f11fc3f4bc7439e04f3a49331a2c3c8fa7063ccffecd48d2e996ca44485 Cover.Preflight.V037
+2026-12-26T09:10:00+00:00 build Cover.Preflight.V129 source_SHA256=781f266897ba9bb43c57cf291b0e83b64506d7fb5fa0e278f9448548fb63b660
+2026-12-26T09:10:00+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V129.olean Cover/Preflight/V129.lean
+2026-12-26T09:11:01+00:00 exit 0 Cover.Preflight.V129 wall 60.63 cpu 34.35 peak-rss-KiB 1805788
+2026-12-26T09:11:01+00:00 output_SHA256=5caf836ba1a7d99e95025d4038c59542d6e309c24fd692c8f2bfe3ec8a4d8c9c Cover.Preflight.V129
+2026-12-26T09:11:01+00:00 build Cover.Preflight.V131 source_SHA256=844215b1899cc69ed66ee1a640df0649bbedd699418aff72fb5fc618f4a2b116
+2026-12-26T09:11:01+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V131.olean Cover/Preflight/V131.lean
+2026-12-26T09:11:36+00:00 exit 0 Cover.Preflight.V131 wall 35.14 cpu 18.84 peak-rss-KiB 1805788
+2026-12-26T09:11:36+00:00 output_SHA256=648398dd7c1b3389eb4118ae183f4300c544aaf68994418890555e5521b0f284 Cover.Preflight.V131
+2026-12-26T09:11:36+00:00 build Cover.Preflight.V132 source_SHA256=8308654c5f1739d8ab2dcb64e294774814d5e0b805d8e3b2e8ebe94a1f30d7cb
+2026-12-26T09:11:36+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V132.olean Cover/Preflight/V132.lean
+2026-12-26T09:12:43+00:00 exit 0 Cover.Preflight.V132 wall 66.96 cpu 30.57 peak-rss-KiB 1805788
+2026-12-26T09:12:43+00:00 output_SHA256=02cacb5766c2fd99be08210d6ddda10f61270ebc3a2ff8e9e61a072b954862c9 Cover.Preflight.V132
+2026-12-26T09:12:43+00:00 build Cover.Preflight.V133 source_SHA256=cde28cc7a5008d2371ba27cb20d114288f86dc9a032b3b58dee77692b770b438
+2026-12-26T09:12:43+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V133.olean Cover/Preflight/V133.lean
+2026-12-26T09:13:44+00:00 exit 0 Cover.Preflight.V133 wall 60.51 cpu 31.61 peak-rss-KiB 1805788
+2026-12-26T09:13:44+00:00 output_SHA256=1459a6900b3a35430f09546e4b439e32df63ba5f7144f4648d72423672aefe3e Cover.Preflight.V133
+2026-12-26T09:13:44+00:00 build Cover.Preflight.V134 source_SHA256=8708cd145e257d356e33aab46dd3f3f985c140957e93e016fc475eff430eb9a8
+2026-12-26T09:13:44+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V134.olean Cover/Preflight/V134.lean
+2026-12-26T09:14:24+00:00 exit 0 Cover.Preflight.V134 wall 40.67 cpu 17.21 peak-rss-KiB 1805788
+2026-12-26T09:14:24+00:00 output_SHA256=9bc39c10498cb8e63ccafff97a7125fc4042020251f26c5d1da37bf2db445a6c Cover.Preflight.V134
+2026-12-26T09:14:24+00:00 build Cover.Preflight.V128 source_SHA256=ab904af118b6fb8e280f462d761b1a2e915d8d0866cd90102791ab1126048ce2
+2026-12-26T09:14:24+00:00 $ lean -j1 -M2400 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Preflight/V128.olean Cover/Preflight/V128.lean
+2026-12-26T09:15:28+00:00 exit 0 Cover.Preflight.V128 wall 64.0 cpu 38.84 peak-rss-KiB 1805788
+2026-12-26T09:15:28+00:00 output_SHA256=cde97c20d1f3eddacba220a5c24676dd753a107eeeee553eae14c200cdc7a0ae Cover.Preflight.V128
+2026-12-26T09:15:28+00:00 stopped by request
+2026-12-26T09:15:28+00:00 total 62 failures [] remaining 107

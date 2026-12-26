@@ -1,0 +1,6 @@
+2026-12-26T05:23:09+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:23:09+00:00 build Cover.Filter source_SHA256=b27af2c1a1b5bea1135cc378c0f3cd5ba5b412d51b6551193f94c6651f678cf7
+2026-12-26T05:23:09+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Filter.olean Cover/Filter.lean
+2026-12-26T05:23:12+00:00 exit 0 Cover.Filter wall 2.98 cpu 1.77 peak-rss-KiB 2585320
+2026-12-26T05:23:12+00:00 output_SHA256=5bcd90d59294b4fd23ef90dc8f70198fb5f9026a382bbe42cf034327d04028ce Cover.Filter
+2026-12-26T05:23:12+00:00 total 1 failures []

@@ -1,0 +1,11 @@
+2026-12-26 06:54:23 UTC
+596f1e49449031e9551292a5c3581d5c779c3007c8e8cf7645cfd5f69ef1e8b2  Global29/SchurGeometry.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurGeometry.olean Global29/SchurGeometry.lean
+'Global29.Schur.Data.from_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Schur.Data.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.177s
+user	0m6.088s
+sys	0m3.089s
+BUILD SUCCESS
+2026-12-26 06:54:55 UTC

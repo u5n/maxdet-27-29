@@ -1,0 +1,6 @@
+2026-12-26T05:44:39+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:44:39+00:00 build Cover.Gate source_SHA256=eec9895bce6c36a6807ad6db4c4f5a588dc9d2cc74100d7edd4c0b48a5c8838b
+2026-12-26T05:44:39+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Gate.olean Cover/Gate.lean
+2026-12-26T05:44:46+00:00 exit 0 Cover.Gate wall 7.16 cpu 2.46 peak-rss-KiB 2611184
+2026-12-26T05:44:46+00:00 output_SHA256=66fa0cfd4b19426eeacabef582d5d918340a32dac9812673001a9835104a6515 Cover.Gate
+2026-12-26T05:44:46+00:00 total 1 failures []

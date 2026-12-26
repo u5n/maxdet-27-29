@@ -1,0 +1,13 @@
+2026-12-26 08:44:41 UTC
+9d633239d58568971b85b4643199a817de60f6efb73773e2f0153377ff2927c2  Global29/Column.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Column.olean Global29/Column.lean
+Global29.Column.exclude {a : Core} {xs : List (ℕ × Weight)} {w : Weight} {X : Sq 29} {p : Fin 27 → Fin 29}
+  (legal : a.legal = true) (ok : a.prune a.start xs = true) (endgame : a.finish (Core.dropList a.start xs) w = true)
+  (sign : Signs X) (gram_eq : ∀ (i j : Fin 27), gram X (p i) (p j) = a.g.mat 27 i j) : False
+'Global29.Column.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m18.899s
+user	0m6.839s
+sys	0m13.383s
+BUILD SUCCESS
+2026-12-26 08:46:00 UTC

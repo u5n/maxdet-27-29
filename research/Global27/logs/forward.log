@@ -1,0 +1,29 @@
+2026-12-26T10:02:26+00:00
+trial 0
+sum 2 1 1 entire
+sum 3 1 1 entire
+sum 4 1 1 entire
+sum 5 1 2 entire
+sum 6 2 4 entire
+sum 7 4 8 entire
+sum 8 8 16 entire
+sum 9 16 50 entire
+sum 10 50 156 entire
+sum 11 156 594 entire
+sum 12 594 2120 entire
+
+real	0m16.516s
+user	0m1.321s
+sys	0m0.044s
+trial 8
+order 8 total 109 kept 8 groups 1 {'diagonal': 95, 'scan': 6} hints 101
+sum 9 8 19 entire
+sum 10 19 41 entire
+sum 11 41 174 entire
+sum 12 174 638 entire
+sum 13 638 3871 entire
+
+real	0m35.004s
+user	0m2.381s
+sys	0m0.117s
+2026-12-26T10:03:18+00:00

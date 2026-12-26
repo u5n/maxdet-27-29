@@ -1,0 +1,29 @@
+2026-12-25T21:25:25Z Research directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T21:25:25Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T21:25:25Z exit=0 elapsed=0.051s peak_child_RSS_so_far=89016KiB
+2026-12-25T21:25:25Z $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -B replay_batch.py --dest /workspace/scratch/e6d7a8ce649b/work/researchbuild --modules /workspace/scratch/e6d7a8ce649b/work/archive29/six-order.txt
+source_SHA256=819191bba9ad66a76fe7ef8f2ebedeacc1c05666dd717ee93cd0274257050bdf Six29.ShellAlgebra
+source_SHA256=3297f84bddc1b5963d242ef2bcee37c83e0df36b4d1f236b98d4f4cdd99ecb50 Six29.Shell
+source_SHA256=669c8ccca8672e2fae6412b0e98d4e851a21fb3240521c4f0ffefad92dd5e409 Six29.ShellBatch0
+source_SHA256=931503f465e46af4713ed2c4e32727cfa7003fdcc57d4ffbed8c37a80c771608 Six29.ShellBatch1
+source_SHA256=65bd4dec2b976cae92a93cdf62eecee06bb3f8a4a3271fe49b7ea9af26fb94bb Six29.ShellBatch2
+source_SHA256=ef86cd513843a4aa0146cc76d90b1ccc9e63ba952d8ee955c18ab66b9048258e Six29.ShellBatch3
+source_SHA256=61707733a41bc653bb73548a3a0b5709e79528e914bd1724dbce4be6856ead4d Six29.ShellBatch4
+source_SHA256=9a9d293883432be15b0df8a9a486cbba7b4aabd8c535b53888499ce5fce62202 Six29.ShellBatch5
+source_SHA256=e4b7a1a8b809cf918320182576f233694d1de64629aff46024f8220efd5f0021 Six29.Reject
+2026-12-25T21:25:31+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+external environment loaded, 3 direct imports, 9 targets
+passed Six29.ShellAlgebra 20 entries 552ms
+passed Six29.Shell 21 entries 245ms
+passed Six29.ShellBatch0 56 entries 14658ms
+passed Six29.ShellBatch1 56 entries 12931ms
+passed Six29.ShellBatch2 56 entries 14330ms
+passed Six29.ShellBatch3 49 entries 13124ms
+passed Six29.ShellBatch4 35 entries 12360ms
+passed Six29.ShellBatch5 35 entries 17592ms
+passed Six29.Reject 0 entries 0ms
+batch passed 9
+2026-12-25T21:29:42+00:00 batch replay completed 9 elapsed 251.04
+2026-12-25T21:29:42Z exit=0 elapsed=256.823s peak_child_RSS_so_far=1625636KiB
+2026-12-25T21:29:42Z replay passed 9 modules

@@ -1,0 +1,17 @@
+2026-12-26 04:44:23 UTC
+27df4a40f1473e106a90b0aa0d5b7d593d80e95f1851e1c56388de98a45a5e46  Global29/Scalar.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Scalar.olean Global29/Scalar.lean
+Global29.limit_grow {G : Sq 29} {R : FSet} {j : I} {d : ℕ} (c : Candidate G d) (mx : Maximum G (insert j R))
+  (gr : Greedy G R j) : Limit G R
+Global29.reject {X : Sq 29} {R U F M : FSet} {d : ℕ} {a : Rates} {b T : ℤ} (s : Signs X) (c : Candidate (gram X) d)
+  (sm : Catalogue29.Smaller (gram X) (gram Xᵀ)) (pins : U ⊆ R) (pin : ∀ i ∈ U, Pinned (A X) R i)
+  (iso : Isolated (gram X) R F) (sub : F ⊆ R) (rem : M = R \ F) (bc : blockCost (gram X) M ↑(Finset.card F) ≤ b)
+  (rates : a.Valid (Finset.card Rᶜ) (Finset.card F) (Finset.card M) (Finset.card U) b (vol (gram X) R) T)
+  (cap : ∀ i ∈ Rᶜ, scale * vol (gram X) (insert i R) ≤ vol (gram X) R * a.hi) : (gram X).det ≤ T
+'Global29.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.290s
+user	0m2.407s
+sys	0m0.861s
+BUILD SUCCESS
+2026-12-26 04:44:26 UTC

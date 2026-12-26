@@ -1,0 +1,9 @@
+2026-12-26 07:43:53 UTC
+6b7f3ff35839dc73d29309e7f1efb73303e6cd719dbd027b388c335520d17dcf  Global29/ShortTables.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortTables.olean Global29/ShortTables.lean
+
+real	0m1.799s
+user	0m1.045s
+sys	0m0.367s
+BUILD SUCCESS
+2026-12-26 07:43:55 UTC

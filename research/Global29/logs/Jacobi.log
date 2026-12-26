@@ -1,0 +1,12 @@
+2026-12-26 07:14:23 UTC
+3cc3883e87cd44d553bd0e41490dc9c9044bed87a465f08b0344ffb1b87c3816  Global29/Jacobi.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Jacobi.olean Global29/Jacobi.lean
+Global29.Jacobi.alive {R : Set29} {G : Sq 29} {d : ℕ} (c : Candidate G d) (i : I) (hi : i ∉ R)
+  (size : Finset.card R = 27) (m : ℕ) : drop (vol G R).toNat (vol G (insert i R)).toNat m ≠ true
+'Global29.Jacobi.alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m14.328s
+user	0m3.808s
+sys	0m2.122s
+BUILD SUCCESS
+2026-12-26 07:14:37 UTC

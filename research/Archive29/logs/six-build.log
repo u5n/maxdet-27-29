@@ -1,0 +1,72 @@
+2026-12-25T21:15:16Z Research directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T21:15:16Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T21:15:16Z exit=0 elapsed=0.079s peak_child_RSS_so_far=88876KiB
+2026-12-25T21:15:16Z Six29/Shell.lean source_SHA256=3297f84bddc1b5963d242ef2bcee37c83e0df36b4d1f236b98d4f4cdd99ecb50
+2026-12-25T21:15:16Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Shell.olean Six29/Shell.lean
+'Six29.Shell.tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.Shell.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:16:27Z exit=0 elapsed=71.012s peak_child_RSS_so_far=2380628KiB
+2026-12-25T21:16:27Z Six29/ShellBatch0.lean source_SHA256=669c8ccca8672e2fae6412b0e98d4e851a21fb3240521c4f0ffefad92dd5e409
+2026-12-25T21:16:27Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/ShellBatch0.olean Six29/ShellBatch0.lean
+'Six29.reject00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject07' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:18:04Z exit=0 elapsed=96.708s peak_child_RSS_so_far=2380628KiB
+2026-12-25T21:18:04Z Six29/ShellBatch1.lean source_SHA256=931503f465e46af4713ed2c4e32727cfa7003fdcc57d4ffbed8c37a80c771608
+2026-12-25T21:18:04Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/ShellBatch1.olean Six29/ShellBatch1.lean
+'Six29.reject08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject15' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:18:25Z exit=0 elapsed=21.161s peak_child_RSS_so_far=2515200KiB
+2026-12-25T21:18:25Z Six29/ShellBatch2.lean source_SHA256=65bd4dec2b976cae92a93cdf62eecee06bb3f8a4a3271fe49b7ea9af26fb94bb
+2026-12-25T21:18:25Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/ShellBatch2.olean Six29/ShellBatch2.lean
+'Six29.reject16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject23' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:18:49Z exit=0 elapsed=23.943s peak_child_RSS_so_far=2515200KiB
+2026-12-25T21:18:49Z Six29/ShellBatch3.lean source_SHA256=ef86cd513843a4aa0146cc76d90b1ccc9e63ba952d8ee955c18ab66b9048258e
+2026-12-25T21:18:49Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/ShellBatch3.olean Six29/ShellBatch3.lean
+'Six29.reject24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:19:12Z exit=0 elapsed=23.071s peak_child_RSS_so_far=2515200KiB
+2026-12-25T21:19:12Z Six29/ShellBatch4.lean source_SHA256=61707733a41bc653bb73548a3a0b5709e79528e914bd1724dbce4be6856ead4d
+2026-12-25T21:19:12Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/ShellBatch4.olean Six29/ShellBatch4.lean
+'Six29.reject31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject35' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:21:28Z exit=0 elapsed=136.192s peak_child_RSS_so_far=2515200KiB
+2026-12-25T21:21:28Z Six29/ShellBatch5.lean source_SHA256=9a9d293883432be15b0df8a9a486cbba7b4aabd8c535b53888499ce5fce62202
+2026-12-25T21:21:28Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/ShellBatch5.olean Six29/ShellBatch5.lean
+'Six29.reject36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.reject40' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T21:23:48Z exit=0 elapsed=139.606s peak_child_RSS_so_far=2515200KiB
+2026-12-25T21:23:48Z Six29/Reject.lean source_SHA256=e4b7a1a8b809cf918320182576f233694d1de64629aff46024f8220efd5f0021
+2026-12-25T21:23:48Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Six29/Reject.olean Six29/Reject.lean
+2026-12-25T21:24:41Z exit=0 elapsed=53.397s peak_child_RSS_so_far=2515200KiB
+2026-12-25T21:24:41Z build passed 8 modules

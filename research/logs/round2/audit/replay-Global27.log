@@ -1,0 +1,372 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 9647 modules, selected 109
+2026-12-26T10:34:27+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:34:27+00:00 exit=0 elapsed=0.31
+2026-12-26T10:34:27+00:00 replay 1/109 Global27.Adjoin source_SHA256=1255b665bed5d2b80d7e366a86da01c5b9613dd62c7b50ca9a776f8e8cdda981
+passed Global27.Adjoin
+Kernel replay passed 1
+2026-12-26T10:34:31+00:00 replay elapsed=3.69 Global27.Adjoin
+2026-12-26T10:34:31+00:00 replay 2/109 Global27.Code source_SHA256=fb9a0c1f1dc41cec9bd6e1280b053b9268fedac16909d46ec4c1a4fd3a57cbcf
+passed Global27.Code
+Kernel replay passed 1
+2026-12-26T10:34:33+00:00 replay elapsed=2.66 Global27.Code
+2026-12-26T10:34:33+00:00 replay 3/109 Global27.Algorithm source_SHA256=164e3f7c50e7f26766853304e3cccf56553efd068d54382aea06e93bb482144f
+passed Global27.Algorithm
+Kernel replay passed 1
+2026-12-26T10:34:36+00:00 replay elapsed=3.10 Global27.Algorithm
+2026-12-26T10:34:36+00:00 replay 4/109 Global27.Border source_SHA256=2fccc691f3b21214ca5ab6040f77b9ec3eae2a9cd44920d533c0ae57724806b9
+passed Global27.Border
+Kernel replay passed 1
+2026-12-26T10:34:40+00:00 replay elapsed=3.99 Global27.Border
+2026-12-26T10:34:40+00:00 replay 5/109 Global27.Frame source_SHA256=77b9b2b0dd1b9db32889e016e25bc91781ed92e289bd60a0ae57145703e30026
+passed Global27.Frame
+Kernel replay passed 1
+2026-12-26T10:34:44+00:00 replay elapsed=4.02 Global27.Frame
+2026-12-26T10:34:44+00:00 replay 6/109 Global27.Steps source_SHA256=40263663945204dacecd81ff0367c2db3f5258bcf8cf0c1458ea75b056628af8
+passed Global27.Steps
+Kernel replay passed 1
+2026-12-26T10:34:48+00:00 replay elapsed=3.25 Global27.Steps
+2026-12-26T10:34:48+00:00 replay 7/109 Global27.Walk source_SHA256=1b1a5015999833b00311ee96e7871945937a444419ddccb9e3a0d00c5fb13984
+passed Global27.Walk
+Kernel replay passed 1
+2026-12-26T10:34:51+00:00 replay elapsed=3.77 Global27.Walk
+2026-12-26T10:34:51+00:00 replay 8/109 Global27.Place source_SHA256=f72adabef34ae082b5f67ba6d0a9941fea4ce59c9cbccf73fe389f71ac66ac0e
+passed Global27.Place
+Kernel replay passed 1
+2026-12-26T10:34:55+00:00 replay elapsed=3.39 Global27.Place
+2026-12-26T10:34:55+00:00 replay 9/109 Global27.Order source_SHA256=65a64b7d53689bdf8a66d64c5979389acd92346dd54dc2e42bfd5b19366b4477
+passed Global27.Order
+Kernel replay passed 1
+2026-12-26T10:34:58+00:00 replay elapsed=3.58 Global27.Order
+2026-12-26T10:34:58+00:00 replay 10/109 Global27.Align source_SHA256=19292231f56e604561becd18eca6e7be5a58f8b7441c6b082ec249ac69c6085a
+passed Global27.Align
+Kernel replay passed 1
+2026-12-26T10:35:02+00:00 replay elapsed=3.88 Global27.Align
+2026-12-26T10:35:02+00:00 replay 11/109 Global27.Poly source_SHA256=363db2f249c335e2c41e11873e9d3d3eb12c3c7452c4dd1c5943bc11388101d1
+passed Global27.Poly
+Kernel replay passed 1
+2026-12-26T10:35:05+00:00 replay elapsed=2.62 Global27.Poly
+2026-12-26T10:35:05+00:00 replay 12/109 Global27.Digits source_SHA256=0ed4c8c257ec64e42ce453047595a6301970a617a4d4aef087b6decedf6835d5
+passed Global27.Digits
+Kernel replay passed 1
+2026-12-26T10:35:08+00:00 replay elapsed=3.09 Global27.Digits
+2026-12-26T10:35:08+00:00 replay 13/109 Global27.Unsigned source_SHA256=6512355657e40b72ee9d13cb603abd0677b93f893d5902fdd22f9fc70d95f092
+passed Global27.Unsigned
+Kernel replay passed 1
+2026-12-26T10:35:11+00:00 replay elapsed=3.36 Global27.Unsigned
+2026-12-26T10:35:11+00:00 replay 14/109 Global27.Box source_SHA256=89524fa521065553e0493b2f9be2dbf27e00f7cdbfcdf6a1e9722251489c7cc0
+passed Global27.Box
+Kernel replay passed 1
+2026-12-26T10:35:16+00:00 replay elapsed=4.83 Global27.Box
+2026-12-26T10:35:16+00:00 replay 15/109 Global27.Protocol source_SHA256=fe2644fa31001e27838a1716ecb71e167b0613778ad0a0559ebeca20b57f226b
+passed Global27.Protocol
+Kernel replay passed 1
+2026-12-26T10:35:22+00:00 replay elapsed=6.01 Global27.Protocol
+2026-12-26T10:35:22+00:00 replay 16/109 Global27.Validate source_SHA256=451db96187d0e29206366edd029d1fe9c2945b4efc939ab7cff42395ede84d55
+passed Global27.Validate
+Kernel replay passed 1
+2026-12-26T10:35:29+00:00 replay elapsed=6.64 Global27.Validate
+2026-12-26T10:35:29+00:00 replay 17/109 Global27.Projection source_SHA256=631775a5c80aee27d3c615fa567046d4c21bf72c4b9d82ce00c01c72adb13f7b
+passed Global27.Projection
+Kernel replay passed 1
+2026-12-26T10:35:34+00:00 replay elapsed=5.22 Global27.Projection
+2026-12-26T10:35:34+00:00 replay 18/109 Global27.Offsets source_SHA256=90d295e8672ef7c9ebf69a1a40db5a3ce363bda538cf3cebafd01e45bfe14894
+passed Global27.Offsets
+Kernel replay passed 1
+2026-12-26T10:35:38+00:00 replay elapsed=3.86 Global27.Offsets
+2026-12-26T10:35:38+00:00 replay 19/109 Global27.Natural source_SHA256=99f4c858909f31660794d02249c9e8f7a66fbbd3c0b77bbd766bbaa447c01cb3
+passed Global27.Natural
+Kernel replay passed 1
+2026-12-26T10:35:42+00:00 replay elapsed=4.15 Global27.Natural
+2026-12-26T10:35:42+00:00 replay 20/109 Global27.Quota source_SHA256=4adadb9d15022fa01996492b8401cb99671257e44969201c3cba0c15c849d858
+passed Global27.Quota
+Kernel replay passed 1
+2026-12-26T10:35:45+00:00 replay elapsed=3.25 Global27.Quota
+2026-12-26T10:35:45+00:00 replay 21/109 Global27.Explore source_SHA256=9ba3c85a8dcac6a543640c13f39f333b8129118c7fd30004adef2fa6e3d2b2c7
+passed Global27.Explore
+Kernel replay passed 1
+2026-12-26T10:35:51+00:00 replay elapsed=5.70 Global27.Explore
+2026-12-26T10:35:51+00:00 replay 22/109 Global27.Burst source_SHA256=4edfed24fa9923e846c6e6d9e7493a26618c6993674369edeb5a4edef504da51
+passed Global27.Burst
+Kernel replay passed 1
+2026-12-26T10:35:54+00:00 replay elapsed=3.34 Global27.Burst
+2026-12-26T10:35:54+00:00 replay 23/109 Global27.Limits source_SHA256=9aae94567944fad3b24e0a72839740ba665d0fdef1a4a7379bd9dc92bc8da4db
+passed Global27.Limits
+Kernel replay passed 1
+2026-12-26T10:35:58+00:00 replay elapsed=3.81 Global27.Limits
+2026-12-26T10:35:58+00:00 replay 24/109 Global27.Sort source_SHA256=a94db42b7df4217bc171ceb893d48126cd86e90f31eb90ebf7434068409bf906
+passed Global27.Sort
+Kernel replay passed 1
+2026-12-26T10:36:02+00:00 replay elapsed=3.84 Global27.Sort
+2026-12-26T10:36:02+00:00 replay 25/109 Global27.Path source_SHA256=1b108800bc14a9bbc57ac95342b23f66604658466235b4149dbc7a24cd45ad60
+passed Global27.Path
+Kernel replay passed 1
+2026-12-26T10:36:06+00:00 replay elapsed=3.98 Global27.Path
+2026-12-26T10:36:06+00:00 replay 26/109 Global27.Result source_SHA256=1eb6a3290a036c3480924d6ffcbaeac998e3fd7678c9b5c650ebdf133a96ec5f
+passed Global27.Result
+Kernel replay passed 1
+2026-12-26T10:36:10+00:00 replay elapsed=3.92 Global27.Result
+2026-12-26T10:36:10+00:00 replay 27/109 Global27.Complete source_SHA256=005819007f39e72efa85b42da7992d62ffd96cd3119893674a0004797cb9993c
+passed Global27.Complete
+Kernel replay passed 1
+2026-12-26T10:36:14+00:00 replay elapsed=4.31 Global27.Complete
+2026-12-26T10:36:14+00:00 replay 28/109 Global27.Witt source_SHA256=2c98c551dc7e78777d8eff19226cefb72342495bb7424758ed6e59c9470e1ef0
+passed Global27.Witt
+Kernel replay passed 1
+2026-12-26T10:36:19+00:00 replay elapsed=5.15 Global27.Witt
+2026-12-26T10:36:19+00:00 replay 29/109 Global27.TwoBase source_SHA256=9db22d1cc2bc0c510aef77e8e3f65ddceb5163c6797d4f441f5dc6827d58211f
+passed Global27.TwoBase
+Kernel replay passed 1
+2026-12-26T10:36:23+00:00 replay elapsed=3.43 Global27.TwoBase
+2026-12-26T10:36:23+00:00 replay 30/109 Global27.Two source_SHA256=faae22712d180221c15244a2125d4320b97ae79d4d001195554f3804598147a6
+passed Global27.Two
+Kernel replay passed 1
+2026-12-26T10:36:29+00:00 replay elapsed=5.77 Global27.Two
+2026-12-26T10:36:29+00:00 replay 31/109 Global27.Odd source_SHA256=71a9d022b456d93b8620663ca90aed578390e7e58ecabab389b2f08fdd31b84a
+passed Global27.Odd
+Kernel replay passed 1
+2026-12-26T10:36:32+00:00 replay elapsed=3.50 Global27.Odd
+2026-12-26T10:36:32+00:00 replay 32/109 Global27.Primes source_SHA256=5c2b7696f89c7258013276ba1148d711801a7d4b95b98cc8f01a494fabba8535
+passed Global27.Primes
+Kernel replay passed 1
+2026-12-26T10:36:39+00:00 replay elapsed=6.42 Global27.Primes
+2026-12-26T10:36:39+00:00 replay 33/109 Global27.Forms source_SHA256=9db86fabe246f0960c48ca0b8bd51c6194c866c60024b422ba677e977f74ba47
+passed Global27.Forms
+Kernel replay passed 1
+2026-12-26T10:36:44+00:00 replay elapsed=5.45 Global27.Forms
+2026-12-26T10:36:44+00:00 replay 34/109 Global27.Certificate source_SHA256=c0100e60bba820b485da38b2fa81aaf1847090472b48a48349061b143f9210dd
+passed Global27.Certificate
+Kernel replay passed 1
+2026-12-26T10:36:47+00:00 replay elapsed=3.33 Global27.Certificate
+2026-12-26T10:36:47+00:00 replay 35/109 Global27.Pivots source_SHA256=25925730a4ebdb1c8c2c0642ebc0ebe9b797d350c22a2599b87916ce610935a2
+passed Global27.Pivots
+Kernel replay passed 1
+2026-12-26T10:36:52+00:00 replay elapsed=4.23 Global27.Pivots
+2026-12-26T10:36:52+00:00 replay 36/109 Global27.Reduced source_SHA256=2660728b1b9dce4b0de11d735cae860cab201fed9372f3dbc3fc7d57ede8060c
+passed Global27.Reduced
+Kernel replay passed 1
+2026-12-26T10:36:55+00:00 replay elapsed=3.42 Global27.Reduced
+2026-12-26T10:36:55+00:00 replay 37/109 Global27.Before source_SHA256=2e9df9196a3c1cfa17532f5f9c92b7180077a42a5102f2dc0eb43d2840dfbdc2
+passed Global27.Before
+Kernel replay passed 1
+2026-12-26T10:37:01+00:00 replay elapsed=6.18 Global27.Before
+2026-12-26T10:37:01+00:00 replay 38/109 Global27.Twins source_SHA256=e49c9c08cd8461f5b96001410f0b5483aa6ce7cbcca1ec350fc132d8258f695b
+passed Global27.Twins
+Kernel replay passed 1
+2026-12-26T10:37:04+00:00 replay elapsed=3.05 Global27.Twins
+2026-12-26T10:37:04+00:00 replay 39/109 Global27.Restore source_SHA256=d88b410ab27a1e7ab9abb9e8bbe869aeaa996f95124e90165294180b178c7872
+passed Global27.Restore
+Kernel replay passed 1
+2026-12-26T10:37:08+00:00 replay elapsed=3.81 Global27.Restore
+2026-12-26T10:37:08+00:00 replay 40/109 Global27.Join source_SHA256=8177c57f1a58f13e0bfc9ec23d49a4ae24ba0413ad0f2d0afe10d51f84e4bc96
+passed Global27.Join
+Kernel replay passed 1
+2026-12-26T10:37:12+00:00 replay elapsed=3.53 Global27.Join
+2026-12-26T10:37:12+00:00 replay 41/109 Global27.Spacing source_SHA256=8d86ff4a023338fc4f11aa864943853bc940abada42f45172f7bb50a8df82b87
+passed Global27.Spacing
+Kernel replay passed 1
+2026-12-26T10:37:18+00:00 replay elapsed=6.68 Global27.Spacing
+2026-12-26T10:37:18+00:00 replay 42/109 Global27.Interval source_SHA256=2532260570498edce7a67c295adeeaf9239369f64de2ddc80d30640188b79589
+passed Global27.Interval
+Kernel replay passed 1
+2026-12-26T10:37:24+00:00 replay elapsed=6.26 Global27.Interval
+2026-12-26T10:37:24+00:00 replay 43/109 Global27.Profiles source_SHA256=bf9c6bfb6f011e944f9b697940a72ca49a99c1ccfc92827b10d78364d90c4098
+passed Global27.Profiles
+Kernel replay passed 1
+2026-12-26T10:37:28+00:00 replay elapsed=3.26 Global27.Profiles
+2026-12-26T10:37:28+00:00 replay 44/109 Global27.Values source_SHA256=684b19d203bf375ae099e12d4997676808ebc554b63821c4c9b1c746259bb3ac
+passed Global27.Values
+Kernel replay passed 1
+2026-12-26T10:37:35+00:00 replay elapsed=7.15 Global27.Values
+2026-12-26T10:37:35+00:00 replay 45/109 Global27.Sieve source_SHA256=40cd4b0f9591616b0c17555b16e9ca27c428295231acbf40d3810fff688d5a0a
+passed Global27.Sieve
+Kernel replay passed 1
+2026-12-26T10:37:39+00:00 replay elapsed=4.56 Global27.Sieve
+2026-12-26T10:37:39+00:00 replay 46/109 Global27.Terminal source_SHA256=de5b87ce4631bae3aa81a78fccbc846fa096240174d5f38a64bc91e141b8f85d
+passed Global27.Terminal
+Kernel replay passed 1
+2026-12-26T10:37:45+00:00 replay elapsed=5.12 Global27.Terminal
+2026-12-26T10:37:45+00:00 replay 47/109 Global27.Harvest source_SHA256=60ceb24a2dcf619ee2fc9ef3daec7e66065f377915481924d54741cbe02b43cd
+passed Global27.Harvest
+Kernel replay passed 1
+2026-12-26T10:37:50+00:00 replay elapsed=5.94 Global27.Harvest
+2026-12-26T10:37:50+00:00 replay 48/109 Global27.Dispatch source_SHA256=6a7f323f6ef4eba7dd29767196d98aed35f7209ae8574bc6747cc503e1f8a8ea
+passed Global27.Dispatch
+Kernel replay passed 1
+2026-12-26T10:37:55+00:00 replay elapsed=4.42 Global27.Dispatch
+2026-12-26T10:37:55+00:00 replay 49/109 Global27.Pass source_SHA256=772d93026a7bbfaa596334c6a036d8d1b91d5b284637ce14f0cc533d310f25d4
+passed Global27.Pass
+Kernel replay passed 1
+2026-12-26T10:38:01+00:00 replay elapsed=5.73 Global27.Pass
+2026-12-26T10:38:01+00:00 replay 50/109 Global27.Resume source_SHA256=62edd798c25b6292751d5d6aa071a37d8078c5e70ce1e0d439e431f777e03883
+passed Global27.Resume
+Kernel replay passed 1
+2026-12-26T10:38:06+00:00 replay elapsed=5.00 Global27.Resume
+2026-12-26T10:38:06+00:00 replay 51/109 Global27.Plan source_SHA256=71ab4f408288463a77d07c15c5b6b1c3a28fa8dd11867587a60f4eb39470e1e6
+passed Global27.Plan
+Kernel replay passed 1
+2026-12-26T10:38:10+00:00 replay elapsed=3.99 Global27.Plan
+2026-12-26T10:38:10+00:00 replay 52/109 Global27.Tickets source_SHA256=398c1d99508ea82dc7b49538098ae0ece0cb3e60d71e9b02c52705e0de34c958
+passed Global27.Tickets
+Kernel replay passed 1
+2026-12-26T10:38:14+00:00 replay elapsed=3.87 Global27.Tickets
+2026-12-26T10:38:14+00:00 replay 53/109 Global27.Branches source_SHA256=f346aa0d61f7eec40dff347f6a9f90a4cc063f0fdebae5f0190765e24ed9959a
+passed Global27.Branches
+Kernel replay passed 1
+2026-12-26T10:38:17+00:00 replay elapsed=3.41 Global27.Branches
+2026-12-26T10:38:17+00:00 replay 54/109 Global27.Alive source_SHA256=2d42afe1085582c74a926d38fc783e16d599fca4af75e358e5d63340f95e90a4
+passed Global27.Alive
+Kernel replay passed 1
+2026-12-26T10:38:24+00:00 replay elapsed=7.37 Global27.Alive
+2026-12-26T10:38:24+00:00 replay 55/109 Global27.Fold source_SHA256=4e4cd60aa21b5701f24f56a857de6bc3aded3bfc5d0df6e9c33d6fba849c9025
+passed Global27.Fold
+Kernel replay passed 1
+2026-12-26T10:38:28+00:00 replay elapsed=3.74 Global27.Fold
+2026-12-26T10:38:28+00:00 replay 56/109 Global27.Merge source_SHA256=a1823ab0552b8251fec9e0ea0aa9efd82bb7ce2f388f2ff43598c04729e306d1
+passed Global27.Merge
+Kernel replay passed 1
+2026-12-26T10:38:34+00:00 replay elapsed=5.72 Global27.Merge
+2026-12-26T10:38:34+00:00 replay 57/109 Global27.Contract source_SHA256=8d39bffff38f942d081965c983ad3b12844295855ae36014f4cef2b8f3f92b48
+passed Global27.Contract
+Kernel replay passed 1
+2026-12-26T10:38:38+00:00 replay elapsed=3.75 Global27.Contract
+2026-12-26T10:38:38+00:00 replay 58/109 Global27.Coarsen source_SHA256=4b2d2ad9816fc38855dc5291a1e2de90f120ec334eac832689ebcef0fbd8a27c
+passed Global27.Coarsen
+Kernel replay passed 1
+2026-12-26T10:38:43+00:00 replay elapsed=5.76 Global27.Coarsen
+2026-12-26T10:38:43+00:00 replay 59/109 Global27.Colour source_SHA256=668029eadf6747a87880adb8830820e2aabb5887de3f58392343dab105d381fc
+passed Global27.Colour
+Kernel replay passed 1
+2026-12-26T10:38:48+00:00 replay elapsed=4.94 Global27.Colour
+2026-12-26T10:38:48+00:00 replay 60/109 Global27.Shape source_SHA256=a686f23a320c0889fa0bb908c4c3ec8cff7f24db16de25e1e955ed624bbc5f1a
+passed Global27.Shape
+Kernel replay passed 1
+2026-12-26T10:38:53+00:00 replay elapsed=4.42 Global27.Shape
+2026-12-26T10:38:53+00:00 replay 61/109 Global27.Shapes source_SHA256=20603748130a01896555c70edf869de6bbe36ca21c048010ce63384f8f5e9515
+passed Global27.Shapes
+Kernel replay passed 1
+2026-12-26T10:39:10+00:00 replay elapsed=17.82 Global27.Shapes
+2026-12-26T10:39:10+00:00 replay 62/109 Global27.Packing source_SHA256=905e3b6f6b2caf582ab25c202a2408d832fcc8cc32761d0fa76d83fabbcc0566
+passed Global27.Packing
+Kernel replay passed 1
+2026-12-26T10:39:15+00:00 replay elapsed=4.48 Global27.Packing
+2026-12-26T10:39:15+00:00 replay 63/109 Global27.Anchor source_SHA256=a00690581c1a0ed81f64816e21d06412073c39ec636f1eaf4be0cac9f0d10576
+passed Global27.Anchor
+Kernel replay passed 1
+2026-12-26T10:39:18+00:00 replay elapsed=3.52 Global27.Anchor
+2026-12-26T10:39:18+00:00 replay 64/109 Global27.Tangent source_SHA256=ead55234155f0bfcac68a7abdda730f569afadd44704c81e18478129d20a0913
+passed Global27.Tangent
+Kernel replay passed 1
+2026-12-26T10:39:24+00:00 replay elapsed=5.62 Global27.Tangent
+2026-12-26T10:39:24+00:00 replay 65/109 Global27.Cells source_SHA256=12d5a2364c76a4cdfc3290272826e8777c0fe409ac9f3e6c6443b11cda8022de
+passed Global27.Cells
+Kernel replay passed 1
+2026-12-26T10:39:29+00:00 replay elapsed=5.00 Global27.Cells
+2026-12-26T10:39:29+00:00 replay 66/109 Global27.Pinned source_SHA256=15c24c82e9bc86331bfc57d705bea0f4edd36174890e5de15d185771038ce0ca
+passed Global27.Pinned
+Kernel replay passed 1
+2026-12-26T10:39:33+00:00 replay elapsed=3.78 Global27.Pinned
+2026-12-26T10:39:33+00:00 replay 67/109 Global27.Mending source_SHA256=174d2704d2cba53c61dcc23fb1dd28334e2c1df9d953b5060398975fe61a06c2
+passed Global27.Mending
+Kernel replay passed 1
+2026-12-26T10:39:38+00:00 replay elapsed=5.58 Global27.Mending
+2026-12-26T10:39:38+00:00 replay 68/109 Global27.Product source_SHA256=72797fd64ffe45c898c3bfae0da22b6f4674174cf093dd3ca9e8faead1e2f250
+passed Global27.Product
+Kernel replay passed 1
+2026-12-26T10:39:43+00:00 replay elapsed=4.93 Global27.Product
+2026-12-26T10:39:43+00:00 replay 69/109 Global27.Debit source_SHA256=a40a16f28f6526a7f2a18f067ffd3cca4d19068676dc2d7292f11f96ce43ec88
+passed Global27.Debit
+Kernel replay passed 1
+2026-12-26T10:39:48+00:00 replay elapsed=5.02 Global27.Debit
+2026-12-26T10:39:48+00:00 replay 70/109 Global27.Fifteen source_SHA256=2f2dadf446cd21f63f6075d49e5ff0a67e2199169efc2a07e727b9bdda6678de
+passed Global27.Fifteen
+Kernel replay passed 1
+2026-12-26T10:39:52+00:00 replay elapsed=4.10 Global27.Fifteen
+2026-12-26T10:39:52+00:00 replay 71/109 Global27.Incidence source_SHA256=0bb4e62b46ed2374349136be2be7164276e3de712cce68c4bfc12e6101f441bb
+passed Global27.Incidence
+Kernel replay passed 1
+2026-12-26T10:39:57+00:00 replay elapsed=4.27 Global27.Incidence
+2026-12-26T10:39:57+00:00 replay 72/109 Global27.Independence source_SHA256=f87c7345de3cef54c9c7b4f15f65e746aeb22dfd7b415d86fb0793069bbfd479
+passed Global27.Independence
+Kernel replay passed 1
+2026-12-26T10:40:01+00:00 replay elapsed=4.00 Global27.Independence
+2026-12-26T10:40:01+00:00 replay 73/109 Global27.Clash source_SHA256=3eaccf456107ccc6b595b9c9225c4c5637be3d1812b07f291e4a158169754782
+passed Global27.Clash
+Kernel replay passed 1
+2026-12-26T10:40:05+00:00 replay elapsed=4.03 Global27.Clash
+2026-12-26T10:40:05+00:00 replay 74/109 Global27.Word source_SHA256=b4db630dfa8d2299d7867332f9ee79b47389639d5e41985bd143379f4677aabe
+passed Global27.Word
+Kernel replay passed 1
+2026-12-26T10:40:09+00:00 replay elapsed=4.65 Global27.Word
+2026-12-26T10:40:09+00:00 replay 75/109 Global27.Sprint source_SHA256=2fcb7919eed613bea40354beee5267989964a524f753c74ae16df3a565aa9999
+passed Global27.Sprint
+Kernel replay passed 1
+2026-12-26T10:40:14+00:00 replay elapsed=4.30 Global27.Sprint
+2026-12-26T10:40:14+00:00 replay 76/109 Global27.Stream source_SHA256=aa309fe6d4c3d7c647d45509ea26c7f2c9984cd567bba674cc35e2b4f6f0031c
+passed Global27.Stream
+Kernel replay passed 1
+2026-12-26T10:40:19+00:00 replay elapsed=4.81 Global27.Stream
+2026-12-26T10:40:19+00:00 replay 77/109 Global27.FastLink source_SHA256=785719afdf0c784553b501966a99db67b6028fb5dbe4ddec3770d994e02e5508
+passed Global27.FastLink
+Kernel replay passed 1
+2026-12-26T10:40:23+00:00 replay elapsed=4.29 Global27.FastLink
+2026-12-26T10:40:23+00:00 replay 78/109 Global27.Rapid source_SHA256=283608a6dd278e6611207e76aef1d6014646a943acb3ebc8e62fba938d814421
+passed Global27.Rapid
+Kernel replay passed 1
+2026-12-26T10:40:28+00:00 replay elapsed=4.96 Global27.Rapid
+2026-12-26T10:40:28+00:00 replay 79/109 Global27.PeakFilter source_SHA256=7541da5c5e58f4457a4ffebe50c26764137243b0e4f53486b74cddf5ee66dc40
+passed Global27.PeakFilter
+Kernel replay passed 1
+2026-12-26T10:40:32+00:00 replay elapsed=4.27 Global27.PeakFilter
+2026-12-26T10:40:32+00:00 replay 80/109 Global27.Levels07 source_SHA256=d119e024e190407062d01d0e486ecfea4705870303e61c539a488cfca473abf3
+passed Global27.Levels07
+Kernel replay passed 1
+2026-12-26T10:40:54+00:00 replay elapsed=22.15 Global27.Levels07
+2026-12-26T10:40:54+00:00 replay 81/109 Global27.Levels08 source_SHA256=562c1c92ea2d45006927d473b324c80c2b52c2ca12a3040f9b98d42e77783b79
+passed Global27.Levels08
+Kernel replay passed 1
+2026-12-26T10:41:55+00:00 replay elapsed=60.88 Global27.Levels08
+2026-12-26T10:41:55+00:00 replay 82/109 Global27.Panel08 source_SHA256=b9cf6e17d3f38ee72773da22f703d3d255eda9f266dc35f4e09e41a8025eb730
+passed Global27.Panel08
+Kernel replay passed 1
+2026-12-26T10:42:09+00:00 replay elapsed=13.73 Global27.Panel08
+2026-12-26T10:42:09+00:00 replay 83/109 Global27.Clustered source_SHA256=ddb4b1ff893a3e7f95f237e3970aa6baab1631252b031a907599e1c0f90f6a23
+passed Global27.Clustered
+Kernel replay passed 1
+2026-12-26T10:42:16+00:00 replay elapsed=7.50 Global27.Clustered
+2026-12-26T10:42:16+00:00 replay 84/109 Global27.Deep source_SHA256=169c61b6e9dea0df989ae51e07d8ef97b4a2ea047d2820bfd4e2950f6c817c7c
+passed Global27.Deep
+Kernel replay passed 1
+2026-12-26T10:42:37+00:00 replay elapsed=20.33 Global27.Deep
+2026-12-26T10:42:37+00:00 replay 85/109 Global27.Duo08 source_SHA256=0a4a2114a2a05111136453fae389c896494899ca1514e305aa3297fe18dc31d4
+passed Global27.Duo08
+Kernel replay passed 1
+2026-12-26T10:42:45+00:00 replay elapsed=8.03 Global27.Duo08
+2026-12-26T10:42:45+00:00 replay 86/109 Global27.Exchange source_SHA256=d84d6bf8f492f2076589d59e2230a83a68a47d36117f88b58e7c105c104fb5da
+passed Global27.Exchange
+Kernel replay passed 1
+2026-12-26T10:42:49+00:00 replay elapsed=4.49 Global27.Exchange
+2026-12-26T10:42:49+00:00 replay 87/109 Global27.Layout08 source_SHA256=df21aa436f8d717b6fe6c31a381a7c92d3f639346a7d1db6d89a311ec58057bf
+passed Global27.Layout08
+Kernel replay passed 1
+2026-12-26T10:42:56+00:00 replay elapsed=7.32 Global27.Layout08
+2026-12-26T10:42:56+00:00 replay 88/109 Global27.Levels09 source_SHA256=81d2745ad721bf39e7f81a33fafbe50aa9df6c3b5725163a255d05486f5ee102
+passed Global27.Levels09
+Kernel replay passed 1
+2026-12-26T10:45:06+00:00 replay elapsed=129.69 Global27.Levels09
+2026-12-26T10:45:06+00:00 replay 89/109 Global27.Levels10 source_SHA256=4be8c134d4ed8cbcac36c0b6eed9c15715213e044f4a1e02cde1e9747d46a714
+passed Global27.Levels10
+Kernel replay passed 1
+2026-12-26T10:48:16+00:00 replay elapsed=189.62 Global27.Levels10
+2026-12-26T10:48:16+00:00 replay 90/109 Global27.Part11_000 source_SHA256=1e62b18446b56db3dd33621ecf8dc1fc3dc090b42cebf33811404113ab1e3097
+passed Global27.Part11_000
+Kernel replay passed 1
+2026-12-26T10:50:16+00:00 replay elapsed=120.19 Global27.Part11_000
+2026-12-26T10:50:16+00:00 replay 91/109 Global27.Part11_001 source_SHA256=f498eb30764e3776e52f8beabe58f7e7f9fbf0ca7d802a857c23c3288b13d37e

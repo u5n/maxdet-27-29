@@ -1,0 +1,25 @@
+2026-12-25T23:46:51+00:00 Energy/Result fc18178947057f355f2bde4a17896693b1e8ee52229f14dba694610eb63cd096  Energy/Result.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	 2092388 kB VmRSS:	 2092388 kB RssAnon:	   88188 kB Threads:	4 read_bytes: 6646067200
+elapsed=60.0 State:	S (sleeping) VmHWM:	 2272376 kB VmRSS:	  342912 kB RssAnon:	  107624 kB Threads:	4 read_bytes: 14844702720
+elapsed=90.0 State:	S (sleeping) VmHWM:	 2272376 kB VmRSS:	  484532 kB RssAnon:	  107624 kB Threads:	4 read_bytes: 22190125056
+elapsed=120.0 State:	S (sleeping) VmHWM:	 2272376 kB VmRSS:	  908824 kB RssAnon:	  123832 kB Threads:	4 read_bytes: 34117492736
+Energy.variance {a v : ℝ} {ι : Type} (S : Finset ι) (f : ι → ℝ) (pos : ∀ i ∈ S, 0 < f i) {n : ℕ} (card : S.card = n + 1)
+  (ha : 0 < a) (av : a < v) (sum : ∑ i ∈ S, f i = v + ↑n * a) (prod : v * a ^ n < ∏ i ∈ S, f i) :
+  ∑ i ∈ S, f i ^ 2 < v ^ 2 + ↑n * a ^ 2
+Energy.budget27 {Y : Exact.Sq 27} (s : Exact.Signs Y) (high : 13293406466724593664 ≤ (Matrix.det Y).natAbs) :
+  Energy.defect Y ≤ 129
+Energy.budget29 {Y : Exact.Sq 29} (s : Exact.Signs Y) (high : 1188957517256767569920 ≤ (Matrix.det Y).natAbs) :
+  Energy.defect Y ≤ 64
+Energy.budget4 {Y : Exact.Sq 29} (s : Exact.Signs Y) (high : 1188957517256767569920 ≤ (Matrix.det Y).natAbs)
+  (r : Overlap.rank29 Y ≤ 4) : Energy.defect Y ≤ 56
+'Energy.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.budget27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.budget29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.budget4' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=2978080 time=148.2 user=16.5 sys=34.6 exit=0
+2026-12-25T23:49:19+00:00 Trine/Result c9b29355b09b8dd3b7af8bcb58cfb771a172a037d47d35aa9d6285cd81cad55e  Trine/Result.lean
+Trine.four {X : Sq 29} (s : Signs X) (n : Exact.Normal X) (high : 1188957517256767569920 ≤ (det X).natAbs) :
+  4 ≤ Overlap.rank29 X
+'Trine.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=3137808 time=28.4 user=19.7 sys=3.5 exit=0
+Fri Dec 25 23:49:47 UTC 2026

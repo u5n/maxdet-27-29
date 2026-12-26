@@ -1,0 +1,6 @@
+2026-12-26T08:38:31+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:38:31+00:00 build Cover.Exception source_SHA256=468d74e3c43906d86be75dbb5a001a4f8cc51f7e4d834ff82282d7979a18fc0a
+2026-12-26T08:38:31+00:00 $ lean -j1 -M5100 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Exception.olean Cover/Exception.lean
+2026-12-26T08:39:23+00:00 exit 0 Cover.Exception wall 52.14 cpu 5.94 peak-rss-KiB 2369064
+2026-12-26T08:39:23+00:00 output_SHA256=f2cb515088f21e576252e91abb461b92c33ba21a578117498e01e15324235704 Cover.Exception
+2026-12-26T08:39:23+00:00 total 1 failures []

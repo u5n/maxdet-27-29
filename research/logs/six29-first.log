@@ -1,0 +1,13 @@
+Six29.no_six {X : Sq 29} (s : Signs X) (n : Normal X) (high : 1188957517256767569920 ≤ (det X).natAbs)
+  (six : rowCount (gram X) = 6) : False
+Six29.precise {X : Sq 29} (s : Signs X) (n : Normal X) (high : 1188957517256767569920 ≤ (det X).natAbs) :
+  Few X ↔
+    (det X).natAbs = 1188957517256767569920 ∧
+      rowCount (gram X) = 5 ∧ rowCount (gram Xᵀ) = 5 ∧ ∃ f g, Types29.SolomonFrame X f g
+Six29.sharp :
+  (∀ (X : Sq 29), Signs X → Normal X → Few X → (det X).natAbs ≤ 1188957517256767569920) ∧
+    ∃ X, Signs X ∧ Normal X ∧ rowCount (gram X) = 5 ∧ rowCount (gram Xᵀ) = 5 ∧ (det X).natAbs = 1188957517256767569920
+'Six29.no_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six29.beyond' depends on axioms: [propext, Classical.choice, Quot.sound]

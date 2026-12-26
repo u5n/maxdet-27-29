@@ -1,0 +1,17 @@
+2026-12-25T19:38:36+00:00 f79a7dbd79114ac272864d6e92c24b819b8564a34b12bc240b7255b8fc4e53f1 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Tail3.olean Upper29/Tail3.lean
+2026-12-25T19:38:42+00:00 exit 0 wall 5.83 cpu 3.55 rss 2519672 Tail3
+2026-12-25T19:44:28+00:00 0665514ac8c022b064252eedd1687177e4e50075dd173c8809fbb75272174b2f lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Tail2.olean Upper29/Tail2.lean
+2026-12-25T19:44:35+00:00 exit 0 wall 7.86 cpu 4.08 rss 2526960 Tail2
+2026-12-25T19:51:51+00:00 77f77eb3669a3e45ed52958cedf70e4bbc55bcba1d01cd077f1645553785f3f4 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Tail1.olean Upper29/Tail1.lean
+2026-12-25T19:52:03+00:00 exit 0 wall 11.95 cpu 4.3 rss 2551384 Tail1
+2026-12-25T19:56:49+00:00 387e5faa59790dbbc9aafeb85f5d3b5033a357b2787aeceaaa3356974e78ce78 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Tail0.olean Upper29/Tail0.lean
+2026-12-25T19:56:58+00:00 exit 0 wall 9.26 cpu 4.44 rss 2517360 Tail0
+2026-12-25T19:56:58+00:00 c6adb84ca4983f3ca701655398d875521e704be532bbb90aa6445880d55cec65 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Stem.olean Upper29/Stem.lean
+2026-12-25T19:57:10+00:00 exit 0 wall 11.18 cpu 6.65 rss 2625140 Stem
+2026-12-25T19:57:10+00:00 33272f08e443c6654d704e45dcd020f68c1003dc322bf3cc42ae4a35a0323df9 lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Upper29/Result.olean Upper29/Result.lean
+Upper29.global : Upper 29 (2 ^ 28 * (7 ^ 15 - 1))
+'Upper29.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Upper29.above_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T19:57:13+00:00 exit 0 wall 3.16 cpu 1.87 rss 2580632 Result

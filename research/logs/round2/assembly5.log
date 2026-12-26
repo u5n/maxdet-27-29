@@ -1,0 +1,47 @@
+2026-12-26T10:20:15+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:20:15+00:00 command research/Cover/stream.py --mem 5700 --pause ../work/round2/pauseRep --stop ../work/round2/stopRep Reports/U* Reports/B*
+2026-12-26T10:20:15+00:00 build Cover.Reports.U001 source_SHA256=ec545810a29d975ecbc1c3cd8ecac6c7b7aa92a1d713f0d6371a2856c9ef1372
+2026-12-26T10:20:15+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/U001.olean Cover/Reports/U001.lean
+2026-12-26T10:21:06+00:00 exit 0 Cover.Reports.U001 wall 51.62 cpu 7.76 peak-rss-KiB 2562096
+2026-12-26T10:21:06+00:00 output_SHA256=7c50caa6b07b950f0dd5280c273f347a9c1c8f505144f9fb2614eb2fa448bc94 Cover.Reports.U001
+2026-12-26T10:21:06+00:00 build Cover.Reports.B001_006 source_SHA256=4d1e2ebc444559ea7738eae2de4616f7c4065a1d1778bc8ebfe1f99eac43039e
+2026-12-26T10:21:06+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B001_006.olean Cover/Reports/B001_006.lean
+2026-12-26T10:22:01+00:00 exit 0 Cover.Reports.B001_006 wall 54.65 cpu 15.44 peak-rss-KiB 2759816
+2026-12-26T10:22:01+00:00 output_SHA256=85daeed080320c1ad8449181d77e2e3fd16d3e5dee97da718f422f7f5af092a8 Cover.Reports.B001_006
+2026-12-26T10:22:01+00:00 build Cover.Reports.B011_012 source_SHA256=446cb90976e43cb3a16ceabc005414621a9690e29e304cd5b1bf61b78033c341
+2026-12-26T10:22:01+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B011_012.olean Cover/Reports/B011_012.lean
+2026-12-26T10:23:07+00:00 exit 0 Cover.Reports.B011_012 wall 65.81 cpu 9.42 peak-rss-KiB 2771868
+2026-12-26T10:23:07+00:00 output_SHA256=6d11667a8971af86485331206ef1d05a1c85d0369732857cad9c04068e2cb981 Cover.Reports.B011_012
+2026-12-26T10:23:07+00:00 build Cover.Reports.B018 source_SHA256=f8d9641d6f57fad16605d9e1d0812cd34f80d0bb52f83e687c7097c673939101
+2026-12-26T10:23:07+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B018.olean Cover/Reports/B018.lean
+2026-12-26T10:23:26+00:00 exit 0 Cover.Reports.B018 wall 18.75 cpu 6.47 peak-rss-KiB 2771868
+2026-12-26T10:23:26+00:00 output_SHA256=1484239e1512c7fb67e80979e49be9ab9a4445f7184e9723bdd449384cbd45a4 Cover.Reports.B018
+2026-12-26T10:23:46+00:00 build Cover.Reports.B007_010 source_SHA256=a5a54b6f0ed816b111c7473c3158539cbfaecb05d4691c8698aa81f328179462
+2026-12-26T10:23:46+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B007_010.olean Cover/Reports/B007_010.lean
+2026-12-26T10:25:22+00:00 exit 0 Cover.Reports.B007_010 wall 95.81 cpu 16.61 peak-rss-KiB 2771868
+2026-12-26T10:25:22+00:00 output_SHA256=2d4c63a4da92b5bee9de52c3702e1ef6a574a585bf0df6338fe58089dfa552c5 Cover.Reports.B007_010
+2026-12-26T10:25:22+00:00 build Cover.Reports.B013 source_SHA256=914bddb877a3ddb76d5aecffcb88867d09c78e41be532933eb9fbfebbf7f4eb8
+2026-12-26T10:25:22+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B013.olean Cover/Reports/B013.lean
+2026-12-26T10:26:49+00:00 exit 0 Cover.Reports.B013 wall 87.91 cpu 10.39 peak-rss-KiB 2771868
+2026-12-26T10:26:49+00:00 output_SHA256=27941f94bc487f35e34b6b0522ca097308a08d85ccbff8e805be5e8f1c1fe319 Cover.Reports.B013
+2026-12-26T10:26:49+00:00 build Cover.Reports.B014 source_SHA256=4d0740a4469f4c9b866666623601957ad1043494a41967ee0de7086b1538b369
+2026-12-26T10:26:49+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B014.olean Cover/Reports/B014.lean
+2026-12-26T10:27:35+00:00 exit 0 Cover.Reports.B014 wall 45.9 cpu 9.06 peak-rss-KiB 2771868
+2026-12-26T10:27:35+00:00 output_SHA256=e8c1e5364d54ffe4105429abb5074ba3092bcf8d5202df9328bc84e8c41de9a6 Cover.Reports.B014
+2026-12-26T10:27:35+00:00 build Cover.Reports.B015 source_SHA256=a5453ec1b677dc54668f1fd0fefbac0b12ba207f36756ebcd517bc5d7f9d68cc
+2026-12-26T10:27:35+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B015.olean Cover/Reports/B015.lean
+2026-12-26T10:27:44+00:00 exit 0 Cover.Reports.B015 wall 9.07 cpu 4.59 peak-rss-KiB 2771868
+2026-12-26T10:27:44+00:00 output_SHA256=efee18f5eb10556604d5b16f8edbee342e8bbbc52f1b14685ec4637f22bc1115 Cover.Reports.B015
+2026-12-26T10:27:44+00:00 build Cover.Reports.B019_021 source_SHA256=1c48e28b3ac3f73a86d597b5c8e5260f47bf69e50e82ecf28d20ce73da30bd84
+2026-12-26T10:27:44+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B019_021.olean Cover/Reports/B019_021.lean
+2026-12-26T10:27:50+00:00 exit 0 Cover.Reports.B019_021 wall 5.57 cpu 4.06 peak-rss-KiB 2782548
+2026-12-26T10:27:50+00:00 output_SHA256=0699f80dfc6801bac675fc3a25bd2d85cd255436314d85b35577ee5db7eeaa26 Cover.Reports.B019_021
+2026-12-26T10:29:10+00:00 build Cover.Reports.B016 source_SHA256=ab1d1d61ef2988a082ac558c51b8403070198042a4695a338f5573df1d401896
+2026-12-26T10:29:10+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B016.olean Cover/Reports/B016.lean
+2026-12-26T10:29:16+00:00 exit 0 Cover.Reports.B016 wall 6.06 cpu 3.52 peak-rss-KiB 2782548
+2026-12-26T10:29:16+00:00 output_SHA256=2db1f68ff7c710f576b26351adb3e9db6abc5382f918c66ec72cf22fbf306eb7 Cover.Reports.B016
+2026-12-26T10:29:16+00:00 build Cover.Reports.B017 source_SHA256=67b1e78e6157611982215c3e4891b14d2b7027b486a921370c1f97178318f28d
+2026-12-26T10:29:16+00:00 $ lean -j1 -M5700 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Reports/B017.olean Cover/Reports/B017.lean
+2026-12-26T10:29:20+00:00 exit 0 Cover.Reports.B017 wall 4.39 cpu 3.53 peak-rss-KiB 2810892
+2026-12-26T10:29:20+00:00 output_SHA256=8b0e3a8a0e118fd872f559f8eb0f8fd5cc64f9cf6f09754021ccc748e05778b2 Cover.Reports.B017
+2026-12-26T10:29:20+00:00 total 11 failures [] remaining 0

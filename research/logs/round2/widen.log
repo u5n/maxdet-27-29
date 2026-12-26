@@ -1,0 +1,26 @@
+2026-12-26T08:56:20+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T08:56:20+00:00 build Cover.Widen.Extra6255 source_SHA256=445bb119aa3f028d989b131342a32bb723cf89d917271529097982f99fd6afcb
+2026-12-26T08:56:20+00:00 $ lean -j1 -M1800 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Widen/Extra6255.olean Cover/Widen/Extra6255.lean
+2026-12-26T08:56:23+00:00 exit 0 Cover.Widen.Extra6255 wall 2.36 cpu 1.27 peak-rss-KiB 527124
+2026-12-26T08:56:23+00:00 output_SHA256=000aeeb0ec7ce51ef37c3d18cb11269fa8e54c2c1c8619b84de9eaade422f54e Cover.Widen.Extra6255
+2026-12-26T08:56:23+00:00 build Cover.Widen.Extra6680 source_SHA256=432c7795f065680638430f4fd8917b37d96de68ff950c45ab29f5f42bac2b75d
+2026-12-26T08:56:23+00:00 $ lean -j1 -M1800 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Widen/Extra6680.olean Cover/Widen/Extra6680.lean
+2026-12-26T08:56:25+00:00 exit 0 Cover.Widen.Extra6680 wall 2.07 cpu 0.98 peak-rss-KiB 529468
+2026-12-26T08:56:25+00:00 output_SHA256=022b84e5dd72f454945258edde9fa74525ec5b779c85817a12963ae31f6ab522 Cover.Widen.Extra6680
+2026-12-26T08:56:25+00:00 build Cover.Widen.Extra6687 source_SHA256=d613d29de47798bdb851ae846894b1417ee7889ed0dd7fbdf9cd50a307fda833
+2026-12-26T08:56:25+00:00 $ lean -j1 -M1800 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Widen/Extra6687.olean Cover/Widen/Extra6687.lean
+2026-12-26T08:56:27+00:00 exit 0 Cover.Widen.Extra6687 wall 2.8 cpu 0.67 peak-rss-KiB 529468
+2026-12-26T08:56:27+00:00 output_SHA256=786832d48c9ddc2f3249f6af0dd38857d2e96512c26555cfcf51725965cb6599 Cover.Widen.Extra6687
+2026-12-26T08:56:27+00:00 build Cover.Widen.Extra6730 source_SHA256=5e42a23f915fdb8685516d3fdef4740f5271ec54aca671ccef0fe77599090455
+2026-12-26T08:56:27+00:00 $ lean -j1 -M1800 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Widen/Extra6730.olean Cover/Widen/Extra6730.lean
+2026-12-26T08:56:28+00:00 exit 0 Cover.Widen.Extra6730 wall 0.86 cpu 0.57 peak-rss-KiB 529468
+2026-12-26T08:56:28+00:00 output_SHA256=22b72cf2a0650cff8eb3fa127dd9965dab4f601aba37daa0f1846155e89e7c5d Cover.Widen.Extra6730
+2026-12-26T08:56:28+00:00 build Cover.Widen.Extra6855 source_SHA256=f7faf1f92897f4635bd720b8e631b896719dc9251557215d9929db9f2e94ac07
+2026-12-26T08:56:28+00:00 $ lean -j1 -M1800 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Widen/Extra6855.olean Cover/Widen/Extra6855.lean
+2026-12-26T08:56:30+00:00 exit 0 Cover.Widen.Extra6855 wall 1.43 cpu 0.85 peak-rss-KiB 529468
+2026-12-26T08:56:30+00:00 output_SHA256=0b84e2532ac278e87768d20d5d0e7f6e47993583d6f4f4592bc209e5e4441b25 Cover.Widen.Extra6855
+2026-12-26T08:56:30+00:00 build Cover.Spread.Root6255 source_SHA256=b235697670c40c127df009b329d615d8af2dacf268ba5ea48fdf6b84857f5b29
+2026-12-26T08:56:30+00:00 $ lean -j1 -M1800 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Spread/Root6255.olean Cover/Spread/Root6255.lean
+2026-12-26T08:56:59+00:00 exit 0 Cover.Spread.Root6255 wall 28.98 cpu 9.66 peak-rss-KiB 1046540
+2026-12-26T08:56:59+00:00 output_SHA256=2915efd5d1eb40645a79e563594de20232d93db8364e7267728d167b3bb84169 Cover.Spread.Root6255
+2026-12-26T08:56:59+00:00 total 6 failures []

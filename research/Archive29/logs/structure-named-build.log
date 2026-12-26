@@ -1,0 +1,20 @@
+Working directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-26T00:30:02Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T00:30:03Z exit=0 elapsed=0.350s peak_child_RSS_so_far=88596KiB
+build Archive29.Census.Structure source_SHA256=ef0679ee0c5b385f15184361c1049d9f999dc61c01240d0daaed881942fa792d
+2026-12-26T00:30:03Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Census/Structure.olean Archive29/Census/Structure.lean
+'Types29.Census.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.distinct_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.reflect_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.transfer_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.Example.class_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.Example.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T00:37:31Z exit=0 elapsed=447.814s peak_child_RSS_so_far=3771472KiB
+2026-12-26T00:37:31Z build passed 1 modules in 447.814s
+Object SHA-256 165a03796762b6351ac1d387243f68b4de3dd08f4625317e8191fc7b3e97929c  /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Census/Structure.olean

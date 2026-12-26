@@ -1,0 +1,14 @@
+extra kernel replay Cover passed 131 of 131
+extra kernel replay Global27 passed 90 of 109
+extra kernel replay Global29 passed 82 of 82
+extra kernel replay keys passed 15 of 15
+extra kernel replay panels passed 6 of 6
+extra kernel replay preflight passed 7 of 7
+extra kernel replay terminal passed 50 of 50
+distinct additional kernel replays with matching source hashes 377
+replayed Cover 192
+replayed Global27 102
+replayed Global29 83
+indexed from both rounds 1031 of 9647
+extra elaborations matched 22 of 22
+all selected extra elaborations also have a matching extra kernel replay

@@ -1,0 +1,14 @@
+2026-12-26 05:40:38 UTC
+de7cfc78f81ff3e77bc8526c9bad941c1b72747c3263097f879d841690d892fe  Global29/Complement.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Complement.olean Global29/Complement.lean
+Global29.Complement.area {ρ κ : Type} [Fintype ρ] [Fintype κ] [DecidableEq κ] {Y Z : Matrix ρ κ ℤ} {L : ℤ}
+  [DecidableEq ρ] {p m : ℤ} (h : Y * Yᵀ * Z = L • Y) (size : Fintype.card ρ + 2 = Fintype.card κ) (pos : 0 < L)
+  (det : (Y * Yᵀ).det = p * m ^ 2) (pm : Prime p) (nz : m ≠ 0) (i j : κ) :
+  ∃ a, residual Y Z L i i * residual Y Z L j j - residual Y Z L i j ^ 2 = p * a ^ 2
+'Global29.Complement.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.531s
+user	0m3.402s
+sys	0m1.321s
+BUILD SUCCESS
+2026-12-26 05:40:45 UTC

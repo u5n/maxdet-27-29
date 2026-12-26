@@ -1,0 +1,14 @@
+indexed from both rounds 1031 of 9647
+extra elaborations matched 22 of 22
+all selected extra elaborations also have a matching extra kernel replay
+9647 modules, including all 945 historical objects
+historical 945 new 8702 breakdown [('Cover', 8215), ('Global27', 112), ('Global29', 375)]
+direct object hashes in additional build logs 8502
+compared against object inventory True
+pending 0 missing logs 0
+129 direct axiom reports agree with the local object inventory
+27 Global27.Checkpoint.compute_optimal whole type is Exact.Optimal false binders 1
+29 Upper29.Cover.Ends.Fast.optimal whole type is Exact.Optimal true binders 0
+Independent order-29 import and statement check agree
+unresolved orders [27]
+Consistency checks passed. Separate Lean builds establish the theorems.

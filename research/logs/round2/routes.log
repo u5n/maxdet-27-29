@@ -1,0 +1,172 @@
+2026-12-26T07:03:02+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T07:03:02+00:00 command research/Cover/stream.py --pause ../work/round2/pauseRoutes --stop ../work/round2/stopRoutes Odd/Modular Odd/Bundles/U* Odd/Collection Odd/All Routes/R* Flows/F* Axis Bridges/B* Index Segment25* Lift26 Cuts/C* Retain27
+2026-12-26T07:03:02+00:00 build Cover.Odd.Modular source_SHA256=48a2938472c56db69428d39e24b83bdebc408ee5c62f0dee7ae66a5ee24b5400
+2026-12-26T07:03:02+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Modular.olean Cover/Odd/Modular.lean
+2026-12-26T07:03:03+00:00 exit 0 Cover.Odd.Modular wall 0.54 cpu 0.29 peak-rss-KiB 487808
+2026-12-26T07:03:03+00:00 output_SHA256=c4649f0a46163c205e9c9906b2ff9cbaf40f6fe4bd2ffa3b90644a15f39c0629 Cover.Odd.Modular
+2026-12-26T07:03:03+00:00 build Cover.Odd.Bundles.U001 source_SHA256=29dccd5a2ca0c9faf436eb522b1db8ed8b9c218af5050cbea17e36a2071c3c91
+2026-12-26T07:03:03+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U001.olean Cover/Odd/Bundles/U001.lean
+2026-12-26T07:03:05+00:00 exit 0 Cover.Odd.Bundles.U001 wall 2.37 cpu 0.91 peak-rss-KiB 492372
+2026-12-26T07:03:05+00:00 output_SHA256=45eca969e89bb90ff3726f26a5fef04e3b44732d512090023d40f87d599f5ff5 Cover.Odd.Bundles.U001
+2026-12-26T07:03:05+00:00 build Cover.Odd.Bundles.U002 source_SHA256=03d518ec3edb0d3ef0cf82a58551bbe76ce370869388f44d9bd93dbc227c2e58
+2026-12-26T07:03:05+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U002.olean Cover/Odd/Bundles/U002.lean
+2026-12-26T07:03:08+00:00 exit 0 Cover.Odd.Bundles.U002 wall 2.63 cpu 0.99 peak-rss-KiB 492500
+2026-12-26T07:03:08+00:00 output_SHA256=aef48426e7730c5ca31e3eb4081274043898c570246120a762fe44daeef7665f Cover.Odd.Bundles.U002
+2026-12-26T07:03:08+00:00 build Cover.Odd.Bundles.U003 source_SHA256=3ebd1e8f8532a75333cccee705e5e3a490168434bc180c6d918bd8dbc063fc0e
+2026-12-26T07:03:08+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U003.olean Cover/Odd/Bundles/U003.lean
+2026-12-26T07:03:11+00:00 exit 0 Cover.Odd.Bundles.U003 wall 3.22 cpu 1.19 peak-rss-KiB 492500
+2026-12-26T07:03:11+00:00 output_SHA256=473ed44fc295b8c24d8e6e68186908e2b63f96010632882c9a36fe3fc53fb8e8 Cover.Odd.Bundles.U003
+2026-12-26T07:03:11+00:00 build Cover.Odd.Bundles.U004 source_SHA256=385f052e622d37cf76cb91458d1dd25e8709729740bee7b96cc6d7917eae2798
+2026-12-26T07:03:11+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U004.olean Cover/Odd/Bundles/U004.lean
+2026-12-26T07:03:14+00:00 exit 0 Cover.Odd.Bundles.U004 wall 2.96 cpu 1.05 peak-rss-KiB 492500
+2026-12-26T07:03:14+00:00 output_SHA256=b3a852e24e87f52119d1f893629320357aefacbae7eb4905217ec9b6e3b591be Cover.Odd.Bundles.U004
+2026-12-26T07:03:14+00:00 build Cover.Odd.Bundles.U005 source_SHA256=488d40c7a458206ef2e35c22362491cb46406f62e712e270eed6c2408a23f2c0
+2026-12-26T07:03:14+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U005.olean Cover/Odd/Bundles/U005.lean
+2026-12-26T07:03:15+00:00 exit 0 Cover.Odd.Bundles.U005 wall 1.65 cpu 0.76 peak-rss-KiB 492500
+2026-12-26T07:03:15+00:00 output_SHA256=14b4744ba03f634866553b222ecc44d00d79d955442536644266bb4cc32ab9f5 Cover.Odd.Bundles.U005
+2026-12-26T07:03:15+00:00 build Cover.Odd.Bundles.U006 source_SHA256=72764ed24b91368cf101c1b2367f41eebaf55a1c1dff3227e3028e0b120ba89d
+2026-12-26T07:03:15+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U006.olean Cover/Odd/Bundles/U006.lean
+2026-12-26T07:03:17+00:00 exit 0 Cover.Odd.Bundles.U006 wall 2.04 cpu 1.01 peak-rss-KiB 492592
+2026-12-26T07:03:17+00:00 output_SHA256=01f04280e4f9f52ed603f18a82cfd7386334f770ad8f870e75045404720911ac Cover.Odd.Bundles.U006
+2026-12-26T07:03:17+00:00 build Cover.Odd.Bundles.U007 source_SHA256=69120896184c52da229c621088a3a681d8531a2281c1ce4339807cfc55249b0a
+2026-12-26T07:03:17+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U007.olean Cover/Odd/Bundles/U007.lean
+2026-12-26T07:03:19+00:00 exit 0 Cover.Odd.Bundles.U007 wall 1.58 cpu 1.05 peak-rss-KiB 492592
+2026-12-26T07:03:19+00:00 output_SHA256=d2e0432314cd4ab2ae1650121ef2438030b2c0583bc09ade3ac40016c3e7f226 Cover.Odd.Bundles.U007
+2026-12-26T07:03:19+00:00 build Cover.Odd.Bundles.U008 source_SHA256=dbe0a57a4eec2f7ec6a5756879e5d1920ab15abe6ad88664fc6dabb842807c43
+2026-12-26T07:03:19+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U008.olean Cover/Odd/Bundles/U008.lean
+2026-12-26T07:03:22+00:00 exit 0 Cover.Odd.Bundles.U008 wall 2.52 cpu 0.9 peak-rss-KiB 492592
+2026-12-26T07:03:22+00:00 output_SHA256=bf75343daa895fb69bcd399dc9fd8eea94141a658ef86768ce1d0a9987e1c1f1 Cover.Odd.Bundles.U008
+2026-12-26T07:03:22+00:00 build Cover.Odd.Bundles.U009 source_SHA256=78d7c5bc52b7440c477953b0829187ce3891c942d1c997f3672765598a3ddaf5
+2026-12-26T07:03:22+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U009.olean Cover/Odd/Bundles/U009.lean
+2026-12-26T07:03:24+00:00 exit 0 Cover.Odd.Bundles.U009 wall 2.5 cpu 0.87 peak-rss-KiB 492592
+2026-12-26T07:03:24+00:00 output_SHA256=23ca1f534f598fa895d5f4c343dd8a786fe0543064755ccf6a5757b9b084b297 Cover.Odd.Bundles.U009
+2026-12-26T07:03:24+00:00 build Cover.Odd.Bundles.U010 source_SHA256=2e27b5413c7d33069ca50c8878aad244a3316ec447cea8708a674fbb076338e3
+2026-12-26T07:03:24+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Bundles/U010.olean Cover/Odd/Bundles/U010.lean
+2026-12-26T07:03:26+00:00 exit 0 Cover.Odd.Bundles.U010 wall 1.97 cpu 0.62 peak-rss-KiB 492592
+2026-12-26T07:03:26+00:00 output_SHA256=d064a109e294ace9ab7bc16217adf3e423550c351d09cd13e2f93ef6a461e521 Cover.Odd.Bundles.U010
+2026-12-26T07:03:26+00:00 build Cover.Routes.R0001 source_SHA256=50892dadd17bcb4b764676652fe41c1f11082ca729f5d408c7708ba85f35d6ba
+2026-12-26T07:03:26+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0001.olean Cover/Routes/R0001.lean
+2026-12-26T07:05:06+00:00 exit 0 Cover.Routes.R0001 wall 99.83 cpu 37.76 peak-rss-KiB 1344836
+2026-12-26T07:05:06+00:00 output_SHA256=1dee586ddae64a004770ace67d5c2ab447fff60ad74055cdd9fbd88fd1e57abe Cover.Routes.R0001
+2026-12-26T07:05:06+00:00 build Cover.Odd.Collection source_SHA256=831694c6dc5f7ea5c0abba5cacd1a9dd8691c0079c419ab60a9432febf2658a4
+2026-12-26T07:05:06+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/Collection.olean Cover/Odd/Collection.lean
+2026-12-26T07:05:07+00:00 exit 0 Cover.Odd.Collection wall 1.39 cpu 0.33 peak-rss-KiB 1344836
+2026-12-26T07:05:07+00:00 output_SHA256=239fc20f939d41e31368b911906593250765ee97f95a2056163cc7d0af29bf25 Cover.Odd.Collection
+2026-12-26T07:05:07+00:00 build Cover.Routes.R0002 source_SHA256=861fcefbef372ced73e1a653b6d6291d01c0b7f81aa1a5e4518bb6a5c55ba242
+2026-12-26T07:05:07+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0002.olean Cover/Routes/R0002.lean
+2026-12-26T07:05:50+00:00 exit 0 Cover.Routes.R0002 wall 42.19 cpu 26.65 peak-rss-KiB 1384964
+2026-12-26T07:05:50+00:00 output_SHA256=a2d3c65904a490d7450ef1be63d96b7e5add3c48d2d34943591f8f26e92acafa Cover.Routes.R0002
+2026-12-26T07:05:50+00:00 build Cover.Odd.All source_SHA256=1c56bafd550afd29fe3dfbc1763655b718c23454f335bc08e5048cbd9d258f42
+2026-12-26T07:05:50+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Odd/All.olean Cover/Odd/All.lean
+2026-12-26T07:06:22+00:00 exit 0 Cover.Odd.All wall 32.36 cpu 4.41 peak-rss-KiB 2654712
+2026-12-26T07:06:22+00:00 output_SHA256=b9cb3d7b1ef7d0332acd5058753a833f47ad73f666e160dfd93ee260ab697153 Cover.Odd.All
+2026-12-26T07:06:22+00:00 build Cover.Routes.R0003 source_SHA256=e9e6f5c5ff579a8e9b39d51bbef91bb9d41529d11203085f966a5df56eaa7fd5
+2026-12-26T07:06:22+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0003.olean Cover/Routes/R0003.lean
+2026-12-26T07:07:46+00:00 exit 0 Cover.Routes.R0003 wall 84.52 cpu 39.98 peak-rss-KiB 2654712
+2026-12-26T07:07:46+00:00 output_SHA256=2cb5ebcc2b17f02524582be0c4ddab40b8ebefbb8cba833e2ab436fcf930ff25 Cover.Routes.R0003
+2026-12-26T07:07:46+00:00 build Cover.Routes.R0004 source_SHA256=e09f5b140fe5a5c41091d713a6cb3371780ef9ef06fe047ca95eaee568a6169e
+2026-12-26T07:07:46+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0004.olean Cover/Routes/R0004.lean
+2026-12-26T07:08:23+00:00 exit 0 Cover.Routes.R0004 wall 36.57 cpu 16.5 peak-rss-KiB 2654712
+2026-12-26T07:08:23+00:00 output_SHA256=cc5715df5a0e43849e92b163814bffc9d5fafb20ceeef1e4f459f54f7248f34e Cover.Routes.R0004
+2026-12-26T07:08:23+00:00 build Cover.Routes.R0005 source_SHA256=1d6feb17c9d0fb71b2a33d38fafbd7438276c110de6d8298bb2e2e46e5b19fe5
+2026-12-26T07:08:23+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0005.olean Cover/Routes/R0005.lean
+2026-12-26T07:08:47+00:00 exit 0 Cover.Routes.R0005 wall 24.38 cpu 13.02 peak-rss-KiB 2654712
+2026-12-26T07:08:47+00:00 output_SHA256=5078871c38854ef71706e1a988c42ae8545ea0c2d044ee82d2dbcfc94c4e98cd Cover.Routes.R0005
+2026-12-26T07:08:47+00:00 build Cover.Routes.R0006 source_SHA256=41fb051e1f848718bed97396d61b1f3459c954839fa34a70f3fc42c2efb0c0dd
+2026-12-26T07:08:47+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0006.olean Cover/Routes/R0006.lean
+2026-12-26T07:09:09+00:00 exit 0 Cover.Routes.R0006 wall 21.5 cpu 10.78 peak-rss-KiB 2654712
+2026-12-26T07:09:09+00:00 output_SHA256=5d420fba775e41e84c22f981eae0fb198d23e2f308aaee1a186d5a67c6d3af12 Cover.Routes.R0006
+2026-12-26T07:09:09+00:00 build Cover.Routes.R0007 source_SHA256=b1050be0a307d5cc2d0e8840480783c0523cb28893a76b79e777d4f6e68c0590
+2026-12-26T07:09:09+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0007.olean Cover/Routes/R0007.lean
+2026-12-26T07:09:20+00:00 exit 0 Cover.Routes.R0007 wall 11.22 cpu 8.73 peak-rss-KiB 2654712
+2026-12-26T07:09:20+00:00 output_SHA256=16e724ac0132ce86477ba5b94bad4241036ca627fd283eac0c717ac19e308e0f Cover.Routes.R0007
+2026-12-26T07:09:20+00:00 build Cover.Routes.R0008 source_SHA256=71b41845b7a7ffdd2191de2e295b2fdc4c193e665b43148b07576feff91cbeff
+2026-12-26T07:09:20+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0008.olean Cover/Routes/R0008.lean
+2026-12-26T07:09:46+00:00 exit 0 Cover.Routes.R0008 wall 25.54 cpu 16.49 peak-rss-KiB 2654712
+2026-12-26T07:09:46+00:00 output_SHA256=cb034a375440f5a4ea388a2dc0499eadbeb5f1d2d840a5a024d3a1288d49dacf Cover.Routes.R0008
+2026-12-26T07:09:46+00:00 build Cover.Routes.R0009 source_SHA256=7e92e5777a166f3ef7906b3b0b672ddddde78648aa64cb571272aef05f16fb43
+2026-12-26T07:09:46+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0009.olean Cover/Routes/R0009.lean
+2026-12-26T07:10:14+00:00 exit 0 Cover.Routes.R0009 wall 28.63 cpu 12.7 peak-rss-KiB 2654712
+2026-12-26T07:10:14+00:00 output_SHA256=363535a7a0f078a97cdf818c4819b1676ea9d49346257ebc335acadd32049d11 Cover.Routes.R0009
+2026-12-26T07:10:14+00:00 build Cover.Routes.R0010 source_SHA256=0fa22094ed6bc0694b587512afd9c6e8e45748ef8f047eed87c99100e91c0216
+2026-12-26T07:10:14+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0010.olean Cover/Routes/R0010.lean
+2026-12-26T07:10:41+00:00 exit 0 Cover.Routes.R0010 wall 26.78 cpu 16.11 peak-rss-KiB 2654712
+2026-12-26T07:10:41+00:00 output_SHA256=99e009a4d5c0f133f3b7f8fc8b7557077e117a3f23eddd978e5b5b47f9d2cd15 Cover.Routes.R0010
+2026-12-26T07:10:41+00:00 build Cover.Routes.R0011 source_SHA256=85e4f82c913318799022c0b6238808530905d140cf7fb3cdbeb6b11a74bac27e
+2026-12-26T07:10:41+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0011.olean Cover/Routes/R0011.lean
+2026-12-26T07:11:03+00:00 exit 0 Cover.Routes.R0011 wall 21.83 cpu 9.75 peak-rss-KiB 2654712
+2026-12-26T07:11:03+00:00 output_SHA256=e2d76fc0007baefe5440b4ea02edd4f4020c2dedbfbbb41bfe13a41452210b01 Cover.Routes.R0011
+2026-12-26T07:11:03+00:00 build Cover.Routes.R0012 source_SHA256=4a2c48238108201f9b723e4f09a5bac1f2a666c771ba0b87e9d4527526cae4ac
+2026-12-26T07:11:03+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0012.olean Cover/Routes/R0012.lean
+2026-12-26T07:11:26+00:00 exit 0 Cover.Routes.R0012 wall 22.81 cpu 13.31 peak-rss-KiB 2654712
+2026-12-26T07:11:26+00:00 output_SHA256=81f123646c1f9d4aa0473ab513bf550a56142fae7f14f7482121e771c6316fdd Cover.Routes.R0012
+2026-12-26T07:11:26+00:00 build Cover.Routes.R0013 source_SHA256=412d47a4be9df7a7849e1a454905501cd6fbf8e96371da57a5260e45a17c21be
+2026-12-26T07:11:26+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0013.olean Cover/Routes/R0013.lean
+2026-12-26T07:11:50+00:00 exit 0 Cover.Routes.R0013 wall 24.49 cpu 12.6 peak-rss-KiB 2654712
+2026-12-26T07:11:50+00:00 output_SHA256=42701961ff95c4287f6b7712efc3598e66f3b31fb887c3225fdf82296f82be2f Cover.Routes.R0013
+2026-12-26T07:11:50+00:00 build Cover.Routes.R0014 source_SHA256=2dc5c05e515acde90927a7e3174353213e140f1820735fd6ca8adac644a32167
+2026-12-26T07:11:50+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0014.olean Cover/Routes/R0014.lean
+2026-12-26T07:12:24+00:00 exit 0 Cover.Routes.R0014 wall 33.45 cpu 13.48 peak-rss-KiB 2654712
+2026-12-26T07:12:24+00:00 output_SHA256=e36a7fefce394b2b67148af515a3c54e10df166e7303200d3654dbf4dbe5d02a Cover.Routes.R0014
+2026-12-26T07:12:24+00:00 build Cover.Routes.R0015 source_SHA256=d3726f8029801bd111f2f1f589442a5c77326457eaea9a75cdd2020ceabaee08
+2026-12-26T07:12:24+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0015.olean Cover/Routes/R0015.lean
+2026-12-26T07:13:00+00:00 exit 0 Cover.Routes.R0015 wall 36.05 cpu 14.86 peak-rss-KiB 2654712
+2026-12-26T07:13:00+00:00 output_SHA256=9ac08cefffc75d3c72eaaa5d74945c1fc218fbde8ccb9034224b03cfea12f05f Cover.Routes.R0015
+2026-12-26T07:13:00+00:00 build Cover.Routes.R0016 source_SHA256=7ddd7974e02a62523823c631dd8db27adb5a4882a4835325631abadbe9275407
+2026-12-26T07:13:00+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0016.olean Cover/Routes/R0016.lean
+2026-12-26T07:13:43+00:00 exit 0 Cover.Routes.R0016 wall 42.94 cpu 15.37 peak-rss-KiB 2654712
+2026-12-26T07:13:43+00:00 output_SHA256=017b8faca7ce9d8a75246f8219c64aec80e5194e3fc3752d00655059dad7aa71 Cover.Routes.R0016
+2026-12-26T07:13:43+00:00 build Cover.Routes.R0017 source_SHA256=53c2f7b8eea74964ca3b59e7b7b7dbc1f92712fd2fccb67e678fe5d22e2c746e
+2026-12-26T07:13:43+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0017.olean Cover/Routes/R0017.lean
+2026-12-26T07:14:19+00:00 exit 0 Cover.Routes.R0017 wall 36.08 cpu 15.46 peak-rss-KiB 2654712
+2026-12-26T07:14:19+00:00 output_SHA256=5d3f16c9751c3446379afe8cf858e714a3b8cf35136fb96856b8d58547d4ee0b Cover.Routes.R0017
+2026-12-26T07:14:19+00:00 build Cover.Routes.R0018 source_SHA256=fb8bf65b316221cb8615a0f81ee47318558aa7efeaff9cfc40fe9ec8554ac9ff
+2026-12-26T07:14:19+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0018.olean Cover/Routes/R0018.lean
+2026-12-26T07:14:57+00:00 exit 0 Cover.Routes.R0018 wall 38.56 cpu 13.62 peak-rss-KiB 2654712
+2026-12-26T07:14:57+00:00 output_SHA256=9e33fc7182b497a42dedf70d4c023278aff243ebdb36970d66a22617b35cfa9f Cover.Routes.R0018
+2026-12-26T07:14:57+00:00 build Cover.Routes.R0019 source_SHA256=36f055529aa0f726fa116f4f37b2085910643a88e50de0064dae0d6734fca092
+2026-12-26T07:14:57+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0019.olean Cover/Routes/R0019.lean
+2026-12-26T07:15:39+00:00 exit 0 Cover.Routes.R0019 wall 41.7 cpu 14.74 peak-rss-KiB 2654712
+2026-12-26T07:15:39+00:00 output_SHA256=597779a8598625b467c40f2dd94792ffaab9b969b378bc382de5eb9a25bc1af0 Cover.Routes.R0019
+2026-12-26T07:15:39+00:00 build Cover.Routes.R0020 source_SHA256=da1f1a739e95db7cc2c334645309e28776932b4f397ba60660af1667ba834b69
+2026-12-26T07:15:39+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0020.olean Cover/Routes/R0020.lean
+2026-12-26T07:16:33+00:00 exit 0 Cover.Routes.R0020 wall 54.05 cpu 20.27 peak-rss-KiB 2654712
+2026-12-26T07:16:33+00:00 output_SHA256=3e38a89531da4962a0a3900d967ebc665668d2ab19777134d6e9a196df56d5aa Cover.Routes.R0020
+2026-12-26T07:16:33+00:00 build Cover.Routes.R0021 source_SHA256=0593b297a11ed3ea4e0bc3a16fe4859ff69d8656794d72003bca5414e1156014
+2026-12-26T07:16:33+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0021.olean Cover/Routes/R0021.lean
+2026-12-26T07:17:16+00:00 exit 0 Cover.Routes.R0021 wall 42.61 cpu 16.56 peak-rss-KiB 2654712
+2026-12-26T07:17:16+00:00 output_SHA256=925532902ac408e267579a7a7cd8f313967e8bf97e5292a001239cdc8a71c71d Cover.Routes.R0021
+2026-12-26T07:17:16+00:00 build Cover.Flows.F000 source_SHA256=82f1a3e10c7103dddd9ffd663889511abf28296b4f6a48c13014398cfb226fab
+2026-12-26T07:17:16+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Flows/F000.olean Cover/Flows/F000.lean
+2026-12-26T07:18:10+00:00 exit 0 Cover.Flows.F000 wall 54.28 cpu 4.76 peak-rss-KiB 2654712
+2026-12-26T07:18:10+00:00 output_SHA256=02cb14b3f03eea63a642f7e04b7b6e2a00cf1e029c54226692aec5ada6893473 Cover.Flows.F000
+2026-12-26T07:18:10+00:00 build Cover.Flows.F001 source_SHA256=4e545730b40669fcf8cd42c93ed8b12334ce34fe13898530583f0c5a275693db
+2026-12-26T07:18:10+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Flows/F001.olean Cover/Flows/F001.lean
+2026-12-26T07:18:59+00:00 exit 0 Cover.Flows.F001 wall 49.25 cpu 5.51 peak-rss-KiB 2654712
+2026-12-26T07:18:59+00:00 output_SHA256=c0b156d11708cd7084165a71ff337e607f2efadd589e37301deaf3db3dbba09d Cover.Flows.F001
+2026-12-26T07:18:59+00:00 build Cover.Flows.F002 source_SHA256=7c14aaa6f612785300cb023f6f520803f8189d7aba20bcdf2c4b594158da8a0c
+2026-12-26T07:18:59+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Flows/F002.olean Cover/Flows/F002.lean
+2026-12-26T07:19:21+00:00 exit 0 Cover.Flows.F002 wall 21.6 cpu 4.0 peak-rss-KiB 2654712
+2026-12-26T07:19:21+00:00 output_SHA256=67b474c538d617ff592d0f75a89827e63ebce8b4820b2e267609178e67a950d7 Cover.Flows.F002
+2026-12-26T07:19:21+00:00 build Cover.Flows.F003 source_SHA256=4062fd832d39e2e183fd3be2d6069a05c85e7ddd39334332a04874e352867d62
+2026-12-26T07:19:21+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Flows/F003.olean Cover/Flows/F003.lean
+2026-12-26T07:19:29+00:00 exit 0 Cover.Flows.F003 wall 7.68 cpu 2.68 peak-rss-KiB 2654712
+2026-12-26T07:19:29+00:00 output_SHA256=7557d3a9f0e888890d5849d2d2ce16dffdc45d4c2dd70128657a5868d6d998e3 Cover.Flows.F003
+2026-12-26T07:19:29+00:00 build Cover.Flows.F004 source_SHA256=1017796b1b5f8986e25cb3f7ccefba3483a9921280db14dcdfeb432228b4f6c7
+2026-12-26T07:19:29+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Flows/F004.olean Cover/Flows/F004.lean
+2026-12-26T07:19:39+00:00 exit 0 Cover.Flows.F004 wall 9.99 cpu 3.18 peak-rss-KiB 2654712
+2026-12-26T07:19:39+00:00 output_SHA256=2d8ab09b0d8504294bfb79b29b4bc6af1b5ab94ae7fb6182cf8cdd8b323c5271 Cover.Flows.F004
+2026-12-26T07:19:39+00:00 build Cover.Flows.F005 source_SHA256=1a278b67c6fcd4da7e4e67799ce079e9299c26c79b7fde286de214b21f1e218f
+2026-12-26T07:19:39+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Flows/F005.olean Cover/Flows/F005.lean
+2026-12-26T07:19:51+00:00 exit 0 Cover.Flows.F005 wall 12.11 cpu 3.46 peak-rss-KiB 2654712
+2026-12-26T07:19:51+00:00 output_SHA256=f46705f1dd29ade55aaa1f41eb6f06cd57e5138b4a529a21b676cc89ea7d5806 Cover.Flows.F005
+2026-12-26T07:19:51+00:00 build Cover.Bridges.B000 source_SHA256=b9924b14986b36fb7261f356369c179e478d3aa299843822a50df6aaabe34368
+2026-12-26T07:19:51+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bridges/B000.olean Cover/Bridges/B000.lean
+2026-12-26T07:20:09+00:00 exit 0 Cover.Bridges.B000 wall 18.16 cpu 3.78 peak-rss-KiB 2654712
+2026-12-26T07:20:09+00:00 output_SHA256=9983b1cea33eb2bb0d1f93314cc7c0c4a3566fba285142269928d3cb3077b8af Cover.Bridges.B000
+2026-12-26T07:20:09+00:00 build Cover.Bridges.B001 source_SHA256=aa73ad631966bb1e129f3971b97ea20bddac0c01467a4a97f300b08d241288c2
+2026-12-26T07:20:09+00:00 $ lean -j1 -M5200 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bridges/B001.olean Cover/Bridges/B001.lean
+2026-12-26T07:20:44+00:00 exit 0 Cover.Bridges.B001 wall 35.04 cpu 4.99 peak-rss-KiB 2654712
+2026-12-26T07:20:44+00:00 output_SHA256=126b2b0961619861ef0f279035ed5e4164dfef9aca6bbd72c2a0c8e56bfd2b51 Cover.Bridges.B001
+2026-12-26T07:20:44+00:00 stopped by request
+2026-12-26T07:20:44+00:00 total 42 failures [] remaining 257

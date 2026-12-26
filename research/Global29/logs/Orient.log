@@ -1,0 +1,14 @@
+2026-12-26 05:12:59 UTC
+819bc6cc0054cdcebf2d6fad229df08400c8a408fa2aaab6e863aa3332704fa4  Global29/Orient.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Orient.olean Global29/Orient.lean
+Global29.orient {X : Sq 29} (s : Signs X) : Fits X ∨ Fits Xᵀ
+Global29.Fits.strict {X : Sq 29} {U R : FSet} (fit : Fits X) (sub : U ⊆ R) (a : Anchor (defect X) U)
+  (lo : 1 < Finset.card U) (hi : Finset.card U < 27) : score (defect X) 28 U R ≤ -2
+'Global29.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global29.Fits.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.273s
+user	0m10.176s
+sys	0m0.997s
+BUILD SUCCESS
+2026-12-26 05:13:10 UTC

@@ -1,0 +1,13 @@
+2026-12-26 05:06:58 UTC
+f3bcc2b0dfe405acfd6b1a0584a55d22ab2ed3642714c2de8f1fda18b498617e  Global29/Rect.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Rect.olean Global29/Rect.lean
+Global29.no_fourteen {n : ℕ} {U V : SetN n} {X : Sq n} (s : Signs X) (u : Finset.card U = 14) (v : Finset.card V = 14)
+  (sum : ∀ i ∈ U, ∑ j ∈ V, X i j = 0)
+  (cubic : rat (shell X U V) * (rat (shell X U V))ᵀ * rat (shell X U V) = 28 • rat (shell X U V)) : False
+'Global29.no_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.617s
+user	0m3.064s
+sys	0m1.090s
+BUILD SUCCESS
+2026-12-26 05:07:03 UTC

@@ -1,0 +1,10 @@
+Sat Dec 26 10:31:48 UTC 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+theorem Upper29.Cover.Ends.Fast.optimal : Exact.Optimal 29 1188957517256767569920 :=
+Upper29.Cover.Ends.Fast.optimum_of_checks
+  (Upper29.Cover.Ends.Fast.no_checks✝
+    (Upper29.Cover.Ends.Fast.remaining fun {X} {g} {R} {w} {b} {j} => Upper29.Cover.Ends.Fast.proved))
+'Upper29.Cover.Ends.Fast.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Upper29.Cover.Ends.Fast.optimal target=29 optimalType=true standardAxioms=true binders=0 bodyOptimal=true
+exit=0
+Sat Dec 26 10:31:55 UTC 2026

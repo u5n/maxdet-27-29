@@ -1,0 +1,48 @@
+00 grid 828 shell 3 rank 3 moment 1496
+01 grid 828 shell 3 rank 3 moment 1496
+02 grid 1056 shell 0 rank 0 moment 1029
+03 grid 1188 shell 3 rank 3 moment 336
+04 grid 1188 shell 3 rank 3 moment 336
+05 grid 1188 shell 3 rank 3 moment 126
+06 grid 1188 shell 3 rank 3 moment 126
+07 grid 1188 shell 3 rank 3 moment 126
+08 grid 1188 shell 3 rank 3 moment 336
+09 grid 1188 shell 3 rank 3 moment 126
+10 grid 1188 shell 3 rank 3 moment 336
+11 grid 1188 shell 3 rank 3 moment 1596
+12 grid 1188 shell 2 rank 2 moment 2940
+13 grid 1188 shell 1 rank 1 moment -1764
+14 grid 1188 shell 1 rank 1 moment -1764
+15 grid 1188 shell 4 rank 4 moment -154560
+16 grid 1188 shell 3 rank 3 moment 1596
+17 grid 1188 shell 2 rank 2 moment 2940
+18 grid 1188 shell 1 rank 1 moment -1764
+19 grid 1188 shell 4 rank 4 moment 77280
+20 grid 1188 shell 1 rank 1 moment -1764
+21 grid 1260 shell 6 rank 5 moment -2400
+22 grid 1260 shell 6 rank 5 moment -2400
+23 grid 1701 shell 3 rank 3 moment 40
+24 grid 1701 shell 3 rank 3 moment 40
+25 grid 1701 shell 3 rank 3 moment 40
+26 grid 1701 shell 3 rank 3 moment 40
+27 grid 1701 shell 3 rank 3 moment 40
+28 grid 1701 shell 3 rank 3 moment 40
+29 grid 1701 shell 3 rank 3 moment 40
+30 grid 1701 shell 3 rank 3 moment 40
+31 grid 1600 shell 7 rank 7 moment -722
+32 grid 1920 shell 15 rank 13 moment -2815648
+33 grid 2280 shell 10 rank 8 moment -720
+34 grid 3264 shell 10 rank 10 moment 84744
+35 grid 3264 shell 10 rank 10 moment 84744
+36 grid 3264 shell 27 rank 15 moment -440
+37 grid 3400 shell 23 rank 14 moment -1280
+38 grid 3400 shell 23 rank 14 moment 1280
+39 grid 3584 shell 11 rank 10 moment 1344
+40 grid 3584 shell 11 rank 10 moment 1344
+ShellBatch0.lean 669c8ccca8672e2fae6412b0e98d4e851a21fb3240521c4f0ffefad92dd5e409
+ShellBatch1.lean 931503f465e46af4713ed2c4e32727cfa7003fdcc57d4ffbed8c37a80c771608
+ShellBatch2.lean 65bd4dec2b976cae92a93cdf62eecee06bb3f8a4a3271fe49b7ea9af26fb94bb
+ShellBatch3.lean ef86cd513843a4aa0146cc76d90b1ccc9e63ba952d8ee955c18ab66b9048258e
+ShellBatch4.lean 61707733a41bc653bb73548a3a0b5709e79528e914bd1724dbce4be6856ead4d
+ShellBatch5.lean 9a9d293883432be15b0df8a9a486cbba7b4aabd8c535b53888499ce5fce62202
+Reject.lean e4b7a1a8b809cf918320182576f233694d1de64629aff46024f8220efd5f0021

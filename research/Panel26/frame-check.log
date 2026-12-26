@@ -1,0 +1,53 @@
+2026-12-25T19:47:19Z Research directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T19:47:19Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T19:47:19Z exit=0 elapsed=0.089s peak_child_RSS_so_far=88848KiB
+2026-12-25T19:47:19Z Basic.lean 08dbcabb6e9694dcac5bf2e1b8c18ebfc147c5e6aea7912f383adc6c5a4515ba
+2026-12-25T19:47:19Z $ lean -j1 -DElab.async=false -DwarningAsError=true /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Panel26/Basic.lean
+2026-12-25T19:47:27Z exit=0 elapsed=7.423s peak_child_RSS_so_far=2499844KiB
+2026-12-25T19:47:27Z Closure/check.py replay(['Panel26.Basic'], jobs=1)
+passed Panel26.Basic
+Kernel replay passed 1
+2026-12-25T19:47:46Z replay exit=0 elapsed=19.547s peak_child_RSS_so_far=2499844KiB
+2026-12-25T19:47:46Z Complement.lean 5430e493116eecf9d696981c6833c9b608ce542ecc88b3b7622238b1ce370052
+2026-12-25T19:47:46Z $ lean -j1 -DElab.async=false -DwarningAsError=true /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Panel26/Complement.lean
+2026-12-25T19:47:53Z exit=0 elapsed=6.353s peak_child_RSS_so_far=2529732KiB
+2026-12-25T19:47:53Z Closure/check.py replay(['Panel26.Complement'], jobs=1)
+passed Panel26.Complement
+Kernel replay passed 1
+2026-12-25T19:47:58Z replay exit=0 elapsed=5.742s peak_child_RSS_so_far=2906992KiB
+2026-12-25T19:47:58Z Partition.lean ea25676fae9b80b7b5c394a28f707775a99d1e6e2edf7660f43cd9811ee91d84
+2026-12-25T19:47:58Z $ lean -j1 -DElab.async=false -DwarningAsError=true /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Panel26/Partition.lean
+2026-12-25T19:48:04Z exit=0 elapsed=5.313s peak_child_RSS_so_far=2906992KiB
+2026-12-25T19:48:04Z Closure/check.py replay(['Panel26.Partition'], jobs=1)
+passed Panel26.Partition
+Kernel replay passed 1
+2026-12-25T19:48:12Z replay exit=0 elapsed=8.027s peak_child_RSS_so_far=2909248KiB
+2026-12-25T19:48:12Z Full.lean 333d0999c27be8cb33e6ce85e63721291ed938268dc93101e52c0e842caacdca
+2026-12-25T19:48:12Z $ lean -j1 -DElab.async=false -DwarningAsError=true /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Panel26/Full.lean
+'Panel26.full_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T19:48:17Z exit=0 elapsed=5.780s peak_child_RSS_so_far=2909248KiB
+2026-12-25T19:48:17Z Closure/check.py replay(['Panel26.Full'], jobs=1)
+passed Panel26.Full
+Kernel replay passed 1
+2026-12-25T19:48:25Z replay exit=0 elapsed=8.014s peak_child_RSS_so_far=2909248KiB
+2026-12-25T19:48:25Z AnchorDefs.lean e57fffd9a2ccb16a43ab9e35c9857b5643046097b65c8471796a47e635c3facf
+2026-12-25T19:48:26Z $ lean -j1 -DElab.async=false -DwarningAsError=true /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Panel26/AnchorDefs.lean
+2026-12-25T19:48:34Z exit=0 elapsed=8.542s peak_child_RSS_so_far=2909248KiB
+2026-12-25T19:48:34Z Closure/check.py replay(['Panel26.AnchorDefs'], jobs=1)
+passed Panel26.AnchorDefs
+Kernel replay passed 1
+2026-12-25T19:48:51Z replay exit=0 elapsed=16.350s peak_child_RSS_so_far=2909248KiB
+2026-12-25T19:48:51Z AnchorAlgebra.lean d0c6866d9aa5bdd3648206c9d19ec041c0bfa599b6736e425db1daf1d97b181b
+2026-12-25T19:48:51Z $ lean -j1 -DElab.async=false -DwarningAsError=true /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research/Panel26/AnchorAlgebra.lean
+'Panel26.Anchor.Data.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Anchor.Data.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Anchor.Data.matrix_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Panel26.Anchor.Data.matrix_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T19:49:01Z exit=0 elapsed=10.717s peak_child_RSS_so_far=2909248KiB
+2026-12-25T19:49:01Z Closure/check.py replay(['Panel26.AnchorAlgebra'], jobs=1)
+passed Panel26.AnchorAlgebra
+Kernel replay passed 1
+2026-12-25T19:49:10Z replay exit=0 elapsed=8.405s peak_child_RSS_so_far=2909248KiB
+2026-12-25T19:49:10Z Strict build and independent kernel replay passed 6

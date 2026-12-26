@@ -1,0 +1,10 @@
+2026-12-25T22:10:27+00:00 Overlap/Consequences 08c0d6acff802797381dafcb4467767117d387d7a29d26b8e83c708c2946221a Overlap/Consequences.lean
+Overlap.Cone.at_most {X : Sq 29} (s : Signs X) (n : Normal X) (high : 1188957517256767569920 ≤ (det X).natAbs)
+  {F T : Set29} (hf : Class (gram X) 28 F) (ht : Class (gram Xᵀ) 28 T) : Finset.card F ≤ 22 ∨ Finset.card T ≤ 22
+'Overlap.Cone.at_most' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.integer_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.odd_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=1608184 time=901.7 exit=0
+2026-12-25T22:25:29+00:00 Pivot/Bridge 480d06c9b345c64d2dc0f8f033d7589a3b4e25633409a8e55e4589dfc72247e2 Pivot/Bridge.lean
+peak=1859072 time=338.5 exit=0
+Fri Dec 25 22:31:08 UTC 2026

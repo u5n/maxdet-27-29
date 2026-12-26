@@ -1,0 +1,18 @@
+2026-12-26T05:23:59+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:23:59+00:00 build Cover.Fit27 source_SHA256=a243325c9b5bfbe8ac3608577d448c8592b4902c8ca5273d7e2c768b48a0545b
+2026-12-26T05:23:59+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Fit27.olean Cover/Fit27.lean
+2026-12-26T05:24:10+00:00 exit 0 Cover.Fit27 wall 10.96 cpu 10.55 peak-rss-KiB 615520
+2026-12-26T05:24:10+00:00 output_SHA256=21f99d689a4c761561f6e9498a27f00a1f2676a96e207fcca4c115ff5ffae191 Cover.Fit27
+2026-12-26T05:24:10+00:00 build Cover.Filters.Q0000 source_SHA256=0a59dad204ffa981034bb9b34ad9d368e65aa034726a1673d30dd7bbd4f5342a
+2026-12-26T05:24:10+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Filters/Q0000.olean Cover/Filters/Q0000.lean
+2026-12-26T05:24:51+00:00 exit 0 Cover.Filters.Q0000 wall 41.24 cpu 40.88 peak-rss-KiB 1105800
+2026-12-26T05:24:51+00:00 output_SHA256=0ddef60e32418f901d0b298f3e903e266f3b6ea06f380d12ec140920dff8e4af Cover.Filters.Q0000
+2026-12-26T05:24:51+00:00 build Cover.Filters.Q0137 source_SHA256=247c672477593c0c2c2f12ec04284574e513d0e0f3e66604f23e91640ca2f93c
+2026-12-26T05:24:51+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Filters/Q0137.olean Cover/Filters/Q0137.lean
+2026-12-26T05:30:38+00:00 exit 0 Cover.Filters.Q0137 wall 346.55 cpu 297.89 peak-rss-KiB 1331648
+2026-12-26T05:30:38+00:00 output_SHA256=ced819ddbb526f2ea6c676e77adc440d72cdcbbf518205631b31c5926e86ae92 Cover.Filters.Q0137
+2026-12-26T05:30:38+00:00 build Cover.Filters.Q0288 source_SHA256=58a4a0650da871f4c617377d72be1eeddc29d00f8ac7dda62751a0d591072ab4
+2026-12-26T05:30:38+00:00 $ lean -j1 -M1900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Filters/Q0288.olean Cover/Filters/Q0288.lean
+2026-12-26T05:30:40+00:00 exit 0 Cover.Filters.Q0288 wall 2.19 cpu 1.45 peak-rss-KiB 1331648
+2026-12-26T05:30:40+00:00 output_SHA256=f9d84cf9655bf4128b4e0d24ec6801a0a3647dd68a26deadb38461460c96cb26 Cover.Filters.Q0288
+2026-12-26T05:30:40+00:00 total 4 failures []

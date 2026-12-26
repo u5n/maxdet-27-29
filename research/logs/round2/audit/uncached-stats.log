@@ -1,0 +1,20 @@
+kernel declaration walk 182831 declarations 2608504 references 9210 modules
+local modules imported 8335 reached 8272 unreached 63
+local declarations 157871 external 24960
+external modules 938
+local modules reached by family
+Archive27 6
+Archive29 54
+Closure 2
+Cover 7723
+Exact 3
+Global27 7
+Global29 278
+Order27 10
+Order29 3
+Overlap 6
+Panel26 54
+Six29 77
+Types29 40
+Upper29 9
+three standard axioms only

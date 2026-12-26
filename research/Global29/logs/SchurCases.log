@@ -1,0 +1,33 @@
+2026-12-26 07:06:17 UTC
+91c221e79031e9da61b8c3557c7c25e086047bc4a46527aa1c921cbf7142472a  Global29/SchurCases.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurCases.olean Global29/SchurCases.lean
+Global29.Schur.reject8 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 8) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Schur.reject11 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 11) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Schur.reject41 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 41) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject41' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Schur.reject43 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 43) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject43' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Schur.reject48 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 48) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject48' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Schur.reject51 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 51) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject51' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Schur.reject92 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 92) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject92' depends on axioms: [propext, Classical.choice, Quot.sound]
+Global29.Schur.reject93 {G : Sq 29} {R : Set29} {w : Fin 27 → I} {d : ℕ} (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R (fit27.get 93) w) (high : goal < Matrix.det G) : False
+'Global29.Schur.reject93' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.287s
+user	0m5.334s
+sys	0m2.116s
+BUILD SUCCESS
+2026-12-26 07:06:37 UTC

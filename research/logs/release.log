@@ -1,0 +1,15 @@
+manifest passed
+relaxation 11 114688 (3, 2, 2, 2, 2) 338 scaled record loss 363/28
+relaxation 15 690873300 (3, 3, 3, 2, 2, 2) 26284 scaled record loss 675/52
+relaxation 19 12245757067264 (4, 3, 3, 3, 3, 3) 3499393 scaled record loss 285/16
+relaxation 23 505570220947265625 (4, 4, 4, 4, 4, 3) 711034613 scaled record loss 15994767824/230090625
+relaxation 27 41939062234274385100800 (5, 5, 5, 4, 4, 4) 204790288427 scaled record loss 11217852/238975
+27 correction floor vs ceiling 99145337396/153130375 611776/945
+Barba and fixed pair 29 5120471910190 5101415721742
+Barba and fixed pair 33 2269323811937640 2262836602031652
+witness 23 662671875 2779447296000000
+witness 27 198087192576 13293406466724593664
+witness 29 4429211904320 1188957517256767569920
+PASS Namespace(leaves=False, full=False, search=False, small=False, lean=False, independent=False, jobs=6)
+Inline matrices, citations, cross-references and disclosure passed
+PASS release verification

@@ -1,0 +1,19 @@
+2026-12-26 04:31:34 UTC
+f1ac9d860968ff11fa6118435a789b37a52c44d1728fd9d3e44f0c823e6217c4  Global29/Block.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Block.olean Global29/Block.lean
+Global29.block_bound {X : Sq 29} {R F M : FSet} {j : I} {d : ℕ} (c : Candidate (gram X) d) (sub : F ⊆ R)
+  (rem : M = R \ F) (pl : Plain (gram X) F 1) (flat : ∀ i ∈ F, ∀ k ∈ M, gram X i k = 1) (miss : j ∉ R) {b : ℤ}
+  (bp : 0 < b) (bc : blockCost (gram X) M ↑(Finset.card F) ≤ b) :
+  have G := gram X;
+  have f := ↑(Finset.card F);
+  have s := Flat.weight G F j;
+  have v := energy G F j;
+  have q := ↑(Finset.card M) * slack f s;
+  (((28 + f) * v - s ^ 2) * b + 28 * q ^ 2) * vol G R ≤ 28 * (28 + f) * b * (29 * vol G R - vol G (insert j R))
+'Global29.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.362s
+user	0m4.693s
+sys	0m0.654s
+BUILD SUCCESS
+2026-12-26 04:31:40 UTC

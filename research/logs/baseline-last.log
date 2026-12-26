@@ -1,0 +1,136 @@
+Fri Dec 25 18:34:16 UTC 2026
+rebuild Closure.Batches -j1
+Fri Dec 25 18:34:20 UTC 2026
+rebuild Closure.Final -j1
+Exact.Blocks.eq27 : Exact.Replay 27 Exact.Final.need27 ↔ Exact.Blocks.Checked Exact.Blocks.b27
+Exact.Blocks.eq29 : Exact.Replay 29 Exact.Final.need29 ↔ Exact.Blocks.Checked Exact.Blocks.b29
+'Exact.Blocks.by_blocks27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Blocks.by_blocks29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact.Final.split27 : Split 27 198087192576 308234319090 removed27 Final.list27
+Exact.Final.split29 : Split 29 4429211904320 5870798230210 removed29 Final.list29
+Exact.Final.need27_iff : Replay 27 Final.need27 ↔ testPairs Final.need27 = true
+Exact.Final.need29_iff : Replay 29 Final.need29 ↔ testPairs Final.need29 = true
+Exact.Final.if_checked27 (check : testPairs Final.need27 = true) : Optimal 27 13293406466724593664
+Exact.Final.if_checked29 (check : testPairs Final.need29 = true) : Optimal 29 1188957517256767569920
+Exact.Flat.global27 : Attained 27 13293406466724593664 ∧ Upper 27 (2 ^ 26 * 252500463604)
+Exact.Flat.global29 : Attained 29 1188957517256767569920 ∧ Upper 29 (2 ^ 28 * 5046634155845)
+Exact.Panel.Data.limit {X : Sq 29} {t : SetN 29} {r : Panel.I} {k : ℕ} (h : Panel.Data X t r)
+  (cand : Candidate (gram X) (2 ^ 28 * k)) : k ≤ 4360005468315
+'Exact.Final.split27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Final.split29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quadratic.batchReplay27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quadratic.batchReplay29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quadratic.impossible27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quadratic.impossible29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Flat.layout27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Flat.global27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Flat.global29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Panel.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Final.rest27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Final.rest29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Final.need27_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Final.need29_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Final.if_checked27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Final.if_checked29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fri Dec 25 18:36:14 UTC 2026
+rebuild Closure.Vanishing -j1
+'Exact.Blocks.replay27_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Blocks.replay29_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact.Blocks.remainder27 : Exact.Replay 27 Exact.Final.need27 ↔ Exact.Blocks.Checked Exact.Blocks.small27
+Exact.Blocks.remainder29 : Exact.Replay 29 Exact.Final.need29 ↔ Exact.Blocks.Checked Exact.Blocks.small29
+Exact.Blocks.finish27 (h : Exact.Blocks.Checked Exact.Blocks.small27) : Exact.Optimal 27 13293406466724593664
+Exact.Blocks.finish29 (h : Exact.Blocks.Checked Exact.Blocks.small29) : Exact.Optimal 29 1188957517256767569920
+'Exact.Blocks.finish27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Blocks.finish29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact.Light.from_jobs27 (h : Exact.Blocks.Checked Exact.Light.jobs27) : Exact.Optimal 27 13293406466724593664
+Exact.Light.from_jobs29 (h : Exact.Blocks.Checked Exact.Light.jobs29) : Exact.Optimal 29 1188957517256767569920
+'Exact.Light.from_jobs27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Light.from_jobs29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact.Light.remaining27 : Exact.Replay 27 Exact.Final.need27 ↔ Exact.Blocks.Checked Exact.Light.rest27
+Exact.Light.remaining29 : Exact.Replay 29 Exact.Final.need29 ↔ Exact.Tree.testPairs (Exact.Light.jobs29 0) = true
+Exact.Light.reduce27 (h : Exact.Blocks.Checked Exact.Light.rest27) : Exact.Optimal 27 13293406466724593664
+Exact.Light.reduce29 (h : Exact.Tree.testPairs (Exact.Light.jobs29 0) = true) : Exact.Optimal 29 1188957517256767569920
+'Exact.Light.reduce27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Light.reduce29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact.Quotient.split27 : Split 27 198087192576 308234319090 removed27 base27
+Exact.Quotient.split29 : Split 29 4429211904320 5870798230210 removed29 base29
+Exact.Quotient.if_checked27 (h : testPairs list27 = true) : Optimal 27 13293406466724593664
+Exact.Quotient.if_checked29 (h : testPairs list29 = true) : Optimal 29 1188957517256767569920
+'Exact.Quotient.split27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quotient.split29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quotient.if_checked27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quotient.if_checked29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Direct.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quotient.positive3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quotient.positive5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact.Quotient.empty5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fri Dec 25 18:37:13 UTC 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Source scan passed for 32 Lean modules
+Greedy ordering sample 27 index 573 k 201090345984 words 12899450880000 class automorphisms 2 different arrays 6449725440000
+Archive 27 rows 3868 above 3479 old verified 619 additional 2 distinct k 2
+Exact Bareiss and raw matrix agreement [(1557, 201715163136), (1576, 201674852352)]
+Greedy ordering sample 29 index 15000 k 4438989006816 words 2346549004800 class automorphisms 1 different arrays 2346549004800
+Archive 29 rows 1062989 above 1062989 old verified 512 additional 6 distinct k 4
+Exact Bareiss and raw matrix agreement [(866783, 4913656956355), (866823, 4941339530757), (866848, 4872133094752), (866851, 4844450520350), (866869, 4941339530757), (866871, 4844450520350)]
+passed Closure.Wide27
+passed Exact.Layer27
+passed Exact.Layer29
+passed Closure.Wide29
+passed Exact.Basics
+passed Exact.Pair
+passed Exact.Checks
+passed Exact.Search
+passed Exact.Partition
+passed Exact.Residual
+passed Exact.Replay
+passed Exact
+passed Closure.Bareiss
+passed Closure.Transport
+passed Closure.Rows
+passed Closure.Trees
+passed Closure.Split
+passed Closure.Border
+passed Closure.Layout
+passed Closure.Sharper
+passed Closure.Panel
+passed Closure.Scale
+passed Closure.Meet
+passed Closure.Support
+passed Closure.Pairs
+passed Closure.Quadratic
+passed Closure.Certificate
+passed Closure.Congruence
+passed Closure.Orbits
+passed Closure.Batches
+
+passed Closure.Vanishing
+Traceback (most recent call last):
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 353, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 299, in main
+    if o.replay:replay(mods,o.jobs)
+                ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 87, in replay
+    list(pool.map(check,sorted(mods,key=lambda x:heavy.index(x) if x in heavy else 100)))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 82, in check
+    msg=run(["lean","-j1","--run",f,m])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/Closure/check.py", line 30, in run
+    raise RuntimeError(f"{args} returned {p.returncode}")
+RuntimeError: ['lean', '-j1', '--run', PosixPath('/workspace/scratch/e6d7a8ce649b/work/tmp/tmp6ga0d3_g/Verify.lean'), 'Closure.Final'] returned -9

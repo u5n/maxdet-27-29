@@ -1,0 +1,10 @@
+2026-12-26 06:52:43 UTC
+6e9477359678b49f1512c4315692b0bcbebb61db6a824a708c438b9f4f484842  Global29/SchurBound.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/SchurBound.olean Global29/SchurBound.lean
+'Global29.Schur.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m48.779s
+user	0m10.317s
+sys	0m4.274s
+BUILD SUCCESS
+2026-12-26 06:53:32 UTC

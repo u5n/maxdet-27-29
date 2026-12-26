@@ -1,0 +1,34 @@
+2026-12-26T05:18:18+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:18:18+00:00 build Cover.Bank27 source_SHA256=860ddd6344c791a3a5b07019d4a55035795382f8442e54afbe12b19ef7c53d47
+2026-12-26T05:18:18+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bank27.olean Cover/Bank27.lean
+2026-12-26T05:19:14+00:00 exit 0 Cover.Bank27 wall 55.93 cpu 55.14 peak-rss-KiB 1446264
+2026-12-26T05:19:14+00:00 output_SHA256=24e8acb8e44867d934ee9744215e0a2698349b269076b24a4bce1c4ba7888943 Cover.Bank27
+2026-12-26T05:19:14+00:00 build Cover.Routes.R0000 source_SHA256=f2d7f12d5483ebde2166313fd60246d07e9c204a8254a4818013ee0be8c6ce4e
+2026-12-26T05:19:14+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Routes/R0000.olean Cover/Routes/R0000.lean
+2026-12-26T05:19:25+00:00 exit 0 Cover.Routes.R0000 wall 11.32 cpu 10.72 peak-rss-KiB 1446264
+2026-12-26T05:19:25+00:00 output_SHA256=ada5bcc72dc6327b599148c4e188fef48d8fce5c1b44952cd12db3008690ae56 Cover.Routes.R0000
+2026-12-26T05:19:25+00:00 build Cover.Steps.D25_0064 source_SHA256=2c0879b3554ad1c75f2f5443f999f567212d516f8c4cc3acd139c263e672e70e
+2026-12-26T05:19:25+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Steps/D25_0064.olean Cover/Steps/D25_0064.lean
+2026-12-26T05:19:57+00:00 exit 0 Cover.Steps.D25_0064 wall 31.51 cpu 29.91 peak-rss-KiB 2620320
+2026-12-26T05:19:57+00:00 output_SHA256=aa90168f3dea827171c058f21b127dfc44624c31379e90a026f540ce9d5754e9 Cover.Steps.D25_0064
+2026-12-26T05:19:57+00:00 build Cover.Tables.T0008 source_SHA256=33a943afc2d7a00040f6d839d2052acdcde1daf2a7eabd7a952550517d7c4f10
+2026-12-26T05:19:57+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0008.olean Cover/Tables/T0008.lean
+2026-12-26T05:20:33+00:00 exit 0 Cover.Tables.T0008 wall 36.68 cpu 33.77 peak-rss-KiB 2736408
+2026-12-26T05:20:33+00:00 output_SHA256=38eb74b11ffacbcd59dca96abb79202f266eda817bb542d6003a713cfd5182a4 Cover.Tables.T0008
+2026-12-26T05:20:33+00:00 build Cover.Tables.T0024 source_SHA256=2015417ddce8d7cb0b6a35d7f3d52ab99875e762bab95e413422f52c52328ffc
+2026-12-26T05:20:33+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0024.olean Cover/Tables/T0024.lean
+2026-12-26T05:21:03+00:00 exit 0 Cover.Tables.T0024 wall 29.61 cpu 27.78 peak-rss-KiB 2736408
+2026-12-26T05:21:03+00:00 output_SHA256=b40abfaef91b035b91f92f36249a81daa67bbf8280d5f59c2541d9742f288019 Cover.Tables.T0024
+2026-12-26T05:21:03+00:00 build Cover.Tables.T0056 source_SHA256=e954e7287dbe27762f22f6abed53a481f054700b55eabc3b0012a84d7e075b8c
+2026-12-26T05:21:03+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0056.olean Cover/Tables/T0056.lean
+2026-12-26T05:21:33+00:00 exit 0 Cover.Tables.T0056 wall 29.52 cpu 28.71 peak-rss-KiB 2854404
+2026-12-26T05:21:33+00:00 output_SHA256=4fdd77097376360b059a96a7765701e4f1504d1abedf8a20c97254ef8d123439 Cover.Tables.T0056
+2026-12-26T05:21:33+00:00 build Cover.Tables.T0113 source_SHA256=28af7adc40d42f766aefe40ff1d2261a71ce7585a42e17294ce31cc3fb28cb79
+2026-12-26T05:21:33+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0113.olean Cover/Tables/T0113.lean
+2026-12-26T05:21:58+00:00 exit 0 Cover.Tables.T0113 wall 25.27 cpu 24.25 peak-rss-KiB 2854404
+2026-12-26T05:21:58+00:00 output_SHA256=b9e9e44de19a1c395059fdad208a545ae5d137de1e6e584b2e499d8276eb3889 Cover.Tables.T0113
+2026-12-26T05:21:58+00:00 build Cover.Tables.T0114 source_SHA256=532dfa231d85cf0a586c852375e83dab6f65087fc9f5b2d14eb583dbc6c8bee5
+2026-12-26T05:21:58+00:00 $ lean -j1 -M4900 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tables/T0114.olean Cover/Tables/T0114.lean
+2026-12-26T05:22:53+00:00 exit 0 Cover.Tables.T0114 wall 55.38 cpu 50.29 peak-rss-KiB 3595656
+2026-12-26T05:22:53+00:00 output_SHA256=0d195c8c37c2daf7199d9e153d2e2ec073f6256aa00e08f9cf6070c387efb938 Cover.Tables.T0114
+2026-12-26T05:22:53+00:00 total 8 failures []

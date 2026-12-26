@@ -1,0 +1,9 @@
+2026-12-26 08:04:23 UTC
+48b099f2706daefc0310e35b9cab2c90bf62f081562382be092681aec5291554  Global29/ShortObstruct.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortObstruct.olean Global29/ShortObstruct.lean
+
+real	1m4.865s
+user	0m9.904s
+sys	0m7.678s
+BUILD SUCCESS
+2026-12-26 08:05:27 UTC

@@ -1,0 +1,9 @@
+2026-12-26 07:08:46 UTC
+31dde1c3a846e3470b83b7b78357ebf7a7442f39ab882e80633b398193eadcb9  Global29/BranchKernel.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/BranchKernel.olean Global29/BranchKernel.lean
+
+real	0m1.870s
+user	0m0.604s
+sys	0m0.244s
+BUILD SUCCESS
+2026-12-26 07:08:48 UTC

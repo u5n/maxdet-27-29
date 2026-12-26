@@ -1,0 +1,18 @@
+2026-12-26T04:52:57+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:52:57+00:00 build Cover.Segment24_00 source_SHA256=7b356aafa1ecfbd8144ea2e5ce730f3eb6f823e575c783f508cda89e80dc7043
+2026-12-26T04:52:57+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Segment24_00.olean Cover/Segment24_00.lean
+2026-12-26T04:53:02+00:00 exit 0 Cover.Segment24_00 wall 5.72 cpu 2.83 peak-rss-KiB 2529860
+2026-12-26T04:53:02+00:00 output_SHA256=383f0ee0afd2f8a3e2587ea1fddeb69e22adfa8b292b56919dbec9ba921ad4d4 Cover.Segment24_00
+2026-12-26T04:53:02+00:00 build Cover.Segment24_01 source_SHA256=748bf149beb70a2c40edc226e012b6f2c65e34aed01f4678bb3268ab063f7ef5
+2026-12-26T04:53:02+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Segment24_01.olean Cover/Segment24_01.lean
+2026-12-26T04:53:13+00:00 exit 0 Cover.Segment24_01 wall 10.97 cpu 4.25 peak-rss-KiB 2529860
+2026-12-26T04:53:13+00:00 output_SHA256=7e63dc90f5c1fec8b57a6eb4d483889b8a4e8be586dd272f8e29c8316a2a8d9f Cover.Segment24_01
+2026-12-26T04:53:13+00:00 build Cover.Segment24_02 source_SHA256=115c34ceaa47623f4ff28b99fbc09e08b0334302a5f59940dd7d579ab5340f29
+2026-12-26T04:53:13+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Segment24_02.olean Cover/Segment24_02.lean
+2026-12-26T04:53:16+00:00 exit 0 Cover.Segment24_02 wall 3.07 cpu 2.22 peak-rss-KiB 2529860
+2026-12-26T04:53:16+00:00 output_SHA256=fb8441cccd9bc4a3375212ff04c126a0e8c0b9e79a54d09e7888c3549bfc9610 Cover.Segment24_02
+2026-12-26T04:53:16+00:00 build Cover.Lift25 source_SHA256=bc2a5659d76e0f31b940078f48a3f7576461aa7df86ad57a412b076adbe6ec95
+2026-12-26T04:53:16+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Lift25.olean Cover/Lift25.lean
+2026-12-26T04:53:19+00:00 exit 0 Cover.Lift25 wall 2.58 cpu 1.79 peak-rss-KiB 2559904
+2026-12-26T04:53:19+00:00 output_SHA256=fe493ca5717f894ee2634bac4b0416ff1b8f19a257d423c67ce01c830aad2a4c Cover.Lift25
+2026-12-26T04:53:19+00:00 total 4 failures []

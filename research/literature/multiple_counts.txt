@@ -1,0 +1,9 @@
+order29 archive rows 1062989
+roots divisible by 7^13: counts by quotient
+46 1140
+47 108
+48 60
+49 6
+50 2
+51 2
+total eligible 1318

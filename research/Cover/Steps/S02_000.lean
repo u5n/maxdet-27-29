@@ -1,0 +1,16 @@
+import Cover.Frames02
+import Cover.Frames03
+
+namespace Upper29.Cover
+set_option maxHeartbeats 50000000
+set_option maxRecDepth 12000
+
+def page_2_0 : Page := ⟨832,24128,684686,[⟨9223372036854775809,1,29,832,false⟩,⟨170141183460469232275866253890315878403,32,832,1,false⟩],[⟨1,170141183460469232275866253890315878403,32,832⟩,⟨0,170141183460469231796250907973867536413,32,832⟩]⟩
+def steps_2_0 : List Edge := []
+theorem ok_2_0 : page_2_0.checked steps_2_0 n2_0 2 1413619977841376753822343762242622088806400 = true := by decide +kernel
+
+def page_2_1 : Page := ⟨840,24360,691025,[⟨9223372036854775809,1,29,840,false⟩,⟨170141183460469232275866253890315878399,28,840,1,true⟩],[]⟩
+def steps_2_1 : List Edge := [⟨[(1, -1),(0, -1)],2080,n3_0⟩,⟨[(1, -1)],2080,n3_1⟩,⟨[],2080,n3_2⟩]
+theorem ok_2_1 : page_2_1.checked steps_2_1 n2_1 2 1413619977841376753822343762242622088806400 = true := by decide +kernel
+
+end Upper29.Cover

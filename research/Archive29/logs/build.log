@@ -1,0 +1,157 @@
+Working directory /workspace/scratch/e6d7a8ce649b/maxdet-27-29/research
+2026-12-25T18:49:52Z $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-25T18:49:52Z exit=0 elapsed=0.124s peak_child_RSS_so_far=89144KiB
+build Archive29.Kernel source_SHA256=81d43890323dbaecb0e5d868c73924c55e10c15cee6f5c8f102f53ad4e2ab14c
+2026-12-25T18:49:52Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Kernel.olean Archive29/Kernel.lean
+2026-12-25T18:49:53Z exit=0 elapsed=1.272s peak_child_RSS_so_far=477060KiB
+build Archive29.Data.P000 source_SHA256=f19821462ee92ffe2d770ee4166b3daa5750c72590b3fcc5e92a9e376d048313
+2026-12-25T18:49:53Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P000.olean Archive29/Data/P000.lean
+2026-12-25T18:51:51Z exit=0 elapsed=118.316s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P001 source_SHA256=8305e07373f8935e19848b0abbf1a51cac394c166ed900de2e556c44dc1338ef
+2026-12-25T18:51:51Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P001.olean Archive29/Data/P001.lean
+2026-12-25T18:53:02Z exit=0 elapsed=70.206s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P002 source_SHA256=6b82f5a7164f1d3413ccec64ea27bdc7d0cc00b01b1f66e64db37755854aa90e
+2026-12-25T18:53:02Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P002.olean Archive29/Data/P002.lean
+2026-12-25T18:54:23Z exit=0 elapsed=80.959s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P003 source_SHA256=f128e043629e43a82f609702279a58f1a40f1cff2ce471b3e7ba41e514250e55
+2026-12-25T18:54:23Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P003.olean Archive29/Data/P003.lean
+2026-12-25T18:55:28Z exit=0 elapsed=65.189s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P004 source_SHA256=f1896fdf5e9c36818d06a51f1fec411236d80865aa2cac009f9394a11b99e909
+2026-12-25T18:55:28Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P004.olean Archive29/Data/P004.lean
+2026-12-25T18:56:31Z exit=0 elapsed=63.692s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P005 source_SHA256=6ab7110f4f5c001a15bf3e06b11069ae1773eff9ad05b585dad47e62313059cc
+2026-12-25T18:56:32Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P005.olean Archive29/Data/P005.lean
+2026-12-25T18:57:39Z exit=0 elapsed=67.199s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P006 source_SHA256=b5903d5cb5d90048fc6ef25b69abdd3e2fc37f98854b8edb5d8f8ae245d92bf9
+2026-12-25T18:57:59Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P006.olean Archive29/Data/P006.lean
+2026-12-25T18:58:53Z exit=0 elapsed=54.223s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P007 source_SHA256=72636865414c842f06d103464e9f4c6a026c0ae654797e4d9b4b860c1a98248c
+2026-12-25T18:58:53Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P007.olean Archive29/Data/P007.lean
+2026-12-25T19:00:04Z exit=0 elapsed=70.612s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P008 source_SHA256=ad62a28e44d74854549ba6de7adaae7c65aeb3d44dc5295a9fea11265e2db8b5
+2026-12-25T19:00:24Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P008.olean Archive29/Data/P008.lean
+2026-12-25T19:01:24Z exit=0 elapsed=60.004s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P009 source_SHA256=490f25661c8deaac09de0fc2122d218db053aaf29f84bb1807fc75bade10bd6c
+2026-12-25T19:02:24Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P009.olean Archive29/Data/P009.lean
+2026-12-25T19:03:43Z exit=0 elapsed=79.235s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P010 source_SHA256=f9af87796b4de8ef2b9c4c5697a259d5c4bc02b58241ef4c413ea7a212601162
+2026-12-25T19:03:53Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P010.olean Archive29/Data/P010.lean
+2026-12-25T19:04:53Z exit=0 elapsed=60.507s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P011 source_SHA256=c6cd103f39537e6143784e47e0d67e694968da9b2b77da54db2b27ce39c780bb
+2026-12-25T19:05:13Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P011.olean Archive29/Data/P011.lean
+2026-12-25T19:05:56Z exit=0 elapsed=42.516s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P012 source_SHA256=1570717c7e975f05d63cde5b9d16dc8e28bb90f957aa8f792a94c331333ba74b
+2026-12-25T19:08:01Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P012.olean Archive29/Data/P012.lean
+2026-12-25T19:08:43Z exit=0 elapsed=42.429s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P013 source_SHA256=108cf603e5eedf474f0350658d236d18d56cd4efe85c94d66ef4dd379a9a5fd4
+2026-12-25T19:08:43Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P013.olean Archive29/Data/P013.lean
+2026-12-25T19:09:27Z exit=0 elapsed=43.287s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P014 source_SHA256=d0a443f27067de9ed2fedd9a76179fb4eaca45b18a78c905222ae3bd2f89ec05
+2026-12-25T19:09:27Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P014.olean Archive29/Data/P014.lean
+2026-12-25T19:10:02Z exit=0 elapsed=35.157s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P015 source_SHA256=af566a0f2bf495aa23ab2f1e69c98856ba3990abefa1837d97d53a84b428f343
+2026-12-25T19:10:02Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P015.olean Archive29/Data/P015.lean
+2026-12-25T19:10:37Z exit=0 elapsed=34.824s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P016 source_SHA256=072d514bb01104d73f53e0d5afede74b226ab4c04ba3c7e02410195911833827
+2026-12-25T19:10:37Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P016.olean Archive29/Data/P016.lean
+2026-12-25T19:11:13Z exit=0 elapsed=36.174s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P017 source_SHA256=9e79174404635f16bff68cc56ed96ff600d0fce72650edc570494d41dfbbf0e6
+2026-12-25T19:11:13Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P017.olean Archive29/Data/P017.lean
+2026-12-25T19:11:52Z exit=0 elapsed=39.195s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P018 source_SHA256=8f9d3ae75df2cb7eadff91c364bd9aec66a65aae0a9708b0012ee21fdfee16df
+2026-12-25T19:11:52Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P018.olean Archive29/Data/P018.lean
+2026-12-25T19:12:29Z exit=0 elapsed=37.412s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P019 source_SHA256=7abd5f0ec6eb45bb5342702955dcfec2341431fde0e6155b9513cc371300daef
+2026-12-25T19:12:44Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P019.olean Archive29/Data/P019.lean
+2026-12-25T19:13:39Z exit=0 elapsed=54.188s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P020 source_SHA256=2d73d133c895195349e3cab6aed9ae4285358acd77a0e4546fb295b426b2fdbb
+2026-12-25T19:14:49Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P020.olean Archive29/Data/P020.lean
+2026-12-25T19:15:25Z exit=0 elapsed=36.541s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P021 source_SHA256=7aeaf075006e024e8da2d66892c019b766c35323ec17027ed493d5a1974d3294
+2026-12-25T19:15:45Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P021.olean Archive29/Data/P021.lean
+2026-12-25T19:16:16Z exit=0 elapsed=30.488s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P022 source_SHA256=a215ed79da2e1b9c24391f1250aea1fd6309cb3f10876e81daac12b46a7d342b
+2026-12-25T19:16:16Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P022.olean Archive29/Data/P022.lean
+2026-12-25T19:16:40Z exit=0 elapsed=23.666s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P023 source_SHA256=79c83e6ea0c6a373de7b444e3daddd90a2e448a980b74fd3ce1e96dacd88e005
+2026-12-25T19:16:40Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P023.olean Archive29/Data/P023.lean
+2026-12-25T19:17:13Z exit=0 elapsed=33.526s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P024 source_SHA256=decd5ea07e1786732095b40386c58c1395766e63f4f1070e75d88eb03b5bd57a
+2026-12-25T19:17:13Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P024.olean Archive29/Data/P024.lean
+2026-12-25T19:17:49Z exit=0 elapsed=35.594s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P025 source_SHA256=3b919e22395f551025390b3a1034a22bdeed3b5215014695a7d4a0f540d9a175
+2026-12-25T19:17:59Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P025.olean Archive29/Data/P025.lean
+2026-12-25T19:18:30Z exit=0 elapsed=31.188s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P026 source_SHA256=32fe6f3e682b95b83252385fcddfb1a3d7b635b1ab2f54323c73badbf0c5bfb7
+2026-12-25T19:18:30Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P026.olean Archive29/Data/P026.lean
+2026-12-25T19:19:05Z exit=0 elapsed=35.095s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P027 source_SHA256=afb1b13efc57e98ef32e8aaebb5c44093b3f1995647a59b0677eb1819c848be7
+2026-12-25T19:21:00Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P027.olean Archive29/Data/P027.lean
+2026-12-25T19:21:47Z exit=0 elapsed=46.508s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P028 source_SHA256=10258564e4eaaca1bb74f204f97a6db9e89dd188991e93f083885564182a8445
+2026-12-25T19:21:47Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P028.olean Archive29/Data/P028.lean
+2026-12-25T19:22:36Z exit=0 elapsed=49.424s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P029 source_SHA256=f57264af214f1f12d986234891ae5418a4d7371549834cb2ea3fac2c9eb71900
+2026-12-25T19:23:16Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P029.olean Archive29/Data/P029.lean
+2026-12-25T19:23:44Z exit=0 elapsed=27.814s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P030 source_SHA256=026d9bb0b7434d4f68a37bb4c376fc2ff9eaf736d11bcd6a835fe9d74297cffa
+2026-12-25T19:24:04Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P030.olean Archive29/Data/P030.lean
+2026-12-25T19:24:35Z exit=0 elapsed=31.588s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P031 source_SHA256=7070deb9ed6294e2b377609a2443a211ce58df0432838c006ed20e49b4b2c6b3
+2026-12-25T19:24:36Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P031.olean Archive29/Data/P031.lean
+2026-12-25T19:25:05Z exit=0 elapsed=29.373s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P032 source_SHA256=30e5909f511fbf497ea24736e7e757ab414cd4b1f14e50857e2be26ad0a4ccc8
+2026-12-25T19:25:05Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P032.olean Archive29/Data/P032.lean
+2026-12-25T19:25:30Z exit=0 elapsed=24.724s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P033 source_SHA256=7676fde91c40a531ee123c8bd820f0484849cd97a3a44e52d276fbe9a72725b0
+2026-12-25T19:25:55Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P033.olean Archive29/Data/P033.lean
+2026-12-25T19:26:16Z exit=0 elapsed=21.765s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P034 source_SHA256=941ed1e1a055322ba65cc8ae298e8e3e459928899421b548240d99188a4dbd7c
+2026-12-25T19:26:16Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P034.olean Archive29/Data/P034.lean
+2026-12-25T19:26:38Z exit=0 elapsed=21.583s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P035 source_SHA256=b23e4100fdcc0c7b643f6aa34f3a3f50d28e170ece191898c1139f22082d20cd
+2026-12-25T19:26:38Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P035.olean Archive29/Data/P035.lean
+2026-12-25T19:26:52Z exit=0 elapsed=13.813s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P036 source_SHA256=9dea369ff3049deb0e9c06efcd45654c8550d3b32fc9300f489f9596a173ab92
+2026-12-25T19:27:12Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P036.olean Archive29/Data/P036.lean
+2026-12-25T19:27:26Z exit=0 elapsed=14.072s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P037 source_SHA256=c2e84512783be0973e48ce7300491c81e614ffec186eb18b05477e823a23c496
+2026-12-25T19:27:36Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P037.olean Archive29/Data/P037.lean
+2026-12-25T19:27:50Z exit=0 elapsed=14.408s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P038 source_SHA256=ce9bb5b554a7ef0af747c8d0d5eb9a4f8eaa826b61a26caf09a405a951179e9a
+2026-12-25T19:27:50Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P038.olean Archive29/Data/P038.lean
+2026-12-25T19:28:16Z exit=0 elapsed=26.128s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P039 source_SHA256=129f6547b603437310500dac170e9caf1d40f4fcfe84ea0e964a6b0f2a7db2fd
+2026-12-25T19:28:22Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P039.olean Archive29/Data/P039.lean
+2026-12-25T19:28:57Z exit=0 elapsed=35.359s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P040 source_SHA256=d3d32f522012222c61da904b63ae68185339f621c2f46c754098b6a8361083f3
+2026-12-25T19:28:57Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P040.olean Archive29/Data/P040.lean
+2026-12-25T19:29:36Z exit=0 elapsed=39.413s peak_child_RSS_so_far=1101320KiB
+build Archive29.Data.P041 source_SHA256=1e5956f95c2d72d01ff4ef484bb5da9008eab0fb0c039cf07da179aa9930e058
+2026-12-25T19:29:36Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Data/P041.olean Archive29/Data/P041.lean
+2026-12-25T19:30:04Z exit=0 elapsed=27.295s peak_child_RSS_so_far=1101320KiB
+build Archive29.Database source_SHA256=b54ffd00d56856c10e642deb448f5cd4bb7d06903fc901f7e714b0509cec1c96
+2026-12-25T19:30:04Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Database.olean Archive29/Database.lean
+2026-12-25T19:30:04Z exit=0 elapsed=0.643s peak_child_RSS_so_far=1101320KiB
+build Archive29.Polynomial source_SHA256=f8ae06137603b54bccfeb389189e0a44f68ffb9044100284847bae92502b5ac5
+2026-12-25T19:30:04Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Polynomial.olean Archive29/Polynomial.lean
+2026-12-25T19:30:08Z exit=0 elapsed=3.702s peak_child_RSS_so_far=1840524KiB
+build Archive29.Profiles source_SHA256=7f040b368aee792d4a99af59c83c83c345cb409533c59516e4e834249ff98699
+2026-12-25T19:30:08Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Profiles.olean Archive29/Profiles.lean
+2026-12-25T19:30:11Z exit=0 elapsed=2.775s peak_child_RSS_so_far=1852232KiB
+build Archive29.Matrix source_SHA256=b02fcc41008a5afef0797467484099edeb794dd8140d2ebd22c2876a7e0f4485
+2026-12-25T19:30:11Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Matrix.olean Archive29/Matrix.lean
+'Archive29.Row.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T19:30:15Z exit=0 elapsed=4.096s peak_child_RSS_so_far=2511300KiB
+build Archive29.Main source_SHA256=2ef49148f0f40fe2c30aad16c3e4e4b20ee343159dc8ce180253723842068904
+2026-12-25T19:30:15Z $ lean -j1 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Archive29/Main.olean Archive29/Main.lean
+'Archive29.checked_length' depends on axioms: [propext]
+'Archive29.distinct' depends on axioms: [propext, Quot.sound]
+'Archive29.label_bounds' depends on axioms: [propext]
+'Archive29.method_counts' depends on axioms: [propext]
+'Archive29.grid_total' depends on axioms: [propext]
+'Archive29.refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Archive29.refuted_permuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-25T19:30:22Z exit=0 elapsed=7.214s peak_child_RSS_so_far=2605484KiB
+2026-12-25T19:30:22Z build passed 48 modules in 2430.176s

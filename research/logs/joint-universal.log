@@ -1,0 +1,32 @@
+2026-12-26T00:28:44+00:00 Joint/Universal 273e0b231cd9ef57402db920ef8d6182f041309f57a8178fb36d95abd9f736cd  Joint/Universal.lean
+elapsed=30.0 State:	S (sleeping) VmHWM:	  136904 kB VmRSS:	  100028 kB RssAnon:	   22860 kB Threads:	4 read_bytes: 2745257984
+elapsed=60.0 State:	S (sleeping) VmHWM:	  388884 kB VmRSS:	  307732 kB RssAnon:	   24748 kB Threads:	4 read_bytes: 8322805760
+elapsed=90.0 State:	S (sleeping) VmHWM:	  399004 kB VmRSS:	  266868 kB RssAnon:	   76656 kB Threads:	4 read_bytes: 15560134656
+elapsed=120.0 State:	S (sleeping) VmHWM:	  399004 kB VmRSS:	  241180 kB RssAnon:	   85156 kB Threads:	4 read_bytes: 21314068480
+elapsed=150.0 State:	S (sleeping) VmHWM:	  399004 kB VmRSS:	  287992 kB RssAnon:	   89252 kB Threads:	4 read_bytes: 26523361280
+elapsed=180.0 State:	S (sleeping) VmHWM:	  488376 kB VmRSS:	  384160 kB RssAnon:	   97572 kB Threads:	4 read_bytes: 31259119616
+elapsed=210.0 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  245988 kB RssAnon:	  113912 kB Threads:	4 read_bytes: 37524860928
+elapsed=240.0 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  184352 kB RssAnon:	  113764 kB Threads:	4 read_bytes: 43631943680
+elapsed=270.1 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  227216 kB RssAnon:	  113764 kB Threads:	4 read_bytes: 49373007872
+elapsed=300.1 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  211524 kB RssAnon:	  113764 kB Threads:	4 read_bytes: 59382661120
+elapsed=330.1 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  288800 kB RssAnon:	  113764 kB Threads:	4 read_bytes: 67576684544
+elapsed=360.1 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  338112 kB RssAnon:	  130968 kB Threads:	4 read_bytes: 76011515904
+elapsed=390.1 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  402732 kB RssAnon:	  130968 kB Threads:	4 read_bytes: 86450802688
+elapsed=420.1 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  300692 kB RssAnon:	  131548 kB Threads:	4 read_bytes: 94827073536
+elapsed=450.1 State:	S (sleeping) VmHWM:	  684468 kB VmRSS:	  366612 kB RssAnon:	  131548 kB Threads:	4 read_bytes: 104189837312
+elapsed=480.1 State:	S (sleeping) VmHWM:	 3299120 kB VmRSS:	 3299120 kB RssAnon:	  178100 kB Threads:	4 read_bytes: 112782118912
+Joint.universal {X : Sq 29} {F T : SetN 29} (s : Signs X) (n : Exact.Normal X)
+  (high : 1188957517256767569920 ≤ (det X).natAbs) (hf : Class (gram X) 28 F) (ht : Class (gram Xᵀ) 28 T) :
+  Finset.card F + Finset.card T ≤ 40 ∧
+    (Finset.card F + Finset.card T = 40 →
+      18 ≤ Finset.card F ∧ Finset.card F ≤ 22 ∧ 18 ≤ Finset.card T ∧ Finset.card T ≤ 22)
+Joint.total_discrete {X : Sq 29} {F T : SetN 29} (s : Signs X) (high : 1188957517256767569920 ≤ (det X).natAbs)
+  (hf : Class (gram X) 28 F) (ht : Class (gram Xᵀ) 28 T) (large : 35 ≤ Finset.card F + Finset.card T) :
+  4 ≤ rank29 X ∧ rank29 X ≤ 6 ∧ Energy.defect X ≤ 64 ∧ ∃ q, 320 ≤ q ∧ q < 343 ∧ (det X).natAbs = 2 ^ 28 * q * 7 ^ 12
+Joint.at_thirty_eight {X : Sq 29} {F T : SetN 29} (s : Signs X) (hf : Class (gram X) 28 F) (ht : Class (gram Xᵀ) 28 T)
+  (large : 38 ≤ Finset.card F + Finset.card T) : rank29 X ≤ 5
+'Joint.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.total_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.at_thirty_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak=3390100 time=481.6 user=12.4 sys=130.2 exit=0
+Sat Dec 26 00:36:46 UTC 2026

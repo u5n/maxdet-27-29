@@ -1,0 +1,10 @@
+2026-12-26T04:54:47+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T04:54:47+00:00 build Cover.Book source_SHA256=f878dd667abea433bf76adebb8f1a2fd4faba346adf4e7df9cd92c09be9c255c
+2026-12-26T04:54:47+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Book.olean Cover/Book.lean
+2026-12-26T04:54:48+00:00 exit 0 Cover.Book wall 0.34 cpu 0.22 peak-rss-KiB 490660
+2026-12-26T04:54:48+00:00 output_SHA256=d7ab28c5db677b806a88b1f53f8d464ec12aade19f9987a53c05fb0abff99949 Cover.Book
+2026-12-26T04:54:48+00:00 build Cover.Sprint source_SHA256=bb0642e0141de2a461add653cf4ab82b63f07ff2b401e164f108756d54bbc45b
+2026-12-26T04:54:48+00:00 $ lean -j1 -M2000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Sprint.olean Cover/Sprint.lean
+2026-12-26T04:54:48+00:00 exit 0 Cover.Sprint wall 0.39 cpu 0.28 peak-rss-KiB 491180
+2026-12-26T04:54:48+00:00 output_SHA256=cffe3fe2adce62d5eb07186e7d56fa95b02f87d07483db556eba9bab547c2741 Cover.Sprint
+2026-12-26T04:54:48+00:00 total 2 failures []

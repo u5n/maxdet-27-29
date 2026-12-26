@@ -1,0 +1,16 @@
+2026-12-26T09:18:18+00:00
+order 8 total 109 kept 8 groups 1 {'diagonal': 95, 'scan': 6} hints 101
+row 8 0 {'pairs': 5, 'arrangements': 7, 'blocks': 28, 'swaps': 28, 'high': 25}
+row 8 1 {'pairs': 6, 'arrangements': 9, 'blocks': 36, 'swaps': 33, 'high': 26}
+row 8 2 {'pairs': 10, 'arrangements': 12, 'blocks': 48, 'swaps': 45, 'high': 41}
+row 8 3 {'pairs': 2, 'arrangements': 2, 'blocks': 8, 'swaps': 7, 'high': 6}
+row 8 4 {'pairs': 17, 'arrangements': 18, 'blocks': 72, 'swaps': 68, 'high': 58}
+row 8 5 {'pairs': 4, 'arrangements': 4, 'blocks': 16, 'swaps': 14, 'high': 12}
+row 8 6 {'pairs': 16, 'arrangements': 16, 'blocks': 64, 'swaps': 60, 'high': 48}
+row 8 7 {'pairs': 1, 'arrangements': 1, 'blocks': 4, 'swaps': 3, 'high': 3}
+sum 8 {'pairs': 61, 'arrangements': 69, 'blocks': 276, 'swaps': 258, 'high': 219}
+
+real	0m7.597s
+user	0m0.899s
+sys	0m0.040s
+2026-12-26T09:18:26+00:00

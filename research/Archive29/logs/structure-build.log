@@ -1,0 +1,18 @@
+build Archive29.Census.Structure source_SHA256=ef0679ee0c5b385f15184361c1049d9f999dc61c01240d0daaed881942fa792d
+Exact same source compiled in the scratch directory as Tot.lean.
+No .olean saved by this run. Independent kernel replay requires a new named build.
+Digest and output timestamp recorded retrospectively.
+Command lean -j1 -DElab.async=false -DwarningAsError=true Tot.lean
+2026-12-25T21:38:12+00:00 output log completed
+'Types29.Census.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.distinct_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.reflect_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.transfer_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.Example.class_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Types29.Census.Example.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 83.289 s, user 38.682 s, max RSS 2502924 KiB

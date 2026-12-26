@@ -1,0 +1,9 @@
+2026-12-26 08:39:52 UTC
+04eecc36edfc6736e305f4e06c859391a69a28d23114398bc6b0bd974a445a17  Global29/ColumnMerge.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ColumnMerge.olean Global29/ColumnMerge.lean
+
+real	0m1.318s
+user	0m0.374s
+sys	0m0.216s
+BUILD SUCCESS
+2026-12-26 08:39:53 UTC

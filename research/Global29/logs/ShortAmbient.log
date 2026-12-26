@@ -1,0 +1,9 @@
+2026-12-26 08:00:47 UTC
+e771464c915beb064d7ea95c4bc5f523eb841e0d0c00e46329ba8184c7bf10b6  Global29/ShortAmbient.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortAmbient.olean Global29/ShortAmbient.lean
+
+real	0m56.142s
+user	0m8.824s
+sys	0m5.791s
+BUILD SUCCESS
+2026-12-26 08:01:43 UTC

@@ -1,0 +1,322 @@
+2026-12-26T00:21:22+00:00
+Lean 4.36.0 exportedAxiomsExt, read-only object metadata check
+No new kernel replay or elaboration is performed here.
+Order27/AllCertified.olean sha256=4c997c2237fdb3a363da65fe54ffb2a9570190cb33a815d49387d9c22a75d35f entries=3
+   Order27.Four.all_certified ['propext', 'Classical.choice', 'Quot.sound']
+Order27/BalanceCert.olean sha256=8465e8989780e2aa14ffc1092d34042bd06d3fd3cd2dd3ba84aa319939f7316f entries=21
+Order27/BalanceFinal.olean sha256=ae3fd03ad7f77ae21e137e470cd264ba75af649a5be90aa943803d9da915426c entries=14
+   Order27.Balance.sign_bound ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.sharp ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.relaxed_bound ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.integral_bound ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.equality_iff ['propext', 'Classical.choice', 'Quot.sound']
+Order27/BalanceFinite.olean sha256=430bf58727d76b3259baa487905c16faf1cca9e310c62207b8530c449fd649e7 entries=15
+Order27/BalanceMaximum.olean sha256=46fe515099862824e823ed6d10d56cf65cfbd420846ca85e1d2ff6128c31a5d2 entries=3
+Order27/BalanceOrder.olean sha256=6525d678f4c1549d171b4046b17c45b6517b307ced3f3e5acd6c64b48d167767 entries=10
+Order27/BalancePair.olean sha256=47d783dedfbadac2f6d9e2b66f8956d2b066e1e4cd77742a2e174fafbc1962a6 entries=9
+Order27/BalancePeriod.olean sha256=64bb167e75a757a6a4666574b86c253aacbd521260dd7c71dd9cf25b71311e2a entries=16
+Order27/BalancePoly.olean sha256=fda8370a91dff02b1739e1507889384ce0eccb7e0d7b7bb25b61622301047bd6 entries=53
+Order27/BalanceRigid.olean sha256=a38f2bc47e78c2cd1af86dd9512c9129cce6f5647cf5abdf452d3c024da0d2ba entries=13
+   Order27.Balance.Top.balanced ['propext', 'Classical.choice', 'Quot.sound']
+Order27/BalanceSeven.olean sha256=223ef550c469ec03cfd63bd6f0f95770e816472b2fd54c0207c9cc2d8bb6f1da entries=7
+   Order27.Balance.Top.seven ['propext', 'Classical.choice', 'Quot.sound']
+Order27/BalanceShape.olean sha256=ea41e6b5523685205b33cca37ae98cbb68f4ec57bc6b73c2a24515b79710f03b entries=15
+Order27/BalanceWeight.olean sha256=151562de79d66c59c43e966ff83000548b666553895947c9a1baf31d25901111 entries=39
+Order27/BalanceWinners.olean sha256=2c9d05d37e3c709836ac11f15b033b268c8439311363ed1d319f65425beb60fc entries=12
+   Order27.Balance.maximum_iff ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Bind00.olean sha256=da9804a8362ed4f7675a038992562b29a48fab3c1d37edcd1f83b590645275ef entries=17
+Order27/Bind01.olean sha256=091d73dbad7363e41c0044c52065b0b5711d1ae0236c7eebec422b9350eb4957 entries=19
+Order27/Bind02.olean sha256=0d0f75e0068ec8bf691dd909cbdb083fa18f5700ee8ad1013f31be590fc5fa4c entries=20
+Order27/Bind03.olean sha256=117ad4d2dd119b375172a98f477e5a95875442c34cc42919360ec925b4cfdb39 entries=18
+Order27/Bind04.olean sha256=9eff28a9190dc80b53a736ef46f06922d3887c7e2ac3284ae2e37f4d8b715450 entries=19
+Order27/Bind05.olean sha256=419b52e86bc4a9d674966df1f8e20d6d78d546d2b87df415c0ee29bd8c817289 entries=19
+Order27/Bind06.olean sha256=6d82bee1449af367700de57080207f90f1eccfb2969159e75e630996a5d11134 entries=18
+Order27/Bind07.olean sha256=9868595e6d35b081d44ec51581762c8c0dd7b30df2e66887f9421e3d96c3bd0e entries=19
+Order27/Bind08.olean sha256=2c1e8f489d3822ec9068a1c30e77c4b6716f9941c9b0434a9bfaece46c95d427 entries=20
+Order27/Bind09.olean sha256=cf0df5b17a06d96a40da60a4f257eb1f62b32fd32e2397901514ef7572075e94 entries=20
+Order27/Bind10.olean sha256=fcc0abcacd3535e8cf58d84ac3469df968042e68c61e6872fb294b00ca35346d entries=18
+Order27/Bind11.olean sha256=78b8413e78a4118e8ae11dde1c9ff490428429c3736c6e1c7bfb5d7fe3871603 entries=20
+Order27/Bind12.olean sha256=f6734d959be741a37ed6363b3fcf490a7ef10a4e6c9a5b9587b545a62f9b45ac entries=20
+Order27/Bind13.olean sha256=9771dba13802e93a14dc452a1f795854dfd840f3295807302f3ff95d2745e36e entries=20
+Order27/Bind14.olean sha256=755ef9d7beab0b3d46f513fa8b95efd684e24772453c3e9b48cf4d9d305e0831 entries=20
+Order27/Bind15.olean sha256=574da1670b96d628fd54cd4ce3b50ef4d7117da8fd01c77fcfd39da938256f23 entries=20
+Order27/Bind16.olean sha256=d4b521e8a7cdf2d348b5a0d98ba03f14b3977aeef9e7867094a5f3cf70d01408 entries=20
+Order27/Bindings.olean sha256=4a75e423325aab78d99f33ef562d418ed6f06158ccfa78e7b591e1c6bd2c5901 entries=13
+Order27/BlockData.olean sha256=fe2440f4a66c7c92881cd762e8479af222fbe09e00426d67b2c44c4486f30103 entries=26
+Order27/BlockInvariant.olean sha256=c45d8e83f5f41fa97d66c8c645a1364b1ca3610feefeafc14072adb813193ddf entries=18
+   Order27.Three.block_obstruction ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Boxes.olean sha256=7c1abfd637e3295190ac302c7395e9b52985a317748cadca2a8a6028422fa401 entries=24
+Order27/Canonical.olean sha256=9876c14b075cc1f87926054448022f256515bb06883b424289dab0aacad62664 entries=18
+Order27/CheckedWalk.olean sha256=83dc641f242acfc41abc78a3c5065c2aad2d383d8b399f102f03e3aee7d0af67 entries=152
+   Order27.Four.checked_walk ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Clone.olean sha256=eed67f1e3668528ab5f7b52ed7f38a2aad62f012c97ce239a23f8f2f54e74d04 entries=12
+   Order27.Extensions.jump_improves ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Extensions.better_clone ['propext', 'Classical.choice', 'Quot.sound']
+Order27/ClusteredOptimum.olean sha256=8e5f19e90f141f576743f8fe8dcd2db7ff8455c26d6d3292cf27379dde4c5717 entries=16
+   Order27.clustered_rigidity ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.clustered_sides ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Clusters.olean sha256=1bf866687e8b5307975f48e27b800db4d92066e5b73fa3d25b8315033ac36228 entries=14
+Order27/Column.olean sha256=4a63ba49043c5e470046408f2e3fe6107c3781fd90e973f9818a1a66cd476e59 entries=18
+Order27/Compatible.olean sha256=6b0842a7a301bce804af08afd5f1f694f59acf11a46f600a78d60497bc83d3fd entries=14
+  private, no separate export _private.Order27.Compatible.0.Order27.Extensions.energy.match_1.splitter._sparseCasesOn_2
+Order27/Congruence.olean sha256=73a40cd982656952d942dd5c6d1c6009252dd4285adf0f1e6387a0f9722f8ab4 entries=9
+Order27/Coordinates.olean sha256=c49342ac45e68fdedd279902a93227afb05f21acbad8602fd0aab98af4ba95f5 entries=21
+Order27/Correction.olean sha256=6778af8728d08b48ac62a87cbe4f6341ab1bcbe851f9dc5ecdf17e8f0312e70c entries=13
+Order27/Coupling.olean sha256=ee0d0c77c985375576ea4f52e8380202e3fbad86541218fc5496bd596dce7cc6 entries=17
+Order27/Deletion.olean sha256=7d5947dbc9988fa43793c3a195a80e74008b3d122265b784a5b5f556e9d52c62 entries=2
+   Order27.Four.deletion_iff ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Four.deletion_rigidity ['propext', 'Classical.choice', 'Quot.sound']
+Order27/DeletionCore.olean sha256=8dc08d1d0578a3d98dbeccb24a3b36ea97fe7d967f990b3e1c0a3872dbb56637 entries=11
+   Order27.Four.deletion_transfer ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Disjoint.olean sha256=f5a10509a906d3d49dba24b3c4bf10fe682bec775e43c4930cfdeff1eb7cfa20 entries=7
+   Order27.Forced.two_disjoint ['propext', 'Classical.choice', 'Quot.sound']
+Order27/DuoBinding.olean sha256=c0d273523409829a823c8db3b06f102a6a67863c5115b228c495bbe053ad752d entries=19
+Order27/DuoChecked.olean sha256=8f67f25e3aff2e0b7cba2497703a9b8187acc535de305564e45a6ab708a3f5b0 entries=57
+   Order27.Duo.survey25 ['propext', 'Classical.choice', 'Quot.sound']
+Order27/DuoCode.olean sha256=e67e5f9406e68127e7d444b8d1e64d7e9c6d944885c6586a8a9c8f76c7f8da5e entries=13
+Order27/DuoColors.olean sha256=bf996fa8881a7d020686fc5b302c5bf96de78578f35be9a9c5ae4e9997db2e0e entries=75
+   Order27.Duo.all_good ['propext', 'Classical.choice', 'Quot.sound']
+Order27/DuoDepth.olean sha256=d0b9a72bdc9a09ec2df0297dfebf67b21eb0be6688a2c85db3f33f5ede937c81 entries=9
+Order27/DuoEnergy.olean sha256=5660bbf4ed47bb686c8e33cb52049cad84a48f83e163e562e1ace1c81045b68d entries=9
+Order27/DuoGate.olean sha256=c561d6966b4949d747d3c137ac2915813c134fac56986550b1c888e50ecca7cb entries=4
+Order27/DuoGlobal.olean sha256=36023e4a3e799c00be0a311e1e21c073664a1422033019b7338e9716397f27b2 entries=7
+   Order27.Duo.deep_extremum ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Duo.deep_bound ['propext', 'Classical.choice', 'Quot.sound']
+Order27/DuoPart00.olean sha256=261f01e2a4e4d8c9914e23d0db10ebe409d2d49cefc46ffbfb8a30284368e9fa entries=4
+Order27/DuoPart01.olean sha256=abd07c3833c59c71268cb7c8956f637d4dfeaa086d5bc4f0acdc11a46998f696 entries=4
+Order27/DuoPart02.olean sha256=67c8da9f12d696642fdf0900ee7b72fa5b96b5e2534b6b7fadd501facea7f001 entries=4
+Order27/DuoPart03.olean sha256=2a2b3d6ed99620463d9337dedcf74a217122611ac6c857a354672b1dea621e94 entries=6
+Order27/DuoPart04.olean sha256=a26a25287ef551dcddc52c347d3df57bef45f576b4e8ea848e54d687b5b5f999 entries=8
+Order27/DuoPart05.olean sha256=8c961b751c40cc51176a6c76e2263b79f6bf1cc40ab5d0a7bdd1b382f6e32223 entries=12
+Order27/DuoPart06.olean sha256=e495041223b9f34565d578088f88ebd85efc78250f3b6624cef99f867ba697b8 entries=24
+Order27/DuoPart07.olean sha256=7e4e8fcb942ae07ee105f6dc483a6935e4e905cea5ce39d310d68b55776d7ada entries=24
+Order27/DuoPart08.olean sha256=db32f232808cfccd1587991b0b6e7ccc31e2710f3b1566c798e71470ea1e81d3 entries=24
+Order27/DuoPart09.olean sha256=5e322af5b7856f5f787244129e5282a142afbe1b74dbcfd1483f85db4c7e27ea entries=2
+Order27/DuoSize.olean sha256=d99a926b3302e48773309cba9cd4d0cc145821f6e407cbd98ba83c296a5a4bb7 entries=14
+Order27/DuoSurvey.olean sha256=210dc1d3127eda8d8ef865e1524dfe1e9f4279b20892444547812421e0880799 entries=42
+  private, no separate export _private.Order27.DuoSurvey.0.Order27.Duo.extra.match_1.splitter._sparseCasesOn_2
+Order27/DuoTable.olean sha256=13fc72603b858d5b964899175ce8a8386386bb7e4b99899930fc1eb465f1f947 entries=20
+Order27/DuoTest.olean sha256=5f0b4f338210c66fe0fd5e544390c7d06462ed81eb2c039e1b25e4eff822be25 entries=25
+Order27/DuoTransfer.olean sha256=4a9c8f671540e6e716e4ff9af6a0337043cff51fa971e9354da456a213d15b07 entries=7
+Order27/DuoUpper.olean sha256=099bc77d546fc60b8b2ea75fbc74932209f99c7e07f7bd274b38ad29cd4dbe5b entries=7
+   Order27.Four.one_candidate ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Duo.upper ['propext', 'Classical.choice', 'Quot.sound']
+Order27/DuoWitness.olean sha256=6e7461fb2ea0225cd574f5e43400363818c73382d6142343b8e1c96e017ec0e8 entries=24
+   Order27.Duo.defect2_relax ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Duo.defect2_det ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Duo.defect2_deep ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Energy.olean sha256=1686bdf701863aa1e62f10dff0699c6c61e6659a2dd8a53c5f26bdfeb04e6c16 entries=9
+Order27/Exceptions.olean sha256=5cf354920d83cee12620ffa01693de657d9b3ebf21573946e4018f4c398de626 entries=18
+   Order27.exceptional_pairs ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.candidate_tiers ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.candidate_exceptions ['propext', 'Classical.choice', 'Quot.sound']
+Order27/ExtensionCensus.olean sha256=675460e6b6a704fa845a440464d5843c2be9271b943f3c5a1bde8e5c01f82cac entries=8
+Order27/ExtensionData.olean sha256=1d6e2fb48b90d8406ad9d9651ad7010e6b87156ba8afa104222346f6b83923cd entries=36
+Order27/ExtensionDet.olean sha256=c261f1d511e247d20530bf65d8cccc219c64a169cbd23d35469cbc36ba0f02c6 entries=13
+Order27/ExtensionScan.olean sha256=1af829a8c23b30b6a34cff9bd5029a0311d05a217fb7e701ba37832cb3d55e72 entries=44
+  private, no separate export _private.Order27.ExtensionScan.0.Order27.Extensions.energy.match_1.splitter._sparseCasesOn_2
+Order27/Extremum.olean sha256=c2e93eadff8b68ce4b2704295c57d3028bf9c21b43215542e6132d9275fa48fe entries=14
+   Order27.extremum25 ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.extremum27 ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.block_extremum ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Fischer.olean sha256=47676ad0171f3e2921338e4128e8116af1c21fe6cb63b0847b0a13eb92e3396a entries=5
+   Order27.Forced.fischer_loss ['propext', 'Classical.choice', 'Quot.sound']
+Order27/FixedCorners.olean sha256=c03f7f15394ae7bb309a7af2b673f33e628cd57e5a6fa3d78e0dc73a2e07a132 entries=18
+   Order27.Forced.canonical_corner ['propext', 'Classical.choice', 'Quot.sound']
+Order27/FourEnergy.olean sha256=e160037e92f2dc299255bff3346586112e2a101564cf8179c02d29fff55b95e4 entries=21
+  private, no separate export _private.Order27.FourEnergy.0.Order27.Four.energy.match_1.splitter._sparseCasesOn_2
+Order27/FourFormula.olean sha256=cc853bf20ce14249dd13ecf755a27533cf755cf21169c9acae156ffad4346b17 entries=11
+Order27/FourKeys.olean sha256=1ce873d4e58b67706133be17240385295004512c8aa5da1e2d93716fc69ef3b8 entries=69
+Order27/FourProof.olean sha256=035c25ef900ab6da78f4d5f98761a98d9e559f82bf5bd94bca9a0177ac55ede7 entries=38
+  private, no separate export _private.Order27.FourProof.0.Order27.Four.energy.match_1.splitter._sparseCasesOn_2
+Order27/FourSearch.olean sha256=b79892276c6764b0b33502eb87320974305dc25d9c37a5adf9153f3b2f1b347b entries=84
+Order27/FourWalk.olean sha256=43b594565b51af27d0b5b983454ac99041653920e5678652153df1e5b9a4b289 entries=23
+Order27/Frontier.olean sha256=7bcaa16d572d4060c627f3081777d7f3cc404e3614a978cb047aef6685e57c9f entries=9
+   Order27.Frontier.strict ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Frontier.all_within_iff ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Frontier.cap_iff ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Frontier.maximize ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Gains.olean sha256=d1add05cd23bffeddcfbdee07fe010291396dcc3bc6dc8659504d169a1389036 entries=42
+Order27/Growth.olean sha256=72df5e4dade936e111cba516fc081c4ae5dff0ae64c641ff4f2abc667862eb24 entries=10
+Order27/High.olean sha256=bbf0785f12dc838848a2913f2bc5b304a8fa2937823d683959829ce9875c452f entries=28
+Order27/Integral.olean sha256=a633956355f31d1c982440eaf73c1a3052689c14909a8532fc268a1a47ccaec9 entries=15
+   Order27.integer_bound ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.upper_ehlich ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Invariant.olean sha256=0d66c57d4bda196cf848d21cacc0de4f52b9b239a5636731e55ba851150f55f5 entries=13
+   Order27.Three.invariant ['propext', 'Classical.choice', 'Quot.sound']
+Order27/LocalBlock.olean sha256=5b2b63f006effe762d41ac3ccd8aee6533a84b703089714d4400b09bc43a3487 entries=14
+   Order27.Local.Character.block_obstruction ['propext', 'Classical.choice', 'Quot.sound']
+Order27/LocalCertificate.olean sha256=6845aff675feedada49361b52efe46ff300b8b70c8d38f52b3115fbca38ff418 entries=9
+Order27/LocalChar.olean sha256=3a0573faafda8be7352e5b1627c4fc4fd9e0b9224920d8777e8d7fccd3c97077 entries=31
+Order27/LocalForms.olean sha256=cf0a73a5f98279d8f503b128b628a164bcee6ef70422b86c95293263aa6aa4bb entries=8
+   Order27.Local.Character.invariant ['propext', 'Classical.choice', 'Quot.sound']
+Order27/LocalNat.olean sha256=2cdae2df0a9ac5038962cc90b1e86093d6452440bbc12ba48c4a88ef0adbff0a entries=14
+Order27/LocalRat.olean sha256=ab7a6e3dba0c803d21208a11052a80d2a854067e71c2efbfc7feb63f55b53672 entries=11
+Order27/LocalSquares.olean sha256=fcdce6170fbeacace775f281ad17c715862241e27c296242fea06798ce46dbc8 entries=7
+   Order27.Balance.square_orders ['propext', 'Classical.choice', 'Quot.sound']
+Order27/LocalStrict.olean sha256=60ea17715a120da43d39f1bdbaa1ca6495f1680c12b0fd3cd39921dfcad248e5 entries=14
+   Order27.Balance.rational_strict ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.equality_lower_order ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.equality_local ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.three_failures ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.sign_strict ['propext', 'Classical.choice', 'Quot.sound']
+Order27/MeanForm.olean sha256=d1c151a76f4aab3a5db326da8357890a5b53afd74c0841cd02b15f8a817124cd entries=31
+Order27/MinorMark.olean sha256=3342002cb1704a33984c29366e18806f8784eec6932b59fe89172998262ff6fe entries=7
+   Order27.Three.deletion_obstruction ['propext', 'Classical.choice', 'Quot.sound']
+Order27/OneException.olean sha256=0c48d1d63ca2ff5768ade9716056f91e416624b4977ccc14fe3f7e7a47ad4088 entries=17
+   Order27.High.at_most_one ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Orbit.olean sha256=ac2e017212a400b7dbb859ed88c7d1c4003d6d6b1219c97aa2002f0761034c10 entries=12
+Order27/Orthogonal.olean sha256=d46d356cb4935cd8629d3b7ed5fcea5ec2085fe9a7c94042be1092728d1089a6 entries=9
+Order27/PackedEnergy.olean sha256=91f5c4fd7ecfddbeafe034cfd2b597e75bbcd8999f4eca13998aebe096d2300b entries=19
+  private, no separate export _private.Order27.PackedEnergy.0.Order27.Extensions.energy.match_1.splitter._sparseCasesOn_2
+Order27/PairBind00.olean sha256=3837d6f7b257b82c62c525056f614f1ae6401a8c92ede3019faf98c62cd3fb81 entries=19
+Order27/PairBind01.olean sha256=e4e8fcf6b3f03f29dea6d6ee4724a4cb4f74ae19dc2118e5bdc21597f4fcbe23 entries=21
+Order27/PairBind02.olean sha256=c543fa84c002d409feb539b86d9a35f0b3a2cb06f2c6ac67519df4c564bc4d75 entries=21
+Order27/PairBind03.olean sha256=95609193e319a2277000d796a34f9bb2c6433b3a07c8f6ddc7b897a611c3c575 entries=20
+Order27/PairBindings.olean sha256=2d848f679c090631fbdb3d6e3ff2afb6cbc7820d1e483075a8dea1626b3323ee entries=5
+Order27/PairChecked.olean sha256=07ee98829b5619004bd694a1ce09f10028fce591e7b6f2e3b1bb3044deb2e032 entries=63
+   Order27.PairBound.survey25 ['propext', 'Classical.choice', 'Quot.sound']
+Order27/PairExcluded.olean sha256=2be696316ec54ec42158989bda6fa380e93d7477f1584086e215f9b17102de90 entries=3
+   Order27.PairBound.all_excluded ['propext', 'Classical.choice', 'Quot.sound']
+Order27/PairPart00.olean sha256=9b30b32589b1d9c110579a415dbb7a7e6a67b82ef7ecd0fd1fdb1f6b58c50ba5 entries=4
+Order27/PairPart01.olean sha256=312132922f025485e9d5b1c4220b45ab2e4e4ac6c7612fbb53bfc401837b3c83 entries=4
+Order27/PairPart02.olean sha256=4b8024bee9a1925c43b80b2982ef9b3c125fcdc43a5a84d55c43043879df19f6 entries=6
+Order27/PairPart03.olean sha256=74509bbb0cec017162e76c5441b036bf0362839e0137abf5ef0c53a49e1d0ea4 entries=6
+Order27/PairPart04.olean sha256=b4b1ccea46aa42a37a1a5a8ccc86df40f7d291c124a3208dda325580fa9b5da5 entries=6
+Order27/PairPart05.olean sha256=0604a6358caa37d42a9e42e3bd383e5246b8bcdb84f90bfc9a179497d0e24fc8 entries=6
+Order27/PairPart06.olean sha256=b5869fb7b435c86db098089c41cf359cc298e4d78c84edbebf564d496a31e9f5 entries=8
+Order27/PairPart07.olean sha256=9cffad8422985cdb1b66b4f60ce51589a00517661c02c8ec802c767351df4a6e entries=12
+Order27/PairPart08.olean sha256=2fbea3416c02cefa5f36f561b9f73b4cfcc61fb24e04fb5957270ce0711af8ef entries=24
+Order27/PairPart09.olean sha256=05d45d1e6056ac273691e4dc0ce878f695a1e441cf0b01c4a27e4d510593922b entries=24
+Order27/PairPart10.olean sha256=99d690f97f7dac647d9014ae6efa2df20522ff1602dad93181ab82c90eb81a08 entries=20
+Order27/PairPool.olean sha256=ccde98ddab6464b6ba1b6be606314c70a283bb3fbbd15eafe82da8f1f2780779 entries=9
+Order27/PairSearch.olean sha256=b906a64aa836878c870c5f894c57fb957db53eb928813518428a47d929b0cc3c entries=14
+Order27/PairTable.olean sha256=5a9e78c042343c54d4771a5f4d3a0a6963b1f0154b41022f2241388fb031764c entries=13
+Order27/PairTest.olean sha256=5515842f0c66c62b0613bb67dbeddd34542fb4fed0eaa028ed16c41b31c5e451 entries=13
+Order27/PairTransfer.olean sha256=548fb42ec19bd96afe76f3cb1257bee6dc59b6477d1ba966258bcceb85ec5511 entries=5
+Order27/Partition.olean sha256=214b88a1aaac78f61ca08f643c7c21178274a3d8e37b2df9be375e54e44ee41a entries=12
+Order27/PermuteBlocks.olean sha256=7e4ebac64526febe1ac8a1bff4e6387ae69958f4c68bd29ebefa5de730b01a56 entries=23
+Order27/Projection.olean sha256=c522a8de5177615aab4c4396d964e17bfad44edfac467e48c68b6a32c44958e3 entries=39
+Order27/Punctured.olean sha256=288b14ee84ccfa9646fc31b687a1d17730ef5be077fd103338cd9e8d3fe525fd entries=19
+   Order27.Extensions.defect_det ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Extensions.defect_relax ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Pure.olean sha256=5620e6976432583a605423b21bf4a62ffb1d8dc6eb04324e93b33a9499ab9003 entries=31
+Order27/RankOne.olean sha256=43ed628830a00f47daba61eaf0c78a2eb2757550f81e3bae3ea31e43c4256ce8 entries=5
+Order27/Relaxation.olean sha256=501e8ed675e830f2023faf4984debef9f7274c7e5f679fb2c5a727ce2f608e00 entries=32
+Order27/Repair.olean sha256=e2bad9266bc2406e030006691f56e6312fdf1f0e9e5b0f35da597f94b813a804 entries=8
+   Order27.Extensions.one_step ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Residual.olean sha256=72446bda1d04ff83179502cca6bccd286a01e1dc9fb07b0c76f120f7155c7728 entries=1087
+   Order27.residual_side ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Tri.survey24 ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.residual_of_improvement ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.PairBound.below ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.optimal_iff_empty ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.optimal_if_empty ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Tri.all_good ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Tri.deep_extremum ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Tri.deep_bound ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.PairBound.upper ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Schur.olean sha256=44b1aa56acd5136cc6fe598c9bd81fd4d8f427fedb1b251958f28bce39d70cf0 entries=33
+Order27/Shared.olean sha256=665dd8056cf570940eacaf4e3526f04f409e796c7d91630b0c626e98436553ef entries=11
+   Order27.Forced.two_shared ['propext', 'Classical.choice', 'Quot.sound']
+Order27/SharedBound.olean sha256=854d3256cc6156166dfde70b88568547d58dd9b6b761aa495d77cf44447baab1 entries=10
+Order27/Sharp.olean sha256=08d8fbc51b55e7599dbf4ba67087a16400f745336a17e5185fcff7a50bf4bd0d entries=10
+   Order27.Extensions.upper_gap ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Extensions.nonclustered_extremum ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Single.olean sha256=00163284553548a03d9f5060cc91201ced6b987c1895343735b68675144b3b9e entries=12
+   Order27.candidate_exception_bounds ['propext', 'Classical.choice', 'Quot.sound']
+Order27/SingleTests.olean sha256=3c301511604d02a977f61d37ec1fd1ac5c2e1f50cd607aac7127a8b1537a2bbb entries=9
+Order27/SmoothCohn.olean sha256=7bbd61fad397db93662c820910e90c1c01838a088fa9aa2a63f35f156918f5ec entries=14
+   Order27.Balance.cohn_order ['propext', 'Classical.choice', 'Quot.sound']
+Order27/SmoothCompare.olean sha256=1fb185a40d4d35eaabfbf132c2c53bd353576160697ac89a943b953a7e4edae1 entries=25
+Order27/SmoothValue.olean sha256=516e672e919d9d4a756b04cbc7a610d14f209812f7a820ef119c813b2de674ea entries=14
+   Order27.Balance.smooth_bound ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.smooth_iff ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Balance.smooth_comparison ['propext', 'Classical.choice', 'Quot.sound']
+Order27/SortProfiles.olean sha256=9e43e98f85112871a0f628c08785250f6dddc5c3a7755f92bee2e111a93b1e91 entries=18
+  private, no separate export _private.Order27.SortProfiles.0.Order27.Four.energy.match_1.splitter._sparseCasesOn_2
+Order27/SquareParts.olean sha256=ba93d3761a3020ad56f143baa65ba76bdd9a9005900a2b4c10b8443090ce6fad entries=30
+Order27/Stability.olean sha256=4137b710cace28d8bc9b46d58d0c8ef951dec583279442ffbda2814c14bbc643 entries=17
+Order27/Tangent.olean sha256=0f365b349b1f9adcd14d89b705d9ed31ef84350df8b62b932f9b21bea985f75a entries=14
+Order27/ThreeNat.olean sha256=49e04077fde993cde7ed3019c59b819d0539fc13f962eda58539cc63b74e3378 entries=30
+Order27/ThreeRat.olean sha256=31068d800ef46f26be3024fb2785d77a71ae696eae3b588be5e0020c8099ef45 entries=15
+Order27/Threshold.olean sha256=70657376b8e930789a1fb76bdfd8d64d1f887d577d7a75209d5ee81b6c1062b7 entries=35
+Order27/ThresholdCheck.olean sha256=5c130765f92b9579204e4731b3e9dafc137fdff39c331c2c80dd80af8ab2d6f3 entries=10
+Order27/TriCanon.olean sha256=215299b7c309cc3116efc3f26e6970ae33bf9f6d5a3769716ef3848e70865f6b entries=4
+Order27/TriColor00.olean sha256=268b7431124344a70941ef413587317b6ad044ddeaf861651ed88304acc842fb entries=52
+Order27/TriColumns.olean sha256=867d303dbc636597e67128d469109808134ee5625125d9abf18fff939fd2b1b2 entries=30
+Order27/TriDepth.olean sha256=a14fab166284a470ec72a8ffdd7e4c4b9b27207958d8c1acfd0c16ac3a1d03fe entries=5
+Order27/TriJoint.olean sha256=b266862899336f4fffa8af500baeb7f8ecd110bc55c39d17db857b33a533aa41 entries=9
+Order27/TriLinks.olean sha256=8a78295fccd371317224e709f3d9576d07ba01a801291cd8c73fab9888dba352 entries=28
+Order27/TriObstruction.olean sha256=24f5f2231e6b2d0d6716293e44db68d70d272e4e0949cafe4eafa327627087c7 entries=10
+   Order27.Tri.defect3_deep ['propext', 'Classical.choice', 'Quot.sound']
+Order27/TriOrder.olean sha256=675475bec370577a915189ce3abf493d7a53eebfa33cd4679b8d070ffab877c3 entries=9
+Order27/TriPart00.olean sha256=d3fb439081b3245557438c0832265054aa78a672f7d78c28f3aaac35bb9644dd entries=2
+Order27/TriPart01.olean sha256=270752a5c9e842418e65736113f8e6a1d1cb26b07acf697e2e406c49c4327759 entries=2
+Order27/TriPart02.olean sha256=96527711a93eed790f5b24d359efb88a36d8911620d1aca2a3869b6ffa76f633 entries=2
+Order27/TriPart03.olean sha256=1ac9a3df1b656665d53b394aac3f6e68a810d14e1b30bbf80f448f0499a7a5ef entries=2
+Order27/TriPart04.olean sha256=5660797d50d8eb9b7bf4f3091dc42c62462404cb55aa8fa7237bd26633d5517a entries=2
+Order27/TriPart05.olean sha256=1cd51add3598e54a2d1622f5f3d0b5d738563792ee9dffe14e4d2132ce6fc3a9 entries=2
+Order27/TriPart06.olean sha256=4264a28e658740b7e5645b689e9fa52f179db0a17d04a0925aa11d82869cf5ab entries=2
+Order27/TriPart07.olean sha256=0c40a20e58c51b209a9495692ea451b42454016c8cf9a9ef5de2bdf77596e4d4 entries=2
+Order27/TriPart08.olean sha256=d9ee474888dd9168f0bc68821ef8921af60dcd4030fc93eae9dcd0a4808b412d entries=2
+Order27/TriPool.olean sha256=cf3d87f0ca7ed64d7178c42434daff0832f91321797b871c17d12b9a49df6214 entries=6
+Order27/TriProjection.olean sha256=5719a2564db23164ff48b9eff4c269be4a2e617e0846c4cde33181869ad21f0c entries=4
+Order27/TriSchur.olean sha256=ba1c94cce7b287f228c837782567d9ca7e4a2c4eac011d8ba8b458241b48c691 entries=17
+Order27/TriSearch.olean sha256=fe8aad9aa46c649eb636a6fe76abbe0223e0457c132d1b9aa818ae2db9393349 entries=26
+  private, no separate export _private.Order27.TriSearch.0.Order27.Tri.pairs.match_1.splitter._sparseCasesOn_2
+Order27/TriSparse.olean sha256=dbdda85fc6d45843af86d2fdc96260a564fdc25aa3a38686299a68f6fff3e1a4 entries=9
+Order27/TriTable.olean sha256=43b53fbbaaf264bd487551e885fbffe87def8e0baecda458b71bb1a160eacfa9 entries=145
+Order27/TriTest.olean sha256=a6da0165152c55d8b8b5d9dc54d4850917842cb9c1072b9a1fb975b8f5a2798b entries=91
+Order27/TriUnique.olean sha256=c3009b51d3c897b51bb6da0c875dafee696e8740e4abf2d70b1f79ed0a12bd57 entries=19
+Order27/TriWitness.olean sha256=57cf265c3ca5111f7720aa6e30273837826b9bad1f74711964ea7af9150b11cd entries=24
+   Order27.Tri.defect3_det ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.Tri.defect3_relax ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Upper.olean sha256=41b281d3a02b66570b0ea64dae2ac99914335dfdad7c70efe69b13709875cf90 entries=11
+   Order27.upper_stability ['propext', 'Classical.choice', 'Quot.sound']
+   Order27.summit_classification ['propext', 'Classical.choice', 'Quot.sound']
+Order27/Values.olean sha256=08fc136ace6ae13896237808849dfc84a4884808eba99f33ee46e82939f5734c entries=37
+Order27/Walk00.olean sha256=be7e3441148902ef0010da086cf5eb37973c6fe4ec4d2fe3b354c2c1dfdf597a entries=4
+Order27/Walk01.olean sha256=428c973f2170d4f0d53f3891dda22e249c7dad91cfdc3221ad3bdaba95e3f1dc entries=6
+Order27/Walk02.olean sha256=af29a2d57218d51d68981487f71c2c06557df2916af1ddce68239f0108099b39 entries=6
+Order27/Walk03.olean sha256=c29a8a88a3f9973d04b95113b5ff585f907c95998aca9aab8da7daf017b5543b entries=6
+Order27/Walk04.olean sha256=69bfb47d8084d8da52bb8100e366a43f35443b187cf6ae246dedd3d1c428f6d7 entries=6
+Order27/Walk05.olean sha256=96cc00db63e3e5da5dfc72baf78d1dc2de1d7df3e0b1840fc1e845795157132e entries=6
+Order27/Walk06.olean sha256=30c20aacdcfc4cfb3dec180c1b6e22c3df9d14f2fc6bddd5e58cca47088f0442 entries=6
+Order27/Walk07.olean sha256=684c181874ce7fd6a47c5e8475d690158749f34fdee261e2b1ad8cc4184ccc2b entries=6
+Order27/Walk08.olean sha256=279d331999a79bea1be71395e4b654c00490c3f79c4a502e79d5d7e01658fbfb entries=6
+Order27/Walk09.olean sha256=85bf0a4389e2fbcee77c37e635ddb5090d4e7cefe0c955b18fc27376d4602130 entries=6
+Order27/Walk10.olean sha256=d659140d3862af07cf50567f1660945e539b8415ec5df170effe4acd55b10176 entries=6
+Order27/Walk11.olean sha256=14b8e662cc0f7a37159d64b0dcce0ee77aa83fd5bc6d821a51fe19e653678957 entries=6
+Order27/Walk12.olean sha256=6afa3556b800dc011c61b71dc33164d546cd8c4903e16ac3b544326bfc97b68d entries=8
+Order27/Walk13.olean sha256=eceaad359ca5d1debd7b77a9ff4f0fb2f1bbecb1eeb9e290d2ca1698936d0bd6 entries=8
+Order27/Walk14.olean sha256=b5e8818c3cdf7ce405a57574cc5447748e1029669d452cdc77174472318e83c2 entries=8
+Order27/Walk15.olean sha256=2737d0cdd982471d994e58ee3507810f72611b6537e63d45582603b354801297 entries=8
+Order27/Walk16.olean sha256=eea8b1f6e9cab576e839bdf2795b621d348b344722ecabf4e18ab475f425305b entries=10
+Order27/Walk17.olean sha256=20c402ca9320fa2ab3b13550ee23ca240039ddbea71cee6ff5ba5ca49dd6f46d entries=10
+Order27/Walk18.olean sha256=90f795a86151b94635bdc508f93096400a92e69f4705d67b4dce80ae78632220 entries=10
+Order27/Walk19.olean sha256=0c3a7edf9d67dfd58cbceb1ca85a180f542a0e44cd7a064f98e82fce2a281aca entries=12
+Order27/Walk20.olean sha256=7f01ffb155ee80758f3197828e8c0f49faca69dfcff21de68eaf009d54db2757 entries=12
+Order27/Walk21.olean sha256=aaa4f2374d7cb1c0e981165016322b7e5575eef73c724c43a1e769797613cc95 entries=14
+Order27/Walk22.olean sha256=ec7dd41dfb6f7bfbe0aa593e2e0d59fede54350a3c5c07434135615f7699b99b entries=16
+Order27/Walk23.olean sha256=151ddc881ca3a3339617c273756829d87477df569c0a91d51f122a92659aec21 entries=16
+Order27/Walk24.olean sha256=c737e6e88f93ed6fdb8e5636f7198052c8aebc7d2aceb8d83dc1de4a4ef82e0f entries=16
+Order27/Walk25.olean sha256=bba174f5b9936eeec20f1927bff8f8fd1807ebaa77e0bc8a268d55542aef4cf2 entries=16
+Order27/Walk26.olean sha256=3a596582e5bd5b8bb328784af8a98a3cd17f990c8d9bf95641de44e05b9fb142 entries=16
+Order27/Walk27.olean sha256=0b5405b1529b6e0ca89a516c6d240ded582400c7563bf81180120efb4175642e entries=16
+Order27/Walk28.olean sha256=b7f21c19c393c9ea4006a47e383a3494c4ddea92fc656552df2331292fce967c entries=16
+Order27/Walk29.olean sha256=9974a810801085d142f376e344e688b6d79373ebab221711949de4534086be99 entries=16
+Order27/Walk30.olean sha256=fd7d3847b7ad699cfe1fb41dcb51a282840741d910b06dbbfddb67b3fa5b41e3 entries=6
+Order27/Weights.olean sha256=ac8ad95cfdcb07cd911571299999937ac794b8662392485bd2c5de765428dfc4 entries=42
+Order27/Witnesses.olean sha256=cd51784c2b619a90a4fc9d9558d6c7b0c8f3732d8ac74083db52f54afe656666 entries=29
+   Order27.exceptional_extremum ['propext', 'Classical.choice', 'Quot.sound']
+objects 219 table entries 4955
+private constants with no separate entry 8
+selected 82 compared to #print axioms 82
+[] 597
+['Classical.choice', 'Quot.sound', 'propext'] 3277
+['Quot.sound'] 16
+['Quot.sound', 'propext'] 591
+['propext'] 474
+Every recorded dependency belongs to the three standard axioms.
+2026-12-26T00:21:22+00:00

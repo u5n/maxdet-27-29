@@ -1,0 +1,6 @@
+2026-12-26T10:28:38+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:28:38+00:00 build Cover.Tails.T6158 source_SHA256=6696aca2943b8853b5a36734a33c26f305b5c3822f23eba2d1e3ee9d3254ffb3
+2026-12-26T10:28:38+00:00 $ lean -j1 -M3150 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Tails/T6158.olean Cover/Tails/T6158.lean
+2026-12-26T10:29:01+00:00 exit 0 Cover.Tails.T6158 wall 22.87 cpu 22.1 peak-rss-KiB 1552416
+2026-12-26T10:29:01+00:00 output_SHA256=00064cbe49eac7db8401ba302acd33e9392ea4dfa1cca4141e38991827b38661 Cover.Tails.T6158
+2026-12-26T10:29:01+00:00 total 1 failures []

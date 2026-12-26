@@ -1,0 +1,6 @@
+2026-12-26T05:09:19+00:00 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T05:09:19+00:00 build Cover.Bridges.B002 source_SHA256=c0a6d73098fdb99a6cf849a52e17bcc76ce47c6a9cd1c78b50b2869346a8a64e
+2026-12-26T05:09:19+00:00 $ lean -j1 -M6000 -DElab.async=false -DwarningAsError=true -o /workspace/scratch/e6d7a8ce649b/work/researchbuild/Cover/Bridges/B002.olean Cover/Bridges/B002.lean
+2026-12-26T05:09:22+00:00 exit 0 Cover.Bridges.B002 wall 3.15 cpu 2.32 peak-rss-KiB 2544400
+2026-12-26T05:09:22+00:00 output_SHA256=9ab6e7e4dd10ab0a9b53db7e637b37bff2d6171158530c6cca53b1beb041d602 Cover.Bridges.B002
+2026-12-26T05:09:22+00:00 total 1 failures []

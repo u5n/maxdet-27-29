@@ -1,0 +1,213 @@
+Source scan passed for 32 Lean modules
+SHA-256 c02581e7907f07c75689f3f30e3c1871dbff341412c330270a9768326ebbe888 Wide27.lean
+SHA-256 7702d406c6e2dc4b8af68435cbeaae0436ab661bfff35b9e7b8d84849beb2cd6 Wide27.lean
+Identical Duo 1557 SHA-256 2e34715db6d60ea71bee0a04da3b2bf7eff204b564b6f0cb177032f5a342bca0
+Identical declaration theorem wide27i1557 : w27i1557.ok 27 201715163136 = true := by parts 8
+Identical Duo 1576 SHA-256 c30a9e1a91f571dc506a0fecb3641609f8d44205570baf214b48b62c87cfe680
+Identical declaration theorem wide27i1576 : w27i1576.ok 27 201674852352 = true := by parts 32
+source scan passed 9647 modules, selected 50
+2026-12-26T10:33:38+00:00 cwd=/workspace/scratch/e6d7a8ce649b/maxdet-27-29/supplements/MaxDetLean $ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-26T10:33:38+00:00 exit=0 elapsed=0.05
+2026-12-26T10:33:38+00:00 replay 1/50 Cover.Decks.D000 source_SHA256=79b9c1ab4bf9bb771c66f0fa4ae89a42454417a311f4c794e9dc0e50be1196cd
+passed Cover.Decks.D000
+Kernel replay passed 1
+2026-12-26T10:33:42+00:00 replay elapsed=4.31 Cover.Decks.D000
+2026-12-26T10:33:42+00:00 replay 2/50 Cover.Decks.D001 source_SHA256=9fc23d960bd02a8090505f98c578d0a63aa0374786c05b1c407bb72428a1d9e3
+passed Cover.Decks.D001
+Kernel replay passed 1
+2026-12-26T10:33:47+00:00 replay elapsed=4.71 Cover.Decks.D001
+2026-12-26T10:33:47+00:00 replay 3/50 Cover.Decks.D002 source_SHA256=c9a89176fe4c5d16ed5e5d130733cf4ddcb4321cb4ab3aac565b0160e6bca64f
+passed Cover.Decks.D002
+Kernel replay passed 1
+2026-12-26T10:33:52+00:00 replay elapsed=5.40 Cover.Decks.D002
+2026-12-26T10:33:52+00:00 replay 4/50 Cover.Decks.G000 source_SHA256=a233ef7501aba9f8116cc3589b50b09a1dc01fbce02cc95c85de4b680786df55
+passed Cover.Decks.G000
+Kernel replay passed 1
+2026-12-26T10:33:59+00:00 replay elapsed=7.03 Cover.Decks.G000
+2026-12-26T10:33:59+00:00 replay 5/50 Cover.Decks.G001 source_SHA256=bb954f3ad2dc8fb263a95ea629b7829ce15101507263241186afa77201740ff5
+passed Cover.Decks.G001
+Kernel replay passed 1
+2026-12-26T10:34:03+00:00 replay elapsed=3.61 Cover.Decks.G001
+2026-12-26T10:34:03+00:00 replay 6/50 Cover.Decks.G002 source_SHA256=afe1993127e25a4f904c3886574591d199b454206bc08f73bc77c493a8e33a53
+passed Cover.Decks.G002
+Kernel replay passed 1
+2026-12-26T10:34:07+00:00 replay elapsed=3.94 Cover.Decks.G002
+2026-12-26T10:34:07+00:00 replay 7/50 Cover.Decks.D009 source_SHA256=9c680cfbb7d7e98e84289e5f19ea439a79abacbfd3e302326c3dba72b1ee111d
+passed Cover.Decks.D009
+Kernel replay passed 1
+2026-12-26T10:34:10+00:00 replay elapsed=3.00 Cover.Decks.D009
+2026-12-26T10:34:10+00:00 replay 8/50 Cover.Decks.D011 source_SHA256=7dd6b4f640d6e6dee4be0712a96ef21e64594643710cc42ee93eb7fadb2cc358
+passed Cover.Decks.D011
+Kernel replay passed 1
+2026-12-26T10:34:14+00:00 replay elapsed=4.59 Cover.Decks.D011
+2026-12-26T10:34:14+00:00 replay 9/50 Cover.Decks.G003 source_SHA256=d5aa912e0305ed16c4a70c26400d7533623bb3fb076ece8b6fb01ab18397ce9b
+passed Cover.Decks.G003
+Kernel replay passed 1
+2026-12-26T10:34:18+00:00 replay elapsed=4.04 Cover.Decks.G003
+2026-12-26T10:34:18+00:00 replay 10/50 Cover.Decks.D015 source_SHA256=eceeebde022fe2397a378e865e5637d54655d59dcdf8a7eb464c472704942fe2
+passed Cover.Decks.D015
+Kernel replay passed 1
+2026-12-26T10:34:22+00:00 replay elapsed=4.01 Cover.Decks.D015
+2026-12-26T10:34:22+00:00 replay 11/50 Cover.Decks.D016 source_SHA256=5c3dff86dad042be9f1b76282345d35bd90e5664ce583036db10761d028ebee0
+passed Cover.Decks.D016
+Kernel replay passed 1
+2026-12-26T10:34:26+00:00 replay elapsed=3.27 Cover.Decks.D016
+2026-12-26T10:34:26+00:00 replay 12/50 Cover.Decks.D017 source_SHA256=a1ed1c108a4c4b48e522dba1682e464cc6c5a599868d981c11fe1d8e8a8ccf67
+passed Cover.Decks.D017
+Kernel replay passed 1
+2026-12-26T10:34:30+00:00 replay elapsed=4.17 Cover.Decks.D017
+2026-12-26T10:34:30+00:00 replay 13/50 Cover.Decks.G004 source_SHA256=91a7ea9a30986f73e99434aaa7f1b8096e3e22cb80dca6fb324e39bda9430d54
+passed Cover.Decks.G004
+Kernel replay passed 1
+2026-12-26T10:34:35+00:00 replay elapsed=4.71 Cover.Decks.G004
+2026-12-26T10:34:35+00:00 replay 14/50 Cover.Decks.G005 source_SHA256=bb0e2e1441bcc73c2679668e815b3d366e01219042524115e3a8d3a3db4805e7
+passed Cover.Decks.G005
+Kernel replay passed 1
+2026-12-26T10:34:38+00:00 replay elapsed=3.64 Cover.Decks.G005
+2026-12-26T10:34:38+00:00 replay 15/50 Cover.Decks.G006 source_SHA256=99a3c2ca85a5de8a8461132fba9af2f40b04862237473b165b262c3b16c3f3a6
+passed Cover.Decks.G006
+Kernel replay passed 1
+2026-12-26T10:34:42+00:00 replay elapsed=4.10 Cover.Decks.G006
+2026-12-26T10:34:42+00:00 replay 16/50 Cover.Decks.G007 source_SHA256=c1e343c1e2a736696e74049ec974e90b64d3d79734280254dcad3220c7e21240
+passed Cover.Decks.G007
+Kernel replay passed 1
+2026-12-26T10:34:46+00:00 replay elapsed=3.45 Cover.Decks.G007
+2026-12-26T10:34:46+00:00 replay 17/50 Cover.Decks.G008 source_SHA256=d7518029434933d1571434f33250d31894bd11c3f88f99294dd503db741181b4
+passed Cover.Decks.G008
+Kernel replay passed 1
+2026-12-26T10:34:50+00:00 replay elapsed=4.05 Cover.Decks.G008
+2026-12-26T10:34:50+00:00 replay 18/50 Cover.Decks.G009 source_SHA256=25d0db74996a5228be488d08d569e8411ba0740c30bd898a071cea03eeba1b1d
+passed Cover.Decks.G009
+Kernel replay passed 1
+2026-12-26T10:34:53+00:00 replay elapsed=3.02 Cover.Decks.G009
+2026-12-26T10:34:53+00:00 replay 19/50 Cover.Decks.G010 source_SHA256=9a9849d013175d0b027fc7864c0e693677b3fd3601e8d6075d471e26d7532cfe
+passed Cover.Decks.G010
+Kernel replay passed 1
+2026-12-26T10:34:57+00:00 replay elapsed=3.97 Cover.Decks.G010
+2026-12-26T10:34:57+00:00 replay 20/50 Cover.Decks.G011 source_SHA256=e8605d627bf11b1ea565d81e084626459462e310b7663d76163553890f10eba8
+passed Cover.Decks.G011
+Kernel replay passed 1
+2026-12-26T10:35:00+00:00 replay elapsed=3.09 Cover.Decks.G011
+2026-12-26T10:35:00+00:00 replay 21/50 Cover.Decks.G012 source_SHA256=f735907f4f6ee3a268ad731c5d6a8a09415d1b3db011ddc3fd1a0146be987cb4
+passed Cover.Decks.G012
+Kernel replay passed 1
+2026-12-26T10:35:04+00:00 replay elapsed=3.99 Cover.Decks.G012
+2026-12-26T10:35:04+00:00 replay 22/50 Cover.Decks.G013 source_SHA256=9e34eb0ae02bb4c15c5ee7bdfa708820929404d154a40d4c9a0a76a36a69a09d
+passed Cover.Decks.G013
+Kernel replay passed 1
+2026-12-26T10:35:07+00:00 replay elapsed=3.08 Cover.Decks.G013
+2026-12-26T10:35:07+00:00 replay 23/50 Cover.Decks.G014 source_SHA256=300eae822bb4d89c6dab0e88d628de382d4baf0a0eef12c595b303524fa4ae74
+passed Cover.Decks.G014
+Kernel replay passed 1
+2026-12-26T10:35:11+00:00 replay elapsed=4.52 Cover.Decks.G014
+2026-12-26T10:35:11+00:00 replay 24/50 Cover.Decks.G015 source_SHA256=d38660f354ae7e78b803bada8360d302afdb88df7362bf4def0f0857145163e5
+passed Cover.Decks.G015
+Kernel replay passed 1
+2026-12-26T10:35:16+00:00 replay elapsed=4.97 Cover.Decks.G015
+2026-12-26T10:35:16+00:00 replay 25/50 Cover.Decks.G016 source_SHA256=18707aed29ca70cf91c05dba8368bd6aced8c630145923bd48a211cd9b5fecfb
+passed Cover.Decks.G016
+Kernel replay passed 1
+2026-12-26T10:35:23+00:00 replay elapsed=6.34 Cover.Decks.G016
+2026-12-26T10:35:23+00:00 replay 26/50 Cover.Decks.G017 source_SHA256=857e2b693c93d16f01330e498584f46a2f867a1b509ad64b54590fe76375a777
+passed Cover.Decks.G017
+Kernel replay passed 1
+2026-12-26T10:35:32+00:00 replay elapsed=9.73 Cover.Decks.G017
+2026-12-26T10:35:32+00:00 replay 27/50 Cover.Decks.G018 source_SHA256=4da01a39e25d149de587e02784558d2749b55bbce5b6cec0f2060f87bc9ce349
+passed Cover.Decks.G018
+Kernel replay passed 1
+2026-12-26T10:35:37+00:00 replay elapsed=4.37 Cover.Decks.G018
+2026-12-26T10:35:37+00:00 replay 28/50 Cover.Decks.G019 source_SHA256=21d1b57bcbf289f780f2e1d6b942aad8ad5952f0fb8263a253955a61e1e949c6
+passed Cover.Decks.G019
+Kernel replay passed 1
+2026-12-26T10:35:40+00:00 replay elapsed=3.60 Cover.Decks.G019
+2026-12-26T10:35:40+00:00 replay 29/50 Cover.Decks.G020 source_SHA256=6af7bfcbd4eca37c339a04d3eb7b4c7a55f7c96fa5f4260022dc8bb208a869f5
+passed Cover.Decks.G020
+Kernel replay passed 1
+2026-12-26T10:35:44+00:00 replay elapsed=3.73 Cover.Decks.G020
+2026-12-26T10:35:44+00:00 replay 30/50 Cover.Decks.D081 source_SHA256=d6c53a6a241e72a108c2dabbb295bf78552010f8f8c9bb5c72a25c157c22a84c
+passed Cover.Decks.D081
+Kernel replay passed 1
+2026-12-26T10:35:49+00:00 replay elapsed=4.73 Cover.Decks.D081
+2026-12-26T10:35:49+00:00 replay 31/50 Cover.Decks.D082 source_SHA256=e49afe11d3b5fe5e60ee249b12309e15077f9e6bbde8f6b5424293e3c1da4c34
+passed Cover.Decks.D082
+Kernel replay passed 1
+2026-12-26T10:35:53+00:00 replay elapsed=4.10 Cover.Decks.D082
+2026-12-26T10:35:53+00:00 replay 32/50 Cover.Decks.D083 source_SHA256=82f816ef2c2492f7a59e16a4845a8693b27efc085da5fc466a8343f6970bfbe3
+passed Cover.Decks.D083
+Kernel replay passed 1
+2026-12-26T10:35:57+00:00 replay elapsed=3.75 Cover.Decks.D083
+2026-12-26T10:35:57+00:00 replay 33/50 Cover.Decks.D084 source_SHA256=c164072a3943bd35a30b400ff9d9f7aaa53679fbbabfe5cc1e59dbf351c78ec4
+passed Cover.Decks.D084
+Kernel replay passed 1
+2026-12-26T10:36:00+00:00 replay elapsed=3.21 Cover.Decks.D084
+2026-12-26T10:36:00+00:00 replay 34/50 Cover.Decks source_SHA256=fedc3ed99ac92061b74d3fb2f895d8796f29cbc43c1d4abf14b6e75dda09b8ac
+passed Cover.Decks
+Kernel replay passed 1
+2026-12-26T10:36:07+00:00 replay elapsed=7.49 Cover.Decks
+2026-12-26T10:36:07+00:00 replay 35/50 Cover.Reports.U000 source_SHA256=09c3c3893b4363065cad0b4c7627f773c4ff0f4bbb1cf752c6a165a67c5fb3a4
+passed Cover.Reports.U000
+Kernel replay passed 1
+2026-12-26T10:36:13+00:00 replay elapsed=5.47 Cover.Reports.U000
+2026-12-26T10:36:13+00:00 replay 36/50 Cover.Reports.U001 source_SHA256=ec545810a29d975ecbc1c3cd8ecac6c7b7aa92a1d713f0d6371a2856c9ef1372
+passed Cover.Reports.U001
+Kernel replay passed 1
+2026-12-26T10:36:18+00:00 replay elapsed=4.70 Cover.Reports.U001
+2026-12-26T10:36:18+00:00 replay 37/50 Cover.Reports.B001_006 source_SHA256=4d1e2ebc444559ea7738eae2de4616f7c4065a1d1778bc8ebfe1f99eac43039e
+passed Cover.Reports.B001_006
+Kernel replay passed 1
+2026-12-26T10:36:23+00:00 replay elapsed=4.94 Cover.Reports.B001_006
+2026-12-26T10:36:23+00:00 replay 38/50 Cover.Reports.B007_010 source_SHA256=a5a54b6f0ed816b111c7473c3158539cbfaecb05d4691c8698aa81f328179462
+passed Cover.Reports.B007_010
+Kernel replay passed 1
+2026-12-26T10:36:30+00:00 replay elapsed=7.27 Cover.Reports.B007_010
+2026-12-26T10:36:30+00:00 replay 39/50 Cover.Reports.B011_012 source_SHA256=446cb90976e43cb3a16ceabc005414621a9690e29e304cd5b1bf61b78033c341
+passed Cover.Reports.B011_012
+Kernel replay passed 1
+2026-12-26T10:36:34+00:00 replay elapsed=3.87 Cover.Reports.B011_012
+2026-12-26T10:36:34+00:00 replay 40/50 Cover.Reports.B013 source_SHA256=914bddb877a3ddb76d5aecffcb88867d09c78e41be532933eb9fbfebbf7f4eb8
+passed Cover.Reports.B013
+Kernel replay passed 1
+2026-12-26T10:36:38+00:00 replay elapsed=3.86 Cover.Reports.B013
+2026-12-26T10:36:38+00:00 replay 41/50 Cover.Reports.B014 source_SHA256=4d0740a4469f4c9b866666623601957ad1043494a41967ee0de7086b1538b369
+passed Cover.Reports.B014
+Kernel replay passed 1
+2026-12-26T10:36:41+00:00 replay elapsed=3.77 Cover.Reports.B014
+2026-12-26T10:36:41+00:00 replay 42/50 Cover.Reports.B015 source_SHA256=a5453ec1b677dc54668f1fd0fefbac0b12ba207f36756ebcd517bc5d7f9d68cc
+passed Cover.Reports.B015
+Kernel replay passed 1
+2026-12-26T10:36:47+00:00 replay elapsed=5.54 Cover.Reports.B015
+2026-12-26T10:36:47+00:00 replay 43/50 Cover.Tails.T6158 source_SHA256=6696aca2943b8853b5a36734a33c26f305b5c3822f23eba2d1e3ee9d3254ffb3
+passed Cover.Tails.T6158
+Kernel replay passed 1
+2026-12-26T10:37:19+00:00 replay elapsed=31.64 Cover.Tails.T6158
+2026-12-26T10:37:19+00:00 replay 44/50 Cover.Reports.B016 source_SHA256=ab1d1d61ef2988a082ac558c51b8403070198042a4695a338f5573df1d401896
+passed Cover.Reports.B016
+Kernel replay passed 1
+2026-12-26T10:37:25+00:00 replay elapsed=6.51 Cover.Reports.B016
+2026-12-26T10:37:25+00:00 replay 45/50 Cover.Tails.T6654 source_SHA256=ae89dd2719a5e5f8be09afba18347514867d655d13cb30b1f704c9f9e74a17c2
+passed Cover.Tails.T6654
+Kernel replay passed 1
+2026-12-26T10:38:07+00:00 replay elapsed=41.53 Cover.Tails.T6654
+2026-12-26T10:38:07+00:00 replay 46/50 Cover.Tails.T6694 source_SHA256=3a9d01092fd45167d32a53c783eb8c9c3228ab89cd16d48c87922f70e82dcda1
+passed Cover.Tails.T6694
+Kernel replay passed 1
+2026-12-26T10:38:46+00:00 replay elapsed=39.20 Cover.Tails.T6694
+2026-12-26T10:38:46+00:00 replay 47/50 Cover.Reports.B017 source_SHA256=67b1e78e6157611982215c3e4891b14d2b7027b486a921370c1f97178318f28d
+passed Cover.Reports.B017
+Kernel replay passed 1
+2026-12-26T10:38:51+00:00 replay elapsed=5.48 Cover.Reports.B017
+2026-12-26T10:38:51+00:00 replay 48/50 Cover.Reports.B018 source_SHA256=f8d9641d6f57fad16605d9e1d0812cd34f80d0bb52f83e687c7097c673939101
+passed Cover.Reports.B018
+Kernel replay passed 1
+2026-12-26T10:38:56+00:00 replay elapsed=4.49 Cover.Reports.B018
+2026-12-26T10:38:56+00:00 replay 49/50 Cover.Reports.B019_021 source_SHA256=1c48e28b3ac3f73a86d597b5c8e5260f47bf69e50e82ecf28d20ce73da30bd84
+passed Cover.Reports.B019_021
+Kernel replay passed 1
+2026-12-26T10:39:03+00:00 replay elapsed=7.19 Cover.Reports.B019_021
+2026-12-26T10:39:03+00:00 replay 50/50 Cover.Reports source_SHA256=af35209ab7a5655b558a942a9a872fc010ef08edc27560a02543c7fa47a5014c
+passed Cover.Reports
+Kernel replay passed 1
+2026-12-26T10:39:15+00:00 replay elapsed=12.34 Cover.Reports
+2026-12-26T10:39:15+00:00 replay passed 50
+2026-12-26T10:39:15+00:00 completed wall=337.54

@@ -1,0 +1,13 @@
+2026-12-26 06:57:41 UTC
+ea08e9b953aa6f6e963c3879f0e2287ec1ef2b1f0fddc70074742427b5a18456  Global29/Schur.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/Schur.olean Global29/Schur.lean
+Global29.Schur.reject {p : Plan} {G : Sq 29} {R : Set29} {d : ℕ} {w : Fin 27 → I} {key0 : ℤ}
+  (legal : p.legal key0 = true) (done : p.done = true) (c : Candidate G d) (mx : Maximum G R)
+  (place : Presented G R key0 w) (high : goal < det G) : False
+'Global29.Schur.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m21.163s
+user	0m4.128s
+sys	0m2.980s
+BUILD SUCCESS
+2026-12-26 06:58:03 UTC

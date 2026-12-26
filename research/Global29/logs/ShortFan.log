@@ -1,0 +1,9 @@
+2026-12-26 07:50:37 UTC
+e0a8ed73f12a04a1a3489ad02be54bceff8300319eb1573d917c6427b9c4d9c0  Global29/ShortFan.lean
+lean -j1 -DElab.async=false -DwarningAsError=true -o [out]/Global29/ShortFan.olean Global29/ShortFan.lean
+
+real	1m58.913s
+user	0m8.973s
+sys	0m17.848s
+BUILD SUCCESS
+2026-12-26 07:52:36 UTC
